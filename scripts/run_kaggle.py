@@ -33,8 +33,10 @@ def redact(text):
 
 
 def command(args, *, check=True, timeout=600):
+    environment = os.environ.copy()
+    environment['PYTHONIOENCODING'] = 'utf-8'
     result = subprocess.run(args, cwd=ROOT, capture_output=True, text=True,
-                            encoding='utf-8', errors='replace', timeout=timeout)
+                            encoding='utf-8', errors='replace', timeout=timeout, env=environment)
     output = redact(result.stdout + result.stderr)
     if check and result.returncode:
         raise RuntimeError(f'{args[0]} {args[1]} failed ({result.returncode}): {output[-6000:]}')
