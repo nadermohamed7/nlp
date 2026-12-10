@@ -1,0 +1,473 @@
+{
+  "clean_profile": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\edge-offline-_s3fvhwq",
+  "external_policy": "all non-loopback page requests fail via Fetch; browser proxy refuses external traffic; localhost allowed",
+  "assets": {
+    "font": "Cairo, system-ui, sans-serif",
+    "fonts": [
+      {
+        "family": "Cairo",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "600",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "700",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "700",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "800",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "800",
+        "status": "loaded"
+      }
+    ],
+    "images": [
+      {
+        "src": "http://localhost:3000/hero-support.svg",
+        "complete": true,
+        "width": 200
+      }
+    ],
+    "icons": 15,
+    "lang": "ar",
+    "dir": "rtl",
+    "resources": [
+      "http://localhost:3000/assets/index-QYrYAaQ3.js",
+      "http://localhost:3000/assets/index-LON4eLXp.css",
+      "http://localhost:3000/hero-support.svg",
+      "http://localhost:3000/assets/cairo-latin-700-normal-CusH9kSK.woff2",
+      "http://localhost:3000/assets/cairo-arabic-600-normal-ZVfwAX8N.woff2",
+      "http://localhost:3000/assets/cairo-arabic-800-normal-F7Hlgj_V.woff2",
+      "http://localhost:3000/assets/cairo-latin-400-normal-CThZ5gOL.woff2",
+      "http://localhost:3000/assets/cairo-latin-800-normal-Ci7vInAO.woff2",
+      "http://localhost:3000/assets/cairo-arabic-700-normal-BSE79iNS.woff2",
+      "http://localhost:3000/assets/cairo-arabic-400-normal-h-BtS9qV.woff2"
+    ],
+    "external_canary_blocked": true,
+    "no_api_running": true
+  },
+  "surfaces": [
+    {
+      "surface": "widget",
+      "assets_without_api": true,
+      "api_absent_error_visible": true,
+      "input_reenabled": true,
+      "smalltalk_without_sources_or_badge": true,
+      "independent_context_starts_empty": true,
+      "pending_controls_disabled": true,
+      "duplicate_submit_posts": 1,
+      "english_answer": true,
+      "notice_english_direction": true,
+      "sources": "Approved sources (1)\ndemo-kb-004 · demo-kb-004 · mock_demo_policy",
+      "ar-MSA_direction": true,
+      "ar-MSA_answer": true,
+      "auto_direction": true,
+      "auto_answer": true,
+      "context_survives_thanks": true,
+      "unsupported_visible": true,
+      "transport_error_visible": true,
+      "recovered": true,
+      "reset_cancels_pending_request": true,
+      "reset_clears_policy_context": true,
+      "embedding_outage_visible": true,
+      "embedding_outage_input_reenabled": true,
+      "smalltalk_during_embedding_outage": true,
+      "embedding_outage_recovered": true
+    },
+    {
+      "surface": "page",
+      "assets_without_api": true,
+      "api_absent_error_visible": true,
+      "input_reenabled": true,
+      "smalltalk_without_sources_or_badge": true,
+      "independent_context_starts_empty": true,
+      "pending_controls_disabled": true,
+      "duplicate_submit_posts": 1,
+      "english_answer": true,
+      "notice_english_direction": true,
+      "sources": "Approved sources (1)\ndemo-kb-004 · demo-kb-004 · mock_demo_policy",
+      "ar-MSA_direction": true,
+      "ar-MSA_answer": true,
+      "auto_direction": true,
+      "auto_answer": true,
+      "context_survives_thanks": true,
+      "unsupported_visible": true,
+      "transport_error_visible": true,
+      "recovered": true,
+      "reset_cancels_pending_request": true,
+      "reset_clears_policy_context": true,
+      "embedding_outage_visible": true,
+      "embedding_outage_input_reenabled": true,
+      "smalltalk_during_embedding_outage": true,
+      "embedding_outage_recovered": true
+    }
+  ],
+  "compact_footer_only": true,
+  "api_health": {
+    "api_running": true,
+    "rag_ready": false,
+    "mock": true,
+    "data_kind": "fictional_demo",
+    "company_name": "devX support hub",
+    "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+    "notices": {
+      "ar-EG": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+      "ar-MSA": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.",
+      "en": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    "languages": [
+      "ar-EG",
+      "ar-MSA",
+      "en"
+    ],
+    "provider": "extractive",
+    "service_enabled": true,
+    "answering_mode": "approved_facts",
+    "chat_generation": "disabled",
+    "chat_model_required": false,
+    "checked_at": "2026-12-04T10:57:06.512719+00:00",
+    "corpus_fingerprint": "55258cb6cdc88ea851248874dad63695b1b6c43866dd4f0935422d7ebeb572b9",
+    "fact_count": 132,
+    "readiness_scope": "dependency_and_index_checks",
+    "inference_checked": false,
+    "busy": false,
+    "ollama": {
+      "checked": true,
+      "reachable": true
+    },
+    "models": {
+      "checked": true,
+      "items": {
+        "bge-m3": {
+          "available": true,
+          "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        }
+      }
+    },
+    "index": {
+      "checked": true,
+      "ready": false,
+      "fully_validated_at": null,
+      "reason": "not_initialized",
+      "last_error": null
+    },
+    "reason": "pipeline_not_ready"
+  },
+  "mobile_widget_no_horizontal_overflow": true,
+  "mobile_header_visible": true,
+  "mobile_page_no_horizontal_overflow": true,
+  "passed": true,
+  "blocked_external_requests": [
+    "https://example.com/offline-canary"
+  ],
+  "requests": [
+    {
+      "url": "http://localhost:3000/",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/index-QYrYAaQ3.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/index-LON4eLXp.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/hero-support.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-latin-700-normal-CusH9kSK.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-600-normal-ZVfwAX8N.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-800-normal-F7Hlgj_V.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-latin-400-normal-CThZ5gOL.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-latin-800-normal-Ci7vInAO.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-700-normal-BSE79iNS.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-400-normal-h-BtS9qV.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/favicon.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "OPTIONS"
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/chat",
+      "method": "POST"
+    }
+  ],
+  "runtime_errors": []
+}

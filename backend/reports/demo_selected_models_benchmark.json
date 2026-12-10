@@ -1,0 +1,996 @@
+{
+  "kind": "fictional_demo_model_benchmark",
+  "run_at": "2026-11-29T12:35:04.961207+00:00",
+  "installed_models": [
+    {
+      "name": "qwen2.5:1.5b",
+      "model": "qwen2.5:1.5b",
+      "modified_at": "2026-11-29T14:33:48.779747+02:00",
+      "size": 986061892,
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "1.5B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 1536,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    {
+      "name": "qwen3:4b",
+      "model": "qwen3:4b",
+      "modified_at": "2026-11-29T14:21:42.6749739+02:00",
+      "size": 2497293931,
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2560,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ]
+    },
+    {
+      "name": "bge-m3:latest",
+      "model": "bge-m3:latest",
+      "modified_at": "2026-11-29T14:07:43.2110101+02:00",
+      "size": 1157672605,
+      "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "bert",
+        "families": [
+          "bert"
+        ],
+        "parameter_size": "566.70M",
+        "quantization_level": "F16",
+        "context_length": 8192,
+        "embedding_length": 1024,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "embedding"
+      ]
+    },
+    {
+      "name": "gemma3:270m",
+      "model": "gemma3:270m",
+      "modified_at": "2026-11-29T13:33:42.9749197+02:00",
+      "size": 291554930,
+      "digest": "e7d36fb2c3b3293cfe56d55889867a064b3a2b22e98335f2e6e8a387e081d6be",
+      "details": {
+        "parent_model": "/Users/ollama/.ollama/models/blobs/sha256-735af2139dc652bf01112746474883d79a52fa1c19038265d363e3d42556f7a2",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3"
+        ],
+        "parameter_size": "268.10M",
+        "quantization_level": "Q8_0",
+        "context_length": 32768,
+        "embedding_length": 640,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion"
+      ]
+    },
+    {
+      "name": "embeddinggemma:300m-qat-q4_0",
+      "model": "embeddinggemma:300m-qat-q4_0",
+      "modified_at": "2026-11-29T13:31:52.3085966+02:00",
+      "size": 238539501,
+      "digest": "101341d65c2ccbf23f16650b79d30b9fca94a45ffa09a9984c600157b81a58df",
+      "details": {
+        "parent_model": "embeddinggemma:300m-qat-q4_0",
+        "format": "gguf",
+        "family": "gemma3",
+        "families": [
+          "gemma3"
+        ],
+        "parameter_size": "307.58M",
+        "quantization_level": "Q4_0",
+        "context_length": 2048,
+        "embedding_length": 768,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "embedding"
+      ]
+    }
+  ],
+  "disk_before": {
+    "total": 510385262592,
+    "used": 426858012672,
+    "free": 83527249920
+  },
+  "baseline": {
+    "at": "2026-11-29T12:35:04.961207+00:00",
+    "models": [],
+    "gpu_mib": {
+      "total": 4096,
+      "used": 0,
+      "free": 3962
+    },
+    "system_ram_bytes": {
+      "total": 16889200640,
+      "available": 3645554688
+    }
+  },
+  "runs": [
+    {
+      "status": "passed",
+      "wall_seconds": 4.61919399999897,
+      "result": {
+        "dimensions": 1024
+      },
+      "api_metrics": {
+        "operation": "embed",
+        "model": "bge-m3",
+        "total_seconds": 4.5572071,
+        "load_seconds": 4.5020386,
+        "prompt_eval_count": 20
+      },
+      "operation": "embed",
+      "model": "bge-m3",
+      "samples": [
+        {
+          "at": "2026-11-29T12:35:05.634261+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3825811456
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:05.965584+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 45,
+            "free": 3918
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3633115136
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:06.303684+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3868581888
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:06.618352+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3880730624
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:06.940100+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3723915264
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:07.279636+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 41,
+            "free": 3922
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3669176320
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:07.604709+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3691581440
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:07.961070+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 63,
+            "free": 3900
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3495292928
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:08.291797+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 63,
+            "free": 3900
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3549544448
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:08.612047+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 641,
+            "free": 3322
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3109498880
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:08.942684+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 641,
+            "free": 3322
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 2916581376
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:09.268859+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 641,
+            "free": 3322
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 2875408384
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:09.615905+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 641,
+            "free": 3322
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 2895032320
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:09.941826+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 733,
+            "free": 3230
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 2819235840
+          }
+        }
+      ],
+      "after": {
+        "at": "2026-11-29T12:35:10.253586+00:00",
+        "models": [],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 0,
+          "free": 3962
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 3852230656
+        }
+      }
+    },
+    {
+      "status": "passed",
+      "wall_seconds": 4.206636399991112,
+      "result": {
+        "dimensions": 1024
+      },
+      "api_metrics": {
+        "operation": "embed",
+        "model": "bge-m3",
+        "total_seconds": 4.1620506,
+        "load_seconds": 4.1101326,
+        "prompt_eval_count": 20
+      },
+      "operation": "embed",
+      "model": "bge-m3",
+      "samples": [
+        {
+          "at": "2026-11-29T12:35:10.522474+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3880747008
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:10.853511+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3889729536
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:11.167564+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 41,
+            "free": 3922
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3683561472
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:11.478315+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 63,
+            "free": 3900
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3623612416
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:11.821412+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3678064640
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:12.129059+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3666984960
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:12.447402+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3672145920
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:12.775378+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3675582464
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:13.197077+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 63,
+            "free": 3900
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3486158848
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:13.502141+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 63,
+            "free": 3900
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3552444416
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:13.815975+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 63,
+            "free": 3900
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3415035904
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:14.131053+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 641,
+            "free": 3322
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 2906140672
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:14.485524+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 733,
+            "free": 3230
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 2815172608
+          }
+        }
+      ],
+      "after": {
+        "at": "2026-11-29T12:35:14.728992+00:00",
+        "models": [],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 0,
+          "free": 3962
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 3880398848
+        }
+      }
+    },
+    {
+      "status": "passed",
+      "wall_seconds": 3.126154500001576,
+      "result": {
+        "reply": "أهلاً بك!"
+      },
+      "api_metrics": {
+        "operation": "chat",
+        "model": "qwen2.5:1.5b",
+        "total_seconds": 3.0835292,
+        "load_seconds": 2.8560094,
+        "prompt_eval_seconds": 0.146395,
+        "eval_seconds": 0.075929,
+        "prompt_eval_count": 56,
+        "eval_count": 7
+      },
+      "operation": "chat",
+      "model": "qwen2.5:1.5b",
+      "samples": [
+        {
+          "at": "2026-11-29T12:35:14.920964+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3866345472
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:15.239907+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3711193088
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:15.546918+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 9,
+            "free": 3954
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3605106688
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:15.865475+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3652493312
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:16.171615+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3556388864
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:16.582224+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 63,
+            "free": 3900
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3462778880
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:16.912292+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 999,
+            "free": 2964
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3306229760
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:17.249899+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 999,
+            "free": 2964
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3300421632
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:17.596331+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 1191,
+            "free": 2772
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3197104128
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:17.963680+00:00",
+          "models": [
+            {
+              "name": "qwen2.5:1.5b",
+              "size": 1169382440,
+              "size_vram": 1169382440,
+              "context_length": 4096
+            }
+          ],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 1199,
+            "free": 2764
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3118456832
+          }
+        }
+      ],
+      "after": {
+        "at": "2026-11-29T12:35:18.047810+00:00",
+        "models": [],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 0,
+          "free": 3962
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 3798941696
+        }
+      }
+    },
+    {
+      "status": "passed",
+      "wall_seconds": 3.6268312000029255,
+      "result": {
+        "reply": "أهلاً بك!"
+      },
+      "api_metrics": {
+        "operation": "chat",
+        "model": "qwen2.5:1.5b",
+        "total_seconds": 3.5703776,
+        "load_seconds": 3.15467,
+        "prompt_eval_seconds": 0.259867,
+        "eval_seconds": 0.1463,
+        "prompt_eval_count": 56,
+        "eval_count": 7
+      },
+      "operation": "chat",
+      "model": "qwen2.5:1.5b",
+      "samples": [
+        {
+          "at": "2026-11-29T12:35:18.186010+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3803205632
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:18.496955+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3794649088
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:18.805829+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3618365440
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:19.125301+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3608580096
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:19.462796+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3475210240
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:19.895350+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 72,
+            "free": 3891
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3236532224
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:20.248164+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 72,
+            "free": 3891
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3149598720
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:20.587677+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 999,
+            "free": 2964
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3070140416
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:20.971784+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 999,
+            "free": 2964
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3001929728
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:21.316547+00:00",
+          "models": [],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 1199,
+            "free": 2764
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 2918240256
+          }
+        },
+        {
+          "at": "2026-11-29T12:35:21.661197+00:00",
+          "models": [
+            {
+              "name": "qwen2.5:1.5b",
+              "size": 1169382440,
+              "size_vram": 1169382440,
+              "context_length": 4096
+            }
+          ],
+          "gpu_mib": {
+            "total": 4096,
+            "used": 0,
+            "free": 3962
+          },
+          "system_ram_bytes": {
+            "total": 16889200640,
+            "available": 3195932672
+          }
+        }
+      ],
+      "after": {
+        "at": "2026-11-29T12:35:21.900378+00:00",
+        "models": [],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 0,
+          "free": 3962
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 3508514816
+        }
+      }
+    }
+  ],
+  "residency_probes": [
+    {
+      "model": "bge-m3",
+      "operation": "embed",
+      "resident": {
+        "at": "2026-11-29T12:35:26.739491+00:00",
+        "models": [
+          {
+            "name": "bge-m3:latest",
+            "size": 689187061,
+            "size_vram": 689187061,
+            "context_length": 4096
+          }
+        ],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 733,
+          "free": 3230
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 2292301824
+        }
+      },
+      "stop_returncode": 0,
+      "after_stop": {
+        "at": "2026-11-29T12:35:27.068550+00:00",
+        "models": [],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 0,
+          "free": 3962
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 3462373376
+        }
+      }
+    },
+    {
+      "model": "qwen2.5:1.5b",
+      "operation": "chat",
+      "resident": {
+        "at": "2026-11-29T12:35:32.553243+00:00",
+        "models": [
+          {
+            "name": "qwen2.5:1.5b",
+            "size": 1169382440,
+            "size_vram": 1169382440,
+            "context_length": 4096
+          }
+        ],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 1199,
+          "free": 2764
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 2649657344
+        }
+      },
+      "stop_returncode": 0,
+      "after_stop": {
+        "at": "2026-11-29T12:35:32.707167+00:00",
+        "models": [],
+        "gpu_mib": {
+          "total": 4096,
+          "used": 0,
+          "free": 3962
+        },
+        "system_ram_bytes": {
+          "total": 16889200640,
+          "available": 3257540608
+        }
+      }
+    }
+  ],
+  "note": "Two serialized adapter calls per model with keep_alive=0. Separate short keep-alive probes observe residency; polling is a sampled lower bound on peak memory. No simultaneous residency required.",
+  "disk_after": {
+    "total": 510385262592,
+    "used": 426857656320,
+    "free": 83527606272
+  }
+}

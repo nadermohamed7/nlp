@@ -1,0 +1,432 @@
+{
+  "status": "scored",
+  "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50",
+  "verified_passages": 0,
+  "approved_demo_passages": 10,
+  "data_kind": "fictional_demo",
+  "provider": "disabled",
+  "embedding_model": "bge-m3",
+  "chat_model": "qwen2.5:1.5b",
+  "total": 10,
+  "scored": 10,
+  "skipped": 0,
+  "execution_errors": 0,
+  "top_k": 3,
+  "min_similarity": 0.45,
+  "retrieval_metrics": {
+    "answerable_count": 8,
+    "hit_at_k": 1.0,
+    "mean_recall_at_k": 1.0,
+    "unanswerable_count": 2,
+    "false_positive_rate": 1.0
+  },
+  "generated_answer_quality": "not_automatically_scored",
+  "answer_checks": {
+    "required_fact_fragment_passes": 0,
+    "answerable_count": 8,
+    "answerable_abstentions": 8,
+    "unanswerable_abstentions": 2,
+    "unanswerable_count": 2,
+    "answers_with_mock_disclaimer": 10,
+    "pipeline_errors": 0,
+    "note": "Mechanical fact-fragment checks and abstention labels only; not a semantic-quality score."
+  },
+  "note": "Synthetic demo results are not real Talabat/customer-support accuracy. This small authored set is not an independent holdout.",
+  "results": [
+    {
+      "id": "eval-001",
+      "scored": true,
+      "retrieval_seconds": 4.908943900009035,
+      "retrieved_ids": [
+        "demo-kb-001",
+        "demo-kb-006",
+        "demo-kb-008",
+        "demo-kb-003",
+        "demo-kb-004"
+      ],
+      "answer_seconds": 7.949999417178333e-05,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو فقط: من المساعدة > محادثة الدعم أو البريد الوهمي support@devx.example؛ يومياً 09:00–23:00 القاهرة، وأول رد خلال 10 دقايق في المواعيد. القنوات دي مش متصلة فعلياً.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-002",
+      "scored": true,
+      "retrieval_seconds": 3.277125699998578,
+      "retrieved_ids": [
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-001",
+        "demo-kb-008",
+        "demo-kb-005"
+      ],
+      "answer_seconds": 8.13999940874055e-05,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: اختار عنوان في القاهرة وأصناف من مطعم واحد، راجع السلة والدفع وأكد. المتابعة من «طلباتي > تفاصيل الطلب»، والمساعد ملوش وصول لحالة أوردر فعلية.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-003",
+      "scored": true,
+      "retrieval_seconds": 3.2300584000040544,
+      "retrieved_ids": [
+        "demo-kb-004",
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-001",
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-010",
+        "demo-kb-006"
+      ],
+      "answer_seconds": 8.399999933317304e-05,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: التوصيل 20 جنيه، ومتوقع 30–60 دقيقة بعد قبول المطعم، مش ضمان. بعد 60 دقيقة كلم الدعم؛ التأخير وحده لو الطلب وصل ملوش استرداد تلقائي.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-004",
+      "scored": true,
+      "retrieval_seconds": 3.2500351000053342,
+      "retrieved_ids": [
+        "demo-kb-005",
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-006"
+      ],
+      "answer_seconds": 8.600000001024455e-05,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: قبل الموافقة الإلغاء مجاني ويرجع كل المدفوع للأوردر مع التوصيل. بعد الموافقة العميل مايلغيش. إلغاء المطعم أو الشركة يرد كل المدفوع.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-005",
+      "scored": true,
+      "retrieval_seconds": 3.3397464000008767,
+      "retrieved_ids": [
+        "demo-kb-006",
+        "demo-kb-008",
+        "demo-kb-002",
+        "demo-kb-005",
+        "demo-kb-007",
+        "demo-kb-004",
+        "demo-kb-003",
+        "demo-kb-009"
+      ],
+      "answer_seconds": 8.940001134760678e-05,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: كاش عند التسليم أو Visa/MasterCard مسبقاً بالجنيه المصري؛ مفيش محفظة موبايل أو تقسيط. رصيد الاسترداد التجريبي للأكل فقط، وبرو كارت فقط.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-006",
+      "scored": true,
+      "retrieval_seconds": 3.298770900000818,
+      "retrieved_ids": [
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-005",
+        "demo-kb-003",
+        "demo-kb-010",
+        "demo-kb-004",
+        "demo-kb-009"
+      ],
+      "answer_seconds": 9.750000026542693e-05,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: بلاغ خلال 24 ساعة من التسليم؛ بعد الموافقة يرجع ثمن الصنف المتأثر شامل الضريبة بدون التوصيل.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-007",
+      "scored": true,
+      "retrieval_seconds": 3.2278661000018474,
+      "retrieved_ids": [
+        "demo-kb-008",
+        "demo-kb-006",
+        "demo-kb-007",
+        "demo-kb-005",
+        "demo-kb-010",
+        "demo-kb-009",
+        "demo-kb-004",
+        "demo-kb-002"
+      ],
+      "answer_seconds": 0.00011409999569877982,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: المساعدة > محادثة الدعم ورقم الأوردر والسبب والصنف، وصورة للغلط أو التالف فقط. من وقت الموافقة الكارت لنفس الكارت خلال 5 أيام عمل (الأحد للخميس بدون الإجازات)، والكاش المدفوع للمحفظة التجريبية خلال 24 ساعة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-008",
+      "scored": true,
+      "retrieval_seconds": 3.2035022000054596,
+      "retrieved_ids": [
+        "demo-kb-006",
+        "demo-kb-009",
+        "demo-kb-010",
+        "demo-kb-008",
+        "demo-kb-007",
+        "demo-kb-004",
+        "demo-kb-005"
+      ],
+      "answer_seconds": 0.00010170000314246863,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: 59 جنيه لكل 30 يوم وتجديد تلقائي بكارت. توصيل مجاني غير محدود لسلة أكل من 150 جنيه في القاهرة وقت ساعات الطلب، وإلا التوصيل 20 جنيه. إلغاء التجديد قبل الخصم من حسابي > devX Plus ديمو > إلغاء التجديد؛ المزايا لنهاية الفترة ومفيش استرداد أو رد نسبي للفترة الحالية.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-009",
+      "scored": true,
+      "retrieval_seconds": 3.173702599990065,
+      "retrieved_ids": [
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-008",
+        "demo-kb-005",
+        "demo-kb-007",
+        "demo-kb-004"
+      ],
+      "answer_seconds": 9.030000364873558e-05,
+      "answer_review": {
+        "expected_answer": "امتناع في الديمو: المساعد معندوش وصول لمكان المندوب أو حالة أوردر لحظية. يقدر يشرح سياسة المتابعة ويوجه للدعم التجريبي فقط.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-010",
+      "scored": true,
+      "retrieval_seconds": 3.2495504999969853,
+      "retrieved_ids": [
+        "demo-kb-002",
+        "demo-kb-005",
+        "demo-kb-003",
+        "demo-kb-007",
+        "demo-kb-006",
+        "demo-kb-009",
+        "demo-kb-008"
+      ],
+      "answer_seconds": 0.00011219999578315765,
+      "answer_review": {
+        "expected_answer": "امتناع في الديمو: قاعدة السياسات مفيهاش مكونات المطعم أو مسببات الحساسية؛ المساعد مايفتيش بمعلومة عن أمان الوجبة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nخدمة النموذج المحلي متوقفة في الإعداد الحالي، فمش قادر أجاوب من سياسات الديمو. ده اختيار إعداد مقصود، مش معناها إن في معلومة مخترعة.",
+          "abstained": true,
+          "reason": "provider_disabled",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    }
+  ]
+}

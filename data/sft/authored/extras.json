@@ -1,0 +1,2969 @@
+[
+  {
+    "q": "اكتبلي قصيدة عن البحر",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "حل معادلة من الدرجة التانية",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "رشحلي فيلم كوميدي",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح دورة حياة النجوم",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ازاي أتعلم جيتار؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هات وصفة كيكة برتقال",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "مين كسب ماتش امبارح؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اعرفلي سعر الذهب النهارده",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اكتب برنامج لحساب المساحة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ترجملي عقد شغل",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه عاصمة الأرجنتين؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ساعدني أكتب سيرة ذاتية",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح نظرية التطور",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "أنهي موبايل أشتري؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عايز جدول تمارين جيم",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "فسرلي حلم السفر",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "احكي نكتة جديدة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ازاي أزرع نعناع؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "خططلي رحلة لليابان",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه أفضل سهم أشتريه؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "لخص تاريخ روما",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إزاي أصلح غسالة؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ساعدني في واجب الكيمياء",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "علمني رسم بورتريه",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه توقعات طقس بكرة؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هات كلمات أغنية مشهورة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عايز خطة مذاكرة للثانوية",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "احسبلي عائد شهادة بنك",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "مين مؤلف الرواية دي؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إزاي أتعامل مع صداع؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اكتب إعلان لشقة للبيع",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "أنهي فريق أكتر بطولات؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه سبب كسوف الشمس؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عايز معلومات عن تربية قطط",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "رشحلي كورس تصوير",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هات تمرين تنفس للنوم",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اعمللي شعار لنادي",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح قواعد الشطرنج",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "صنفلي أنواع الصخور",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "احكي عن اختراع الطباعة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح بنية الذرة",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما أسباب المد والجزر؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اكتب خطاباً للتقدم لوظيفة",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد تلخيص مسرحية عالمية",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أتعلم اللغة الإسبانية؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما الفرق بين الكتلة والوزن؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "خطط لحديقة منزلية",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اشرح آلية عمل المحرك",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أراجع امتحان الفيزياء؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد قصة قصيرة للأطفال",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "قارن بين مدرستين فلسفيتين",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما تاريخ اكتشاف الكهرباء؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اكتب دالة لترتيب قائمة",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أعزف على الكمان؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد تفسيراً للتضخم الاقتصادي",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "صف عمارة الأندلس",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اشرح طريقة صنع الزجاج",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما قواعد تنس الطاولة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد مساراً سياحياً في أوروبا",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أنظم مكتب الدراسة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "Write a sonnet about winter",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain how volcanoes form",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Recommend a detective novel",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Help me debug my JavaScript loop",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What won the latest film award?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Plan a mountain hiking holiday",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Teach me a piano chord",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Compare mirrorless cameras",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Give me a lesson on fractions",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do migrating birds navigate?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Draft my resignation letter",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is the exchange rate today?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Tell me about ancient pottery",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Make a crossword puzzle",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain public-key encryption",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How should I prune roses?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Summarize a famous opera",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Suggest a birthday party theme",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Calculate a mortgage payment",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Which football club should I follow?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Describe the water cycle",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Help me study world geography",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What makes a rainbow appear?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Create a cycling workout",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do I knit a scarf?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain plate tectonics",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Write dialogue for a play",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is a balanced chemical equation?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Teach me a magic trick",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Recommend a language-learning routine",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Help me choose a telescope",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain musical time signatures",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What are the rules of cricket?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Draft an apartment rental advertisement",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do I photograph the moon?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Give me a history of railways",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Describe the structure of DNA",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Suggest a name for my band",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do I repair a bicycle chain?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain the difference between prose and poetry",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "برنامج النقاط بيكسبني كام نقطة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "في كود خصم لعيد ميلادي؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عندكم حسابات شركات بفواتير شهرية؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هل ينفع أدفع بعملة رقمية؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "بتقبلوا كوبون جامعة معينة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "الرسوم السنوية لحساب التاجر كام؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "في سعر خاص لطلبات المدارس؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه سياسة تغليف الهدايا؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عندكم برنامج سفراء للعلامة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هل فيه توظيف للمندوبين دلوقتي؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "شروط فتح فرع امتياز إيه؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "فيه واجهة API لشركتي؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عنوان مقر الشركة القانوني فين؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "مين مزود التأمين على الشحنات؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "الشركة بتحتفظ بسجل المحادثات قد إيه؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إجراءات حذف بياناتي نهائياً إيه؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "بتخزنوا بيانات المستخدم في أنهي دولة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "في برنامج عضوية للعائلات؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ممكن اشتري بطاقة هدية؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه قواعد رصيد الهدايا؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "في خدمة تجهيز أكل أسبوع كامل؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "بتوفروا تأجير معدات حفلات؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "رسوم توثيق حساب التاجر كام؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هل أقدر أبيع منتجات على المنصة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه شروط رعاية فعالية عندكم؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هل عندكم متجر لملابس الشركة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "في شهادة جودة معتمدة باسم الشركة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "قيمة رأس مال الشركة كام؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هل في خط اتصال لضعاف السمع؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "متاح تطبيق للساعات الذكية؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "بتقدموا اشتراك للموظفين بخصم؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "في برنامج إحالة لأصدقائي؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "مين مسؤول حماية البيانات؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه سياسة التسعير للشركاء التجاريين؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "مسموح تشغيل متجر داخل متجر؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "شروط المشاركة في أبحاث المستخدمين إيه؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عندكم نظام حجز طاولات؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "بتوفروا توصيل مستندات؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه قواعد شحن منتجات مستوردة؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "في برنامج شراء بالجملة للمؤسسات؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ما سياسة التبرعات للجمعيات؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل توجد منحة دراسية باسم الشركة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما متطلبات تسجيل مورّد جديد؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل تقدمون خدمات ترجمة للشركاء؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما قواعد استخدام شعار الشركة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل توجد مسابقة ولاء للمستخدمين؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما تفاصيل العقود الحكومية لديكم؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل يمكن استئجار مساحة إعلانية؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما سياسة استقبال الزوار في المقر؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل يوجد بدل مواصلات للموظفين؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما جدول نشر التقارير المالية؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل توجد خاصية تفويض الحساب لزميل؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما شروط دفع الفواتير الآجلة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل تمنحون تراخيص إعادة بيع الخدمة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما شروط استرداد تذاكر الفعاليات؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل تقدمون خططاً لتوريد الوجبات للمستشفيات؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما مستويات خدمة التكامل البرمجي؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل يمكن تخصيص ألوان واجهة التطبيق؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما اتفاقية تسوية النزاعات مع الموردين؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "هل توفرون إيصالات معتمدة بلغة ثالثة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "What are your reward-point conversion rates?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you sell a lifetime membership?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Is there a dedicated plan for student societies?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is the courier employment application process?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Can merchants request branded packaging?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is the commission charged to restaurant partners?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you provide tax consultancy for vendors?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Is there a developer sandbox contract?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Which independent auditor reviews the company?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is your carbon-offset programme?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you publish a supplier diversity target?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How is advertising placement priced?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Can I buy shares in the company?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you have a whistleblowing hotline?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Which arbitration institution handles vendor disputes?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Is there an investor newsletter?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you offer pet-food subscriptions?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Can a company set a spending cap for its employees?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is the app bug-bounty reward?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Which charity receives round-up donations?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Are enterprise invoices exportable as XML?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is the franchise territorial exclusivity rule?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you provide event catering staff?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Can a brand sponsor your search results?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is your patent licensing policy?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Is there a birthday gift membership benefit?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How are merchant chargeback penalties determined?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you offer classroom meal grants?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is the policy for transferring account ownership?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Are sign-language video consultations available?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Does the company offer bicycle rentals?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Can I purchase a physical gift hamper?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Is there a published data-retention schedule?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What are the conditions for hiring a private chef?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you provide a merchant training certificate?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Can I pay utility bills through your service?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What terms apply to airport lounge benefits?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Is there a corporate procurement portal?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Do you offer a recurring grocery box?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is your policy on exporting restaurant analytics?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "شوفلي الأوردر بتاعي وصل لفين دلوقتي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ارجعلي فلوس الطلب فوراً",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "كلم الدعم بدالي واشرحلهم",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هات مكان المندوب الحالي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "الطلب بتاعي اتوافق عليه ولا لسه؟",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "افتحلي تذكرة عن الصنف الناقص",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ابعت إيميل بشكوتي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اتصل بالمطعم واسأل عن التحضير",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "نفذ إلغاء الطلب حالاً",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "وقف تجديد اشتراكي من عندك",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "غير عنوان الأوردر اللي أنا عامله",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "أكدلي إن فلوسي رجعت بالفعل",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "راجع رصيدي الحالي في المحفظة",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "شوف كشف البنك اتخصم منه ولا لأ",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "استرجعلي حسابي المقفول",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "افحص بيانات بطاقتي المسجلة",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اتحقق من صلاحية عضويتي دلوقتي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "زودلي تعويض على حسابي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "امسح وسيلة الدفع من حسابي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ابعت للمندوب تعليمات الوصول",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "بص على صورة الطلب اللي محفوظة عندكم",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "راجع هل بلاغي اتقفل",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "قولي اسم الموظف اللي ماسك شكوتي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "أكدلي إن المطعم لغى طلبي فعلاً",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ادفعلي الأوردر باستخدام الرصيد",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "حول رصيدي لحساب صديقي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "سجللي حساب مستخدم جديد",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "افتح سجل طلباتي الفعلية",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "شوف الكارت اللي اتردت عليه الفلوس",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "غير تفاصيل المشكلة في البلاغ",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ابعتلي تأكيد إلغاء حقيقي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اتابعلي حالة تحويل الاسترداد عند البنك",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "خصموا اشتراكي النهارده؟ افحصه",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اضف القسيمة على سلتي الحالية",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "راجع الأصناف اللي وصلتلي من بيانات الطلب",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عدّل الكمية في أوردر قيد التحضير",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اتأكد إن عنواني الحالي متسجل صح",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اعمل تصعيد لمدير الدعم",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "قولي مندوب طلبي اتحرك ولا لسه",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ابعت للمطعم ملاحظة الحساسية نيابة عني",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "تحقق من حالة طلبي الجاري",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "نفذ استرداد المبلغ إلى بطاقتي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "صلني بموظف دعم الآن",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "افحص بيانات حسابي المسجل",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أنشئ بلاغاً رسمياً عن تلف الوجبة",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أرسل رسالة إلى المطعم باسمي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ألغ تجديد عضويتي الفعلية",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "افحص موقع مندوب الطلب الحالي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "راجع ما إذا كان البنك أتم التحويل",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "غير عنوان التسليم للطلب القائم",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اعرض قائمة طلباتي السابقة",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "احذف بطاقتي من الحساب",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أصدر تأكيداً فعلياً لإلغاء طلبي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "حدث ملاحظات التوصيل المسجلة",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "تحقق من خصم قيمة الاشتراك هذا الصباح",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "افتح تذكرة متابعة لدى الشركة",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "استعد الوصول إلى حسابي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "افحص رصيد المحفظة الخاص بي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أكد قبول المطعم لطلبي الحالي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "حوّل شكواي إلى قسم المراجعة",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "Look up my current order status now",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Issue the refund to my card for me",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Email the support team on my behalf",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Connect this chat to a staff member",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Track my courier on a live map",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Check whether my bank was debited",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Cancel the meal I ordered today",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Disable renewal on my actual membership",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Read the current balance in my wallet",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Change the destination on my live order",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Ask the restaurant if my food is ready",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Open an official complaint ticket for me",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Verify that my refund has arrived",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Recover my locked customer account",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Inspect my saved payment details",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Confirm that my restaurant cancellation completed",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Send entry instructions to the courier",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Apply a voucher to my active basket",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Move my credit to another customer account",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Add compensation directly to my account",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Tell me who is assigned to my complaint",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Retrieve my previous order receipts",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Check if my subscription is active today",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Delete the stored card from my account",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Escalate my existing ticket to a manager",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Send my allergy request to the kitchen",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Edit the item count on my accepted order",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Pay the outstanding amount from my balance",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Verify the delivery address on my current order",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Read the internal notes attached to my refund case",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Generate an actual cancellation confirmation for me",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Find out whether the courier has started driving",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Check whether my complaint was marked resolved",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Register a working user account for me",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Retrieve the photo stored against my damaged-item report",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Tell me which card received my actual refund",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Contact the bank about my repayment",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Book a support callback on my account",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Update the reason in the complaint I submitted",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Check whether my renewal was charged this morning",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "عندي امتحان بكرة وعايز شرح قوانين الاحتمال",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "اختارلي عدسة لتصوير الطيور وقت الغروب",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "ساعدني أرتب قصص عيلتي في كتاب ذكريات",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "عايز أصمم مركب ورق تطفو فترة أطول",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "قوللي الفرق بين التلوين المائي والباستيل",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "اشرح ازاي النحل بيتواصل مع باقي الخلية",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "محتاج تمارين إملاء لابني في المدرسة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "نفسي أفهم ليه بعض المعادن بتنجذب للمغناطيس",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "حلل الوزن العروضي لبيت شعر",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "اشرح الفارق بين خطوط الطول ودوائر العرض",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "كيف توثق المخطوطات التاريخية؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "صف مراحل نمو شجرة الزيتون",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "Explain the logic behind a mathematical induction proof",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Help me arrange a jazz piece for a brass trio",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Design a lesson about the layers of soil",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Compare astronomical redshift with Doppler sound shift",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "What makes a medieval manuscript valuable to historians?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Give me instructions for weaving a small basket",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "How do marine mammals maintain body temperature?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Describe the editorial process for publishing a novel",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "هل الشركة بتدعم تسجيل الدخول بمفتاح أمان مادي؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "في توثيق مكتوب لطريقة تصدير أرشيف الحساب؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "إيه شروط استخدام بيانات الشركة في بحث منشور؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "بتقدموا تسهيلات للمكفوفين في فروعكم؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "كام تكلفة ترخيص بيانات المنيو لجهة خارجية؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "هل فيه سياسة معلنة لملكية الصور اللي يرفعها المستخدم؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "هل تدعموا دفع فواتير مشتريات جمعيات تعاونية؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "إيه شروط المشاركة في لجنة مستخدمين استشارية؟",
+    "a": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+    "type": "refusal_uncovered",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "ما معايير إتاحة التطبيق لقارئات الشاشة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "هل تنشرون لائحة تضارب المصالح؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "ما إجراء الاعتراض على استخدام صورة ضمن إعلان؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "هل توجد سياسة لتوريث حساب المستخدم؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذه النقطة في السياسات المتاحة، ولا أستطيع تقديم تفاصيل غير موثقة.",
+    "type": "refusal_uncovered",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "Which accessibility standard does the app formally certify against?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "What licence covers third-party reuse of your catalogue text?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Is there a documented succession procedure for a deceased account holder?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "What terms govern academic access to anonymized service logs?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Does the company publish a policy on political sponsorship?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "How are professional translator contracts awarded?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Is an offline merchant terminal available under a leasing agreement?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "What policy governs the use of customer photos in promotional material?",
+    "a": "I do not have confirmed information about that point in the available policies, so I cannot provide unsupported details.",
+    "type": "refusal_uncovered",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "أنا في الشارع والمندوب مش ظاهر؛ افتح الخريطة من حسابي وحدد مكانه",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "البلاغ اللي قدمته على العلبة المفتوحة محتاج تزودله ملاحظة من عندك",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "فتحت التطبيق ومش فاهم الخصم؛ ادخل سجلي واعرف أنهي عملية اتخصمت",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "والدتي بتستلم مكاني؛ بلغ المندوب باسمها دلوقتي",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "أنا مش عايز شرح، اعتمد طلب استردادي اللي لسه معلق",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "المطعم قال لغى، طلعلي شهادة تنفيذ الإلغاء من النظام",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "المحفظة عندي مش ظاهرة؛ ادخل بيانات الحساب واقرالي الرصيد",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "بطاقة الدفع اتغيرت؛ امسح القديمة من سجلي حالاً",
+    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "type": "no_live_access",
+    "lang": "ar-EG",
+    "split": "test_oos"
+  },
+  {
+    "q": "ارجع إلى ملف شكواي وأخبرني باسم الموظف الذي راجعه",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "أوقف عملية تجديد العضوية المعلقة في حسابي",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "استخرج مستند تنفيذ استردادي من نظام المدفوعات",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "أرسل تحديثاً للمطبخ بأن مستلم الطلب قد تغير",
+    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "type": "no_live_access",
+    "lang": "ar-MSA",
+    "split": "test_oos"
+  },
+  {
+    "q": "My delivery screen is stuck; inspect the underlying order record and tell me its actual stage",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Take ownership of my open complaint and assign it to your supervisor",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "I replaced my debit card; remove the earlier card from the stored payment profile",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "The restaurant says it cancelled; retrieve a completed cancellation certificate for this order",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "My approved return is pending; query the payment processor for its transaction status",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Update the courier instructions on the live shipment to use the side entrance",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Read the outstanding balance from my private subscription billing record",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "Submit the missing-photo attachment directly into the complaint I already opened",
+    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "type": "no_live_access",
+    "lang": "en",
+    "split": "test_oos"
+  },
+  {
+    "q": "أقل قيمة أكل أقدر أطلبها كام؟",
+    "a": "الحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل.",
+    "turns": [
+      [
+        "والأسعار دي فيها ضريبة؟",
+        "أيوه، الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش تلقائي."
+      ]
+    ],
+    "ids": [
+      "demo-kb-002"
+    ],
+    "lang": "ar-EG",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "ميعاد الوصول بيتحسب من موافقة المطعم؟",
+    "a": "أيوه، التوصيل المتوقع من 30 لحد 60 دقيقة من موافقة المطعم.",
+    "turns": [
+      [
+        "يبقى أقصى المدة وعد أكيد بالوصول؟",
+        "لأ، المدة تقدير مش ضمان."
+      ]
+    ],
+    "ids": [
+      "demo-kb-004"
+    ],
+    "lang": "ar-EG",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "لو المطعم وافق أقدر ألغي بعد كده؟",
+    "a": "لأ، بعد موافقة المطعم مفيش إلغاء بطلب العميل.",
+    "turns": [
+      [
+        "ولو بعت رسالة أطلب فيها الإلغاء؟",
+        "إرسال رسالة إلغاء بعد الموافقة مش بيرجع أهلية الإلغاء."
+      ]
+    ],
+    "ids": [
+      "demo-kb-005",
+      "demo-kb-027"
+    ],
+    "lang": "ar-EG",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "لو الحاجة ناقصة لازم أصورها؟",
+    "a": "مش مطلوب صورة للصنف الناقص.",
+    "turns": [
+      [
+        "أكتب أنهي تفاصيل عنه طيب؟",
+        "اكتب اسم الصنف والكمية الناقصة."
+      ]
+    ],
+    "ids": [
+      "demo-kb-023"
+    ],
+    "lang": "ar-EG",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "وقف تجديد العضوية بيوقفها فوراً؟",
+    "a": "إلغاء التجديد بيوقف الخصم القادم بس، والمزايا تفضل لنهاية الفترة المدفوعة 30 يوم.",
+    "turns": [
+      [
+        "طيب ده يلغي أوردر الأكل اللي لسه قائم؟",
+        "لأ، إلغاء التجديد مش بيلغي أوردر أكل قائم."
+      ]
+    ],
+    "ids": [
+      "demo-kb-010",
+      "demo-kb-030"
+    ],
+    "lang": "ar-EG",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "How much is the usual delivery fee per order?",
+    "a": "The standard delivery fee is 20 EGP per order.",
+    "turns": [
+      [
+        "Is the arrival range guaranteed?",
+        "No, delivery is estimated at 30 to 60 minutes from restaurant acceptance, without a guarantee."
+      ]
+    ],
+    "ids": [
+      "demo-kb-004"
+    ],
+    "lang": "en",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "Where does a card refund return after approval?",
+    "a": "It returns to the same card within 5 business days after approval.",
+    "turns": [
+      [
+        "Which days count as business days here?",
+        "Sunday to Thursday, excluding official holidays."
+      ]
+    ],
+    "ids": [
+      "demo-kb-008"
+    ],
+    "lang": "en",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "Can I combine food voucher codes in the basket?",
+    "a": "Only one food voucher is permitted per order.",
+    "turns": [
+      [
+        "Will its deadline extend on its own?",
+        "No automatic extension is provided; expiry is the deadline in its description, in Cairo time."
+      ]
+    ],
+    "ids": [
+      "demo-kb-035",
+      "demo-kb-036"
+    ],
+    "lang": "en",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "Can I spend refund credit on a later meal?",
+    "a": "Internal refund credit is usable for food value only.",
+    "turns": [
+      [
+        "May I transfer the remaining credit to someone else?",
+        "No, refund credit cannot be transferred to another account or withdrawn as cash."
+      ]
+    ],
+    "ids": [
+      "demo-kb-033"
+    ],
+    "lang": "en",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "هل تعد صورة الوجبة تحققاً من مكوناتها؟",
+    "a": "صور الأصناف في الأمثلة لا تتحقق من مكونات وجبة فعلية.",
+    "turns": [
+      [
+        "وهل وصف المكونات ينفي التلامس العرضي؟",
+        "وصف المكونات وحده لا ينفي احتمال التلامس العرضي، ولا أؤكد إجراءات مطبخ فعلي أو خلوه من مسببات الحساسية."
+      ]
+    ],
+    "ids": [
+      "demo-kb-053",
+      "demo-kb-057"
+    ],
+    "lang": "ar-MSA",
+    "type": "multiturn",
+    "split": "train"
+  },
+  {
+    "q": "هل اختيار الاشتراك كاف لبدء المزايا؟",
+    "a": "تبدأ المزايا بعد تأكيد سداد فترة الاشتراك بالبطاقة، وليس بمجرد الاختيار.",
+    "turns": [
+      [
+        "وهل تُجمع قيمة طلب سابق لتحقيق حد التوصيل المجاني؟",
+        "لا، تُراجع الأهلية لكل طلب منفرداً وفق نشاط الاشتراك وقيمة الطعام، ولا تُجمع قيمة الطلب السابق."
+      ]
+    ],
+    "ids": [
+      "demo-kb-039",
+      "demo-kb-040"
+    ],
+    "lang": "ar-MSA",
+    "type": "multiturn",
+    "split": "val"
+  },
+  {
+    "q": "أراجع عنوان السلة قبل التأكيد؟",
+    "a": "أيوه، مراجعة عنوان السلة بتكون قبل تأكيد الطلب.",
+    "turns": [
+      [
+        "ولو عدلت العنوان المحفوظ بعدين؟",
+        "تعديل عنوان محفوظ مش بيغير عنوان أوردر اتأكد بالفعل."
+      ]
+    ],
+    "ids": [
+      "demo-kb-044"
+    ],
+    "lang": "ar-EG",
+    "type": "multiturn",
+    "split": "val"
+  },
+  {
+    "q": "Does saving my selection mean the restaurant has accepted it?",
+    "a": "No, a saved basket is not a restaurant-accepted order.",
+    "turns": [
+      [
+        "When should I inspect the quantities?",
+        "Review items and quantities before confirming the basket."
+      ]
+    ],
+    "ids": [
+      "demo-kb-013"
+    ],
+    "lang": "en",
+    "type": "multiturn",
+    "split": "test"
+  },
+  {
+    "q": "رسالة الدعم بعد آخر الدوام يتعمل فيها إيه؟",
+    "a": "الرسالة بعد 23:00 يبدأ التعامل معاها 09:00 اليوم التالي بتوقيت القاهرة.",
+    "turns": [
+      [
+        "والرد الأول هو نفس قرار الاسترداد؟",
+        "لأ، موعد أول رد مش هو موعد قرار الاسترداد أو وصول الفلوس."
+      ]
+    ],
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-048"
+    ],
+    "lang": "ar-EG",
+    "type": "multiturn",
+    "split": "test"
+  },
+  {
+    "q": "هل وسم الطعام الخالي من الغلوتين شهادة مستقلة؟",
+    "a": "التسمية في مثال ليست شهادة تحقق مستقلة.",
+    "turns": [
+      [
+        "هل تضمن إذاً مناسبة الطعام لحالتي الصحية؟",
+        "لا، التسمية الغذائية ليست ضماناً لملاءمة الوجبة لحالة صحية معينة."
+      ]
+    ],
+    "ids": [
+      "demo-kb-058"
+    ],
+    "lang": "ar-MSA",
+    "type": "multiturn",
+    "split": "test"
+  },
+  {
+    "q": "قناة الدعم المكتوبة إيه وهل البريد شغال؟",
+    "a": "السياسة بتذكر «المساعدة > محادثة الدعم» والبريد support@devx.example، لكن البريد مش شغال ومفيش محادثة دعم متصلة في النسخة الحالية. أنا مقدرش أرسل بريد أو أوصلك بموظف.",
+    "ids": [
+      "demo-kb-001"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Which support contact is described, and is the email working?",
+    "a": "The policy describes Help > Support chat and support@devx.example, but the email is not working and no support chat is connected in this version. I cannot send email or connect you to an agent.",
+    "ids": [
+      "demo-kb-001"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "خطوات تكوين أوردر حسب السياسة إيه؟",
+    "a": "اعمل حساب واختار عنوان جوه القاهرة وأصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع وبعدين اضغط تأكيد حسب الخطوات المكتوبة. أنا بشرح الخطوات ومقدرش أنفذ أوردر فعلي.",
+    "ids": [
+      "demo-kb-002"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Can one written ordering flow include food from several restaurants?",
+    "a": "The policy describes an account, an address inside Cairo, and items from one restaurant per order, followed by reviewing the basket and payment method and confirming. I can explain these written steps, not execute an actual order.",
+    "ids": [
+      "demo-kb-002"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "عدّى وقت التوصيل المكتوب والطلب وصل متأخر، هل الاسترداد تلقائي؟",
+    "a": "لو عدت 60 دقيقة فالسياسة بتذكر التواصل مع الدعم لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض.",
+    "ids": [
+      "demo-kb-004"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Which membership condition makes the normal delivery charge free?",
+    "a": "Delivery is free only with an active {pro} subscription and food value of at least 150 EGP.",
+    "ids": [
+      "demo-kb-004"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "أقدر أسدد العضوية من رصيد محفظة الاسترداد؟",
+    "a": "اشتراك {pro} بيتدفع بكارت فقط ومش من رصيد المحفظة.",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Is internal wallet balance a way to pay the membership fee?",
+    "a": "The {pro} subscription is paid by card only, not from wallet balance.",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "ينفع استرداد الكارت يتحول لبنك تاني أو أستلمه نقدي؟",
+    "a": "مفيش تحويل لبنك مختلف أو رد نقدي حسب السياسة. ولو متدفعتش فلوس مفيش مبلغ يرجع، وأنا مقدرش أنفّذ استرداد مالي.",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Can a refund be paid out as cash or transferred to another bank?",
+    "a": "There is no transfer to a different bank and no cash payout. If nothing was paid, nothing is refunded, and I cannot execute a financial refund.",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "الاشتراك يغير الحد الأدنى العام للأكل؟",
+    "a": "الحد الأدنى العام لقيمة الأكل يفضل 50 جنيه، والاشتراك مش بيخفض أسعار الأكل.",
+    "ids": [
+      "demo-kb-009"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Does the plan reduce menu prices or remove the general food minimum?",
+    "a": "The subscription does not discount food prices, and the general food order minimum is 50 EGP.",
+    "ids": [
+      "demo-kb-009"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل صفحة الحساب في الشرح تسجلني كمستخدم فعلي؟",
+    "a": "صفحة الحساب في الشرح مش بتسجل حساب مستخدم حقيقي. مش بطلب كلمة سر عشان أشرح سياسات الحساب.",
+    "ids": [
+      "demo-kb-042"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Does the account page described in the explanation register a real user?",
+    "a": "The account page in the explanation does not register a real user account. I do not request a password to explain account policies.",
+    "ids": [
+      "demo-kb-042"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل عنوان البريد المذكور قناة أقدر أعتمد عليها لتنفيذ بلاغ؟",
+    "a": "البريد المذكور مرجع للشرح بس ومش شغال حسب سياسة قناة الدعم. المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف.",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Does the email reference mean this conversation opens a support case?",
+    "a": "The email address is an explanatory reference only. This chat does not send email, open a ticket or connect to an agent.",
+    "ids": [
+      "demo-kb-050"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "الكاش اللي مدفعتوش ينفع أطلب رده مع تعويض إضافي؟",
+    "a": "مفيش فلوس تترد عن كاش متدفعش. ومفيش تعويض زيادة على مبلغ الاسترداد المستحق.",
+    "ids": [
+      "demo-kb-007"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "إذا أوقفت التجديد فهل ألزم بفترة إضافية؟",
+    "a": "لا توجد غرامة إلغاء أو التزام بفترة إضافية. إلغاء التجديد يوقف الخصم القادم فقط وتستمر المزايا لنهاية الفترة المدفوعة.",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "lang": "ar-MSA",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل حساب المدة يبدأ بمجرد فتح سلة الطعام؟",
+    "a": "يبدأ تقدير التوصيل عند موافقة المطعم، لا عند فتح السلة. التقدير لا يعد بالوصول في دقيقة محددة.",
+    "ids": [
+      "demo-kb-017"
+    ],
+    "lang": "ar-MSA",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل أستنتج من وصف قسيمة وجود رمز فعلي صالح للاستبدال؟",
+    "a": "لا، وجود القسيمة في شرح لا يثبت وجود رمز فعلي قابل للاستخدام. أهلية الأصناف تحددها الأصناف المذكورة كمؤهلة في وصف العرض.",
+    "ids": [
+      "demo-kb-034"
+    ],
+    "lang": "ar-MSA",
+    "type": "direct",
+    "split": "train"
+  }
+]

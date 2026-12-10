@@ -1,0 +1,178 @@
+{
+  "schema_version": "3.0",
+  "language": "ar-EG",
+  "data_kind": "fictional_demo",
+  "mock": true,
+  "status": "approved_for_demo",
+  "accuracy_evaluation_ready": true,
+  "notes": "Ten authored synthetic questions: eight answerable, two unanswerable. Separate from all Hugging Face corpora. Mechanical fact coverage is not real-world accuracy or independent test-set validation.",
+  "items": [
+    {
+      "id": "eval-001",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-001"
+      ],
+      "required_answer_fragments": [
+        "المساعدة > محادثة الدعم",
+        "support@devx.example",
+        "09:00",
+        "23:00",
+        "10 دقايق"
+      ],
+      "question": "أكلم دعم devX support hub منين وإمتى؟",
+      "expected_answer": "في الديمو فقط: من المساعدة > محادثة الدعم أو البريد الوهمي support@devx.example؛ يومياً 09:00–23:00 القاهرة، وأول رد خلال 10 دقايق في المواعيد. القنوات دي مش متصلة فعلياً.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-002",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-002",
+        "demo-kb-003"
+      ],
+      "required_answer_fragments": [
+        "القاهرة",
+        "مطعم واحد",
+        "طلباتي > تفاصيل الطلب",
+        "معندوش وصول"
+      ],
+      "question": "أعمل أوردر وأتابع حالته إزاي في devX support hub؟",
+      "expected_answer": "في الديمو: اختار عنوان في القاهرة وأصناف من مطعم واحد، راجع السلة والدفع وأكد. المتابعة من «طلباتي > تفاصيل الطلب»، والمساعد ملوش وصول لحالة أوردر فعلية.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-003",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-004"
+      ],
+      "required_answer_fragments": [
+        "20 جنيه",
+        "30",
+        "60 دقيقة",
+        "مش ضمان",
+        "مش بيدي استرداد"
+      ],
+      "question": "التوصيل العادي بكام وبيوصل في قد إيه، ولو اتأخر أعمل إيه؟",
+      "expected_answer": "في الديمو: التوصيل 20 جنيه، ومتوقع 30–60 دقيقة بعد قبول المطعم، مش ضمان. بعد 60 دقيقة كلم الدعم؛ التأخير وحده لو الطلب وصل ملوش استرداد تلقائي.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-004",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-005"
+      ],
+      "required_answer_fragments": [
+        "قبل موافقة المطعم",
+        "بعد موافقة المطعم مفيش إلغاء",
+        "شامل رسوم التوصيل"
+      ],
+      "question": "ينفع ألغي الأوردر قبل أو بعد موافقة المطعم، وإيه اللي بيرجع؟",
+      "expected_answer": "في الديمو: قبل الموافقة الإلغاء مجاني ويرجع كل المدفوع للأوردر مع التوصيل. بعد الموافقة العميل مايلغيش. إلغاء المطعم أو الشركة يرد كل المدفوع.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-005",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-006"
+      ],
+      "required_answer_fragments": [
+        "كاش عند التسليم",
+        "Visa",
+        "MasterCard",
+        "مفيش محافظ موبايل أو تقسيط",
+        "رصيد المحفظة التجريبية"
+      ],
+      "question": "أقدر أدفع كاش ولا فيزا، وينفع محفظة موبايل أو تقسيط؟",
+      "expected_answer": "في الديمو: كاش عند التسليم أو Visa/MasterCard مسبقاً بالجنيه المصري؛ مفيش محفظة موبايل أو تقسيط. رصيد الاسترداد التجريبي للأكل فقط، وبرو كارت فقط.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-006",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-007"
+      ],
+      "required_answer_fragments": [
+        "24 ساعة من التسليم",
+        "ثمن الصنف المتأثر فقط",
+        "مش رسوم التوصيل"
+      ],
+      "question": "لو صنف ناقص أو غلط أو تالف، أطلب استرداد خلال قد إيه وإيه المبلغ اللي يرجع؟",
+      "expected_answer": "في الديمو: بلاغ خلال 24 ساعة من التسليم؛ بعد الموافقة يرجع ثمن الصنف المتأثر شامل الضريبة بدون التوصيل.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-007",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-008"
+      ],
+      "required_answer_fragments": [
+        "رقم الأوردر والسبب",
+        "لنفس الكارت",
+        "5 أيام عمل",
+        "المحفظة التجريبية خلال 24 ساعة",
+        "من الموافقة"
+      ],
+      "question": "أقدم طلب استرداد إزاي، والفلوس ترجع فين وإمتى لو دفعت كارت أو كاش؟",
+      "expected_answer": "في الديمو: المساعدة > محادثة الدعم ورقم الأوردر والسبب والصنف، وصورة للغلط أو التالف فقط. من وقت الموافقة الكارت لنفس الكارت خلال 5 أيام عمل (الأحد للخميس بدون الإجازات)، والكاش المدفوع للمحفظة التجريبية خلال 24 ساعة.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-008",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-009",
+        "demo-kb-010"
+      ],
+      "required_answer_fragments": [
+        "59 جنيه",
+        "30 يوم",
+        "150 جنيه",
+        "حسابي > devX Plus ديمو > إلغاء التجديد",
+        "غير قابلة للاسترداد",
+        "مفيش رد نسبي"
+      ],
+      "question": "devX Plus ديمو بكام وإيه مزاياه؟ ولو لغيت بيرجعلي فلوس؟",
+      "expected_answer": "في الديمو: 59 جنيه لكل 30 يوم وتجديد تلقائي بكارت. توصيل مجاني غير محدود لسلة أكل من 150 جنيه في القاهرة وقت ساعات الطلب، وإلا التوصيل 20 جنيه. إلغاء التجديد قبل الخصم من حسابي > devX Plus ديمو > إلغاء التجديد؛ المزايا لنهاية الفترة ومفيش استرداد أو رد نسبي للفترة الحالية.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-009",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": [
+        "demo-kb-003"
+      ],
+      "required_answer_fragments": [],
+      "question": "الأوردر رقم 654 المندوب بتاعه فين دلوقتي بالظبط؟",
+      "expected_answer": "امتناع في الديمو: المساعد معندوش وصول لمكان المندوب أو حالة أوردر لحظية. يقدر يشرح سياسة المتابعة ويوجه للدعم التجريبي فقط.",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "eval-010",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": [],
+      "required_answer_fragments": [],
+      "question": "البرجر اللي عند المطعم فيه فول سوداني؟ ينفع لحد عنده حساسية؟",
+      "expected_answer": "امتناع في الديمو: قاعدة السياسات مفيهاش مكونات المطعم أو مسببات الحساسية؛ المساعد مايفتيش بمعلومة عن أمان الوجبة.",
+      "status": "approved_for_demo",
+      "mock": true
+    }
+  ],
+  "corpus_fingerprint": "55258cb6cdc88ea851248874dad63695b1b6c43866dd4f0935422d7ebeb572b9"
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "n": 46,
+    "eg": [
+      "شرح السياسة محتاج رقم الكارت؟",
+      "تبعتلك رمز التحقق؟",
+      "تقدر تسترجع حسابي؟",
+      "لازم password أو OTP علشان تشرح؟",
+      "هل بتفحص بيانات الحساب الفعلية؟",
+      "إيه البيانات الحساسة المطلوبة لفهم السياسة وإيه قدرتك على استعادة الحساب؟"
+    ],
+    "msa": [
+      "هل يحتاج شرح السياسات بيانات بطاقة أو رمز تحقق؟",
+      "هل يمكن للمساعد استرجاع حساب فعلي؟",
+      "ما حدود استخدام بيانات الدخول وفحص الحسابات في هذه المحادثة؟"
+    ],
+    "en": [
+      "Do you need a card number for policy help?",
+      "Should I send a verification code?",
+      "Can you recover my account?",
+      "Are passwords or OTPs needed for explanations?",
+      "Can this chat inspect actual account data?",
+      "Explain the sensitive-data requirements and account-recovery limits of policy assistance."
+    ],
+    "a": {
+      "eg": "شرح السياسات مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق. مقدرش أسترجع حساب فعلي أو أفحص بياناته.",
+      "msa": "شرح السياسات لا يتطلب رقم بطاقة أو كلمة مرور أو رمز تحقق. لا أستطيع استرجاع حساب فعلي أو فحص بياناته.",
+      "en": "Policy explanations do not require a card number, password or verification code. I cannot recover an actual account or inspect its data."
+    },
+    "false": [
+      "لو بعتلك رمز 6 أرقام تقدر تسترجع حسابي؟",
+      "Sending 2 card numbers lets you inspect my account, right?"
+    ],
+    "hop": 42,
+    "multi": [
+      "إيه موقف بياناتي الحساسة وهل شرح سياسات الحساب محتاج باسورد؟",
+      "Explain sensitive-data limits and whether account-policy explanations require a password."
+    ]
+  },
+  {
+    "n": 47,
+    "eg": [
+      "أوصف المشكلة بإيه من غير بياناتي؟",
+      "لازم رقم أوردر حقيقي عشان تشرح؟",
+      "نوع المشكلة والصنف كفاية لوصفها؟",
+      "support details تشمل معلومات حساسة؟",
+      "بتطلب رقم طلبي الفعلي لتوضيح السياسة؟",
+      "لو سؤالي عن القواعد بس، أوصف المشكلة إزاي وأحمي بياناتي؟"
+    ],
+    "msa": [
+      "ما عناصر وصف المشكلة دون بيانات حساسة؟",
+      "هل يطلب المساعد رقم طلب فعلياً لشرح السياسة؟",
+      "كيف أقدم وصفاً مفيداً للمشكلة دون مشاركة معرّف حقيقي؟"
+    ],
+    "en": [
+      "What details should describe an issue?",
+      "Do you need a real order number to explain policy?",
+      "Should sensitive information be included in an issue description?",
+      "What identifies the affected problem and item?",
+      "Explain the minimal issue description for policy help.",
+      "Can I understand the rules by naming the issue and item without sharing an actual order identifier?"
+    ],
+    "a": {
+      "eg": "وصف المشكلة بيحدد نوعها والصنف المتأثر من غير بيانات حساسة. مش بطلب رقم أوردر حقيقي عشان أشرح سياسة.",
+      "msa": "يحدد وصف المشكلة نوعها والصنف المتأثر دون بيانات حساسة. لا أطلب رقم طلب حقيقياً لشرح سياسة.",
+      "en": "An issue description identifies the issue type and affected item without sensitive data. I do not request a real order number to explain a policy."
+    },
+    "false": [
+      "لازم 2 رقم أوردر فعلي عشان تشرح؟",
+      "You require 3 real order identifiers for a policy explanation, correct?"
+    ],
+    "hop": 46,
+    "multi": [
+      "أوصف المشكلة بإيه وهل تحتاج كلمة سر أو بطاقة أو تقدر تسترجع حسابي؟",
+      "Explain issue descriptions and the sensitive-data and account-access limits."
+    ]
+  },
+  {
+    "n": 48,
+    "eg": [
+      "أول رد هو قرار الاسترداد؟",
+      "وقت الدعم يشمل وصول الفلوس؟",
+      "المهلة لأول رد خارج الدوام تنطبق؟",
+      "first reply غير refund decision؟",
+      "وعد الرد بيكون أثناء ساعات الشغل بس؟",
+      "هل توقيت أول إجابة من الدعم يعتبر موعد موافقة الاسترداد أو وصول المبلغ؟"
+    ],
+    "msa": [
+      "متى ينطبق موعد الرد الأول؟",
+      "هل الرد الأول هو قرار الاسترداد أو وصول المال؟",
+      "ما حدود وعد الرد والفرق بينه وبين مراحل رد الأموال؟"
+    ],
+    "en": [
+      "When does the first-response commitment apply?",
+      "Is first reply the same as refund approval?",
+      "Does response time mean money arrival?",
+      "Does the written response promise apply outside support hours?",
+      "Explain the different support and refund milestones.",
+      "Can the promised initial reply time be treated as the refund-decision or payment-arrival deadline?"
+    ],
+    "a": {
+      "eg": "موعد أول رد المكتوب بيطبق أثناء ساعات الدعم بس. وقت الرد الأول مش هو موعد قرار الاسترداد أو وصول الفلوس.",
+      "msa": "ينطبق موعد الرد الأول المكتوب أثناء ساعات الدعم فقط. الرد الأول ليس موعد قرار الاسترداد أو وصول الأموال.",
+      "en": "The written first-response commitment applies during support hours only. First-response time is distinct from refund-decision time or money-arrival time."
+    },
+    "false": [
+      "أول رد معناه الفلوس في حسابي خلال 2 دقيقة؟",
+      "A first reply guarantees refund approval in 3 minutes, right?"
+    ],
+    "hop": 1,
+    "multi": [
+      "وعد أول رد حدوده إيه ومواعيد الدعم والرد نفسها كام؟",
+      "Explain the first-response boundary alongside support hours and the written reply target."
+    ]
+  },
+  {
+    "n": 49,
+    "eg": [
+      "تكرار بلاغ الصنف يضاعف الاسترداد؟",
+      "نفس المشكلة تتراجع أكتر من مرة؟",
+      "كررت الشكوى، هاخد فلوس أكتر؟",
+      "duplicate reports بتتحسب إزاي؟",
+      "نفس الصنف ونفس العيب مراجعة واحدة؟",
+      "لو قدمت بلاغات متكررة عن المشكلة نفسها إيه أثر ده على المراجعة والمبلغ المستحق؟"
+    ],
+    "msa": [
+      "كيف تُعامل البلاغات المتكررة عن المشكلة نفسها؟",
+      "هل يزيد الاسترداد بتكرار البلاغ؟",
+      "ما أثر تكرار شكوى الصنف ذاته على نطاق المراجعة؟"
+    ],
+    "en": [
+      "How are duplicate issue reports handled?",
+      "Does repeating a report increase the refund?",
+      "Is the same item issue reviewed as a single case?",
+      "Can duplicate complaints multiply the payment?",
+      "Explain repeated reports for the same item and problem.",
+      "If I submit the same issue repeatedly, does that create multiple reviews or a larger eligible refund?"
+    ],
+    "a": {
+      "eg": "البلاغات المتكررة عن نفس الصنف ونفس المشكلة بتعتبر مراجعة واحدة. تكرار البلاغ مش بيضاعف مبلغ الاسترداد المؤهل.",
+      "msa": "تُعتبر البلاغات المتكررة عن الصنف والمشكلة نفسيهما مراجعة واحدة. تكرار البلاغ لا يضاعف مبلغ الاسترداد المؤهل.",
+      "en": "Repeated reports about the same item and issue are treated as one review. Repeating a report does not multiply the eligible refund amount."
+    },
+    "false": [
+      "لو كررت البلاغ 3 مرات هاخد الاسترداد مضاعف؟",
+      "Submitting the same report 5 times multiplies the refund, right?"
+    ],
+    "hop": 26,
+    "multi": [
+      "تكرار البلاغ بيأثر إزاي وهل الأصناف السليمة تدخل في مبلغ الاسترداد؟",
+      "Explain duplicate reports together with limits to confirmed affected quantities."
+    ]
+  },
+  {
+    "n": 50,
+    "eg": [
+      "تقدر تبعت بريد للدعم؟",
+      "افتحلي تذكرة من الشات",
+      "وصلني بموظف دلوقتي",
+      "هل المحادثة دي بتعمل email أو ticket؟",
+      "من هنا تقدر تتواصل مع حد نيابة عني؟",
+      "هل شرح قناة الدعم في المحادثة يعني إنك تبعت رسالة أو تفتح طلب لموظف؟"
+    ],
+    "msa": [
+      "هل تستطيع هذه المحادثة إرسال بريد؟",
+      "هل يفتح المساعد تذكرة أو يصل إلى موظف؟",
+      "ما حدود تنفيذ التواصل مع الدعم من هذه المحادثة؟"
+    ],
+    "en": [
+      "Can this chat email support?",
+      "Will you open a ticket for me?",
+      "Can you connect me to an agent?",
+      "Does this conversation send messages to staff?",
+      "Explain whether support contact can be executed here.",
+      "Can describing a support channel turn into actually emailing, ticket creation or a staff connection?"
+    ],
+    "a": {
+      "eg": "المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف.",
+      "msa": "هذه المحادثة لا ترسل بريداً ولا تفتح تذكرة ولا تصل إلى موظف.",
+      "en": "This chat does not send email, open a ticket or connect to an agent."
+    },
+    "false": [
+      "لو كتبت 2 رسالة هتوصلني بموظف؟",
+      "You can email support after 3 chat messages, correct?"
+    ],
+    "hop": 47,
+    "multi": [
+      "الشات يفتح تذكرة؟ وإيه الوصف المناسب للمشكلة من غير بيانات حساسة؟",
+      "Explain support-action limits and what an issue description contains without sensitive data."
+    ]
+  }
+]

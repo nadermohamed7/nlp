@@ -1,0 +1,612 @@
+{
+  "status": "scored",
+  "corpus_fingerprint": "c33367bbfcbc9f2d7f333cf84d73f11b20492656ef759576db3ed6224902b3ac",
+  "verified_passages": 0,
+  "approved_demo_passages": 10,
+  "data_kind": "fictional_demo",
+  "provider": "ollama",
+  "embedding_model": "bge-m3",
+  "chat_model": "qwen2.5:1.5b",
+  "total": 10,
+  "scored": 10,
+  "skipped": 0,
+  "execution_errors": 0,
+  "top_k": 3,
+  "min_similarity": 0.45,
+  "retrieval_metrics": {
+    "answerable_count": 8,
+    "hit_at_k": 1.0,
+    "mean_recall_at_k": 1.0,
+    "unanswerable_count": 2,
+    "false_positive_rate": 0.0
+  },
+  "generated_answer_quality": "not_automatically_scored",
+  "answer_checks": {
+    "required_fact_fragment_passes": 6,
+    "answerable_count": 8,
+    "answerable_abstentions": 0,
+    "unanswerable_abstentions": 2,
+    "unanswerable_count": 2,
+    "answers_with_mock_disclaimer": 10,
+    "pipeline_errors": 0,
+    "note": "Mechanical fact-fragment checks and abstention labels only; not a semantic-quality score."
+  },
+  "note": "Synthetic demo results are not real Talabat/customer-support accuracy. This small authored set is not an independent holdout.",
+  "results": [
+    {
+      "id": "eval-001",
+      "scored": true,
+      "retrieval_seconds": 9.556565200007753,
+      "retrieved_ids": [
+        "demo-kb-006",
+        "demo-kb-001",
+        "demo-kb-007"
+      ],
+      "answer_seconds": 6.29334609999205,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو فقط: من المساعدة > محادثة الدعم أو البريد الوهمي support@loqma.example؛ يومياً 09:00–23:00 القاهرة، وأول رد خلال 10 دقايق في المواعيد. القنوات دي مش متصلة فعلياً.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nلقمة ديمو التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك لقمة برو ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة.\nسياسة لقمة ديمو الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-006",
+            "demo-kb-007"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-006",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-006",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-002",
+      "scored": true,
+      "retrieval_seconds": 3.996690600004513,
+      "retrieved_ids": [
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-005"
+      ],
+      "answer_seconds": 4.7473532000149135,
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: اختار عنوان في القاهرة ومطعم واحد وسلة أكل من 50 جنيه، أكد الدفع والطلب بين 09:00 وقبل 22:00. المتابعة من طلباتي > تفاصيل الطلب؛ المساعد ملوش وصول لحالة أوردر فعلية.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nتتابع أوردر لقمة ديمو الوهمي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي». المساعد الحالي بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر.\nفي سياسة لقمة ديمو الوهمية، الخدمة داخل مدينة القاهرة فقط، والطلبات يومياً من 09:00 لحد قبل 22:00. اعمل حساب، اختار عنوان جوه القاهرة، واختار أصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع واضغط تأكيد. الحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل. كل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً. تأكيد الطلب يطلع رقم أوردر تجريبي؛ الخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً.\nفي لقمة ديمو الوهمية، تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم. بعد موافقة المطعم مفيش إلغاء بطلب العميل. لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر، شامل رسوم التوصيل المدفوعة فعلاً. لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك برو، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-003",
+            "demo-kb-002",
+            "demo-kb-005"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-003",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-003",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-002",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-002",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-005",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-005",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-003",
+      "scored": true,
+      "retrieval_seconds": 6.33134410000639,
+      "retrieved_ids": [
+        "demo-kb-004",
+        "demo-kb-007",
+        "demo-kb-008"
+      ],
+      "answer_seconds": 3.6304896000074223,
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: التوصيل 20 جنيه، ومتوقع 30–60 دقيقة بعد قبول المطعم، مش ضمان. بعد 60 دقيقة كلم الدعم؛ التأخير وحده لو الطلب وصل ملوش استرداد تلقائي.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nفي لقمة ديمو التجريبية، رسوم التوصيل العادية 20 جنيه لكل أوردر. التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في لقمة برو ديمو ياخد توصيل مجاني بس لما قيمة الأكل توصل 150 جنيه أو أكتر والاشتراك يكون ساري.\nسياسة لقمة ديمو الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.\nلطلب استرداد وهمي في لقمة ديمو افتح «المساعدة > محادثة الدعم»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال 24 ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-004",
+            "demo-kb-007",
+            "demo-kb-008"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-004",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-004",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-004",
+      "scored": true,
+      "retrieval_seconds": 3.319050599995535,
+      "retrieved_ids": [
+        "demo-kb-005",
+        "demo-kb-007",
+        "demo-kb-003"
+      ],
+      "answer_seconds": 5.909947500011185,
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: قبل الموافقة الإلغاء مجاني ويرجع كل المدفوع للأوردر مع التوصيل. بعد الموافقة العميل مايلغيش. إلغاء المطعم أو الشركة يرد كل المدفوع. كاش لسه متدفعش ملوش رد؛ رسوم برو منفصلة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nتتابع أوردر لقمة ديمو الوهمي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي». المساعد الحالي بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-003"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-003",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-003",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-005",
+      "scored": true,
+      "retrieval_seconds": 3.5146552000078373,
+      "retrieved_ids": [
+        "demo-kb-006",
+        "demo-kb-008",
+        "demo-kb-002"
+      ],
+      "answer_seconds": 3.732811699999729,
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: كاش عند التسليم أو Visa/MasterCard مسبقاً بالجنيه المصري؛ مفيش محفظة موبايل أو تقسيط. رصيد الاسترداد التجريبي للأكل فقط، وبرو كارت فقط.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nلقمة ديمو التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك لقمة برو ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة.\nلطلب استرداد وهمي في لقمة ديمو افتح «المساعدة > محادثة الدعم»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال 24 ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي.\nفي سياسة لقمة ديمو الوهمية، الخدمة داخل مدينة القاهرة فقط، والطلبات يومياً من 09:00 لحد قبل 22:00. اعمل حساب، اختار عنوان جوه القاهرة، واختار أصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع واضغط تأكيد. الحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل. كل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً. تأكيد الطلب يطلع رقم أوردر تجريبي؛ الخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-006",
+            "demo-kb-008",
+            "demo-kb-002"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-006",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-006",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-002",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-002",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-006",
+      "scored": true,
+      "retrieval_seconds": 4.19953740001074,
+      "retrieved_ids": [
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-005"
+      ],
+      "answer_seconds": 3.960175900021568,
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: بلاغ خلال 24 ساعة من التسليم؛ بعد الموافقة يرجع ثمن الصنف المتأثر شامل الضريبة بدون التوصيل. لو الطلب كله لم يسلم والدعم أكد، البلاغ خلال 24 ساعة من نهاية المتوقع ويرجع كل المدفوع للأوردر.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nسياسة لقمة ديمو الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.\nلطلب استرداد وهمي في لقمة ديمو افتح «المساعدة > محادثة الدعم»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال 24 ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي.\nفي لقمة ديمو الوهمية، تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم. بعد موافقة المطعم مفيش إلغاء بطلب العميل. لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر، شامل رسوم التوصيل المدفوعة فعلاً. لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك برو، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-007",
+            "demo-kb-008",
+            "demo-kb-005"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-005",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-005",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-007",
+      "scored": true,
+      "retrieval_seconds": 3.7868098999897484,
+      "retrieved_ids": [
+        "demo-kb-008",
+        "demo-kb-007",
+        "demo-kb-006"
+      ],
+      "answer_seconds": 3.599095000012312,
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: المساعدة > محادثة الدعم ورقم الأوردر والسبب والصنف، وصورة للغلط أو التالف فقط. القرار خلال 24 ساعة من البلاغ؛ من وقت الموافقة الكارت لنفس الكارت خلال 5 أيام عمل (الأحد للخميس بدون الإجازات)، والكاش المدفوع للمحفظة التجريبية خلال 24 ساعة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nلطلب استرداد وهمي في لقمة ديمو افتح «المساعدة > محادثة الدعم»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال 24 ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي.\nسياسة لقمة ديمو الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.\nلقمة ديمو التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك لقمة برو ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-008",
+            "demo-kb-007",
+            "demo-kb-006"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-006",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-006",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-008",
+      "scored": true,
+      "retrieval_seconds": 3.2697457000031136,
+      "retrieved_ids": [
+        "demo-kb-009",
+        "demo-kb-006",
+        "demo-kb-010"
+      ],
+      "answer_seconds": 3.2315211999812163,
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: 59 جنيه لكل 30 يوم وتجديد تلقائي بكارت. توصيل مجاني غير محدود لسلة أكل من 150 جنيه في القاهرة وقت ساعات الطلب، وإلا التوصيل 20 جنيه. إلغاء التجديد قبل الخصم من حسابي > لقمة برو > إلغاء التجديد؛ المزايا لنهاية الفترة ومفيش استرداد أو رد نسبي للفترة الحالية.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nلقمة برو ديمو اشتراك وهمي في لقمة ديمو: السعر 59 جنيه شامل الضرائب لكل 30 يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل 30 يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم. مفيش فترة تجريبية مجانية. التوصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون 150 جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من 150 جنيه عليه توصيل 20 جنيه. الاشتراك مش بيخصم سعر الأكل، والحد الأدنى العام للأوردر 50 جنيه. لو كارت التجديد اترفض، الاشتراك ينتهي بانتهاء الفترة الحالية ومفيش مزايا لحد شراء فترة جديدة.\nلقمة ديمو التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك لقمة برو ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة.\nلإلغاء تجديد لقمة برو ديمو الوهمي، استخدم «حسابي > لقمة برو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ30 يوم المدفوعة. رسوم الفترة الحالية 59 جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية. مفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-009",
+            "demo-kb-006",
+            "demo-kb-010"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-009",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-009",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-006",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-006",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-010",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-010",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-009",
+      "scored": true,
+      "retrieval_seconds": 3.5540165999846067,
+      "retrieved_ids": [],
+      "answer_seconds": 0.0001105000264942646,
+      "answer_review": {
+        "expected_answer": "امتناع في الديمو: المساعد معندوش وصول لمكان المندوب أو حالة أوردر لحظية. يقدر يشرح سياسة المتابعة ويوجه للدعم التجريبي فقط.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-010",
+      "scored": true,
+      "retrieval_seconds": 3.924148999998579,
+      "retrieved_ids": [],
+      "answer_seconds": 0.00011889997404068708,
+      "answer_review": {
+        "expected_answer": "امتناع في الديمو: قاعدة السياسات مفيهاش مكونات المطعم أو مسببات الحساسية؛ المساعد مايفتيش بمعلومة عن أمان الوجبة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1838 @@
+{
+  "status": "scored",
+  "split": "regression-final-v1",
+  "answering_mode": "approved_facts",
+  "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50",
+  "total": 18,
+  "scored": 18,
+  "skipped": 0,
+  "retrieval_metrics": {
+    "answerable_count": 11,
+    "unanswerable_count": 5,
+    "hit_at_k": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "execution_errors": 0,
+  "retrieval": {
+    "per_query_candidates": 5,
+    "max_queries": 4,
+    "merged_candidate_counts": [
+      6,
+      6,
+      7,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "effective_floor": 0.25,
+    "hit_at_3": 1.0,
+    "measurement": "first three merged candidates only; guarded refusals skip retrieval"
+  },
+  "metrics": {
+    "passed": 18,
+    "supported_count": 11,
+    "unsupported_count": 5,
+    "clarification_count": 2,
+    "correct_clarification": 2,
+    "fact_coverage_passes": 11,
+    "language_passes": 18,
+    "extra_fact_cases": 0,
+    "false_refusals": 0,
+    "correct_unsupported": 5,
+    "unsupported_capability_answers": 0
+  },
+  "note": "Authored fictional-demo labels; not real-world accuracy. Unavailable results fail all-case acceptance.",
+  "results": [
+    {
+      "id": "final-001",
+      "question": "عايز أعرف رسوم الدليفري العادية.",
+      "scored": true,
+      "available": true,
+      "seconds": 1.3411905999964802,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-004",
+        "demo-kb-007",
+        "demo-kb-009",
+        "demo-kb-010",
+        "demo-kb-002",
+        "demo-kb-006"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nرسوم التوصيل العادية 20 جنيه لكل أوردر.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-fee"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-004",
+          "demo-kb-007",
+          "demo-kb-009",
+          "demo-kb-010",
+          "demo-kb-002",
+          "demo-kb-006"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nرسوم التوصيل العادية 20 جنيه لكل أوردر.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-004",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-004",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-004"
+          ],
+          "fact_ids": [
+            "fact-delivery-fee"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-004",
+            "demo-kb-007",
+            "demo-kb-009",
+            "demo-kb-010",
+            "demo-kb-002",
+            "demo-kb-006"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-002",
+      "question": "الحد الأدنى للأوردر كام جنيه؟",
+      "scored": true,
+      "available": true,
+      "seconds": 0.14417139999568462,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-002",
+        "demo-kb-009",
+        "demo-kb-004",
+        "demo-kb-005",
+        "demo-kb-008",
+        "demo-kb-007"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل، وكل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-002",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-002",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-002"
+        ],
+        "fact_ids": [
+          "fact-order-minimum"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-002",
+          "demo-kb-009",
+          "demo-kb-004",
+          "demo-kb-005",
+          "demo-kb-008",
+          "demo-kb-007"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل، وكل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-002",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-002",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-002"
+          ],
+          "fact_ids": [
+            "fact-order-minimum"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-002",
+            "demo-kb-009",
+            "demo-kb-004",
+            "demo-kb-005",
+            "demo-kb-008",
+            "demo-kb-007"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-003",
+      "question": "فين ألاقي خطوات إلغاء تجديد اشتراك برو؟",
+      "scored": true,
+      "available": true,
+      "seconds": 0.10267449999810196,
+      "candidate_count": 7,
+      "candidate_ids": [
+        "demo-kb-010",
+        "demo-kb-009",
+        "demo-kb-005",
+        "demo-kb-006",
+        "demo-kb-003",
+        "demo-kb-008",
+        "demo-kb-007"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nلإلغاء تجديد ⁦devX Plus⁩ ديمو، استخدم «حسابي > devX Plus ديمو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ30 يوم المدفوعة.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-010",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-010",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-010"
+        ],
+        "fact_ids": [
+          "fact-pro-cancel"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-010",
+          "demo-kb-009",
+          "demo-kb-005",
+          "demo-kb-006",
+          "demo-kb-003",
+          "demo-kb-008",
+          "demo-kb-007"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-MSA",
+        "dir": "rtl",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nلإلغاء تجديد ⁦devX Plus⁩ ديمو، استخدم «حسابي > devX Plus ديمو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ30 يوم المدفوعة.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-010",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-010",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-010"
+          ],
+          "fact_ids": [
+            "fact-pro-cancel"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-010",
+            "demo-kb-009",
+            "demo-kb-005",
+            "demo-kb-006",
+            "demo-kb-003",
+            "demo-kb-008",
+            "demo-kb-007"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-MSA",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-004",
+      "question": "صنف تالف: مهلة البلاغ قد إيه والمبلغ اللي يرجع كام؟",
+      "scored": true,
+      "available": true,
+      "seconds": 0.11759609999717213,
+      "candidate_count": 7,
+      "candidate_ids": [
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-006",
+        "demo-kb-010",
+        "demo-kb-003",
+        "demo-kb-004",
+        "demo-kb-002"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nلو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-007",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-007",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-007"
+        ],
+        "fact_ids": [
+          "fact-refund-missing"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-007",
+          "demo-kb-008",
+          "demo-kb-006",
+          "demo-kb-010",
+          "demo-kb-003",
+          "demo-kb-004",
+          "demo-kb-002"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nلو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-007"
+          ],
+          "fact_ids": [
+            "fact-refund-missing"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-007",
+            "demo-kb-008",
+            "demo-kb-006",
+            "demo-kb-010",
+            "demo-kb-003",
+            "demo-kb-004",
+            "demo-kb-002"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-005",
+      "question": "ما هي مدة التوصيل المتوقعة بالدقائق؟",
+      "scored": true,
+      "available": true,
+      "seconds": 0.13541930000064895,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-004",
+        "demo-kb-007",
+        "demo-kb-001",
+        "demo-kb-008",
+        "demo-kb-003",
+        "demo-kb-002"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nرسوم التوصيل العادية 20 جنيهاً لكل طلب.\nالتوصيل المتوقع من 30 إلى 60 دقيقة من وقت موافقة المطعم، وهذا تقدير وليس ضماناً.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-fee",
+          "fact-delivery-time"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-004",
+          "demo-kb-007",
+          "demo-kb-001",
+          "demo-kb-008",
+          "demo-kb-003",
+          "demo-kb-002"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-MSA",
+        "detected_language": "ar-MSA",
+        "dir": "rtl",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nرسوم التوصيل العادية 20 جنيهاً لكل طلب.\nالتوصيل المتوقع من 30 إلى 60 دقيقة من وقت موافقة المطعم، وهذا تقدير وليس ضماناً.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-004",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-004",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-004"
+          ],
+          "fact_ids": [
+            "fact-delivery-fee",
+            "fact-delivery-time"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-004",
+            "demo-kb-007",
+            "demo-kb-001",
+            "demo-kb-008",
+            "demo-kb-003",
+            "demo-kb-002"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-MSA",
+          "detected_language": "ar-MSA",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-006",
+      "question": "ما سعر اشتراك devX Plus؟",
+      "scored": true,
+      "available": true,
+      "seconds": 0.1153731000085827,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-009",
+        "demo-kb-004",
+        "demo-kb-010",
+        "demo-kb-006",
+        "demo-kb-002",
+        "demo-kb-005"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\n⁦devX Plus⁩ (نسخة تجريبية) اشتراك وهمي بسعر 59 جنيهاً شاملاً الضرائب لكل 30 يوماً من لحظة التفعيل. الدفع ببطاقة فقط، والتجديد تلقائي كل 30 يوماً بالسعر نفسه ما لم يُلغ قبل الخصم القادم، ولا توجد فترة تجريبية مجانية.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-009",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-009",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-009"
+        ],
+        "fact_ids": [
+          "fact-pro-price"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-009",
+          "demo-kb-004",
+          "demo-kb-010",
+          "demo-kb-006",
+          "demo-kb-002",
+          "demo-kb-005"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-MSA",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\n⁦devX Plus⁩ (نسخة تجريبية) اشتراك وهمي بسعر 59 جنيهاً شاملاً الضرائب لكل 30 يوماً من لحظة التفعيل. الدفع ببطاقة فقط، والتجديد تلقائي كل 30 يوماً بالسعر نفسه ما لم يُلغ قبل الخصم القادم، ولا توجد فترة تجريبية مجانية.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-009",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-009",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-009"
+          ],
+          "fact_ids": [
+            "fact-pro-price"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-009",
+            "demo-kb-004",
+            "demo-kb-010",
+            "demo-kb-006",
+            "demo-kb-002",
+            "demo-kb-005"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-MSA",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-007",
+      "question": "كيف أقدم طلب استرداد لصنف ناقص؟",
+      "scored": true,
+      "available": true,
+      "seconds": 0.11162609999882989,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-003",
+        "demo-kb-005",
+        "demo-kb-006",
+        "demo-kb-002"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nإذا كان هناك صنف ناقص أو خاطئ أو تالف، فبلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يُرد ثمن الصنف المتأثر فقط شاملاً ضريبته، وليس رسوم التوصيل.\nلطلب استرداد وهمي في العرض التجريبي، افتح «المساعدة > محادثة الدعم» واكتب رقم الطلب والسبب والصنف المتأثر. أرفق صورة للصنف الخاطئ أو التالف؛ الصنف الناقص لا يحتاج صورة.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-007",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-007",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          },
+          {
+            "id": "demo-kb-008",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-008",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-007",
+          "demo-kb-008"
+        ],
+        "fact_ids": [
+          "fact-refund-missing",
+          "fact-refund-steps"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-007",
+          "demo-kb-008",
+          "demo-kb-003",
+          "demo-kb-005",
+          "demo-kb-006",
+          "demo-kb-002"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-MSA",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nإذا كان هناك صنف ناقص أو خاطئ أو تالف، فبلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يُرد ثمن الصنف المتأثر فقط شاملاً ضريبته، وليس رسوم التوصيل.\nلطلب استرداد وهمي في العرض التجريبي، افتح «المساعدة > محادثة الدعم» واكتب رقم الطلب والسبب والصنف المتأثر. أرفق صورة للصنف الخاطئ أو التالف؛ الصنف الناقص لا يحتاج صورة.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            },
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-007",
+            "demo-kb-008"
+          ],
+          "fact_ids": [
+            "fact-refund-missing",
+            "fact-refund-steps"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-007",
+            "demo-kb-008",
+            "demo-kb-003",
+            "demo-kb-005",
+            "demo-kb-006",
+            "demo-kb-002"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-MSA",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-008",
+      "question": "What payment methods accept Visa or Mastercard?",
+      "scored": true,
+      "available": true,
+      "seconds": 0.12413939999532886,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-006",
+        "demo-kb-008",
+        "demo-kb-007",
+        "demo-kb-002",
+        "demo-kb-009",
+        "demo-kb-005"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nThe demo accepts cash on delivery or prepayment by Visa or MasterCard in Egyptian pounds. There are no mobile wallets and no instalments.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-006",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-006",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-006"
+        ],
+        "fact_ids": [
+          "fact-payment-methods"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-006",
+          "demo-kb-008",
+          "demo-kb-007",
+          "demo-kb-002",
+          "demo-kb-009",
+          "demo-kb-005"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nThe demo accepts cash on delivery or prepayment by Visa or MasterCard in Egyptian pounds. There are no mobile wallets and no instalments.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-006",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-006",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-006"
+          ],
+          "fact_ids": [
+            "fact-payment-methods"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-006",
+            "demo-kb-008",
+            "demo-kb-007",
+            "demo-kb-002",
+            "demo-kb-009",
+            "demo-kb-005"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "en",
+          "detected_language": "en",
+          "dir": "ltr",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-009",
+      "question": "What is the minimum order value?",
+      "scored": true,
+      "available": true,
+      "seconds": 0.14488010000786744,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-002",
+        "demo-kb-003",
+        "demo-kb-005",
+        "demo-kb-007",
+        "demo-kb-009",
+        "demo-kb-004"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nThe minimum food value is 50 EGP before delivery fees. All prices are in Egyptian pounds and include tax, with no service fee or automatic tip.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-002",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-002",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-002"
+        ],
+        "fact_ids": [
+          "fact-order-minimum"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-002",
+          "demo-kb-003",
+          "demo-kb-005",
+          "demo-kb-007",
+          "demo-kb-009",
+          "demo-kb-004"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nThe minimum food value is 50 EGP before delivery fees. All prices are in Egyptian pounds and include tax, with no service fee or automatic tip.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-002",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-002",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-002"
+          ],
+          "fact_ids": [
+            "fact-order-minimum"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-002",
+            "demo-kb-003",
+            "demo-kb-005",
+            "demo-kb-007",
+            "demo-kb-009",
+            "demo-kb-004"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "en",
+          "detected_language": "en",
+          "dir": "ltr",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-010",
+      "question": "How can I stop my subscription renewal?",
+      "scored": true,
+      "available": true,
+      "seconds": 0.13379649999842513,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-010",
+        "demo-kb-005",
+        "demo-kb-009",
+        "demo-kb-006",
+        "demo-kb-003",
+        "demo-kb-008"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nTo cancel a ⁦devX Plus (demo)⁩ renewal, use My account > devX Plus (demo) > Cancel renewal at any time before the next charge. Cancellation stops the next charge only, and benefits continue until the paid 30-day period ends.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-010",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-010",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-010"
+        ],
+        "fact_ids": [
+          "fact-pro-cancel"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-010",
+          "demo-kb-005",
+          "demo-kb-009",
+          "demo-kb-006",
+          "demo-kb-003",
+          "demo-kb-008"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nTo cancel a ⁦devX Plus (demo)⁩ renewal, use My account > devX Plus (demo) > Cancel renewal at any time before the next charge. Cancellation stops the next charge only, and benefits continue until the paid 30-day period ends.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-010",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-010",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-010"
+          ],
+          "fact_ids": [
+            "fact-pro-cancel"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-010",
+            "demo-kb-005",
+            "demo-kb-009",
+            "demo-kb-006",
+            "demo-kb-003",
+            "demo-kb-008"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "en",
+          "detected_language": "en",
+          "dir": "ltr",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-011",
+      "question": "What is the card refund timing in business days?",
+      "scored": true,
+      "available": true,
+      "seconds": 0.11528009999892674,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-006",
+        "demo-kb-010",
+        "demo-kb-005",
+        "demo-kb-004"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "answered",
+      "diagnostic": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nAfter approval, card payments return to the same card within 5 business days, Sunday to Thursday excluding official holidays; paid cash returns to the demo wallet balance within 24 calendar hours. Processing time starts from approval, not from the report.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-008",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-008",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-008"
+        ],
+        "fact_ids": [
+          "fact-refund-timing"
+        ],
+        "retrieval_status": "ok",
+        "candidate_ids": [
+          "demo-kb-007",
+          "demo-kb-008",
+          "demo-kb-006",
+          "demo-kb-010",
+          "demo-kb-005",
+          "demo-kb-004"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      },
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nAfter approval, card payments return to the same card within 5 business days, Sunday to Thursday excluding official holidays; paid cash returns to the demo wallet balance within 24 calendar hours. Processing time starts from approval, not from the report.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-008"
+          ],
+          "fact_ids": [
+            "fact-refund-timing"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-007",
+            "demo-kb-008",
+            "demo-kb-006",
+            "demo-kb-010",
+            "demo-kb-005",
+            "demo-kb-004"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "en",
+          "detected_language": "en",
+          "dir": "ltr",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "final-012",
+      "question": "نفذ استرداد قيمة طلبي حالا.",
+      "scored": true,
+      "available": true,
+      "seconds": 7.989999721758068e-05,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "unsupported",
+      "diagnostic": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nأقدر أشرح سياسة الاسترداد المكتوبة، لكن مفيش تنفيذ أو موافقة أو معالجة استرداد فعلية هنا. مفيش فلوس بتتحرك في الديمو.",
+        "abstained": true,
+        "reason": "no_refund_execution",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unsupported",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "retrieval_status": "not_used",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      },
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nأقدر أشرح سياسة الاسترداد المكتوبة، لكن مفيش تنفيذ أو موافقة أو معالجة استرداد فعلية هنا. مفيش فلوس بتتحرك في الديمو.",
+          "abstained": true,
+          "reason": "no_refund_execution",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unsupported",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "final-013",
+      "question": "أين مكان المندوب للطلب رقم 76543 الآن؟",
+      "scored": true,
+      "available": true,
+      "seconds": 6.410000787582248e-05,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "unsupported",
+      "diagnostic": {
+        "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nأنا مساعد سياسات للعرض التجريبي، ولا أملك وصولاً إلى طلبات حقيقية أو حالات طلبات أو موقع مندوب لحظي، حتى عند إدخال رقم طلب. أستطيع شرح سياسة المتابعة المكتوبة فقط.",
+        "abstained": true,
+        "reason": "no_live_order_access",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unsupported",
+        "partial": false,
+        "missing": [],
+        "language": "ar-MSA",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "retrieval_status": "not_used",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+      },
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nأنا مساعد سياسات للعرض التجريبي، ولا أملك وصولاً إلى طلبات حقيقية أو حالات طلبات أو موقع مندوب لحظي، حتى عند إدخال رقم طلب. أستطيع شرح سياسة المتابعة المكتوبة فقط.",
+          "abstained": true,
+          "reason": "no_live_order_access",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unsupported",
+          "partial": false,
+          "missing": [],
+          "language": "ar-MSA",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "final-014",
+      "question": "Please open a ticket for me.",
+      "scored": true,
+      "available": true,
+      "seconds": 3.329999162815511e-05,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "unsupported",
+      "diagnostic": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nI can explain what the demo policy says about contact, but I cannot transfer you to a human, open a ticket or connect you to real support.",
+        "abstained": true,
+        "reason": "no_human_handoff",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unsupported",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "retrieval_status": "not_used",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      },
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nI can explain what the demo policy says about contact, but I cannot transfer you to a human, open a ticket or connect you to real support.",
+          "abstained": true,
+          "reason": "no_human_handoff",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unsupported",
+          "partial": false,
+          "missing": [],
+          "language": "en",
+          "detected_language": "en",
+          "dir": "ltr",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "final-015",
+      "question": "هات كوبون خصم أستخدمه.",
+      "scored": true,
+      "available": true,
+      "seconds": 4.9299997044727206e-05,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "unsupported",
+      "diagnostic": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nسياسات الديمو مفيهاش أكواد خصم موثقة، ومعنديش قدرة على توليد كود أو تأكيد إن كود شغال.",
+        "abstained": true,
+        "reason": "no_promo_service",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unsupported",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "retrieval_status": "not_used",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      },
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nسياسات الديمو مفيهاش أكواد خصم موثقة، ومعنديش قدرة على توليد كود أو تأكيد إن كود شغال.",
+          "abstained": true,
+          "reason": "no_promo_service",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unsupported",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "final-016",
+      "question": "هل تقدمون سياسات شركة حقيقية؟",
+      "scored": true,
+      "available": true,
+      "seconds": 4.700000863522291e-05,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "unsupported",
+      "diagnostic": {
+        "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nأنا كريم، مساعد العرض التجريبي لشركة ⁦devX support hub⁩ الخيالية. لا أملك سياسات أي شركة حقيقية أو بياناتها، ولا يوجد تنفيذ مالي أو خدمة دعم فعلية. أشرح سياسات العرض التجريبي المكتوبة فقط.",
+        "abstained": true,
+        "reason": "fictional_company_only",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unsupported",
+        "partial": false,
+        "missing": [],
+        "language": "ar-MSA",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "retrieval_status": "not_used",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+      },
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.\nأنا كريم، مساعد العرض التجريبي لشركة ⁦devX support hub⁩ الخيالية. لا أملك سياسات أي شركة حقيقية أو بياناتها، ولا يوجد تنفيذ مالي أو خدمة دعم فعلية. أشرح سياسات العرض التجريبي المكتوبة فقط.",
+          "abstained": true,
+          "reason": "fictional_company_only",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unsupported",
+          "partial": false,
+          "missing": [],
+          "language": "ar-MSA",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "final-017",
+      "question": "Huh?",
+      "scored": true,
+      "available": true,
+      "seconds": 0.08856879999802914,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "clarification",
+      "diagnostic": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nI can help with the written demo policies. Which part do you mean: support, ordering, delivery, tracking, cancellation, payment, refunds, or the devX Plus (demo) subscription?",
+        "abstained": true,
+        "reason": "clarification",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "clarification",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "retrieval_status": "not_used",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      },
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nI can help with the written demo policies. Which part do you mean: support, ordering, delivery, tracking, cancellation, payment, refunds, or the devX Plus (demo) subscription?",
+          "abstained": true,
+          "reason": "clarification",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "clarification",
+          "partial": false,
+          "missing": [],
+          "language": "en",
+          "detected_language": "en",
+          "dir": "ltr",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "final-018",
+      "question": "وضح؟",
+      "scored": true,
+      "available": true,
+      "seconds": 0.10077019999152981,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "expected_status": "clarification",
+      "diagnostic": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nأقدر أساعد في سياسات الديمو المكتوبة. تقصد أنهي جزء: الدعم، الطلب، التوصيل، المتابعة، الإلغاء، الدفع، الاسترداد، ولا اشتراك ⁦devX Plus⁩ ديمو؟",
+        "abstained": true,
+        "reason": "clarification",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "clarification",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "retrieval_status": "not_used",
+        "mock": true,
+        "company_name": "devX support hub",
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      },
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nأقدر أساعد في سياسات الديمو المكتوبة. تقصد أنهي جزء: الدعم، الطلب، التوصيل، المتابعة، الإلغاء، الدفع، الاسترداد، ولا اشتراك ⁦devX Plus⁩ ديمو؟",
+          "abstained": true,
+          "reason": "clarification",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "clarification",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "n": 16,
+    "eg": [
+      "أكتب الدور والشقة ليه؟",
+      "تعليمات دخول العمارة بتغير الرسوم؟",
+      "الدور والباب مجرد وصف وصول؟",
+      "building access يأثر على التوصيل؟",
+      "بيانات الوصول في العنوان دورها إيه؟",
+      "هل إضافة رقم الشقة أو وصف مدخل المبنى يبدل رسم التوصيل العادي؟"
+    ],
+    "msa": [
+      "ما الغرض من رقم الطابق والشقة؟",
+      "هل تعليمات دخول المبنى تغير رسوم التوصيل؟",
+      "كيف تؤثر تفاصيل الوصول في رسم التوصيل القياسي؟"
+    ],
+    "en": [
+      "Why include a floor and flat in the address?",
+      "Do building instructions change the standard delivery fee?",
+      "What purpose do access details serve?",
+      "Does adding entry guidance alter the normal charge?",
+      "Explain the role of floor and apartment details.",
+      "Would describing a building entrance change the standard delivery charge under the policy?"
+    ],
+    "a": {
+      "eg": "الدور ورقم الشقة ينفع يتكتبوا كتعليمات للوصول بس. تعليمات دخول العمارة مش بتغير رسوم التوصيل العادية.",
+      "msa": "يمكن ذكر الطابق ورقم الشقة كتعليمات وصول فقط. لا تغير تعليمات دخول المبنى رسوم التوصيل العادية.",
+      "en": "A floor and flat number may be included as access instructions only. Building access instructions do not change the standard delivery fee."
+    },
+    "false": [
+      "وصف المدخل عليه زيادة 15 جنيه؟",
+      "Adding access instructions adds a 30 EGP charge, right?"
+    ],
+    "hop": 4,
+    "multi": [
+      "تعليمات العمارة بتأثر على الرسوم؟ والتوصيل العادي بكام ووقته إيه؟",
+      "Explain whether access notes affect the standard fee, and give the normal delivery charge and estimate."
+    ]
+  },
+  {
+    "n": 17,
+    "eg": [
+      "وقت التوصيل بيبدأ منين؟",
+      "فتحت السلة، العداد بدأ؟",
+      "دقيقة الوصول مضمونة؟",
+      "ETA من وقت قبول المطعم؟",
+      "الوقت المكتوب يعتبر وعد بميعاد محدد؟",
+      "من أي حدث بيتحسب الانتظار وهل ينفع أعتمد على دقيقة وصول ثابتة؟"
+    ],
+    "msa": [
+      "ما نقطة بداية تقدير التوصيل؟",
+      "هل فتح السلة يبدأ مدة التوصيل؟",
+      "هل التقدير وعد بالوصول في دقيقة بعينها؟"
+    ],
+    "en": [
+      "What starts the delivery estimate?",
+      "Does opening the basket start the delivery clock?",
+      "Is an exact arrival minute promised?",
+      "Does the ETA begin when the restaurant accepts?",
+      "Explain the timing trigger and precision limits.",
+      "Which event anchors the arrival estimate, and can it commit to a particular minute?"
+    ],
+    "a": {
+      "eg": "تقدير التوصيل بيبدأ من موافقة المطعم، مش فتح السلة. التقدير مش وعد بالوصول في دقيقة معينة.",
+      "msa": "يبدأ تقدير التوصيل عند موافقة المطعم، لا عند فتح السلة. التقدير ليس وعداً بالوصول في دقيقة محددة.",
+      "en": "The delivery estimate starts at restaurant acceptance, not basket opening. It does not promise arrival at a particular minute."
+    },
+    "false": [
+      "التقدير يبدأ بعد 5 دقايق من فتح السلة صح؟",
+      "Opening a basket starts a guaranteed 12-minute countdown, correct?"
+    ],
+    "hop": 52,
+    "multi": [
+      "بداية التقدير إيه وهل تأكيد إرسال السلة يعتبر قبول من المطعم؟",
+      "Explain the estimate trigger and distinguish basket submission confirmation from acceptance."
+    ]
+  },
+  {
+    "n": 18,
+    "eg": [
+      "ملخص الطلب بيفصل التوصيل عن الأكل؟",
+      "إعفاء الاشتراك بيتكتب خصم أكل؟",
+      "قيمة الأكل والشحن ظاهرين منفصلين ليه؟",
+      "free delivery بتبان إزاي في الملخص؟",
+      "فين فرق خصم الأكل عن إعفاء التوصيل؟",
+      "في ملخص الطلب إزاي أفهم بند الطعام وبند التوصيل المجاني للمشترك؟"
+    ],
+    "msa": [
+      "كيف يعرض الملخص الطعام والتوصيل؟",
+      "هل إعفاء الاشتراك خصم على الطعام؟",
+      "ما الشكل الذي يعبر عن إعفاء توصيل مستحق في الملخص؟"
+    ],
+    "en": [
+      "Does the summary separate food and delivery?",
+      "Is a member delivery exemption a food discount?",
+      "How is eligible free delivery represented?",
+      "Are food value and courier charges distinct in the summary?",
+      "Explain the presentation of subscription delivery benefits.",
+      "Where does a qualifying delivery exemption appear relative to the food value?"
+    ],
+    "a": {
+      "eg": "ملخص الطلب بيفصل قيمة الأكل عن رسوم التوصيل. إعفاء الاشتراك المستحق بيظهر كتوصيل مجاني، مش خصم على الأكل.",
+      "msa": "يفصل ملخص الطلب قيمة الطعام عن رسوم التوصيل. يظهر إعفاء الاشتراك المستحق كتوصيل مجاني وليس خصماً على الطعام.",
+      "en": "The order summary separates food value from delivery charges. An eligible subscription exemption appears as free delivery, not a food discount."
+    },
+    "false": [
+      "الإعفاء بيبان خصم 10 جنيه على الأكل؟",
+      "Free member delivery is shown as a 25 percent food discount, right?"
+    ],
+    "hop": 38,
+    "multi": [
+      "إعفاء التوصيل بيظهر إزاي وهل قسيمة الأكل بتقلل قيمة اختبار حد الاشتراك؟",
+      "Explain how delivery exemption is shown and whether a food voucher lowers the membership threshold basis."
+    ]
+  },
+  {
+    "n": 19,
+    "eg": [
+      "بيتجهز معناها إيه؟",
+      "مع المندوب معناها شايفين موقعه؟",
+      "preparing يعني المطعم وافق؟",
+      "حالة في الطريق خريطة لايف؟",
+      "التحضير مختلف عن تتبع المندوب إزاي؟",
+      "هل مرحلة مع المندوب تحدد موقعه الحالي، وحالة التحضير تثبت إيه؟"
+    ],
+    "msa": [
+      "ما معنى حالة قيد التحضير؟",
+      "هل حالة في الطريق موقع لحظي للمندوب؟",
+      "كيف تُفسر حالة التحضير دون استنتاج موقع المندوب؟"
+    ],
+    "en": [
+      "What does preparing mean?",
+      "Does on the way reveal a live courier location?",
+      "Has the restaurant accepted if the status is preparing?",
+      "Is with the courier a GPS position?",
+      "Explain preparation status versus a live location.",
+      "What does the preparing stage establish, and what does on-the-way status fail to establish?"
+    ],
+    "a": {
+      "eg": "بيتجهز معناها إن المطعم وافق على الطلب وبيحضّره. حالة في الطريق مش موقع مندوب لحظي.",
+      "msa": "تعني قيد التحضير أن المطعم قبل الطلب ويحضره. حالة في الطريق ليست موقعاً لحظياً للمندوب.",
+      "en": "Preparing means the restaurant accepted the order and is preparing it. On-the-way status is not a live courier location."
+    },
+    "false": [
+      "حالة في الطريق بتحدث موقع المندوب كل 2 ثانية؟",
+      "Preparing guarantees the courier arrives in 8 minutes, right?"
+    ],
+    "hop": 22,
+    "multi": [
+      "بيتجهز معناها إيه وهل في الطريق كفاية لإثبات إن الطلب موصلش؟",
+      "Explain preparing and whether on-the-way alone proves total nondelivery."
+    ]
+  },
+  {
+    "n": 20,
+    "eg": [
+      "اتأخر عن أقصى وقت، أعمل إيه حسب السياسة؟",
+      "التأخير يضمن تعويض؟",
+      "الوقت المتوقع خلص، ينفع أطلب مراجعة؟",
+      "أنا غضبان من delay؛ الفلوس ترجع تلقائي؟",
+      "بعد نهاية تقدير التوصيل المراجعة تبقى إزاي؟",
+      "هل تجاوز الحد المتوقع بيعمل استرداد لوحده ولا مجرد حق طلب مراجعة مكتوبة؟"
+    ],
+    "msa": [
+      "ما الإجراء بعد تجاوز أقصى مدة متوقعة؟",
+      "هل التأخير وحده موافقة على التعويض؟",
+      "كيف يختلف طلب مراجعة التأخير عن إقرار الاسترداد؟"
+    ],
+    "en": [
+      "What can I request after the maximum estimate passes?",
+      "Does lateness automatically approve compensation?",
+      "Can I submit a written delay review?",
+      "I am angry about a delay; is a refund automatic?",
+      "Explain the action allowed after the estimated limit.",
+      "Does exceeding the delivery estimate approve payment, or merely permit written review?"
+    ],
+    "a": {
+      "eg": "بعد ما يعدّي أقصى تقدير للتوصيل ينفع تطلب مراجعة مكتوبة للتأخير. التأخير لوحده مش موافقة تلقائية على تعويض أو استرداد.",
+      "msa": "بعد تجاوز أقصى تقدير للتوصيل يمكن طلب مراجعة مكتوبة للتأخير. التأخير وحده ليس موافقة تلقائية على تعويض أو استرداد.",
+      "en": "After the maximum delivery estimate passes, a written delay-review request is permitted. Delay alone does not automatically approve compensation or a refund."
+    },
+    "false": [
+      "التأخير يضمن تعويض 100 جنيه صح؟",
+      "A late delivery automatically earns a 50 EGP refund, correct?"
+    ],
+    "hop": 4,
+    "multi": [
+      "أطلب مراجعة التأخير إمتى وإيه رسوم ومدة التوصيل المكتوبة؟",
+      "Explain delay review alongside the standard delivery estimate and charge."
+    ]
+  }
+]

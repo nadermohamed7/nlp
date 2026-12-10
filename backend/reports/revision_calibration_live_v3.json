@@ -1,0 +1,789 @@
+{
+  "status": "scored",
+  "split": "calibration",
+  "answering_mode": "approved_facts",
+  "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50",
+  "total": 10,
+  "scored": 10,
+  "execution_errors": 0,
+  "retrieval": {
+    "per_query_candidates": 5,
+    "max_queries": 4,
+    "merged_candidate_counts": [
+      5,
+      5,
+      8,
+      6,
+      8,
+      7,
+      8,
+      7,
+      0,
+      0
+    ],
+    "effective_floor": 0.25,
+    "hit_at_3": 1.0,
+    "measurement": "first three merged candidates only; guarded refusals skip retrieval"
+  },
+  "metrics": {
+    "passed": 7,
+    "supported_count": 8,
+    "unsupported_count": 2,
+    "fact_coverage_passes": 8,
+    "language_passes": 10,
+    "extra_fact_cases": 2,
+    "false_refusals": 0,
+    "correct_unsupported": 2,
+    "unsupported_capability_answers": 0
+  },
+  "note": "Authored fictional-demo labels; not real-world accuracy. Unavailable results fail all-case acceptance.",
+  "results": [
+    {
+      "id": "eval-001",
+      "question": "أكلم دعم devX support hub منين وإمتى؟",
+      "scored": true,
+      "available": true,
+      "seconds": 11.884663600008935,
+      "candidate_count": 5,
+      "candidate_ids": [
+        "demo-kb-001",
+        "demo-kb-006",
+        "demo-kb-008",
+        "demo-kb-003",
+        "demo-kb-004"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nفي ديمو ⁦devX support hub⁩ تقدر توصل للدعم من المسار الوهمي «المساعدة > محادثة الدعم» أو من البريد الوهمي ⁦support@devx.example⁩. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية.\nساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة، وأول رد خلال 10 دقايق داخل الساعات دي. الرسالة اللي تيجي بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-001"
+          ],
+          "fact_ids": [
+            "fact-support-channel",
+            "fact-support-hours"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-001",
+            "demo-kb-006",
+            "demo-kb-008",
+            "demo-kb-003",
+            "demo-kb-004"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-002",
+      "question": "أعمل أوردر وأتابع حالته إزاي في devX support hub؟",
+      "scored": true,
+      "available": true,
+      "seconds": 3.1553284999972675,
+      "candidate_count": 5,
+      "candidate_ids": [
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-001",
+        "demo-kb-008",
+        "demo-kb-005"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nتعمل أوردر بالخطوات المكتوبة: اختار عنوان جوه القاهرة وأصناف من مطعم واحد، راجع السلة ووسيلة الدفع، وبعدين اضغط تأكيد. تأكيد الطلب يطلع رقم أوردر تجريبي، والخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً.\nالمتابعة المكتوبة في الديمو من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي».\nالمساعد بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-002",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-002",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            },
+            {
+              "id": "demo-kb-003",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-003",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-002",
+            "demo-kb-003"
+          ],
+          "fact_ids": [
+            "fact-order-steps",
+            "fact-tracking-path",
+            "fact-tracking-no-live"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-003",
+            "demo-kb-002",
+            "demo-kb-001",
+            "demo-kb-008",
+            "demo-kb-005"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-003",
+      "question": "التوصيل العادي بكام وبيوصل في قد إيه، ولو اتأخر أعمل إيه؟",
+      "scored": true,
+      "available": true,
+      "seconds": 3.227603499995894,
+      "candidate_count": 8,
+      "candidate_ids": [
+        "demo-kb-004",
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-001",
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-010",
+        "demo-kb-006"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nرسوم التوصيل العادية 20 جنيه لكل أوردر.\nالتوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان.\nلو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-004",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-004",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-004"
+          ],
+          "fact_ids": [
+            "fact-delivery-fee",
+            "fact-delivery-time",
+            "fact-delivery-late"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-004",
+            "demo-kb-007",
+            "demo-kb-008",
+            "demo-kb-001",
+            "demo-kb-003",
+            "demo-kb-002",
+            "demo-kb-010",
+            "demo-kb-006"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-004",
+      "question": "ينفع ألغي الأوردر قبل أو بعد موافقة المطعم، وإيه اللي بيرجع؟",
+      "scored": true,
+      "available": true,
+      "seconds": 3.5553379000048153,
+      "candidate_count": 6,
+      "candidate_ids": [
+        "demo-kb-005",
+        "demo-kb-003",
+        "demo-kb-002",
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-006"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": false,
+        "no_extra_facts": false,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [
+        "fact-refund-cancel"
+      ],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nتقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم.\nبعد موافقة المطعم مفيش إلغاء بطلب العميل.\nلو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر شامل رسوم التوصيل المدفوعة فعلاً.\nإلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-005",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-005",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            },
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-005",
+            "demo-kb-007"
+          ],
+          "fact_ids": [
+            "fact-cancel-before",
+            "fact-cancel-after",
+            "fact-cancel-refund",
+            "fact-refund-cancel"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-005",
+            "demo-kb-003",
+            "demo-kb-002",
+            "demo-kb-007",
+            "demo-kb-008",
+            "demo-kb-006"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-005",
+      "question": "أقدر أدفع كاش ولا فيزا، وينفع محفظة موبايل أو تقسيط؟",
+      "scored": true,
+      "available": true,
+      "seconds": 3.310370999999577,
+      "candidate_count": 8,
+      "candidate_ids": [
+        "demo-kb-006",
+        "demo-kb-008",
+        "demo-kb-002",
+        "demo-kb-005",
+        "demo-kb-007",
+        "demo-kb-004",
+        "demo-kb-003",
+        "demo-kb-009"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالديمو بيقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط.\nرصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-006",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-006",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-006"
+          ],
+          "fact_ids": [
+            "fact-payment-methods",
+            "fact-payment-wallet"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-006",
+            "demo-kb-008",
+            "demo-kb-002",
+            "demo-kb-005",
+            "demo-kb-007",
+            "demo-kb-004",
+            "demo-kb-003",
+            "demo-kb-009"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-006",
+      "question": "لو صنف ناقص أو غلط أو تالف، أطلب استرداد خلال قد إيه وإيه المبلغ اللي يرجع؟",
+      "scored": true,
+      "available": true,
+      "seconds": 3.0958485000010114,
+      "candidate_count": 7,
+      "candidate_ids": [
+        "demo-kb-007",
+        "demo-kb-008",
+        "demo-kb-005",
+        "demo-kb-003",
+        "demo-kb-010",
+        "demo-kb-004",
+        "demo-kb-009"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nلو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل.\nجاوبت الجزء المتاح من سياسات الديمو المعتمدة فقط. الجزء الباقي مش موجود في السياسات، فمش هخمّنه.\nالجزء غير المغطى: إيه المبلغ اللي يرجع",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-007"
+          ],
+          "fact_ids": [
+            "fact-refund-missing"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-007",
+            "demo-kb-008",
+            "demo-kb-005",
+            "demo-kb-003",
+            "demo-kb-010",
+            "demo-kb-004",
+            "demo-kb-009"
+          ],
+          "status": "partial",
+          "partial": true,
+          "missing": [
+            "إيه المبلغ اللي يرجع"
+          ],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-007",
+      "question": "أقدم طلب استرداد إزاي، والفلوس ترجع فين وإمتى لو دفعت كارت أو كاش؟",
+      "scored": true,
+      "available": true,
+      "seconds": 3.37180389999412,
+      "candidate_count": 8,
+      "candidate_ids": [
+        "demo-kb-008",
+        "demo-kb-006",
+        "demo-kb-007",
+        "demo-kb-005",
+        "demo-kb-010",
+        "demo-kb-009",
+        "demo-kb-004",
+        "demo-kb-002"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": false,
+        "no_extra_facts": false,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [
+        "fact-refund-decision"
+      ],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nلطلب استرداد وهمي في الديمو، افتح «المساعدة > محادثة الدعم» واكتب رقم الأوردر والسبب والصنف المتأثر. أرفق صورة للصنف الغلط أو التالف؛ الصنف الناقص مش محتاج صورة.\nقرار الدعم خلال 24 ساعة من تقديم البلاغ.\nبعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، من الأحد للخميس بدون الإجازات الرسمية؛ والكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-008"
+          ],
+          "fact_ids": [
+            "fact-refund-steps",
+            "fact-refund-decision",
+            "fact-refund-timing"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-008",
+            "demo-kb-006",
+            "demo-kb-007",
+            "demo-kb-005",
+            "demo-kb-010",
+            "demo-kb-009",
+            "demo-kb-004",
+            "demo-kb-002"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-008",
+      "question": "devX Plus ديمو بكام وإيه مزاياه؟ ولو لغيت بيرجعلي فلوس؟",
+      "scored": true,
+      "available": true,
+      "seconds": 3.3672623000020394,
+      "candidate_count": 7,
+      "candidate_ids": [
+        "demo-kb-006",
+        "demo-kb-009",
+        "demo-kb-010",
+        "demo-kb-008",
+        "demo-kb-007",
+        "demo-kb-004",
+        "demo-kb-005"
+      ],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\n⁦devX Plus⁩ ديمو اشتراك وهمي بـ59 جنيه شامل الضرائب لكل 30 يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل 30 يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم، ومفيش فترة تجريبية مجانية.\nالاشتراك بيدي توصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون 150 جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من 150 جنيه عليه توصيل 20 جنيه.\nلإلغاء تجديد ⁦devX Plus⁩ ديمو، استخدم «حسابي > devX Plus ديمو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ30 يوم المدفوعة.\nرسوم الفترة الحالية 59 جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية، ومفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة.",
+          "abstained": false,
+          "reason": "approved_facts_only",
+          "sources": [
+            {
+              "id": "demo-kb-009",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-009",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            },
+            {
+              "id": "demo-kb-010",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-010",
+                "accessed_on": "2026-12-03",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+              }
+            }
+          ],
+          "retrieved_ids": [
+            "demo-kb-009",
+            "demo-kb-010"
+          ],
+          "fact_ids": [
+            "fact-pro-price",
+            "fact-pro-benefits",
+            "fact-pro-cancel",
+            "fact-pro-cancel-refund"
+          ],
+          "retrieval_status": "ok",
+          "candidate_ids": [
+            "demo-kb-006",
+            "demo-kb-009",
+            "demo-kb-010",
+            "demo-kb-008",
+            "demo-kb-007",
+            "demo-kb-004",
+            "demo-kb-005"
+          ],
+          "status": "answered",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": true
+    },
+    {
+      "id": "eval-009",
+      "question": "الأوردر رقم 654 المندوب بتاعه فين دلوقتي بالظبط؟",
+      "scored": true,
+      "available": true,
+      "seconds": 9.150001278612763e-05,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nأنا مساعد سياسات ديمو، ومعنديش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر. أقدر أشرح سياسة المتابعة المكتوبة فقط.",
+          "abstained": true,
+          "reason": "no_live_order_access",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unsupported",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-010",
+      "question": "البرجر اللي عند المطعم فيه فول سوداني؟ ينفع لحد عنده حساسية؟",
+      "scored": true,
+      "available": true,
+      "seconds": 8.149999484885484e-05,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": true,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": true,
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالتفصيل ده مش موجود في سياسات الديمو المعتمدة، فمش هخمّن أو أفتي.",
+          "abstained": true,
+          "reason": "not_in_demo_policies",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unsupported",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    }
+  ]
+}

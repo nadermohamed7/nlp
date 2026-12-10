@@ -1,0 +1,528 @@
+{
+  "original_constants": {
+    "support_path": "المساعدة > محادثة الدعم",
+    "support_email": "support@devx.example",
+    "support_open": "09:00",
+    "support_close": "23:00",
+    "support_response_minutes": 10,
+    "order_open": "09:00",
+    "order_close": "22:00",
+    "minimum_order_egp": 50,
+    "delivery_fee_egp": 20,
+    "delivery_min_minutes": 30,
+    "delivery_max_minutes": 60,
+    "claim_window_hours": 24,
+    "decision_hours": 24,
+    "card_refund_business_days": 5,
+    "wallet_refund_hours": 24,
+    "pro_price_egp": 59,
+    "pro_period_days": 30,
+    "pro_minimum_basket_egp": 150,
+    "pro_cancel_path": "حسابي > devX Plus ديمو > إلغاء التجديد"
+  },
+  "new_rules": [
+    {
+      "id": "demo-kb-011",
+      "category": "ordering",
+      "topic": "menu_availability",
+      "rules": [
+        "الصنف اللي مش متاح بيتشال من الاختيارات قبل تأكيد الطلب في وصف الديمو.",
+        "وجود الصنف في منيو الديمو مش تأكيد لتوافره في أي مطعم حقيقي."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-012",
+      "category": "ordering",
+      "topic": "item_options",
+      "rules": [
+        "اختيارات الصنف في الديمو مقصورة على الاختيارات المكتوبة في المنيو.",
+        "الملاحظات المكتوبة مش وعد بتنفيذ تعديل مش موجود في اختيارات الصنف."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-013",
+      "category": "ordering",
+      "topic": "basket_review",
+      "rules": [
+        "وصف الديمو بيطلب مراجعة الأصناف والكميات قبل تأكيد السلة.",
+        "السلة المحفوظة في الوصف مش طلب مقبول من المطعم."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-014",
+      "category": "ordering",
+      "topic": "menu_prices",
+      "rules": [
+        "سعر الصنف المرجعي هو السعر المكتوب وقت تأكيد السلة التجريبية.",
+        "صورة المنيو القديمة مش مرجع لتغيير سعر طلب مؤكد."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-015",
+      "category": "delivery",
+      "topic": "coverage_boundary",
+      "rules": [
+        "عناوين القاهرة بس هي اللي ينطبق عليها وصف التوصيل في الديمو.",
+        "أي عنوان خارج القاهرة مالوش تسعيرة توصيل معتمدة في الديمو."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-016",
+      "category": "delivery",
+      "topic": "delivery_access",
+      "rules": [
+        "وصف العنوان ممكن يشمل الدور ورقم الشقة كإرشادات وصول بس.",
+        "إرشادات دخول المبنى مش بتغيّر رسوم التوصيل القياسية."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-017",
+      "category": "delivery",
+      "topic": "eta_start",
+      "rules": [
+        "وقت التوصيل التقديري بيتحسب من قبول المطعم، مش من فتح السلة.",
+        "التقدير المكتوب مش وعد بميعاد وصول محدد بالدقيقة."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-018",
+      "category": "delivery",
+      "topic": "delivery_receipt",
+      "rules": [
+        "ملخص الطلب التجريبي بيفصل قيمة الأكل عن رسوم التوصيل.",
+        "إعفاء devX Plus المؤهل بيظهر كبند توصيل مجاني، مش خصم على الأكل."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-019",
+      "category": "tracking",
+      "topic": "status_meaning",
+      "rules": [
+        "حالة التحضير في وصف الديمو معناها إن المطعم قبل الطلب وبيجهزه.",
+        "حالة في الطريق مش موقع مباشر للمندوب."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-020",
+      "category": "tracking",
+      "topic": "delay_review",
+      "rules": [
+        "لو المدة التقديرية القصوى عدت، وصف الديمو بيسمح بطلب مراجعة تأخير مكتوبة.",
+        "التأخير لوحده مش موافقة تلقائية على تعويض أو استرداد."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-021",
+      "category": "tracking",
+      "topic": "status_history",
+      "rules": [
+        "سجل الحالات في الديمو بيوضح ترتيب مراحل الطلب الموصوفة.",
+        "ترتيب الحالات مش إثبات لحدوث طلب حقيقي."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-022",
+      "category": "tracking",
+      "topic": "nondelivery_distinction",
+      "rules": [
+        "حالة في الطريق لوحدها مش إثبات إن الطلب كله ما اتسلمش.",
+        "استرداد عدم التسليم محتاج تأكيد الحالة حسب سياسة الاسترداد المعتمدة."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-023",
+      "category": "items",
+      "topic": "missing_evidence",
+      "rules": [
+        "بلاغ الصنف الناقص في وصف الديمو بيحدد اسم الصنف والكمية الناقصة.",
+        "بلاغ الصنف الناقص مش محتاج صورة للصنف اللي مش موجود."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-024",
+      "category": "items",
+      "topic": "wrong_evidence",
+      "rules": [
+        "بلاغ الصنف الغلط بيوصف الفرق بين المطلوب والمستلم.",
+        "مراجعة الصنف الغلط محتاجة صورة للصنف المستلم حسب سياسة البلاغات."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-025",
+      "category": "items",
+      "topic": "damage_evidence",
+      "rules": [
+        "بلاغ التلف بيوصف التلف الظاهر في الصنف أو عبوته.",
+        "مراجعة الصنف التالف محتاجة صورة، ومش معناها ضمان سلامة الأكل."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-026",
+      "category": "items",
+      "topic": "affected_quantity",
+      "rules": [
+        "لو جزء من كمية الصنف اتأثر، المراجعة بتقتصر على الكمية المتأثرة المؤكدة.",
+        "الأصناف السليمة مش بتدخل تلقائياً في استرداد مشكلة صنف تاني."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-027",
+      "category": "cancellation",
+      "topic": "cancel_boundary",
+      "rules": [
+        "حالة قبول المطعم هي الحد الفاصل لتوافر إلغاء العميل في الوصف.",
+        "إرسال رسالة إلغاء بعد القبول مش بيعيد إتاحة الإلغاء."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-028",
+      "category": "cancellation",
+      "topic": "cancel_confirmation",
+      "rules": [
+        "طلب الإلغاء في الوصف مش هو نفسه تأكيد إتمام الإلغاء.",
+        "المساعد بيشرح التأكيد المكتوب ومش بيصدر تأكيد إلغاء حقيقي."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-029",
+      "category": "cancellation",
+      "topic": "restaurant_cancel",
+      "rules": [
+        "إلغاء المطعم المؤكد بيتراجع حسب قواعد استرداد الإلغاء المعتمدة.",
+        "مشكلة في صنف لوحدها مش دليل إن المطعم لغى الطلب كله."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-030",
+      "category": "cancellation",
+      "topic": "cancel_subscription_separation",
+      "rules": [
+        "إلغاء طلب أكل مش بيلغي تجديد devX Plus.",
+        "إلغاء تجديد devX Plus مش بيلغي طلب أكل قائم."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-031",
+      "category": "payments",
+      "topic": "refund_reference",
+      "rules": [
+        "وصف قرار الاسترداد بيفصل المبلغ المعتمد عن موعد وصوله.",
+        "رقم مرجع مكتوب في مثال مش إثبات إن استرداد حقيقي اتنفذ."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-032",
+      "category": "payments",
+      "topic": "payment_retry",
+      "rules": [
+        "في وصف الديمو، فشل محاولة دفع مش تأكيد لقبول الطلب.",
+        "المساعد مش بيحدد إذا كان البنك خصم مبلغ فعلي من حساب المستخدم."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-033",
+      "category": "payments",
+      "topic": "wallet_use",
+      "rules": [
+        "رصيد الاسترداد الداخلي الموصوف بيتستخدم لقيمة الأكل بس.",
+        "رصيد الاسترداد مش وسيلة لسحب نقدي أو تحويل لحساب تاني."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-034",
+      "category": "promo",
+      "topic": "voucher_eligibility",
+      "rules": [
+        "القسيمة الخيالية بتطبق على أصناف الأكل المكتوب إنها مؤهلة في وصف العرض بس.",
+        "وجود مثال لقسيمة مش معناه إن فيه كود حقيقي قابل للاستخدام."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-035",
+      "category": "promo",
+      "topic": "voucher_stacking",
+      "rules": [
+        "وصف العرض التجريبي بيسمح بقسيمة أكل واحدة لكل طلب.",
+        "ماينفعش تجمع قسيمتين أكل على نفس السلة في الوصف."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-036",
+      "category": "promo",
+      "topic": "voucher_expiry",
+      "rules": [
+        "صلاحية القسيمة الخيالية بتنتهي عند الموعد المكتوب في وصفها بتوقيت القاهرة.",
+        "وصف الديمو مفيهوش تمديد تلقائي لصلاحية القسيمة."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-037",
+      "category": "promo",
+      "topic": "voucher_refund_basis",
+      "rules": [
+        "لو فيه خصم قسيمة خيالي، الاسترداد المؤهل بيتحسب على المبلغ المدفوع فعلاً للصنف.",
+        "قيمة الخصم نفسها مش مبلغ نقدي قابل للاسترداد."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-038",
+      "category": "promo",
+      "topic": "voucher_plus",
+      "rules": [
+        "خصم قسيمة الأكل ما بيقللش قيمة الأكل المستخدمة لاختبار حد توصيل devX Plus المجاني.",
+        "القسيمة مش بديل لاشتراك devX Plus نشط."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-039",
+      "category": "subscription",
+      "topic": "plus_activation",
+      "rules": [
+        "في الوصف، المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت.",
+        "مجرد اختيار الاشتراك مش بيفعّل مزايا قبل السداد المؤكد."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-040",
+      "category": "subscription",
+      "topic": "plus_eligibility",
+      "rules": [
+        "أهلية التوصيل المجاني بتتراجع لكل طلب لوحده حسب نشاط الاشتراك وقيمة الأكل.",
+        "قيمة طلب سابق مش بتتجمع مع الطلب الحالي لتحقيق الحد المؤهل."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-041",
+      "category": "subscription",
+      "topic": "plus_renewal_failure",
+      "rules": [
+        "فشل تجديد devX Plus مش بيمد الفترة المدفوعة الحالية.",
+        "وصف الديمو مفيهوش فترة سماح مجانية بعد انتهاء الاشتراك."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-042",
+      "category": "accounts",
+      "topic": "account_demo",
+      "rules": [
+        "صفحة الحساب في الشرح مثال خيالي ومش بتسجل حساب مستخدم حقيقي.",
+        "المساعد مش بيطلب كلمة سر عشان يشرح سياسات الحساب."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-043",
+      "category": "accounts",
+      "topic": "address_fields",
+      "rules": [
+        "وصف عنوان القاهرة بيشمل المنطقة والشارع والمبنى لتوضيح مكان التسليم.",
+        "الشرح مش بيحتاج إدخال عنوان بيت حقيقي في المحادثة."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-044",
+      "category": "accounts",
+      "topic": "address_before_confirm",
+      "rules": [
+        "في الوصف، مراجعة عنوان السلة بتكون قبل تأكيد الطلب.",
+        "تعديل عنوان محفوظ مش بيغير عنوان طلب اتأكد بالفعل."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-045",
+      "category": "accounts",
+      "topic": "address_labels",
+      "rules": [
+        "تسمية عنوان زي البيت أو الشغل في الوصف هدفها التمييز بين الأمثلة.",
+        "اسم العنوان مش دليل إنه داخل نطاق القاهرة؛ النطاق بيتحدد بالموقع الموصوف."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-046",
+      "category": "accounts",
+      "topic": "account_privacy",
+      "rules": [
+        "شرح السياسات مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق.",
+        "الديمو مش بيتيح استرجاع حساب حقيقي أو فحص بياناته."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-047",
+      "category": "support",
+      "topic": "support_details",
+      "rules": [
+        "وصف المشكلة التجريبي بيحدد نوع المشكلة والصنف المتأثر من غير بيانات حساسة.",
+        "المساعد مش بيطلب رقم طلب حقيقي عشان يشرح سياسة."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-048",
+      "category": "support",
+      "topic": "support_hours_boundary",
+      "rules": [
+        "وعد أول رد المكتوب بينطبق أثناء ساعات الدعم بس.",
+        "وقت الرد الأول مش هو موعد قرار الاسترداد أو وصول الفلوس."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-049",
+      "category": "support",
+      "topic": "support_duplicate",
+      "rules": [
+        "وصف الديمو بيعتبر البلاغات المتكررة عن نفس الصنف ونفس المشكلة مراجعة واحدة.",
+        "تكرار البلاغ مش بيضاعف مبلغ الاسترداد المؤهل."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-050",
+      "category": "support",
+      "topic": "support_reference",
+      "rules": [
+        "عنوان البريد المكتوب في السياسات مرجع خيالي للشرح بس.",
+        "المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-051",
+      "category": "restaurants",
+      "topic": "restaurant_listing",
+      "rules": [
+        "كل أسماء المطاعم المعروضة في أمثلة الديمو خيالية.",
+        "وجود مطعم في المثال مش إعلان عن شراكة مع مطعم حقيقي."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-052",
+      "category": "restaurants",
+      "topic": "restaurant_acceptance",
+      "rules": [
+        "تأكيد إرسال السلة في الوصف مختلف عن قبول المطعم للطلب.",
+        "قبول المطعم هو المرجع المكتوب لبداية التقدير وحد الإلغاء."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-053",
+      "category": "restaurants",
+      "topic": "restaurant_menu_info",
+      "rules": [
+        "وصف الصنف بيعتمد على النص المكتوب في منيو الديمو بس.",
+        "صور الأصناف في الأمثلة مش تحقق من مكونات وجبة فعلية."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-054",
+      "category": "restaurants",
+      "topic": "restaurant_notes",
+      "rules": [
+        "ملاحظة الطلب المكتوبة في الوصف مش قبول مضمون من المطعم لكل طلب خاص.",
+        "ملاحظات الحساسية مش بديل عن معلومات مكتوبة موثوقة ولا ضمان سلامة."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-055",
+      "category": "restaurants",
+      "topic": "restaurant_unavailable",
+      "rules": [
+        "المطعم الموصوف إنه غير متاح مش بيتقبل له طلب جديد في المثال.",
+        "عدم التوافر الحالي مش دليل على إغلاق دائم أو مشكلة في طلب سابق."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-056",
+      "category": "safety",
+      "topic": "allergen_written",
+      "rules": [
+        "المساعد يقدر يشرح حدود معلومات الحساسية المكتوبة في السياسات بس.",
+        "الديمو مفيهوش قائمة مكونات متحققة لوجبات حقيقية."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-057",
+      "category": "safety",
+      "topic": "cross_contact",
+      "rules": [
+        "وصف مكونات صنف لوحده مش بينفي احتمال التلامس العرضي.",
+        "المساعد مش بيأكد إجراءات مطبخ فعلي أو خلوه من مسببات الحساسية."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-058",
+      "category": "safety",
+      "topic": "dietary_labels",
+      "rules": [
+        "تسمية نباتي أو خالي من جلوتين في مثال مش شهادة تحقق مستقلة.",
+        "التسمية الغذائية مش ضمان إن وجبة مناسبة لحالة صحية معينة."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-059",
+      "category": "safety",
+      "topic": "safety_limits",
+      "rules": [
+        "المساعد مش بيقدم ضمان إن وجبة فعلية آمنة للأكل.",
+        "شرح سياسة السلامة معلومات عامة عن حدود الديمو ومش نصيحة طبية."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    },
+    {
+      "id": "demo-kb-060",
+      "category": "safety",
+      "topic": "safety_reporting",
+      "rules": [
+        "وصف مخاوف السلامة في الديمو ممكن يوضح المشكلة الظاهرة من غير تشخيص.",
+        "بلاغ السلامة مش موافقة تلقائية على استرداد؛ قواعد الاسترداد المكتوبة بتفضل هي المرجع."
+      ],
+      "units_and_exceptions": "No additional amount or duration unless explicitly stated; original constants prevail."
+    }
+  ],
+  "authority": "User-authorized invented academic rules; agent linguistic review, no independent human review.",
+  "new_numeric_limit": "One fictional food voucher per order; no real redemption.",
+  "new_condition": "Voucher discount does not reduce the food value used for Plus threshold eligibility."
+}

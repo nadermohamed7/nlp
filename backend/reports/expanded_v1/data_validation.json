@@ -1,0 +1,37 @@
+{
+  "policies": 60,
+  "facts": 132,
+  "renderings": 396,
+  "policy_counts_by_category": {
+    "support": 5,
+    "ordering": 5,
+    "tracking": 5,
+    "delivery": 5,
+    "cancellation": 5,
+    "payments": 5,
+    "items": 5,
+    "subscription": 5,
+    "promo": 5,
+    "accounts": 5,
+    "restaurants": 5,
+    "safety": 5
+  },
+  "development": 458,
+  "holdout": 196,
+  "covered_facts": 132,
+  "orphan_facts": 0,
+  "orphan_evaluation_references": 0,
+  "duplicate_fact_text": {
+    "ar-EG": 0,
+    "ar-MSA": 0,
+    "en": 0
+  },
+  "duplicate_question_with_same_context": 0,
+  "cross_split_scenario_groups": 0,
+  "original_data_hashes_preserved": 11,
+  "new_policy_literal_clause_coverage": "100/100",
+  "numeric_check": "Existing token checks plus ledger review; token equality alone is not semantic proof.",
+  "linguistic_review": "Implementing agent reviewed 50 EG/MSA/en rule pairs. Natural Egyptian forms checked; no independent human review.",
+  "semantic_review": "Original constants unchanged. Voucher discount basis and nonstacking rule are invented. All safety claims are limitations, never guarantees. Conditions reviewed against original 32 facts.",
+  "known_limitations": "Synthetic authored questions include systematic scaffolding. This is not external or real-world accuracy; elliptical strings repeat across distinct contexts."
+}

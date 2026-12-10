@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Cairo', system-ui, sans-serif;
+}
+
+/* Tailwind cannot express these dynamic delays as arbitrary values in every build. */
+.animation-delay-100 { animation-delay: 100ms; }
+.animation-delay-200 { animation-delay: 200ms; }
+.animation-delay-2000 { animation-delay: 2s; }
+
+/* Keep direction-aware icon flipping local and offline. */
+[dir='rtl'] .rtl-flip { transform: scaleX(-1); }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

@@ -1,0 +1,76 @@
+{
+  "hashes": {
+    "backend\\rag\\answering.py": "59a19c3179fb7beda631c5cf54445c62e65af40c7cfaa5752be359d555ce5de5",
+    "backend\\rag\\cli.py": "5a1b1e94b32d1fe9fd63e6027626f8b3938f37655b90cdfe01f6cc9274956cca",
+    "backend\\rag\\config.py": "826a41d57229fb877d46d9bd98cd6c6992afb027674e942bb0933b7ab226c4e1",
+    "backend\\rag\\evaluation.py": "088c43a3fe43678ca5362513a8cdd16dae6a1b186ede7498b6288334fe651772",
+    "backend\\rag\\facts.py": "66ab1bce986afb796c05423e22a7f80612679af03e4a23a66baf3839623ab87d",
+    "backend\\rag\\ingestion.py": "a8d7d26935c852587c7e7d89e3dd05fe01d38744ee7d36df54c067cc13e3434f",
+    "backend\\rag\\language.py": "df8c48973112d0b61be27bd425ee9fedbb970526dbef4cfa0d4a94369f97bee4",
+    "backend\\rag\\messages.py": "1bf9b7a590538d73dfc940b39c341e8f5d17523106c46a88ea29f70d7cca49a3",
+    "backend\\rag\\normalization.py": "5fd0d5e980c7c466bd1dfd63ccc898d8a4f37d284a69908f616d46e0d43dfbcc",
+    "backend\\rag\\ollama.py": "c9a87461309462edbbbeb552cb7e09b1388b07d6fe9c5db4cd955a013ea68e44",
+    "backend\\rag\\retrieval.py": "458743fbb1c7c2d7effc0971fba5cbcbd028b68ac276d64417cd868f03b3fa87",
+    "backend\\rag\\scope.py": "26dd0316d81eea2e11740f0b51b1c6a124df0165892d11d5dd0854935bc0b23c",
+    "backend\\rag\\__init__.py": "f8f96c923a68c3aa7052e095c9173242cdf3b7f19334636fd9976057364d88c7",
+    "backend\\scripts\\benchmark_demo_models.py": "a0dadbafd8d6bc125d86e2622666667cc5b52929dec03be2807f82d9e9d3139a",
+    "backend\\scripts\\calibrate_demo_retrieval.py": "383f4f4d65914a96c630f2b427a9e72e6319cb77806c2e87095b2b12e6b18b6e",
+    "backend\\scripts\\check_built_offline.py": "6507595541629567f7c17f0909d0b5e331ef32fba05e7a6becae8bd499fc7dae",
+    "backend\\scripts\\check_demo_scope.py": "d8bdb79f1e87564de2d57c935f34b5e542d6ae4574d306199307ea7983f1b93e",
+    "backend\\scripts\\check_phase4_api.py": "cc21c666df6f379791e7804b923487b377d2d8d07c6dc7c5b06c1be4f1e6cc0d",
+    "backend\\scripts\\import_datasets.py": "a4497ced19dba5c8b1257568ea14ac697c08b90cee1f30686362f3a37ccf6f27",
+    "backend\\scripts\\measure_approved_runtime.py": "97d1636f1c691e074f1f0f46d7d6e7f1311cccb5c40c7956aa3d53a060ef3fd9",
+    "backend\\scripts\\prepare_demo_data.py": "4cbb0e738db8ed26112b74955f6dfde31c8580cbf9eca5d1740aeb20c8049d43",
+    "backend\\tests\\test_api.py": "dcbe5bcfd67b3a95a9b822bb98cd0915d70137ac8a857d46f5053b2b60cbf42b",
+    "backend\\tests\\test_approved_runtime.py": "34cd44311d63d77579e4dcb81196324c149681289a00927263b8a866421e605c",
+    "backend\\tests\\test_rag.py": "daa4b3c47add8e68a115ef18114389a6ed1b222e32b83f54c28b40b92ae89490",
+    "backend\\api_runtime.py": "90a38c3467ef1db6c7f6d7ba6c8bd1aca5afdcb1b09e4723e7bc645663fc1627",
+    "backend\\main.py": "3bd0696c3c2b56e76a8c9c7b698ed42a6be39526e78606d73771f8ca59608e34",
+    "backend\\__init__.py": "17f913e5391f5a1573b0de12cf63c02de76f0f482cc3f8ec0f92d32b8645688f",
+    "backend\\data\\calibration_facts.json": "1d5a2bdb4c2f581b5ecab2fb0baed52a375b0b7061af52c11e18e6cb81b83ee5",
+    "backend\\data\\dataset_import_report.json": "9f3e6a707248486a57a0ebc7067d2caafe7e74359fff637f013acf7fb1512522",
+    "backend\\data\\demo_company.json": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d",
+    "backend\\data\\eval.json": "4ce134e2fc84f52abc7abce84d66a7a80885823127e88ee5deb6ab2652498b9a",
+    "backend\\data\\final_acceptance.json": "1a091417e584d7a14c39c16743e54cceb2beea375db0a13f8a4a39e478d1d641",
+    "backend\\data\\final_facts.json": "3970849e3d9027ae7baf3c7f8b40b88142112716d62c01d2d05c6cdec6ace460",
+    "backend\\data\\final_release.json": "3045ac0ddd3a3b4b25c0f4df8d85a0c7f7cebe6c7f4afa99a4c4492f0c506ba6",
+    "backend\\data\\final_release_before_wording_review.json": "02bc6873a8c24624307b35018f65efbc98da3b552d77eaaba944d9d57ff58edf",
+    "backend\\data\\heldout_facts.json": "d40c0c177a8478d9c15fe0aba268047a98fc111909b9aeabcab08499c7e8421b",
+    "backend\\data\\heldout_questions.json": "61cc22ec3b539a4a350df3991ad5c8883b65632c125f1b60cadfdd0932b8afb7",
+    "backend\\data\\talabat_kb.json": "bb9a5c81670d25339cdf4e7980de8018accd8b23bd98c80dfa21f65f090e7497",
+    "components\\ChatComposer.tsx": "68da06047cfa732dc9d47aa58842bd42d3716da5fd48d9c271685f6a84496006",
+    "components\\ChatHeader.tsx": "44790602b1be259c0ba1cf75cda0059aaf6bd1a12269c5f14b036e5a8bf6f78c",
+    "components\\ChatMessage.tsx": "36f7198c8ad2bdf89900471c8933224f6f551f9627d1cedbcd664fcd2b40c7e9",
+    "components\\ChatPage.tsx": "812ba183232dcee9350b5acb85320b653bf6a690ee14df4c90b702adcef4b9d1",
+    "components\\ChatWidget.tsx": "e9705ffae4b870b9d93116d3f5821ad915a043d91aed8f2185522e4d170c7875",
+    "components\\Features.tsx": "a582f2f72c3cac73b3d525eade728fde0ea2337109296133ac30c94aa2669964",
+    "components\\Footer.tsx": "d9eac097e2acbd3d1c830a00650268cfe5dcd9929421cb192a2cae21ae05170f",
+    "components\\Hero.tsx": "3435811eba81a41af414b4a84e7d9febe49d95fbff4ff39c465191f4a5371de2",
+    "components\\Icon.tsx": "423690c7a78cd70148f3839736de3bb2b13e357f5f5b4c37f83965d080ac855b",
+    "components\\Navbar.tsx": "8ac2154050a1d6476a10e132d208dca23b25921c97c1390b2610345377c914b9",
+    "components\\Stats.tsx": "4ed8535fd3fe4a8c3bf0efd5e18efa09cc10288ef3066b3cc862977285a8ad19",
+    "hooks\\useTextChat.ts": "7aaa938b0122b3b5328c7af335fa1f4d38e96344360a64e47d8653465161debe",
+    "services\\chatApi.ts": "ed623b151614d9c506fa79131accbb75ea0c377dcfa15fe7c832181671e43ac4",
+    "types.ts": "c85ab822ec9985b85a4d115edff392584b3351434c8dbeeb221db47576eea70e",
+    "vite.config.ts": "53028437e131d65dac38726e9ad93995f7a438333c1d2bc73b37e773c33ff92f"
+  },
+  "collections": {
+    "backend\\.chroma\\chroma.sqlite3": [
+      [
+        "kb-2cd63f36d6543c7bd9effe5439abb9695ee78a64"
+      ],
+      [
+        "kb-74eec7ccb5f0810b64c2f90f45b09e33366d3d84"
+      ]
+    ],
+    "backend\\.chroma-approved-validation\\chroma.sqlite3": [
+      [
+        "kb-2cd63f36d6543c7bd9effe5439abb9695ee78a64"
+      ]
+    ]
+  },
+  "ollama": {
+    "error": "<urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+  },
+  "git_present": false
+}

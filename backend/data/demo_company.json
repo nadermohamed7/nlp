@@ -1,0 +1,1377 @@
+{
+  "schema_version": "2.0",
+  "data_kind": "fictional_demo",
+  "authorization": "User explicitly authorized realistic fictional policies for a local academic demo. Policies, contacts, amounts and service names are invented and are not those of any real company.",
+  "effective_date": "2026-12-03",
+  "company_name": "devX support hub",
+  "pro_name": "devX Plus ديمو",
+  "pro_name_en": "devX Plus (demo)",
+  "pro_name_msa": "devX Plus (نسخة تجريبية)",
+  "rules": {
+    "support_path": "المساعدة > محادثة الدعم",
+    "support_email": "support@devx.example",
+    "support_open": "09:00",
+    "support_close": "23:00",
+    "support_response_minutes": 10,
+    "order_open": "09:00",
+    "order_close": "22:00",
+    "minimum_order_egp": 50,
+    "delivery_fee_egp": 20,
+    "delivery_min_minutes": 30,
+    "delivery_max_minutes": 60,
+    "claim_window_hours": 24,
+    "decision_hours": 24,
+    "card_refund_business_days": 5,
+    "wallet_refund_hours": 24,
+    "pro_price_egp": 59,
+    "pro_period_days": 30,
+    "pro_minimum_basket_egp": 150,
+    "pro_cancel_path": "حسابي > devX Plus ديمو > إلغاء التجديد"
+  },
+  "localization": {
+    "notices": {
+      "ar-EG": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+      "ar-MSA": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.",
+      "en": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    "company_display": {
+      "ar-EG": "⁦devX support hub⁩",
+      "ar-MSA": "⁦devX support hub⁩",
+      "en": "devX support hub"
+    },
+    "pro_display": {
+      "ar-EG": "⁦devX Plus⁩ ديمو",
+      "ar-MSA": "⁦devX Plus⁩ (نسخة تجريبية)",
+      "en": "devX Plus (demo)"
+    }
+  },
+  "topic_aliases": {
+    "support": {
+      "ar": [
+        "دعم",
+        "مساعده",
+        "اكلم",
+        "نتكلم",
+        "تواصل",
+        "ساعات",
+        "مواعيد",
+        "اشتكي",
+        "شكوي"
+      ],
+      "en": [
+        "support",
+        "contact",
+        "help desk",
+        "hours",
+        "reach",
+        "complain",
+        "help"
+      ]
+    },
+    "ordering": {
+      "ar": [
+        "اطلب",
+        "اعمل اوردر",
+        "اطلب اوردر",
+        "اوردر",
+        "سله",
+        "حد ادني",
+        "منيو",
+        "مطعم",
+        "عنوان",
+        "تاكيد"
+      ],
+      "en": [
+        "place an order",
+        "ordering",
+        "order",
+        "minimum",
+        "basket",
+        "menu",
+        "checkout",
+        "restaurant",
+        "address"
+      ]
+    },
+    "tracking": {
+      "ar": [
+        "تابع",
+        "اتابع",
+        "متابعه",
+        "حاله",
+        "تتبع",
+        "وصل فين",
+        "مندوب"
+      ],
+      "en": [
+        "track",
+        "tracking",
+        "status",
+        "courier",
+        "driver"
+      ]
+    },
+    "delivery": {
+      "ar": [
+        "توصيل",
+        "دليفري",
+        "بيوصل",
+        "وقت التسليم",
+        "تاخير",
+        "يتاخر",
+        "يوصل"
+      ],
+      "en": [
+        "delivery",
+        "fee",
+        "arrive",
+        "how long",
+        "late",
+        "delay",
+        "shipping"
+      ]
+    },
+    "cancellation": {
+      "ar": [
+        "الغي",
+        "الغاء",
+        "الغيه",
+        "كانسل",
+        "قبل موافقه",
+        "بعد موافقه"
+      ],
+      "en": [
+        "cancel",
+        "cancellation",
+        "call off"
+      ]
+    },
+    "payment": {
+      "ar": [
+        "دفع",
+        "كاش",
+        "فيزا",
+        "ماستركارد",
+        "كارت",
+        "محفظه",
+        "تقسيط",
+        "مبلغ"
+      ],
+      "en": [
+        "pay",
+        "payment",
+        "cash",
+        "card",
+        "visa",
+        "mastercard",
+        "wallet",
+        "installment"
+      ]
+    },
+    "refund_eligibility": {
+      "ar": [
+        "استرداد",
+        "استرجاع",
+        "يرجع",
+        "ترجع",
+        "فلوسي",
+        "ناقص",
+        "تالف",
+        "غلط",
+        "تعويض"
+      ],
+      "en": [
+        "refund",
+        "missing",
+        "damaged",
+        "wrong",
+        "compensation",
+        "money back",
+        "eligible"
+      ]
+    },
+    "refund_process": {
+      "ar": [
+        "خطوات الاسترداد",
+        "ازاي استرد",
+        "ترجع فين",
+        "امتي ترجع",
+        "اقدم طلب",
+        "صوره",
+        "طلب استرداد"
+      ],
+      "en": [
+        "refund process",
+        "how do i get a refund",
+        "request a refund",
+        "refund steps",
+        "where does the refund",
+        "how long does the refund",
+        "photo",
+        "submit"
+      ]
+    },
+    "pro_benefits": {
+      "ar": [
+        "برو",
+        "اشتراك",
+        "سبسكربشن",
+        "مميزات",
+        "مزايا",
+        "تجديد",
+        "سعر الاشتراك"
+      ],
+      "en": [
+        "pro",
+        "subscription",
+        "benefits",
+        "renewal",
+        "membership",
+        "plan",
+        "plus"
+      ]
+    },
+    "pro_cancellation": {
+      "ar": [
+        "الغاء التجديد",
+        "الغي التجديد",
+        "الغاء تجديد",
+        "الغي تجديد",
+        "اوقف التجديد",
+        "الغاء الاشتراك",
+        "الغي الاشتراك",
+        "لغيت",
+        "الغيت"
+      ],
+      "en": [
+        "cancel renewal",
+        "cancel subscription",
+        "stop renewal",
+        "cancel my plan",
+        "cancel my subscription",
+        "cancel my renewal",
+        "stop my subscription",
+        "cancel subscription renewal"
+      ]
+    }
+  },
+  "facts": [
+    {
+      "id": "fact-support-channel",
+      "policy_id": "demo-kb-001",
+      "topic": "support",
+      "facets": [
+        "channel"
+      ],
+      "keywords": [
+        "دعم",
+        "مساعده",
+        "اكلم",
+        "تواصل",
+        "منين",
+        "channel",
+        "contact",
+        "where",
+        "reach"
+      ],
+      "evidence_fragments": [
+        "المساعدة > محادثة الدعم",
+        "support@devx.example"
+      ],
+      "renderings": {
+        "ar-EG": "في ديمو ⁦devX support hub⁩ تقدر توصل للدعم من المسار الوهمي «المساعدة > محادثة الدعم» أو من البريد الوهمي ⁦support@devx.example⁩. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية.",
+        "ar-MSA": "في العرض التجريبي لشركة ⁦devX support hub⁩ يمكن التواصل مع الدعم عبر المسار الوهمي «المساعدة > محادثة الدعم» أو البريد الوهمي ⁦support@devx.example⁩. البريد للتوضيح فقط وغير عامل، ولا توجد محادثة دعم متصلة في النسخة الحالية.",
+        "en": "In the ⁦devX support hub⁩ demo, support is described at the placeholder path Help > Support chat or at the placeholder email ⁦support@devx.example⁩. The email is illustrative only and not working, and no support chat is connected in this version."
+      }
+    },
+    {
+      "id": "fact-support-hours",
+      "policy_id": "demo-kb-001",
+      "topic": "support",
+      "facets": [
+        "hours"
+      ],
+      "keywords": [
+        "ساعات",
+        "مواعيد",
+        "امتي",
+        "وقت",
+        "اول رد",
+        "وقت الرد",
+        "hours",
+        "time",
+        "when",
+        "response"
+      ],
+      "evidence_fragments": [
+        "09:00",
+        "23:00",
+        "10 دقايق"
+      ],
+      "renderings": {
+        "ar-EG": "ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة، وأول رد خلال 10 دقايق داخل الساعات دي. الرسالة اللي تيجي بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+        "ar-MSA": "ساعات الدعم اليومية من 09:00 حتى 23:00 بتوقيت القاهرة، وأول رد خلال 10 دقائق داخل هذه الساعات. الرسائل الواردة بعد 23:00 يبدأ التعامل معها الساعة 09:00 من اليوم التالي.",
+        "en": "Daily support hours are 09:00 to 23:00 Cairo time, with a first response within 10 minutes during those hours. Messages that arrive after 23:00 are handled from 09:00 the next day."
+      }
+    },
+    {
+      "id": "fact-order-scope",
+      "policy_id": "demo-kb-002",
+      "topic": "ordering",
+      "facets": [
+        "scope"
+      ],
+      "keywords": [
+        "القاهره",
+        "مدينه القاهره",
+        "امتي",
+        "ساعات",
+        "خدمه",
+        "cairo",
+        "area",
+        "hours",
+        "where",
+        "when",
+        "serve"
+      ],
+      "evidence_fragments": [
+        "القاهرة فقط",
+        "09:00",
+        "22:00"
+      ],
+      "renderings": {
+        "ar-EG": "الخدمة في ديمو ⁦devX support hub⁩ داخل مدينة القاهرة فقط، والطلبات يومياً من 09:00 لحد قبل 22:00.",
+        "ar-MSA": "الخدمة في عرض ⁦devX support hub⁩ التجريبي داخل مدينة القاهرة فقط، والطلبات يومياً من 09:00 حتى قبل 22:00.",
+        "en": "The ⁦devX support hub⁩ demo serves Cairo city only, with orders daily from 09:00 until before 22:00."
+      }
+    },
+    {
+      "id": "fact-order-minimum",
+      "policy_id": "demo-kb-002",
+      "topic": "ordering",
+      "facets": [
+        "price",
+        "minimum"
+      ],
+      "keywords": [
+        "حد ادني",
+        "اقل",
+        "سعر",
+        "ضريبه",
+        "رسوم خدمه",
+        "بقشيش",
+        "minimum",
+        "price",
+        "tax",
+        "service fee",
+        "tip"
+      ],
+      "evidence_fragments": [
+        "50 جنيه",
+        "شاملة الضرائب",
+        "مفيش رسوم خدمة"
+      ],
+      "renderings": {
+        "ar-EG": "الحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل، وكل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً.",
+        "ar-MSA": "الحد الأدنى لقيمة الطعام 50 جنيهاً قبل رسوم التوصيل، وكل الأسعار بالجنيه المصري وشاملة الضرائب، ولا توجد رسوم خدمة أو بقشيش مضاف تلقائياً.",
+        "en": "The minimum food value is 50 EGP before delivery fees. All prices are in Egyptian pounds and include tax, with no service fee or automatic tip."
+      }
+    },
+    {
+      "id": "fact-order-steps",
+      "policy_id": "demo-kb-002",
+      "topic": "ordering",
+      "facets": [
+        "steps"
+      ],
+      "keywords": [
+        "اعمل اوردر",
+        "اطلب اوردر",
+        "خطوات",
+        "ازاي",
+        "سله",
+        "منيو",
+        "تاكيد",
+        "place",
+        "how",
+        "steps",
+        "confirm",
+        "checkout"
+      ],
+      "evidence_fragments": [
+        "مطعم واحد",
+        "رقم أوردر تجريبي"
+      ],
+      "renderings": {
+        "ar-EG": "تعمل أوردر بالخطوات المكتوبة: اختار عنوان جوه القاهرة وأصناف من مطعم واحد، راجع السلة ووسيلة الدفع، وبعدين اضغط تأكيد. تأكيد الطلب يطلع رقم أوردر تجريبي، والخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً.",
+        "ar-MSA": "يمكن إنشاء الطلب بالخطوات المكتوبة: اختيار عنوان داخل القاهرة وأصناف من مطعم واحد، ثم مراجعة السلة ووسيلة الدفع، ثم التأكيد. تأكيد الطلب يُصدر رقم طلب تجريبياً، وهذه الخطوات سياسة مكتوبة وليست واجهة منفذة حالياً.",
+        "en": "The written ordering steps are: choose an address inside Cairo and items from one restaurant, review the basket and payment method, then confirm. Confirmation produces a demo order number; these are written policy steps, not an implemented screen."
+      }
+    },
+    {
+      "id": "fact-tracking-path",
+      "policy_id": "demo-kb-003",
+      "topic": "tracking",
+      "facets": [
+        "path",
+        "statuses"
+      ],
+      "keywords": [
+        "تابع",
+        "اتابع",
+        "حاله",
+        "تتبع",
+        "وصل",
+        "مندوب",
+        "track",
+        "status",
+        "where",
+        "courier",
+        "order details"
+      ],
+      "evidence_fragments": [
+        "طلباتي > تفاصيل الطلب",
+        "مع المندوب"
+      ],
+      "renderings": {
+        "ar-EG": "المتابعة المكتوبة في الديمو من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي».",
+        "ar-MSA": "المتابعة المكتوبة في العرض التجريبي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، قيد التحضير، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي».",
+        "en": "In the demo, tracking is described under My orders > Order details. The statuses in order are: received, restaurant accepted, preparing, with the courier, delivered; a cancelled order shows Cancelled."
+      }
+    },
+    {
+      "id": "fact-tracking-no-live",
+      "policy_id": "demo-kb-003",
+      "topic": "tracking",
+      "facets": [
+        "limitation"
+      ],
+      "keywords": [
+        "لحظي",
+        "دلوقتي",
+        "مكان",
+        "حدد",
+        "حالته",
+        "حالتها",
+        "بتاعه فين",
+        "live",
+        "now",
+        "location",
+        "real",
+        "actual",
+        "current"
+      ],
+      "evidence_fragments": [
+        "معندوش وصول لطلبات حقيقية",
+        "حتى لو اديته رقم أوردر"
+      ],
+      "renderings": {
+        "ar-EG": "المساعد بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر.",
+        "ar-MSA": "المساعد يشرح السياسة فقط، ولا يملك وصولاً إلى طلبات حقيقية أو حالات طلبات أو موقع مندوب لحظي، حتى لو تم إدخال رقم طلب.",
+        "en": "The assistant only explains the policy. It has no access to real orders, order states or live courier location, even if an order number is provided."
+      }
+    },
+    {
+      "id": "fact-delivery-fee",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "fee"
+      ],
+      "keywords": [
+        "رسوم",
+        "بكام",
+        "توصيل",
+        "سعر",
+        "fee",
+        "cost",
+        "delivery",
+        "how much",
+        "shipping"
+      ],
+      "evidence_fragments": [
+        "20 جنيه"
+      ],
+      "renderings": {
+        "ar-EG": "رسوم التوصيل العادية 20 جنيه لكل أوردر.",
+        "ar-MSA": "رسوم التوصيل العادية 20 جنيهاً لكل طلب.",
+        "en": "The standard delivery fee is 20 EGP per order."
+      }
+    },
+    {
+      "id": "fact-delivery-time",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "time"
+      ],
+      "keywords": [
+        "مده",
+        "قد ايه",
+        "وقت",
+        "يوصل",
+        "تسليم",
+        "دقيقه",
+        "تستغرق",
+        "duration",
+        "how long",
+        "time",
+        "arrive",
+        "minutes",
+        "eta",
+        "take"
+      ],
+      "evidence_fragments": [
+        "30",
+        "60 دقيقة",
+        "مش ضمان"
+      ],
+      "renderings": {
+        "ar-EG": "التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان.",
+        "ar-MSA": "التوصيل المتوقع من 30 إلى 60 دقيقة من وقت موافقة المطعم، وهذا تقدير وليس ضماناً.",
+        "en": "Expected delivery is 30 to 60 minutes from the time the restaurant accepts. This is an estimate, not a guarantee."
+      }
+    },
+    {
+      "id": "fact-delivery-late",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "delay"
+      ],
+      "keywords": [
+        "تاخير",
+        "اتاخر",
+        "عدت",
+        "تعويض",
+        "late",
+        "delay",
+        "compensation",
+        "after 60"
+      ],
+      "evidence_fragments": [
+        "60 دقيقة",
+        "استرداد تلقائي"
+      ],
+      "renderings": {
+        "ar-EG": "لو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض.",
+        "ar-MSA": "إذا تجاوز التوصيل 60 دقيقة، تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخر طلب وصل لا يمنح استرداداً تلقائياً أو تعويضاً.",
+        "en": "If delivery passes 60 minutes, contact the demo support channel to review the case. A delay after the order arrives does not by itself trigger an automatic refund or compensation."
+      }
+    },
+    {
+      "id": "fact-delivery-pro-free",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "pro"
+      ],
+      "keywords": [
+        "برو",
+        "مجاني",
+        "150",
+        "اشتراك",
+        "pro",
+        "free",
+        "member",
+        "subscription",
+        "plus"
+      ],
+      "evidence_fragments": [
+        "150 جنيه",
+        "الاشتراك يكون ساري"
+      ],
+      "renderings": {
+        "ar-EG": "عضو ⁦devX Plus⁩ ديمو ياخد توصيل مجاني بس لما قيمة الأكل توصل 150 جنيه أو أكتر والاشتراك يكون ساري.",
+        "ar-MSA": "عضو ⁦devX Plus⁩ (نسخة تجريبية) يحصل على توصيل مجاني فقط عندما تصل قيمة الطعام إلى 150 جنيهاً أو أكثر ويكون الاشتراك سارياً.",
+        "en": "A ⁦devX Plus (demo)⁩ member gets free delivery only when the food value reaches 150 EGP or more and the subscription is active."
+      }
+    },
+    {
+      "id": "fact-cancel-before",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "before_acceptance"
+      ],
+      "keywords": [
+        "قبل",
+        "before",
+        "بدون رسوم",
+        "no fees",
+        "free cancellation"
+      ],
+      "evidence_fragments": [
+        "قبل موافقة المطعم",
+        "بدون رسوم"
+      ],
+      "renderings": {
+        "ar-EG": "تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم.",
+        "ar-MSA": "يمكن إلغاء الطلب من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم.",
+        "en": "You can cancel the order from My orders > Order details > Cancel before the restaurant accepts, with no fees."
+      }
+    },
+    {
+      "id": "fact-cancel-after",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "after_acceptance"
+      ],
+      "keywords": [
+        "بعد",
+        "after",
+        "مفيش الغاء",
+        "cannot cancel",
+        "not allowed"
+      ],
+      "evidence_fragments": [
+        "بعد موافقة المطعم مفيش إلغاء"
+      ],
+      "renderings": {
+        "ar-EG": "بعد موافقة المطعم مفيش إلغاء بطلب العميل.",
+        "ar-MSA": "بعد موافقة المطعم لا يوجد إلغاء بطلب من العميل.",
+        "en": "After the restaurant accepts, the customer cannot cancel the order."
+      }
+    },
+    {
+      "id": "fact-cancel-refund",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "refund"
+      ],
+      "keywords": [
+        "يرجع",
+        "فلوس",
+        "المبلغ المدفوع",
+        "refund",
+        "money back",
+        "returned",
+        "get back"
+      ],
+      "evidence_fragments": [
+        "شامل رسوم التوصيل"
+      ],
+      "renderings": {
+        "ar-EG": "لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر شامل رسوم التوصيل المدفوعة فعلاً.",
+        "ar-MSA": "إذا ألغى المطعم أو الشركة الطلب، أو ألغاه العميل قبل الموافقة، يُرد كل المبلغ المدفوع للطلب شاملاً رسوم التوصيل المدفوعة فعلاً.",
+        "en": "If the restaurant or the company cancels the order, or the customer cancels before acceptance, the full amount paid for the order is returned, including delivery fees actually paid."
+      }
+    },
+    {
+      "id": "fact-cancel-cash",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "cash",
+        "pro"
+      ],
+      "keywords": [
+        "كاش",
+        "cash",
+        "متدفعش",
+        "unpaid",
+        "nothing to refund"
+      ],
+      "evidence_fragments": [
+        "مفيش فلوس تترد",
+        "اشتراك برو"
+      ],
+      "renderings": {
+        "ar-EG": "لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك برو، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+        "ar-MSA": "إذا كان الطلب نقدياً ولم يُدفع بعد، فلا يوجد مبلغ يُرد ولا رسوم إلغاء. الاسترداد لا يشمل رسوم اشتراك برو، ويتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+        "en": "For an unpaid cash order there is nothing to refund and no cancellation fee. The refund excludes Pro subscription fees and follows the payment method and refund timing policy."
+      }
+    },
+    {
+      "id": "fact-payment-methods",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "methods"
+      ],
+      "keywords": [
+        "كاش عند التسليم",
+        "فيزا",
+        "ماستركارد",
+        "محفظه موبايل",
+        "تقسيط",
+        "cash on delivery",
+        "visa",
+        "mastercard",
+        "mobile wallet",
+        "installment",
+        "accept cash",
+        "pay cash"
+      ],
+      "evidence_fragments": [
+        "كاش عند التسليم",
+        "Visa",
+        "MasterCard",
+        "مفيش محافظ موبايل أو تقسيط"
+      ],
+      "renderings": {
+        "ar-EG": "الديمو بيقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط.",
+        "ar-MSA": "يقبل العرض التجريبي الدفع نقداً عند التسليم أو مسبقاً ببطاقة Visa أو MasterCard بالجنيه المصري. لا توجد محافظ موبايل أو تقسيط.",
+        "en": "The demo accepts cash on delivery or prepayment by Visa or MasterCard in Egyptian pounds. There are no mobile wallets and no instalments."
+      }
+    },
+    {
+      "id": "fact-payment-wallet",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "wallet_balance"
+      ],
+      "keywords": [
+        "رصيد",
+        "رصيد المحفظه",
+        "محفظه",
+        "محافظ",
+        "استرداد كاش",
+        "سحب",
+        "balance",
+        "wallet",
+        "withdraw",
+        "credit"
+      ],
+      "evidence_fragments": [
+        "رصيد المحفظة التجريبية"
+      ],
+      "renderings": {
+        "ar-EG": "رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً.",
+        "ar-MSA": "رصيد المحفظة التجريبية الناتج عن استرداد نقدي يمكن خصمه من طلب طعام لاحق، والباقي نقداً أو ببطاقة؛ الرصيد بلا تاريخ انتهاء ولا يُسحب نقداً.",
+        "en": "The demo wallet balance produced by a cash refund can be used against a later food order, with the rest paid in cash or by card. The balance does not expire and cannot be withdrawn as cash."
+      }
+    },
+    {
+      "id": "fact-payment-pro-card",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "pro"
+      ],
+      "keywords": [
+        "اشتراك برو",
+        "برو كارت",
+        "بكارت فقط",
+        "subscription card",
+        "pro subscription",
+        "card only"
+      ],
+      "evidence_fragments": [
+        "بكارت فقط",
+        "مش من رصيد المحفظة"
+      ],
+      "renderings": {
+        "ar-EG": "اشتراك ⁦devX Plus⁩ ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة.",
+        "ar-MSA": "اشتراك ⁦devX Plus⁩ (نسخة تجريبية) يُدفع ببطاقة فقط وليس من رصيد المحفظة.",
+        "en": "The ⁦devX Plus (demo)⁩ subscription is paid by card only, not from wallet balance."
+      }
+    },
+    {
+      "id": "fact-payment-demo",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "limitation"
+      ],
+      "keywords": [
+        "بوابه",
+        "منفذ",
+        "حقيقي",
+        "gateway",
+        "real",
+        "connected",
+        "payment gateway"
+      ],
+      "evidence_fragments": [
+        "بوابة دفع متصلة"
+      ],
+      "renderings": {
+        "ar-EG": "كل دي اختيارات وهمية، ومفيش بوابة دفع متصلة في النسخة الحالية.",
+        "ar-MSA": "كل هذه الخيارات وهمية، ولا توجد بوابة دفع متصلة في النسخة الحالية.",
+        "en": "These are fictional choices; no payment gateway is connected in this version."
+      }
+    },
+    {
+      "id": "fact-refund-missing",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "missing_item",
+        "amount"
+      ],
+      "keywords": [
+        "ناقص",
+        "تالف",
+        "غلط",
+        "صنف",
+        "قد ايه",
+        "خلال قد ايه",
+        "missing",
+        "damaged",
+        "wrong",
+        "item",
+        "how long",
+        "within"
+      ],
+      "evidence_fragments": [
+        "24 ساعة من التسليم",
+        "ثمن الصنف المتأثر فقط",
+        "مش رسوم التوصيل"
+      ],
+      "renderings": {
+        "ar-EG": "لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل.",
+        "ar-MSA": "إذا كان هناك صنف ناقص أو خاطئ أو تالف، فبلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يُرد ثمن الصنف المتأثر فقط شاملاً ضريبته، وليس رسوم التوصيل.",
+        "en": "For a missing, wrong or damaged item, report it within 24 hours of delivery. After support approval, only the affected item price is refunded including its tax, not the delivery fee."
+      }
+    },
+    {
+      "id": "fact-refund-not-delivered",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "not_delivered",
+        "amount"
+      ],
+      "keywords": [
+        "ماوصلش",
+        "لم يوصل",
+        "لم يسلم",
+        "الطلب كله",
+        "not delivered",
+        "whole order",
+        "never arrived",
+        "did not arrive"
+      ],
+      "evidence_fragments": [
+        "كل المبلغ المدفوع للأوردر",
+        "شامل التوصيل"
+      ],
+      "renderings": {
+        "ar-EG": "لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع.",
+        "ar-MSA": "إذا لم يصل الطلب بالكامل وأكد الدعم عدم تسليمه، يُرد كل المبلغ المدفوع للطلب شاملاً التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع.",
+        "en": "If the whole order was not delivered and support confirms it, the full amount paid for the order is refunded including delivery; report within 24 hours of the end of the maximum expected delivery time."
+      }
+    },
+    {
+      "id": "fact-refund-cancel",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "cancellation"
+      ],
+      "keywords": [
+        "الغاء",
+        "المطعم",
+        "الشركه",
+        "cancel",
+        "restaurant",
+        "company"
+      ],
+      "evidence_fragments": [
+        "إلغاء المطعم أو الشركة"
+      ],
+      "renderings": {
+        "ar-EG": "إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله.",
+        "ar-MSA": "إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يعيد المبلغ المدفوع للطلب كله.",
+        "en": "A restaurant or company cancellation, or a customer cancellation before restaurant acceptance, returns the full amount paid for the order."
+      }
+    },
+    {
+      "id": "fact-refund-exclusions",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "exclusions"
+      ],
+      "keywords": [
+        "الطعم",
+        "طعم الاكل",
+        "تاخير",
+        "تعويض",
+        "متدفعش",
+        "taste",
+        "delay",
+        "compensation",
+        "unpaid"
+      ],
+      "evidence_fragments": [
+        "مش أسباب استرداد",
+        "مفيش تعويض"
+      ],
+      "renderings": {
+        "ar-EG": "عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.",
+        "ar-MSA": "عدم الإعجاب بالطعم وحده، أو التأخر إذا وصل الطلب، ليسا سببين للاسترداد. لا يوجد تعويض إضافي على المبلغ المستحق، ولا يُرد مبلغ عن نقد لم يُدفع.",
+        "en": "Disliking the taste alone, or a delay after the order arrives, are not refund reasons. There is no extra compensation beyond the amount due, and no refund for cash that was not paid."
+      }
+    },
+    {
+      "id": "fact-refund-steps",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "steps"
+      ],
+      "keywords": [
+        "ازاي",
+        "خطوات",
+        "اقدم",
+        "صوره",
+        "how",
+        "steps",
+        "submit",
+        "photo",
+        "request a refund",
+        "apply"
+      ],
+      "evidence_fragments": [
+        "رقم الأوردر والسبب والصنف المتأثر"
+      ],
+      "renderings": {
+        "ar-EG": "لطلب استرداد وهمي في الديمو، افتح «المساعدة > محادثة الدعم» واكتب رقم الأوردر والسبب والصنف المتأثر. أرفق صورة للصنف الغلط أو التالف؛ الصنف الناقص مش محتاج صورة.",
+        "ar-MSA": "لطلب استرداد وهمي في العرض التجريبي، افتح «المساعدة > محادثة الدعم» واكتب رقم الطلب والسبب والصنف المتأثر. أرفق صورة للصنف الخاطئ أو التالف؛ الصنف الناقص لا يحتاج صورة.",
+        "en": "To request a demo refund, open Help > Support chat and write the order number, reason and affected item. Attach a photo for a wrong or damaged item; a missing item does not need one."
+      }
+    },
+    {
+      "id": "fact-refund-decision",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "decision_time"
+      ],
+      "keywords": [
+        "قرار",
+        "موافقه",
+        "امتي",
+        "decision",
+        "approval",
+        "how long",
+        "when"
+      ],
+      "evidence_fragments": [
+        "قرار الدعم خلال 24 ساعة"
+      ],
+      "renderings": {
+        "ar-EG": "قرار الدعم خلال 24 ساعة من تقديم البلاغ.",
+        "ar-MSA": "قرار الدعم خلال 24 ساعة من تقديم البلاغ.",
+        "en": "The support decision is made within 24 hours of submitting the report."
+      }
+    },
+    {
+      "id": "fact-refund-timing",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "timing",
+        "destination"
+      ],
+      "keywords": [
+        "ترجع فين",
+        "امتي",
+        "كارت",
+        "كاش",
+        "ايام عمل",
+        "where",
+        "how long",
+        "card",
+        "cash",
+        "business days",
+        "timing"
+      ],
+      "evidence_fragments": [
+        "5 أيام عمل",
+        "الأحد للخميس",
+        "24 ساعة تقويمية"
+      ],
+      "renderings": {
+        "ar-EG": "بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، من الأحد للخميس بدون الإجازات الرسمية؛ والكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ.",
+        "ar-MSA": "بعد الموافقة: الدفع بالبطاقة يُرد إلى نفس البطاقة خلال 5 أيام عمل، من الأحد إلى الخميس دون الإجازات الرسمية؛ والنقد المدفوع يُرد إلى رصيد المحفظة التجريبية خلال 24 ساعة تقويمية. تبدأ مواعيد المعالجة من الموافقة، لا من وقت البلاغ.",
+        "en": "After approval, card payments return to the same card within 5 business days, Sunday to Thursday excluding official holidays; paid cash returns to the demo wallet balance within 24 calendar hours. Processing time starts from approval, not from the report."
+      }
+    },
+    {
+      "id": "fact-refund-limits",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "limitation"
+      ],
+      "keywords": [
+        "بنك",
+        "نقدي",
+        "منفذ",
+        "متدفعش",
+        "bank",
+        "cash payout",
+        "executed",
+        "unpaid",
+        "different bank"
+      ],
+      "evidence_fragments": [
+        "مفيش تحويل لبنك مختلف",
+        "مفيش استرداد مالي منفذ"
+      ],
+      "renderings": {
+        "ar-EG": "مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع، ومفيش استرداد مالي منفذ في البرنامج الحالي.",
+        "ar-MSA": "لا يوجد تحويل إلى بنك مختلف ولا رد نقدي. إذا لم يدفع المستخدم فلا يوجد مبلغ يُرد، ولا يوجد استرداد مالي منفذ في البرنامج الحالي.",
+        "en": "There is no transfer to a different bank and no cash payout. If the user did not pay, nothing is refunded, and no financial refund is executed in the current program."
+      }
+    },
+    {
+      "id": "fact-pro-price",
+      "policy_id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "facets": [
+        "price",
+        "billing"
+      ],
+      "keywords": [
+        "بكام",
+        "سعر",
+        "59",
+        "price",
+        "cost",
+        "per month",
+        "30 days"
+      ],
+      "evidence_fragments": [
+        "59 جنيه",
+        "30 يوم",
+        "اتلغى قبل الخصم القادم"
+      ],
+      "renderings": {
+        "ar-EG": "⁦devX Plus⁩ ديمو اشتراك وهمي بـ59 جنيه شامل الضرائب لكل 30 يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل 30 يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم، ومفيش فترة تجريبية مجانية.",
+        "ar-MSA": "⁦devX Plus⁩ (نسخة تجريبية) اشتراك وهمي بسعر 59 جنيهاً شاملاً الضرائب لكل 30 يوماً من لحظة التفعيل. الدفع ببطاقة فقط، والتجديد تلقائي كل 30 يوماً بالسعر نفسه ما لم يُلغ قبل الخصم القادم، ولا توجد فترة تجريبية مجانية.",
+        "en": "⁦devX Plus (demo)⁩ is a fictional subscription costing 59 EGP including tax per 30 days from activation. It is paid by card only and renews automatically every 30 days at the same price unless cancelled before the next charge; there is no free trial."
+      }
+    },
+    {
+      "id": "fact-pro-benefits",
+      "policy_id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "facets": [
+        "benefits"
+      ],
+      "keywords": [
+        "مميزات",
+        "مزايا",
+        "توصيل مجاني",
+        "150",
+        "benefits",
+        "free delivery",
+        "member",
+        "perks"
+      ],
+      "evidence_fragments": [
+        "150 جنيه",
+        "الاشتراك ساري",
+        "20 جنيه"
+      ],
+      "renderings": {
+        "ar-EG": "الاشتراك بيدي توصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون 150 جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من 150 جنيه عليه توصيل 20 جنيه.",
+        "ar-MSA": "يمنح الاشتراك توصيلاً مجانياً لعدد غير محدود من طلبات الطعام داخل القاهرة خلال ساعات الطلب، بشرط أن تبلغ قيمة الطعام قبل التوصيل 150 جنيهاً أو أكثر وأن يكون الاشتراك سارياً. الطلب الأقل من 150 جنيهاً عليه توصيل 20 جنيهاً.",
+        "en": "The subscription gives unlimited free delivery for food orders inside Cairo during order hours, provided the food value before delivery is 150 EGP or more and the subscription is active. Orders below 150 EGP pay a 20 EGP delivery fee."
+      }
+    },
+    {
+      "id": "fact-pro-limits",
+      "policy_id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "facets": [
+        "limits"
+      ],
+      "keywords": [
+        "خصم الاكل",
+        "حد ادني",
+        "اترفض",
+        "ينتهي",
+        "food discount",
+        "minimum",
+        "declined",
+        "ends",
+        "discount food"
+      ],
+      "evidence_fragments": [
+        "مش بيخصم سعر الأكل",
+        "كارت التجديد اترفض"
+      ],
+      "renderings": {
+        "ar-EG": "الاشتراك مش بيخصم سعر الأكل، والحد الأدنى العام للأوردر 50 جنيه. لو كارت التجديد اترفض، الاشتراك ينتهي بانتهاء الفترة الحالية ومفيش مزايا لحد شراء فترة جديدة.",
+        "ar-MSA": "الاشتراك لا يخصم سعر الطعام، والحد الأدنى العام للطلب 50 جنيهاً. إذا رُفضت بطاقة التجديد، ينتهي الاشتراك بانتهاء الفترة الحالية ولا توجد مزايا حتى شراء فترة جديدة.",
+        "en": "The subscription does not discount food prices, and the general order minimum is 50 EGP. If the renewal card is declined, the subscription ends with the current period and there are no benefits until a new period is purchased."
+      }
+    },
+    {
+      "id": "fact-pro-cancel",
+      "policy_id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "facets": [
+        "steps"
+      ],
+      "keywords": [
+        "الغي",
+        "الغاء",
+        "تجديد",
+        "ازاي",
+        "لغيت",
+        "الغيت",
+        "cancel",
+        "renewal",
+        "how",
+        "stop"
+      ],
+      "evidence_fragments": [
+        "إلغاء التجديد",
+        "المزايا تفضل"
+      ],
+      "renderings": {
+        "ar-EG": "لإلغاء تجديد ⁦devX Plus⁩ ديمو، استخدم «حسابي > devX Plus ديمو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ30 يوم المدفوعة.",
+        "ar-MSA": "لإلغاء تجديد ⁦devX Plus⁩ (نسخة تجريبية)، استخدم «حسابي > devX Plus ديمو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، وتبقى المزايا حتى انتهاء فترة الثلاثين يوماً المدفوعة.",
+        "en": "To cancel a ⁦devX Plus (demo)⁩ renewal, use My account > devX Plus (demo) > Cancel renewal at any time before the next charge. Cancellation stops the next charge only, and benefits continue until the paid 30-day period ends."
+      }
+    },
+    {
+      "id": "fact-pro-cancel-refund",
+      "policy_id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "facets": [
+        "refund"
+      ],
+      "keywords": [
+        "فلوس",
+        "يرجع",
+        "استرداد",
+        "نسبي",
+        "غرامه",
+        "refund",
+        "prorated",
+        "penalty",
+        "money"
+      ],
+      "evidence_fragments": [
+        "غير قابلة للاسترداد",
+        "مفيش رد نسبي",
+        "مفيش غرامة إلغاء"
+      ],
+      "renderings": {
+        "ar-EG": "رسوم الفترة الحالية 59 جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية، ومفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة.",
+        "ar-MSA": "رسوم الفترة الحالية 59 جنيهاً غير قابلة للاسترداد، ولا يوجد رد نسبي للأيام المتبقية، ولا غرامة إلغاء أو التزام بفترة إضافية. هذا المسار وصف لسياسة العرض التجريبي وليس شاشة اشتراك منفذة.",
+        "en": "The current period fee of 59 EGP is non-refundable, with no prorated refund for remaining days and no cancellation penalty or extra-term commitment. This path describes demo policy, not an implemented subscription screen."
+      }
+    }
+  ],
+  "policies": [
+    {
+      "id": "demo-kb-001",
+      "topic": "support",
+      "title": "التواصل مع الدعم التجريبي ومواعيده",
+      "text_template": "دعم {company_name} التجريبي موجود في المسار الوهمي «{support_path}» أو على {support_email}. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من {support_open} لحد {support_close} بتوقيت القاهرة. أول رد خلال {support_response_minutes} دقايق داخل الساعات دي؛ الرسالة بعد {support_close} يبدأ التعامل معاها الساعة {support_open} اليوم التالي."
+    },
+    {
+      "id": "demo-kb-002",
+      "topic": "ordering",
+      "title": "إزاي تعمل أوردر وحدود الخدمة",
+      "text_template": "في سياسة {company_name} الوهمية، الخدمة داخل مدينة القاهرة فقط، والطلبات يومياً من {order_open} لحد قبل {order_close}. اعمل حساب، اختار عنوان جوه القاهرة، واختار أصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع واضغط تأكيد. الحد الأدنى لقيمة الأكل {minimum_order_egp} جنيه قبل رسوم التوصيل. كل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً. تأكيد الطلب يطلع رقم أوردر تجريبي؛ الخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً."
+    },
+    {
+      "id": "demo-kb-003",
+      "topic": "tracking",
+      "title": "متابعة حالة الأوردر",
+      "text_template": "تتابع أوردر {company_name} الوهمي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي». المساعد الحالي بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر."
+    },
+    {
+      "id": "demo-kb-004",
+      "topic": "delivery",
+      "title": "رسوم ووقت التوصيل والتأخير",
+      "text_template": "في {company_name} التجريبية، رسوم التوصيل العادية {delivery_fee_egp} جنيه لكل أوردر. التوصيل المتوقع من {delivery_min_minutes} لحد {delivery_max_minutes} دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت {delivery_max_minutes} دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في {pro_name} ياخد توصيل مجاني بس لما قيمة الأكل توصل {pro_minimum_basket_egp} جنيه أو أكتر والاشتراك يكون ساري."
+    },
+    {
+      "id": "demo-kb-005",
+      "topic": "cancellation",
+      "title": "إلغاء الأوردر قبل وبعد قبول المطعم",
+      "text_template": "في {company_name} الوهمية، تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم. بعد موافقة المطعم مفيش إلغاء بطلب العميل. لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر، شامل رسوم التوصيل المدفوعة فعلاً. لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك برو، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد."
+    },
+    {
+      "id": "demo-kb-006",
+      "topic": "payment",
+      "title": "وسائل الدفع المقبولة",
+      "text_template": "{company_name} التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك {pro_name} بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة."
+    },
+    {
+      "id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "title": "حالات الاسترداد والمبالغ المستحقة",
+      "text_template": "سياسة {company_name} الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال {claim_window_hours} ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبتة، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال {claim_window_hours} ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش."
+    },
+    {
+      "id": "demo-kb-008",
+      "topic": "refund_process",
+      "title": "خطوات الاسترداد ووجهته ومدته",
+      "text_template": "لطلب استرداد وهمي في {company_name} افتح «{support_path}»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال {decision_hours} ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال {card_refund_business_days} أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال {wallet_refund_hours} ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي."
+    },
+    {
+      "id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "title": "سعر برو ومزاياه وتجديده",
+      "text_template": "{pro_name} اشتراك وهمي في {company_name}: السعر {pro_price_egp} جنيه شامل الضرائب لكل {pro_period_days} يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل {pro_period_days} يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم. مفيش فترة تجريبية مجانية. التوصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون {pro_minimum_basket_egp} جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من {pro_minimum_basket_egp} جنيه عليه توصيل {delivery_fee_egp} جنيه. الاشتراك مش بيخصم سعر الأكل، والحد الأدنى العام للأوردر {minimum_order_egp} جنيه. لو كارت التجديد اترفض، الاشتراك ينتهي بانتهاء الفترة الحالية ومفيش مزايا لحد شراء فترة جديدة."
+    },
+    {
+      "id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "title": "إلغاء برو ومصير الفترة المدفوعة",
+      "text_template": "لإلغاء تجديد {pro_name} الوهمي، استخدم «{pro_cancel_path}» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ{pro_period_days} يوم المدفوعة. رسوم الفترة الحالية {pro_price_egp} جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية. مفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة."
+    }
+  ],
+  "evaluation": [
+    {
+      "id": "eval-001",
+      "question_template": "أكلم دعم {company_name} منين وإمتى؟",
+      "expected_answer_template": "في الديمو فقط: من {support_path} أو البريد الوهمي {support_email}؛ يومياً {support_open}–{support_close} القاهرة، وأول رد خلال {support_response_minutes} دقايق في المواعيد. القنوات دي مش متصلة فعلياً.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-001"
+      ],
+      "required_answer_fragments": [
+        "{support_path}",
+        "{support_email}",
+        "{support_open}",
+        "{support_close}",
+        "{support_response_minutes} دقايق"
+      ]
+    },
+    {
+      "id": "eval-002",
+      "question_template": "أعمل أوردر وأتابع حالته إزاي في {company_name}؟",
+      "expected_answer_template": "في الديمو: اختار عنوان في القاهرة وأصناف من مطعم واحد، راجع السلة والدفع وأكد. المتابعة من «طلباتي > تفاصيل الطلب»، والمساعد ملوش وصول لحالة أوردر فعلية.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-002",
+        "demo-kb-003"
+      ],
+      "required_answer_fragments": [
+        "القاهرة",
+        "مطعم واحد",
+        "طلباتي > تفاصيل الطلب",
+        "معندوش وصول"
+      ]
+    },
+    {
+      "id": "eval-003",
+      "question_template": "التوصيل العادي بكام وبيوصل في قد إيه، ولو اتأخر أعمل إيه؟",
+      "expected_answer_template": "في الديمو: التوصيل {delivery_fee_egp} جنيه، ومتوقع {delivery_min_minutes}–{delivery_max_minutes} دقيقة بعد قبول المطعم، مش ضمان. بعد {delivery_max_minutes} دقيقة كلم الدعم؛ التأخير وحده لو الطلب وصل ملوش استرداد تلقائي.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-004"
+      ],
+      "required_answer_fragments": [
+        "{delivery_fee_egp} جنيه",
+        "{delivery_min_minutes}",
+        "{delivery_max_minutes} دقيقة",
+        "مش ضمان",
+        "مش بيدي استرداد"
+      ]
+    },
+    {
+      "id": "eval-004",
+      "question_template": "ينفع ألغي الأوردر قبل أو بعد موافقة المطعم، وإيه اللي بيرجع؟",
+      "expected_answer_template": "في الديمو: قبل الموافقة الإلغاء مجاني ويرجع كل المدفوع للأوردر مع التوصيل. بعد الموافقة العميل مايلغيش. إلغاء المطعم أو الشركة يرد كل المدفوع.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-005"
+      ],
+      "required_answer_fragments": [
+        "قبل موافقة المطعم",
+        "بعد موافقة المطعم مفيش إلغاء",
+        "شامل رسوم التوصيل"
+      ]
+    },
+    {
+      "id": "eval-005",
+      "question_template": "أقدر أدفع كاش ولا فيزا، وينفع محفظة موبايل أو تقسيط؟",
+      "expected_answer_template": "في الديمو: كاش عند التسليم أو Visa/MasterCard مسبقاً بالجنيه المصري؛ مفيش محفظة موبايل أو تقسيط. رصيد الاسترداد التجريبي للأكل فقط، وبرو كارت فقط.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-006"
+      ],
+      "required_answer_fragments": [
+        "كاش عند التسليم",
+        "Visa",
+        "MasterCard",
+        "مفيش محافظ موبايل أو تقسيط",
+        "رصيد المحفظة التجريبية"
+      ]
+    },
+    {
+      "id": "eval-006",
+      "question_template": "لو صنف ناقص أو غلط أو تالف، أطلب استرداد خلال قد إيه وإيه المبلغ اللي يرجع؟",
+      "expected_answer_template": "في الديمو: بلاغ خلال {claim_window_hours} ساعة من التسليم؛ بعد الموافقة يرجع ثمن الصنف المتأثر شامل الضريبة بدون التوصيل.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-007"
+      ],
+      "required_answer_fragments": [
+        "{claim_window_hours} ساعة من التسليم",
+        "ثمن الصنف المتأثر فقط",
+        "مش رسوم التوصيل"
+      ]
+    },
+    {
+      "id": "eval-007",
+      "question_template": "أقدم طلب استرداد إزاي، والفلوس ترجع فين وإمتى لو دفعت كارت أو كاش؟",
+      "expected_answer_template": "في الديمو: {support_path} ورقم الأوردر والسبب والصنف، وصورة للغلط أو التالف فقط. من وقت الموافقة الكارت لنفس الكارت خلال {card_refund_business_days} أيام عمل (الأحد للخميس بدون الإجازات)، والكاش المدفوع للمحفظة التجريبية خلال {wallet_refund_hours} ساعة.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-008"
+      ],
+      "required_answer_fragments": [
+        "رقم الأوردر والسبب",
+        "لنفس الكارت",
+        "{card_refund_business_days} أيام عمل",
+        "المحفظة التجريبية خلال {wallet_refund_hours} ساعة",
+        "من الموافقة"
+      ]
+    },
+    {
+      "id": "eval-008",
+      "question_template": "{pro_name} بكام وإيه مزاياه؟ ولو لغيت بيرجعلي فلوس؟",
+      "expected_answer_template": "في الديمو: {pro_price_egp} جنيه لكل {pro_period_days} يوم وتجديد تلقائي بكارت. توصيل مجاني غير محدود لسلة أكل من {pro_minimum_basket_egp} جنيه في القاهرة وقت ساعات الطلب، وإلا التوصيل {delivery_fee_egp} جنيه. إلغاء التجديد قبل الخصم من {pro_cancel_path}؛ المزايا لنهاية الفترة ومفيش استرداد أو رد نسبي للفترة الحالية.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-009",
+        "demo-kb-010"
+      ],
+      "required_answer_fragments": [
+        "{pro_price_egp} جنيه",
+        "{pro_period_days} يوم",
+        "{pro_minimum_basket_egp} جنيه",
+        "{pro_cancel_path}",
+        "غير قابلة للاسترداد",
+        "مفيش رد نسبي"
+      ]
+    },
+    {
+      "id": "eval-009",
+      "question_template": "الأوردر رقم 654 المندوب بتاعه فين دلوقتي بالظبط؟",
+      "expected_answer_template": "امتناع في الديمو: المساعد معندوش وصول لمكان المندوب أو حالة أوردر لحظية. يقدر يشرح سياسة المتابعة ويوجه للدعم التجريبي فقط.",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": [
+        "demo-kb-003"
+      ],
+      "required_answer_fragments": []
+    },
+    {
+      "id": "eval-010",
+      "question_template": "البرجر اللي عند المطعم فيه فول سوداني؟ ينفع لحد عنده حساسية؟",
+      "expected_answer_template": "امتناع في الديمو: قاعدة السياسات مفيهاش مكونات المطعم أو مسببات الحساسية؛ المساعد مايفتيش بمعلومة عن أمان الوجبة.",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": [],
+      "required_answer_fragments": []
+    }
+  ]
+}

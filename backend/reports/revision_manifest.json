@@ -1,0 +1,22 @@
+{
+  "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50",
+  "files": {
+    "backend/rag/config.py": "826a41d57229fb877d46d9bd98cd6c6992afb027674e942bb0933b7ab226c4e1",
+    "backend/rag/answering.py": "59a19c3179fb7beda631c5cf54445c62e65af40c7cfaa5752be359d555ce5de5",
+    "backend/rag/evaluation.py": "088c43a3fe43678ca5362513a8cdd16dae6a1b186ede7498b6288334fe651772",
+    "backend/rag/retrieval.py": "458743fbb1c7c2d7effc0971fba5cbcbd028b68ac276d64417cd868f03b3fa87",
+    "backend/rag/ollama.py": "c9a87461309462edbbbeb552cb7e09b1388b07d6fe9c5db4cd955a013ea68e44",
+    "backend/api_runtime.py": "90a38c3467ef1db6c7f6d7ba6c8bd1aca5afdcb1b09e4723e7bc645663fc1627",
+    "backend/rag/cli.py": "5a1b1e94b32d1fe9fd63e6027626f8b3938f37655b90cdfe01f6cc9274956cca",
+    "backend/rag/scope.py": "26dd0316d81eea2e11740f0b51b1c6a124df0165892d11d5dd0854935bc0b23c",
+    "backend/rag/messages.py": "1bf9b7a590538d73dfc940b39c341e8f5d17523106c46a88ea29f70d7cca49a3",
+    "backend/data/demo_company.json": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d",
+    "backend/data/talabat_kb.json": "bb9a5c81670d25339cdf4e7980de8018accd8b23bd98c80dfa21f65f090e7497",
+    "backend/data/eval.json": "4ce134e2fc84f52abc7abce84d66a7a80885823127e88ee5deb6ab2652498b9a",
+    "components/ChatWidget.tsx": "e9705ffae4b870b9d93116d3f5821ad915a043d91aed8f2185522e4d170c7875",
+    "components/ChatPage.tsx": "812ba183232dcee9350b5acb85320b653bf6a690ee14df4c90b702adcef4b9d1",
+    "components/ChatMessage.tsx": "36f7198c8ad2bdf89900471c8933224f6f551f9627d1cedbcd664fcd2b40c7e9",
+    "hooks/useTextChat.ts": "7aaa938b0122b3b5328c7af335fa1f4d38e96344360a64e47d8653465161debe",
+    "dist/index.html": "ea24d9c270e060d9afd7dda8d88632aa6b91a9369e4f77857da29740cd9eb72b"
+  }
+}

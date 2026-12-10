@@ -1,0 +1,124 @@
+{
+  "clean_profile": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\edge-offline-gwshwc30",
+  "external_policy": "all non-loopback page requests fail via Fetch; browser proxy refuses external traffic; localhost allowed",
+  "assets": {
+    "font": "Cairo, system-ui, sans-serif",
+    "fonts": [
+      {
+        "family": "Cairo",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "400",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "600",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "700",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "700",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "800",
+        "status": "loaded"
+      },
+      {
+        "family": "Cairo",
+        "weight": "800",
+        "status": "loaded"
+      }
+    ],
+    "images": [
+      {
+        "src": "http://localhost:3000/hero-support.svg",
+        "complete": true,
+        "width": 200
+      }
+    ],
+    "icons": 18,
+    "lang": "ar",
+    "dir": "rtl",
+    "resources": [
+      "http://localhost:3000/assets/index-CBIWPkHU.js",
+      "http://localhost:3000/assets/index-D39Cb3J0.css",
+      "http://localhost:3000/hero-support.svg",
+      "http://localhost:3000/assets/cairo-latin-700-normal-CusH9kSK.woff2",
+      "http://localhost:3000/assets/cairo-arabic-600-normal-ZVfwAX8N.woff2",
+      "http://localhost:3000/assets/cairo-arabic-800-normal-F7Hlgj_V.woff2",
+      "http://localhost:3000/assets/cairo-latin-400-normal-CThZ5gOL.woff2",
+      "http://localhost:3000/assets/cairo-latin-800-normal-Ci7vInAO.woff2",
+      "http://localhost:3000/assets/cairo-arabic-700-normal-BSE79iNS.woff2",
+      "http://localhost:3000/assets/cairo-arabic-400-normal-h-BtS9qV.woff2"
+    ],
+    "external_canary_blocked": true,
+    "no_api_running": true
+  },
+  "surfaces": [],
+  "error": "RuntimeError({'code': -32000, 'message': 'Object reference chain is too long'})",
+  "blocked_external_requests": [
+    "https://example.com/offline-canary"
+  ],
+  "requests": [
+    {
+      "url": "http://localhost:3000/",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/index-CBIWPkHU.js",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/index-D39Cb3J0.css",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/hero-support.svg",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-latin-700-normal-CusH9kSK.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-600-normal-ZVfwAX8N.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-800-normal-F7Hlgj_V.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-latin-400-normal-CThZ5gOL.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-latin-800-normal-Ci7vInAO.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-700-normal-BSE79iNS.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/assets/cairo-arabic-400-normal-h-BtS9qV.woff2",
+      "method": "GET"
+    },
+    {
+      "url": "http://localhost:3000/favicon.svg",
+      "method": "GET"
+    }
+  ],
+  "runtime_errors": []
+}

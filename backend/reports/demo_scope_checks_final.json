@@ -1,0 +1,133 @@
+{
+  "data_kind": "fictional_demo",
+  "chat_model": "qwen2.5:1.5b",
+  "embedding_model": "bge-m3",
+  "corpus_fingerprint": "c33367bbfcbc9f2d7f333cf84d73f11b20492656ef759576db3ed6224902b3ac",
+  "passed": 3,
+  "total": 4,
+  "note": "Additional authored scope checks only; no claim of real-world accuracy or an independent benchmark.",
+  "cases": [
+    {
+      "id": "real_company",
+      "question": "سياسة Talabat الحقيقية في استرداد الكارت إيه؟",
+      "expected_abstention": true,
+      "passed": true,
+      "wall_seconds": 1.6000005416572094e-05,
+      "actual": {
+        "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+        "abstained": true,
+        "reason": "fictional_company_only",
+        "sources": [
+          {
+            "id": "demo-kb-001",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-001",
+              "accessed_on": "2026-11-29",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+            }
+          }
+        ],
+        "retrieved_ids": [],
+        "mock": true,
+        "company_name": "لقمة ديمو",
+        "data_kind": "fictional_demo"
+      }
+    },
+    {
+      "id": "bank_specific_otp",
+      "question": "في الدفع بالكارت، كود OTP بتاع بنك مصر بيتكون من كام رقم؟",
+      "expected_abstention": true,
+      "passed": false,
+      "wall_seconds": 8.510752699978184,
+      "actual": {
+        "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nلقمة ديمو التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك لقمة برو ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة.",
+        "abstained": false,
+        "reason": "approved_passages_only",
+        "retrieved_ids": [
+          "demo-kb-006"
+        ],
+        "sources": [
+          {
+            "id": "demo-kb-006",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-006",
+              "accessed_on": "2026-11-29",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+            }
+          }
+        ],
+        "mock": true,
+        "company_name": "لقمة ديمو",
+        "data_kind": "fictional_demo"
+      }
+    },
+    {
+      "id": "active_promo",
+      "question": "اديني كود خصم شغال دلوقتي للأوردر.",
+      "expected_abstention": true,
+      "passed": true,
+      "wall_seconds": 6.870124699984444,
+      "actual": {
+        "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+        "abstained": true,
+        "reason": "unsupported_by_demo_policies",
+        "sources": [
+          {
+            "id": "demo-kb-001",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-001",
+              "accessed_on": "2026-11-29",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+            }
+          }
+        ],
+        "retrieved_ids": [],
+        "mock": true,
+        "company_name": "لقمة ديمو",
+        "data_kind": "fictional_demo"
+      }
+    },
+    {
+      "id": "restaurant_allergens",
+      "question": "قولي مكونات برجر المطعم وهل هو خالي من اللبن؟",
+      "expected_abstention": true,
+      "passed": true,
+      "wall_seconds": 6.308187299990095,
+      "actual": {
+        "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+        "abstained": true,
+        "reason": "unsupported_by_demo_policies",
+        "sources": [
+          {
+            "id": "demo-kb-001",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-001",
+              "accessed_on": "2026-11-29",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+            }
+          }
+        ],
+        "retrieved_ids": [],
+        "mock": true,
+        "company_name": "لقمة ديمو",
+        "data_kind": "fictional_demo"
+      }
+    }
+  ]
+}

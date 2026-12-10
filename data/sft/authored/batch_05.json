@@ -1,0 +1,192 @@
+[
+  {
+    "n": 21,
+    "eg": [
+      "سجل الحالات معناه إيه؟",
+      "ترتيب المراحل دليل إن أوردر حصل؟",
+      "history بتاع الطلب بيوصف إيه؟",
+      "وجود تسلسل حالات يثبت طلب فعلي؟",
+      "عايز أفهم حدود سجل المراحل",
+      "هل عرض مراحل متتابعة لوحده يؤكد إن فيه طلب اتنفذ بالفعل؟"
+    ],
+    "msa": [
+      "ماذا يصف سجل الحالات؟",
+      "هل تسلسل الحالات إثبات وقوع طلب فعلي؟",
+      "ما الذي يمكن استنتاجه من سجل مراحل الطلب؟"
+    ],
+    "en": [
+      "What does status history describe?",
+      "Does a stage sequence prove an actual order occurred?",
+      "What is the purpose of order history stages?",
+      "Is a status progression evidence of a real transaction?",
+      "Explain the limits of interpreting stage history.",
+      "Can a displayed sequence establish that an individual order actually took place?"
+    ],
+    "a": {
+      "eg": "سجل الحالات بيوصف ترتيب مراحل الطلب. تسلسل الحالات لوحده مش إثبات إن طلب فعلي حصل.",
+      "msa": "يصف سجل الحالات تسلسل مراحل الطلب. هذا التسلسل وحده ليس إثباتاً لوقوع طلب فعلي.",
+      "en": "Status history describes the sequence of order stages. The sequence alone is not proof that an actual order occurred."
+    },
+    "false": [
+      "عرض 5 مراحل دليل مؤكد على تنفيذ أوردر؟",
+      "A history with 7 entries proves an actual order occurred, right?"
+    ],
+    "hop": 3,
+    "multi": [
+      "سجل الحالات بيقول إيه وإزاي أوصل لمسار المتابعة المكتوب؟",
+      "Explain status-history limits together with the described tracking path and stages."
+    ]
+  },
+  {
+    "n": 22,
+    "eg": [
+      "في الطريق يعني الطلب كله موصلش؟",
+      "عدم التسليم لازم يتأكد؟",
+      "الحالة on the way تضمن الاسترداد؟",
+      "مع المندوب دليل على فشل التسليم؟",
+      "إيه الفرق بين حالة المتابعة وإثبات عدم الوصول؟",
+      "هل ظهور مرحلة التوصيل كفاية للحكم إن الأوردر مفقود بالكامل؟"
+    ],
+    "msa": [
+      "هل حالة في الطريق تثبت عدم التسليم الكامل؟",
+      "ما شرط استرداد عدم التسليم؟",
+      "كيف تختلف حالة التتبع عن تأكيد عدم وصول الطلب؟"
+    ],
+    "en": [
+      "Does on the way prove total nondelivery?",
+      "Is confirmation needed for a nondelivery refund?",
+      "Does courier status alone qualify for repayment?",
+      "What establishes a complete nondelivery case?",
+      "Distinguish a tracking stage from verified nondelivery.",
+      "Can an on-the-way label by itself establish eligibility for a whole-order nondelivery refund?"
+    ],
+    "a": {
+      "eg": "حالة في الطريق لوحدها مش دليل إن الطلب كله موصلش. استرداد عدم التسليم محتاج تأكيد حسب سياسة الاسترداد المعتمدة.",
+      "msa": "حالة في الطريق وحدها لا تثبت عدم تسليم الطلب بالكامل. يتطلب استرداد عدم التسليم تأكيداً وفق سياسة الاسترداد المعتمدة.",
+      "en": "On-the-way status alone does not establish total nondelivery. A nondelivery refund requires confirmation under the approved refund policy."
+    },
+    "false": [
+      "حالة في الطريق لمدة 2 دقيقة تثبت عدم التسليم؟",
+      "Seeing on the way 3 times guarantees a nondelivery refund, right?"
+    ],
+    "hop": 7,
+    "multi": [
+      "إيه إثبات عدم التسليم وشروط وميعاد استرداده؟",
+      "Explain the need to confirm nondelivery together with refund eligibility and reporting deadlines."
+    ]
+  },
+  {
+    "n": 23,
+    "eg": [
+      "أكتب إيه لو صنف ناقص؟",
+      "أصور الحاجة اللي موصلتش إزاي؟",
+      "الناقص محتاج صورة؟",
+      "missing item report فيه أنهي بيانات؟",
+      "اسم الصنف والعدد الناقص مطلوبين؟",
+      "لو جزء من الكمية غايب، البلاغ يوصفه إزاي وهل صورة الغايب شرط؟"
+    ],
+    "msa": [
+      "ما بيانات بلاغ الصنف الناقص؟",
+      "هل تُطلب صورة لصنف لم يصل؟",
+      "كيف أحدد الصنف والكمية في بلاغ النقص؟"
+    ],
+    "en": [
+      "What goes in a missing-item report?",
+      "Do I need a photo of an absent item?",
+      "Which missing quantity should I describe?",
+      "How can I report food that was not in the bag?",
+      "State the identifying information needed for an absent item.",
+      "Must I photograph something missing, and how should I identify the missing portion?"
+    ],
+    "a": {
+      "eg": "بلاغ الصنف الناقص بيحدد اسم الصنف والكمية الناقصة. مش مطلوب صورة للصنف اللي موصلش.",
+      "msa": "يحدد بلاغ النقص اسم الصنف والكمية الناقصة. لا تُطلب صورة للصنف الغائب.",
+      "en": "A missing-item report identifies the item name and missing quantity. A photo of the absent item is not required."
+    },
+    "false": [
+      "لازم 3 صور للصنف الناقص؟",
+      "A missing-item report requires 2 photos, correct?"
+    ],
+    "hop": 26,
+    "multi": [
+      "أوصف النقص إزاي وهل الاسترداد يشمل باقي الكمية السليمة؟",
+      "Explain missing-item reporting and whether unaffected quantities automatically qualify for refund."
+    ]
+  },
+  {
+    "n": 24,
+    "eg": [
+      "وصل صنف غلط، البلاغ فيه إيه؟",
+      "أحتاج صورة للي وصل غلط؟",
+      "أكتب الفرق بين المطلوب والمستلم؟",
+      "wrong item أرفقله إيه؟",
+      "إيه الإثبات المكتوب لمراجعة صنف مختلف؟",
+      "لو استلمت وجبة غير اللي اخترتها، أوضح المشكلة إزاي قبل المراجعة؟"
+    ],
+    "msa": [
+      "ما محتوى بلاغ الصنف الخاطئ؟",
+      "هل تتطلب مراجعة الصنف الخاطئ صورة؟",
+      "كيف أوضح الفرق بين المطلوب والمستلم مع الدليل اللازم؟"
+    ],
+    "en": [
+      "How do I describe a wrong item?",
+      "Is a received-item photo required for a wrong-item review?",
+      "Should I compare ordered and delivered items?",
+      "What evidence accompanies an incorrect meal report?",
+      "Explain the written requirements for a wrong delivery.",
+      "If the delivered item differs from my selection, what description and evidence are required?"
+    ],
+    "a": {
+      "eg": "وضح الفرق بين الصنف اللي طلبته واللي استلمته. مراجعة الصنف الغلط محتاجة صورة للصنف المستلم حسب سياسة البلاغات.",
+      "msa": "بيّن الفرق بين الصنف المطلوب والمستلم. تتطلب مراجعة الصنف الخاطئ صورة للصنف المستلم وفق سياسة البلاغات.",
+      "en": "Describe the difference between the ordered and received items. Wrong-item review requires a photo of the received item under the reporting policy."
+    },
+    "false": [
+      "بعد 2 بلاغ مش محتاج صورة للغلط؟",
+      "Sending 4 descriptions replaces the required wrong-item photo, right?"
+    ],
+    "hop": 8,
+    "multi": [
+      "أبلغ عن الغلط بإيه وبعد الموافقة الاسترداد بياخد قد إيه؟",
+      "Explain wrong-item evidence and the refund procedure and processing periods."
+    ]
+  },
+  {
+    "n": 25,
+    "eg": [
+      "أوصف التلف إزاي؟",
+      "العبوة متضررة، أصورها؟",
+      "صورة التلف تضمن الأكل آمن؟",
+      "damaged item review محتاج صورة؟",
+      "أذكر إيه عن تلف الصنف أو التغليف؟",
+      "لو ظاهر ضرر في العبوة، إيه المطلوب وهل المراجعة تطمنني على سلامة الأكل؟"
+    ],
+    "msa": [
+      "كيف يوصف تلف الصنف أو التغليف؟",
+      "هل صورة التلف ضمان لسلامة الطعام؟",
+      "ما دليل مراجعة التلف وحدود الحكم على سلامة الوجبة؟"
+    ],
+    "en": [
+      "What should a damage report describe?",
+      "Is a photo required for damaged-item review?",
+      "Does review guarantee food safety?",
+      "Should visible packaging damage be included?",
+      "Explain evidence requirements and safety limits for damage.",
+      "Can documenting damaged packaging establish that the meal is safe to eat?"
+    ],
+    "a": {
+      "eg": "وصف بلاغ التلف يوضح الضرر الظاهر في الصنف أو عبوته. المراجعة محتاجة صورة ومش ضمان لسلامة الأكل.",
+      "msa": "يوضح بلاغ التلف الضرر الظاهر في الصنف أو تغليفه. تتطلب المراجعة صورة ولا تضمن سلامة الطعام.",
+      "en": "A damage report describes visible damage to the item or its packaging. Review requires a photo and does not guarantee food safety."
+    },
+    "false": [
+      "إرسال 2 صورة للتلف يضمن سلامة الأكل؟",
+      "A damage review guarantees food safety for 24 hours, right?"
+    ],
+    "hop": 59,
+    "multi": [
+      "أوصف التلف بإيه وهل تقدر تضمن إن الوجبة آمنة للأكل؟",
+      "Explain damage reporting together with the assistant limits on guaranteeing meal safety."
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "active_release": "original",
+  "kb_path": "backend/data/talabat_kb.json",
+  "index_path": "backend/.chroma",
+  "reason": "Expanded candidate has not passed all release gates. Original corpus remains selected."
+}

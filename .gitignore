@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Node / frontend build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Backend caches, datasets and vector stores
+backend/.venv/
+backend/.hf_cache/
+backend/.ds/
+backend/data/raw/
+backend/.chroma*/
+backend/.test-chroma-*/
+backend/.t-*/
+chroma-*/
+tmp-chroma-*/
+
+# Local model + training artifacts
+train/.venv/
+train/out/
+*.gguf
+*.safetensors
+
+# Tooling temp profiles / caches
+edge-offline-*/
+pip-*/
+node-compile-cache/
+node-jiti/
+.freebuff/
+tmp*.pem
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

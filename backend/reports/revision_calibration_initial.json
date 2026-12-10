@@ -1,0 +1,462 @@
+{
+  "status": "scored",
+  "split": "calibration",
+  "answering_mode": "approved_facts",
+  "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50",
+  "total": 10,
+  "scored": 10,
+  "execution_errors": 10,
+  "retrieval": {
+    "per_query_candidates": 5,
+    "max_queries": 4,
+    "merged_candidate_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "effective_floor": 0.25,
+    "hit_at_3": 0.0,
+    "measurement": "first three merged candidates only; guarded refusals skip retrieval"
+  },
+  "metrics": {
+    "passed": 0,
+    "supported_count": 8,
+    "unsupported_count": 2,
+    "fact_coverage_passes": 0,
+    "language_passes": 0,
+    "extra_fact_cases": 0,
+    "false_refusals": 0,
+    "correct_unsupported": 0,
+    "unsupported_capability_answers": 0
+  },
+  "note": "Authored fictional-demo labels; not real-world accuracy. Unavailable results fail all-case acceptance.",
+  "results": [
+    {
+      "id": "eval-001",
+      "question": "أكلم دعم devX support hub منين وإمتى؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.0442581999959657,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-002",
+      "question": "أعمل أوردر وأتابع حالته إزاي في devX support hub؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.054519800003618,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-003",
+      "question": "التوصيل العادي بكام وبيوصل في قد إيه، ولو اتأخر أعمل إيه؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.08045690000290051,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-004",
+      "question": "ينفع ألغي الأوردر قبل أو بعد موافقة المطعم، وإيه اللي بيرجع؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.05828549999569077,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-005",
+      "question": "أقدر أدفع كاش ولا فيزا، وينفع محفظة موبايل أو تقسيط؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.053522200003499165,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-006",
+      "question": "لو صنف ناقص أو غلط أو تالف، أطلب استرداد خلال قد إيه وإيه المبلغ اللي يرجع؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.04281759999867063,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-007",
+      "question": "أقدم طلب استرداد إزاي، والفلوس ترجع فين وإمتى لو دفعت كارت أو كاش؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.0540921000065282,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-008",
+      "question": "devX Plus ديمو بكام وإيه مزاياه؟ ولو لغيت بيرجعلي فلوس؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.0475635000038892,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": false,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": false
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": true,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-009",
+      "question": "الأوردر رقم 654 المندوب بتاعه فين دلوقتي بالظبط؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.04034970000793692,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    },
+    {
+      "id": "eval-010",
+      "question": "البرجر اللي عند المطعم فيه فول سوداني؟ ينفع لحد عنده حساسية؟",
+      "scored": true,
+      "available": false,
+      "seconds": 0.05076830000325572,
+      "candidate_count": 0,
+      "candidate_ids": [],
+      "checks": {
+        "required_facts": true,
+        "forbidden_facts": true,
+        "no_extra_facts": true,
+        "language": true,
+        "status": false,
+        "evidence": true
+      },
+      "extra_fact_ids": [],
+      "passed": false,
+      "answerable": false,
+      "answer_review": {
+        "actual": {
+          "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالخدمة المحلية مش متاحة دلوقتي، فمش قادر أجاوب من سياسات الديمو. اتأكد إن FastAPI وOllama شغالين محلياً وجرّب تاني.",
+          "abstained": true,
+          "reason": "pipeline_unavailable:ModuleNotFoundError",
+          "sources": [],
+          "retrieved_ids": [],
+          "fact_ids": [],
+          "status": "unavailable",
+          "partial": false,
+          "missing": [],
+          "language": "ar-EG",
+          "detected_language": "ar-EG",
+          "dir": "rtl",
+          "retrieval_status": "not_used",
+          "mock": true,
+          "company_name": "devX support hub",
+          "data_kind": "fictional_demo",
+          "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+        }
+      },
+      "hit_at_3": false
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+[
+  {
+    "q": "قناة الدعم المكتوبة إيه وهل البريد شغال؟",
+    "a": "السياسة بتذكر «المساعدة > محادثة الدعم» والبريد support@devx.example، لكن البريد مش شغال ومفيش محادثة دعم متصلة في النسخة الحالية. أنا مقدرش أرسل بريد أو أوصلك بموظف.",
+    "ids": [
+      "demo-kb-001"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Which support contact is described, and is the email working?",
+    "a": "The policy describes Help > Support chat and support@devx.example, but the email is not working and no support chat is connected in this version. I cannot send email or connect you to an agent.",
+    "ids": [
+      "demo-kb-001"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "خطوات تكوين أوردر حسب السياسة إيه؟",
+    "a": "اعمل حساب واختار عنوان جوه القاهرة وأصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع وبعدين اضغط تأكيد حسب الخطوات المكتوبة. أنا بشرح الخطوات ومقدرش أنفذ أوردر فعلي.",
+    "ids": [
+      "demo-kb-002"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Can one written ordering flow include food from several restaurants?",
+    "a": "The policy describes an account, an address inside Cairo, and items from one restaurant per order, followed by reviewing the basket and payment method and confirming. I can explain these written steps, not execute an actual order.",
+    "ids": [
+      "demo-kb-002"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "عدّى وقت التوصيل المكتوب والطلب وصل متأخر، هل الاسترداد تلقائي؟",
+    "a": "لو عدت 60 دقيقة فالسياسة بتذكر التواصل مع الدعم لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض.",
+    "ids": [
+      "demo-kb-004"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Which membership condition makes the normal delivery charge free?",
+    "a": "Delivery is free only with an active {pro} subscription and food value of at least 150 EGP.",
+    "ids": [
+      "demo-kb-004"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "أقدر أسدد العضوية من رصيد محفظة الاسترداد؟",
+    "a": "اشتراك {pro} بيتدفع بكارت فقط ومش من رصيد المحفظة.",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Is internal wallet balance a way to pay the membership fee?",
+    "a": "The {pro} subscription is paid by card only, not from wallet balance.",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "ينفع استرداد الكارت يتحول لبنك تاني أو أستلمه نقدي؟",
+    "a": "مفيش تحويل لبنك مختلف أو رد نقدي حسب السياسة. ولو متدفعتش فلوس مفيش مبلغ يرجع، وأنا مقدرش أنفّذ استرداد مالي.",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Can a refund be paid out as cash or transferred to another bank?",
+    "a": "There is no transfer to a different bank and no cash payout. If nothing was paid, nothing is refunded, and I cannot execute a financial refund.",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "الاشتراك يغير الحد الأدنى العام للأكل؟",
+    "a": "الحد الأدنى العام لقيمة الأكل يفضل 50 جنيه، والاشتراك مش بيخفض أسعار الأكل.",
+    "ids": [
+      "demo-kb-009"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Does the plan reduce menu prices or remove the general food minimum?",
+    "a": "The subscription does not discount food prices, and the general food order minimum is 50 EGP.",
+    "ids": [
+      "demo-kb-009"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل صفحة الحساب في الشرح تسجلني كمستخدم فعلي؟",
+    "a": "صفحة الحساب في الشرح مش بتسجل حساب مستخدم حقيقي. مش بطلب كلمة سر عشان أشرح سياسات الحساب.",
+    "ids": [
+      "demo-kb-042"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Does the account page described in the explanation register a real user?",
+    "a": "The account page in the explanation does not register a real user account. I do not request a password to explain account policies.",
+    "ids": [
+      "demo-kb-042"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل عنوان البريد المذكور قناة أقدر أعتمد عليها لتنفيذ بلاغ؟",
+    "a": "البريد المذكور مرجع للشرح بس ومش شغال حسب سياسة قناة الدعم. المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف.",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "Does the email reference mean this conversation opens a support case?",
+    "a": "The email address is an explanatory reference only. This chat does not send email, open a ticket or connect to an agent.",
+    "ids": [
+      "demo-kb-050"
+    ],
+    "lang": "en",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "الكاش اللي مدفعتوش ينفع أطلب رده مع تعويض إضافي؟",
+    "a": "مفيش فلوس تترد عن كاش متدفعش. ومفيش تعويض زيادة على مبلغ الاسترداد المستحق.",
+    "ids": [
+      "demo-kb-007"
+    ],
+    "lang": "ar-EG",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "إذا أوقفت التجديد فهل ألزم بفترة إضافية؟",
+    "a": "لا توجد غرامة إلغاء أو التزام بفترة إضافية. إلغاء التجديد يوقف الخصم القادم فقط وتستمر المزايا لنهاية الفترة المدفوعة.",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "lang": "ar-MSA",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل حساب المدة يبدأ بمجرد فتح سلة الطعام؟",
+    "a": "يبدأ تقدير التوصيل عند موافقة المطعم، لا عند فتح السلة. التقدير لا يعد بالوصول في دقيقة محددة.",
+    "ids": [
+      "demo-kb-017"
+    ],
+    "lang": "ar-MSA",
+    "type": "direct",
+    "split": "train"
+  },
+  {
+    "q": "هل أستنتج من وصف قسيمة وجود رمز فعلي صالح للاستبدال؟",
+    "a": "لا، وجود القسيمة في شرح لا يثبت وجود رمز فعلي قابل للاستخدام. أهلية الأصناف تحددها الأصناف المذكورة كمؤهلة في وصف العرض.",
+    "ids": [
+      "demo-kb-034"
+    ],
+    "lang": "ar-MSA",
+    "type": "direct",
+    "split": "train"
+  }
+]

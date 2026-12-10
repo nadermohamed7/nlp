@@ -1,0 +1,128 @@
+"""Fail closed: an excerpt, a placeholder, or a status alone is not approval."""
+from dataclasses import dataclass, asdict
+from datetime import date
+import hashlib
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
+
+
+def valid_date(value):
+    try:
+        return isinstance(value, str) and date.fromisoformat(value) <= date.today()
+    except ValueError:
+        return False
+
+
+@dataclass(frozen=True)
+class Passage:
+    id: str
+    topic: str
+    title: str
+    text: str
+    source: dict
+    last_reviewed: str
+    mock: bool = False
+
+
+@dataclass
+class Corpus:
+    passages: list[Passage]
+    excluded: list[dict]
+    is_mock: bool = False
+    company_name: str = ""
+    disclaimer: str = ""
+
+    @property
+    def fingerprint(self):
+        content = json.dumps([asdict(p) for p in sorted(self.passages, key=lambda p: p.id)] +
+                             ([{"company_name": self.company_name, "disclaimer": self.disclaimer}] if self.is_mock else []),
+                             ensure_ascii=False, sort_keys=True)
+        return hashlib.sha256(content.encode("utf-8")).hexdigest()
+
+
+def load_corpus(path: Path) -> Corpus:
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    if data.get("market") != "EG" or data.get("language") != "ar-EG":
+        raise ValueError("Expected an EG/ar-EG knowledge base")
+    if not isinstance(data.get("entries"), list):
+        raise ValueError("KB entries must be a list")
+    is_mock = data.get("data_kind") == "fictional_demo"
+    if is_mock and (data.get("mock") is not True or data.get("status") != "approved_for_demo"
+                    or not isinstance(data.get("company_name"), str) or not data["company_name"].strip()
+                    or not isinstance(data.get("disclaimer"), str) or "مش سياسات طلبات" not in data["disclaimer"]):
+        raise ValueError("Demo corpus must declare its fictional company, status and disclaimer")
+    approved, excluded, seen = [], [], set()
+    for row in data["entries"]:
+        if not isinstance(row, dict):
+            raise ValueError("KB entry must be an object")
+        identifier = row.get("id")
+        if not isinstance(identifier, str) or not identifier.strip() or identifier in seen:
+            raise ValueError("Missing or duplicate KB id")
+        seen.add(identifier)
+        reason = None
+        if is_mock:
+            reason = validate_mock_record(row, data["company_name"])
+        elif row.get("mock") or row.get("status") == "approved_for_demo":
+            reason = "demo_record_outside_demo_corpus"
+        elif row.get("status") != "reviewed_approved":
+            reason = "not_reviewed_approved"
+        elif any(not isinstance(row.get(k), str) or not row[k].strip()
+                 for k in ("topic", "title", "text")):
+            reason = "missing_content"
+        elif "placeholder" in row["title"].lower():
+            reason = "placeholder_title"
+        elif not valid_date(row.get("last_reviewed")):
+            reason = "missing_or_invalid_review_date"
+        else:
+            source = row.get("source")
+            if not isinstance(source, dict):
+                reason = "missing_source"
+            elif source.get("evidence_type") not in {"official_full_page", "approved_project_document"}:
+                reason = "unverified_source_type"
+            elif (any(not isinstance(source.get(k), str) or not source[k].strip()
+                      for k in ("section", "reviewed_by")) or not valid_date(source.get("accessed_on"))):
+                reason = "missing_source_review"
+            elif source["evidence_type"] == "official_full_page":
+                url = urlsplit(source.get("url") if isinstance(source.get("url"), str) else "")
+                if (url.scheme != "https" or url.hostname not in {"talabat.com", "www.talabat.com"}
+                        or "egypt" not in url.path.lower().split("/")):
+                    reason = "not_official_egypt_source"
+            elif not isinstance(source.get("document_ref"), str) or not source["document_ref"].strip():
+                reason = "missing_approved_document_reference"
+        if reason:
+            excluded.append({"id": identifier, "reason": reason})
+        else:
+            approved.append(Passage(**{k: row[k] for k in
+                                       ("id", "topic", "title", "text", "source", "last_reviewed")}, mock=is_mock))
+    return Corpus(approved, excluded, is_mock, data.get("company_name", "") if is_mock else "",
+                  data.get("disclaimer", "") if is_mock else "")
+
+
+def validate_mock_record(row, company_name):
+    if row.get("mock") is not True or row.get("status") != "approved_for_demo":
+        return "missing_demo_approval"
+    if any(not isinstance(row.get(k), str) or not row[k].strip() for k in ("topic", "title", "text")):
+        return "missing_demo_content"
+    if "placeholder" in row["title"].lower() or not valid_date(row.get("last_reviewed")):
+        return "placeholder_or_missing_demo_review"
+    source = row.get("source")
+    if not isinstance(source, dict) or source.get("evidence_type") != "mock_demo_policy" or source.get("url") is not None:
+        return "missing_demo_source"
+    if not valid_date(source.get("accessed_on")) or source.get("reviewed_by") != "user_authorized_fictional_demo":
+        return "missing_demo_authorization"
+    root = Path(__file__).resolve().parents[2]
+    if source.get("document_ref") != "backend/data/demo_company.json":
+        return "unknown_demo_source_document"
+    raw = (root / source["document_ref"]).read_bytes()
+    if source.get("sha256") != hashlib.sha256(raw).hexdigest():
+        return "stale_demo_source_hash"
+    spec = json.loads(raw)
+    policy = next((p for p in spec["policies"] if p["id"] == source.get("section") == row["id"]), None)
+    if not policy or spec.get("data_kind") != "fictional_demo" or spec.get("company_name") != company_name:
+        return "invalid_demo_policy_id"
+    values = {**spec["rules"], "company_name": spec["company_name"], "pro_name": spec["pro_name"]}
+    if (row["text"] != policy["text_template"].format_map(values)
+            or row["topic"] != policy["topic"] or row["title"] != policy["title"]):
+        return "demo_policy_content_mismatch"
+    return None

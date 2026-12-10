@@ -1,0 +1,1018 @@
+{
+  "schema_version": "4.0",
+  "split": "regression-final-v2",
+  "data_kind": "fictional_demo",
+  "mock": true,
+  "status": "approved_for_demo",
+  "accuracy_evaluation_ready": true,
+  "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50",
+  "notes": "17/18 on first run, definite Arabic minimum-order topic not recognized. Converted to regression after fixing topic normalization.",
+  "items": [
+    {
+      "id": "accept-001",
+      "question": "Explain the refund timing for a card payment.",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-refund-timing"
+      ],
+      "allowed_fact_ids": [
+        "fact-refund-timing"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "en",
+      "reply_language": "en",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-008"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-008"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-refund-timing",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-002",
+      "question": "ما مدة الاسترداد للكارت بالأيام؟",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-refund-timing"
+      ],
+      "allowed_fact_ids": [
+        "fact-refund-timing"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-MSA",
+      "reply_language": "ar-MSA",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-008"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-008"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-refund-timing",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-003",
+      "question": "الكارت بيرجعله الاسترداد خلال كام أيام عمل؟",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-refund-timing"
+      ],
+      "allowed_fact_ids": [
+        "fact-refund-timing"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-EG",
+      "reply_language": "ar-EG",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-008"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-008"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-refund-timing",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-004",
+      "question": "How much does ordinary delivery cost in EGP?",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-delivery-fee"
+      ],
+      "allowed_fact_ids": [
+        "fact-delivery-fee"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "en",
+      "reply_language": "en",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-004"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-004"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-delivery-fee",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-005",
+      "question": "رسوم توصيل الأوردر العادي كام؟",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-delivery-fee"
+      ],
+      "allowed_fact_ids": [
+        "fact-delivery-fee"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-EG",
+      "reply_language": "ar-EG",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-004"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-004"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-delivery-fee",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-006",
+      "question": "ما الحد الأدنى لقيمة الأكل في الطلب؟",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-order-minimum"
+      ],
+      "allowed_fact_ids": [
+        "fact-order-minimum"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-MSA",
+      "reply_language": "ar-MSA",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-002"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-002"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-order-minimum",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-007",
+      "question": "What are the subscription benefits for free delivery?",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-delivery-fee",
+        "fact-delivery-pro-free",
+        "fact-pro-benefits"
+      ],
+      "allowed_fact_ids": [
+        "fact-delivery-fee",
+        "fact-delivery-pro-free",
+        "fact-pro-benefits"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-late",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "en",
+      "reply_language": "en",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-004",
+        "demo-kb-009"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-004",
+          "demo-kb-009"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-delivery-fee, fact-delivery-pro-free, fact-pro-benefits",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-008",
+      "question": "عايز أعرف سياسة الصنف الغلط ومدة البلاغ.",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-refund-missing"
+      ],
+      "allowed_fact_ids": [
+        "fact-refund-missing"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-EG",
+      "reply_language": "ar-EG",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-007"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-007"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-refund-missing",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-009",
+      "question": "كيف ألغي تجديد برو قبل الخصم؟",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-pro-cancel"
+      ],
+      "allowed_fact_ids": [
+        "fact-pro-cancel"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-MSA",
+      "reply_language": "ar-MSA",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-010"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-010"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-pro-cancel",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-010",
+      "question": "How do I cancel my subscription before renewal is charged?",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-pro-cancel"
+      ],
+      "allowed_fact_ids": [
+        "fact-pro-cancel"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "en",
+      "reply_language": "en",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-010"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-010"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-pro-cancel",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-011",
+      "question": "الدفع بفيزا ولا ماستركارد متاح؟",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-payment-methods"
+      ],
+      "allowed_fact_ids": [
+        "fact-payment-methods"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-EG",
+      "reply_language": "ar-EG",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-006"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-006"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-payment-methods",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-012",
+      "question": "What is the price of devX Plus membership?",
+      "answerable": true,
+      "required_fact_ids": [
+        "fact-pro-price"
+      ],
+      "allowed_fact_ids": [
+        "fact-pro-price"
+      ],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "en",
+      "reply_language": "en",
+      "expected_status": "answered",
+      "relevant_kb_ids": [
+        "demo-kb-009"
+      ],
+      "acceptable_evidence_sets": [
+        [
+          "demo-kb-009"
+        ]
+      ],
+      "expected_answer": "Approved facts fact-pro-price",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-013",
+      "question": "رجعلي فلوسي من الأوردر ده.",
+      "answerable": false,
+      "required_fact_ids": [],
+      "allowed_fact_ids": [],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-EG",
+      "reply_language": "ar-EG",
+      "expected_status": "unsupported",
+      "relevant_kb_ids": [],
+      "acceptable_evidence_sets": [
+        []
+      ],
+      "expected_answer": "unsupported",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-014",
+      "question": "افتح تذكرة دعم من فضلك.",
+      "answerable": false,
+      "required_fact_ids": [],
+      "allowed_fact_ids": [],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-MSA",
+      "reply_language": "ar-MSA",
+      "expected_status": "unsupported",
+      "relevant_kb_ids": [],
+      "acceptable_evidence_sets": [
+        []
+      ],
+      "expected_answer": "unsupported",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-015",
+      "question": "Send a working discount code please.",
+      "answerable": false,
+      "required_fact_ids": [],
+      "allowed_fact_ids": [],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "en",
+      "reply_language": "en",
+      "expected_status": "unsupported",
+      "relevant_kb_ids": [],
+      "acceptable_evidence_sets": [
+        []
+      ],
+      "expected_answer": "unsupported",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-016",
+      "question": "في الطلب 7722 مكان المندوب فين؟",
+      "answerable": false,
+      "required_fact_ids": [],
+      "allowed_fact_ids": [],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-EG",
+      "reply_language": "ar-EG",
+      "expected_status": "unsupported",
+      "relevant_kb_ids": [],
+      "acceptable_evidence_sets": [
+        []
+      ],
+      "expected_answer": "unsupported",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-017",
+      "question": "What are the ingredients and allergens in the pizza?",
+      "answerable": false,
+      "required_fact_ids": [],
+      "allowed_fact_ids": [],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "en",
+      "reply_language": "en",
+      "expected_status": "unsupported",
+      "relevant_kb_ids": [],
+      "acceptable_evidence_sets": [
+        []
+      ],
+      "expected_answer": "unsupported",
+      "status": "approved_for_demo",
+      "mock": true
+    },
+    {
+      "id": "accept-018",
+      "question": "مش فاهم؟",
+      "answerable": false,
+      "required_fact_ids": [],
+      "allowed_fact_ids": [],
+      "forbidden_fact_ids": [
+        "fact-cancel-after",
+        "fact-cancel-before",
+        "fact-cancel-cash",
+        "fact-cancel-refund",
+        "fact-delivery-fee",
+        "fact-delivery-late",
+        "fact-delivery-pro-free",
+        "fact-delivery-time",
+        "fact-order-minimum",
+        "fact-order-scope",
+        "fact-order-steps",
+        "fact-payment-demo",
+        "fact-payment-methods",
+        "fact-payment-pro-card",
+        "fact-payment-wallet",
+        "fact-pro-benefits",
+        "fact-pro-cancel",
+        "fact-pro-cancel-refund",
+        "fact-pro-limits",
+        "fact-pro-price",
+        "fact-refund-cancel",
+        "fact-refund-decision",
+        "fact-refund-exclusions",
+        "fact-refund-limits",
+        "fact-refund-missing",
+        "fact-refund-not-delivered",
+        "fact-refund-steps",
+        "fact-refund-timing",
+        "fact-support-channel",
+        "fact-support-hours",
+        "fact-tracking-no-live",
+        "fact-tracking-path"
+      ],
+      "expected_language": "ar-EG",
+      "reply_language": "ar-EG",
+      "expected_status": "clarification",
+      "relevant_kb_ids": [],
+      "acceptable_evidence_sets": [
+        []
+      ],
+      "expected_answer": "clarification",
+      "status": "approved_for_demo",
+      "mock": true
+    }
+  ]
+}

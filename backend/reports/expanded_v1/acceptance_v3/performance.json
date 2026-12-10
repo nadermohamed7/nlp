@@ -1,0 +1,91 @@
+{
+  "cold_existing_index_policy": {
+    "n": 1,
+    "p50_ms": 1428.827800002182,
+    "p95_ms": 1428.827800002182
+  },
+  "warm_uncached_policy": {
+    "n": 20,
+    "p50_ms": 139.5868999970844,
+    "p95_ms": 160.02909999224357
+  },
+  "cached_policy": {
+    "n": 100,
+    "p50_ms": 8.57485001324676,
+    "p95_ms": 9.595999988960102,
+    "calls": {
+      "index_build": 0,
+      "retrieval": 100,
+      "embedding": 0,
+      "generative_chat": 0
+    }
+  },
+  "smalltalk": {
+    "n": 100,
+    "p50_ms": 1.458350001485087,
+    "p95_ms": 1.6141000087372959,
+    "calls": {
+      "index_build": 0,
+      "retrieval": 0,
+      "embedding": 0,
+      "generative_chat": 0
+    }
+  },
+  "fixed_refusal": {
+    "n": 100,
+    "p50_ms": 1.4486500003840774,
+    "p95_ms": 2.1262999798636883,
+    "calls": {
+      "index_build": 0,
+      "retrieval": 0,
+      "embedding": 0,
+      "generative_chat": 0
+    }
+  },
+  "api_smalltalk": {
+    "n": 20,
+    "p50_ms": 3.8562499976251274,
+    "p95_ms": 4.729900014353916,
+    "transport": "FastAPI TestClient; includes validation/serialization/threadpool, not browser HTTP"
+  },
+  "api_policy": {
+    "n": 20,
+    "p50_ms": 10.111900002812035,
+    "p95_ms": 11.97890000184998,
+    "transport": "FastAPI TestClient; includes validation/serialization/threadpool, not browser HTTP"
+  },
+  "process_memory": {
+    "working_set_bytes": 117727232,
+    "peak_working_set_bytes": 124653568
+  },
+  "gpu_snapshot": {
+    "returncode": 0,
+    "output": "NVIDIA GeForce RTX 3050 Laptop GPU, 755 MiB, 4096 MiB",
+    "error": "",
+    "scope": "whole GPU, not exclusive to this process"
+  },
+  "ollama_residency": {
+    "models": [
+      {
+        "name": "bge-m3:latest",
+        "model": "bge-m3:latest",
+        "size": 689187061,
+        "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "bert",
+          "families": [
+            "bert"
+          ],
+          "parameter_size": "566.70M",
+          "quantization_level": "F16"
+        },
+        "expires_at": "2026-12-04T13:07:22.4647143+02:00",
+        "size_vram": 689187061,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  }
+}

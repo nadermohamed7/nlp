@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "language": "ar-EG",
+  "status": "draft_not_suitable_for_accuracy_evaluation",
+  "accuracy_evaluation_ready": false,
+  "notes": "All ten questions are drafts. The KB includes placeholders and source excerpts awaiting user review, so this set is not yet suitable for accuracy evaluation. Expected answers are reference wording, not observed model outputs. Items eval-009 and eval-010 only describe draft abstention behavior; they do not validate refund or subscription policy. No retrieval or model evaluation has been run.",
+  "items": [
+    {
+      "id": "eval-001",
+      "question": "أكلم دعم طلبات منين؟",
+      "expected_answer": "من Get help في التطبيق.",
+      "relevant_kb_ids": ["kb-001"]
+    },
+    {
+      "id": "eval-002",
+      "question": "أعمل أوردر إزاي؟",
+      "expected_answer": "سجل دخولك في التطبيق واختار المطعم واعمل الطلب.",
+      "relevant_kb_ids": ["kb-002"]
+    },
+    {
+      "id": "eval-003",
+      "question": "إزاي أتأكد إن الأوردر اتسجل؟",
+      "expected_answer": "راجع ظهوره وحالة Successful في My Orders.",
+      "relevant_kb_ids": ["kb-003"]
+    },
+    {
+      "id": "eval-004",
+      "question": "ينفع أطلب نفس الأوردر القديم تاني؟",
+      "expected_answer": "اختاره من My Orders واعمل إعادة طلب.",
+      "relevant_kb_ids": ["kb-004"]
+    },
+    {
+      "id": "eval-005",
+      "question": "أقيّم الأوردر بتاعي فين؟",
+      "expected_answer": "افتح الطلب من My Orders للتقييم أو المراجعة.",
+      "relevant_kb_ids": ["kb-005"]
+    },
+    {
+      "id": "eval-006",
+      "question": "ألاقي العروض وكوبونات الخصم فين؟",
+      "expected_answer": "في تبويب العروض؛ متخترعش كود خصم.",
+      "relevant_kb_ids": ["kb-006"]
+    },
+    {
+      "id": "eval-007",
+      "question": "ينفع أدفع بفيزا أو ماستر كارد في مصر؟",
+      "expected_answer": "مذكورين لمصر، بس مش مضمون لكل المطاعم.",
+      "relevant_kb_ids": ["kb-007"]
+    },
+    {
+      "id": "eval-008",
+      "question": "أعرف وقت التوصيل منين، وهل الزحمة بتأثر؟",
+      "expected_answer": "من Info بتاعة المطعم؛ الزحمة ممكن تغيره.",
+      "relevant_kb_ids": ["kb-008"]
+    },
+    {
+      "id": "eval-009",
+      "question": "فلوسي هترجع إمتى لو طلبت استرداد؟",
+      "expected_answer": "مسودة امتناع لحين التأكيد: معنديش سياسة استرداد موثقة هنا؛ مقدرش أحدد مدة أو مبلغ.",
+      "relevant_kb_ids": ["kb-009"]
+    },
+    {
+      "id": "eval-010",
+      "question": "طلبات برو في مصر بكام وإيه شروطه وإلغاؤه؟",
+      "expected_answer": "مسودة امتناع لحين التأكيد: إتاحة برو وشروطه في مصر محتاجين مصدر معتمد؛ مقدرش أأكد سعر أو مميزات.",
+      "relevant_kb_ids": ["kb-010"]
+    }
+  ]
+}

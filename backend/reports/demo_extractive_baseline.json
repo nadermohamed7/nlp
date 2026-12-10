@@ -1,0 +1,397 @@
+{
+  "status": "scored",
+  "corpus_fingerprint": "c33367bbfcbc9f2d7f333cf84d73f11b20492656ef759576db3ed6224902b3ac",
+  "verified_passages": 0,
+  "approved_demo_passages": 10,
+  "data_kind": "fictional_demo",
+  "provider": "extractive",
+  "embedding_model": "bge-m3",
+  "chat_model": "qwen3:4b",
+  "total": 10,
+  "scored": 10,
+  "skipped": 0,
+  "execution_errors": 0,
+  "top_k": 3,
+  "min_similarity": 0.65,
+  "retrieval_metrics": {
+    "answerable_count": 8,
+    "hit_at_k": 0.25,
+    "mean_recall_at_k": 0.25,
+    "unanswerable_count": 2,
+    "false_positive_rate": 0.0
+  },
+  "generated_answer_quality": "not_automatically_scored",
+  "answer_checks": {
+    "required_fact_fragment_passes": 2,
+    "answerable_count": 8,
+    "answerable_abstentions": 6,
+    "unanswerable_abstentions": 2,
+    "unanswerable_count": 2,
+    "answers_with_mock_disclaimer": 10,
+    "pipeline_errors": 0,
+    "note": "Mechanical fact-fragment checks and abstention labels only; not a semantic-quality score."
+  },
+  "note": "Synthetic demo results are not real Talabat/customer-support accuracy. This small authored set is not an independent holdout.",
+  "results": [
+    {
+      "id": "eval-001",
+      "scored": true,
+      "retrieved_ids": [],
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو فقط: من المساعدة > محادثة الدعم أو البريد الوهمي support@loqma.example؛ يومياً 09:00–23:00 القاهرة، وأول رد خلال 10 دقايق في المواعيد. القنوات دي مش متصلة فعلياً.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-002",
+      "scored": true,
+      "retrieved_ids": [],
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: اختار عنوان في القاهرة ومطعم واحد وسلة أكل من 50 جنيه، أكد الدفع والطلب بين 09:00 وقبل 22:00. المتابعة من طلباتي > تفاصيل الطلب؛ المساعد ملوش وصول لحالة أوردر فعلية.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-003",
+      "scored": true,
+      "retrieved_ids": [],
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: التوصيل 20 جنيه، ومتوقع 30–60 دقيقة بعد قبول المطعم، مش ضمان. بعد 60 دقيقة كلم الدعم؛ التأخير وحده لو الطلب وصل ملوش استرداد تلقائي.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-004",
+      "scored": true,
+      "retrieved_ids": [
+        "demo-kb-005"
+      ],
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: قبل الموافقة الإلغاء مجاني ويرجع كل المدفوع للأوردر مع التوصيل. بعد الموافقة العميل مايلغيش. إلغاء المطعم أو الشركة يرد كل المدفوع. كاش لسه متدفعش ملوش رد؛ رسوم برو منفصلة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nفي لقمة ديمو الوهمية، تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم. بعد موافقة المطعم مفيش إلغاء بطلب العميل. لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر، شامل رسوم التوصيل المدفوعة فعلاً. لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك برو، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-005"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-005",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-005",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-005",
+      "scored": true,
+      "retrieved_ids": [],
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: كاش عند التسليم أو Visa/MasterCard مسبقاً بالجنيه المصري؛ مفيش محفظة موبايل أو تقسيط. رصيد الاسترداد التجريبي للأكل فقط، وبرو كارت فقط.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-006",
+      "scored": true,
+      "retrieved_ids": [
+        "demo-kb-007",
+        "demo-kb-008"
+      ],
+      "required_fact_fragments_present": true,
+      "answer_review": {
+        "expected_answer": "في الديمو: بلاغ خلال 24 ساعة من التسليم؛ بعد الموافقة يرجع ثمن الصنف المتأثر شامل الضريبة بدون التوصيل. لو الطلب كله لم يسلم والدعم أكد، البلاغ خلال 24 ساعة من نهاية المتوقع ويرجع كل المدفوع للأوردر.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nسياسة لقمة ديمو الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.\nلطلب استرداد وهمي في لقمة ديمو افتح «المساعدة > محادثة الدعم»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال 24 ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي.",
+          "abstained": false,
+          "reason": "approved_passages_only",
+          "retrieved_ids": [
+            "demo-kb-007",
+            "demo-kb-008"
+          ],
+          "sources": [
+            {
+              "id": "demo-kb-007",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-007",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            },
+            {
+              "id": "demo-kb-008",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-008",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-007",
+      "scored": true,
+      "retrieved_ids": [],
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: المساعدة > محادثة الدعم ورقم الأوردر والسبب والصنف، وصورة للغلط أو التالف فقط. القرار خلال 24 ساعة من البلاغ؛ من وقت الموافقة الكارت لنفس الكارت خلال 5 أيام عمل (الأحد للخميس بدون الإجازات)، والكاش المدفوع للمحفظة التجريبية خلال 24 ساعة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-008",
+      "scored": true,
+      "retrieved_ids": [],
+      "required_fact_fragments_present": false,
+      "answer_review": {
+        "expected_answer": "في الديمو: 59 جنيه لكل 30 يوم وتجديد تلقائي بكارت. توصيل مجاني غير محدود لسلة أكل من 150 جنيه في القاهرة وقت ساعات الطلب، وإلا التوصيل 20 جنيه. إلغاء التجديد قبل الخصم من حسابي > لقمة برو > إلغاء التجديد؛ المزايا لنهاية الفترة ومفيش استرداد أو رد نسبي للفترة الحالية.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-009",
+      "scored": true,
+      "retrieved_ids": [],
+      "answer_review": {
+        "expected_answer": "امتناع في الديمو: المساعد معندوش وصول لمكان المندوب أو حالة أوردر لحظية. يقدر يشرح سياسة المتابعة ويوجه للدعم التجريبي فقط.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    },
+    {
+      "id": "eval-010",
+      "scored": true,
+      "retrieved_ids": [],
+      "answer_review": {
+        "expected_answer": "امتناع في الديمو: قاعدة السياسات مفيهاش مكونات المطعم أو مسببات الحساسية؛ المساعد مايفتيش بمعلومة عن أمان الوجبة.",
+        "actual": {
+          "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+          "abstained": true,
+          "reason": "no_verified_relevant_evidence",
+          "sources": [
+            {
+              "id": "demo-kb-001",
+              "source": {
+                "evidence_type": "mock_demo_policy",
+                "url": null,
+                "document_ref": "backend/data/demo_company.json",
+                "section": "demo-kb-001",
+                "accessed_on": "2026-11-29",
+                "reviewed_by": "user_authorized_fictional_demo",
+                "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+              }
+            }
+          ],
+          "retrieved_ids": [],
+          "mock": true,
+          "company_name": "لقمة ديمو",
+          "data_kind": "fictional_demo"
+        },
+        "quality_score": null,
+        "status": "requires_human_review"
+      }
+    }
+  ]
+}

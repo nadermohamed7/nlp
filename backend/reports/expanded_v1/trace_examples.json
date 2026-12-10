@@ -1,0 +1,230 @@
+{
+  "examples": [
+    {
+      "case": "smalltalk",
+      "request": {
+        "question": "Hello!"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nHello! I'm Kareem. How can I help?",
+        "abstained": false,
+        "reason": "smalltalk:greeting",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "smalltalk",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      }
+    },
+    {
+      "case": "policy",
+      "request": {
+        "question": "التوصيل بكام؟"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nرسوم التوصيل العادية 20 جنيه لكل أوردر.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-fee"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "case": "scope",
+      "request": {
+        "question": "Write a Python script"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nI can only answer questions about the fictional devX support hub policies. I’m unable to help with this request.",
+        "abstained": true,
+        "reason": "scope_refusal",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unsupported",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      }
+    },
+    {
+      "case": "operation",
+      "request": {
+        "question": "رجعلي فلوسي"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nأقدر أشرح سياسة الاسترداد المكتوبة، لكن مفيش تنفيذ أو موافقة أو معالجة استرداد فعلية هنا. مفيش فلوس بتتحرك في الديمو.",
+        "abstained": true,
+        "reason": "no_refund_execution",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unsupported",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "case": "followup",
+      "request": {
+        "question": "طب وبياخد وقت قد إيه؟",
+        "context": [
+          {
+            "policy_ids": [
+              "demo-kb-004"
+            ],
+            "fact_ids": [
+              "fact-delivery-fee"
+            ]
+          }
+        ]
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.\nالتوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان.",
+        "abstained": false,
+        "reason": "approved_facts_only",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-time"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "case": "dependency_outage",
+      "request": {
+        "question": "What is the delivery fee?"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nThe local service is unavailable right now, so I cannot answer from the demo policies. Make sure FastAPI and Ollama are running locally and try again.",
+        "abstained": true,
+        "reason": "pipeline_unavailable:ProviderError",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "unavailable",
+        "partial": false,
+        "missing": [],
+        "language": "en",
+        "detected_language": "en",
+        "dir": "ltr",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+      }
+    }
+  ],
+  "embedding_requests": [
+    {
+      "endpoint": "POST /api/embed",
+      "payload": {
+        "model": "bge-m3",
+        "input": [
+          "التوصيل بكام؟",
+          "التوصيل بكام",
+          "التوصيل بكام؟ توصيل دليفري بيوصل وقت التسليم تاخير يتاخر"
+        ],
+        "truncate": false,
+        "keep_alive": "5m"
+      },
+      "response_embedding_count": 3,
+      "dimension": 1024
+    },
+    {
+      "endpoint": "POST /api/embed",
+      "payload": {
+        "model": "bge-m3",
+        "input": [
+          "توصيل طب وبياخد وقت قد ايه؟",
+          "توصيل طب وبياخد وقت قد ايه",
+          "توصيل طب وبياخد وقت قد ايه؟ توصيل دليفري بيوصل وقت التسليم تاخير يتاخر"
+        ],
+        "truncate": false,
+        "keep_alive": "5m"
+      },
+      "response_embedding_count": 3,
+      "dimension": 1024
+    }
+  ]
+}

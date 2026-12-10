@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "market": "EG",
+  "language": "ar-EG",
+  "status": "draft_requires_user_review",
+  "accuracy_evaluation_ready": false,
+  "source_notes": "Official Egypt FAQ content was available as indexed search excerpts on 2026-11-29. Direct page access returned HTTP 403. Source-backed drafts are not full-page or in-app verification. Placeholder entries contain no established Talabat policy and must be excluded from future retrieval until resolved.",
+  "entries": [
+    {
+      "id": "kb-001",
+      "topic": "support",
+      "title": "التواصل مع الدعم",
+      "text": "تقدر تتواصل مع الدعم من Get help في التطبيق.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Customer support contact (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-002",
+      "topic": "ordering",
+      "title": "عمل طلب",
+      "text": "افتح التطبيق وسجل دخولك واختار المطعم واعمل طلبك.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Ordering instructions (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-003",
+      "topic": "order_confirmation",
+      "title": "تأكيد الطلب",
+      "text": "راجع My Orders واتأكد إن الطلب ظاهر وحالته Successful.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Order submission confirmation (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-004",
+      "topic": "reordering",
+      "title": "تكرار طلب",
+      "text": "من My Orders اختار طلب سابق واعمل إعادة طلب.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Repeating earlier purchases (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-005",
+      "topic": "reviews",
+      "title": "تقييم الطلب",
+      "text": "من My Orders افتح الطلب عشان تقيمه أو تكتب مراجعة.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Order feedback (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-006",
+      "topic": "offers",
+      "title": "العروض المتاحة",
+      "text": "العروض وكوبونات الخصم بتظهر في تبويب العروض.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Promotions location (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-007",
+      "topic": "payment",
+      "title": "الدفع بالكارت",
+      "text": "الأسئلة الرسمية بتذكر Visa وMasterCard لمصر؛ مش كل المطاعم بالضرورة بتدعمهم.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Country-specific card availability (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-008",
+      "topic": "delivery_estimate",
+      "title": "وقت التوصيل",
+      "text": "الوقت التقديري في Info بتاعة المطعم وممكن يتغير بسبب الزحمة.",
+      "source": {
+        "url": "https://www.talabat.com/egypt/faq",
+        "section": "Delivery estimates and traffic (topic locator)",
+        "evidence_type": "official_indexed_excerpt"
+      },
+      "last_reviewed": "2026-11-29",
+      "status": "source_backed_draft_requires_review"
+    },
+    {
+      "id": "kb-009",
+      "topic": "refunds",
+      "title": "PLACEHOLDER — refunds require user confirmation",
+      "text": "مسودة غير مؤكدة: محتاجين سياسة مصر المعتمدة للاسترداد، الحالات والمبالغ والمدد حسب وسيلة الدفع. مفيش سياسة مثبتة هنا.",
+      "source": {
+        "url": null,
+        "section": null,
+        "evidence_type": "none_user_confirmation_required"
+      },
+      "last_reviewed": null,
+      "status": "placeholder_requires_user_confirmation"
+    },
+    {
+      "id": "kb-010",
+      "topic": "talabat_pro",
+      "title": "PLACEHOLDER — Talabat Pro requires user confirmation",
+      "text": "مسودة غير مؤكدة: محتاجين تأكيد إتاحة Pro في مصر وشروطه وسعره ومميزاته والتجديد والإلغاء. مفيش شروط مثبتة هنا.",
+      "source": {
+        "url": null,
+        "section": null,
+        "evidence_type": "none_user_confirmation_required"
+      },
+      "last_reviewed": null,
+      "status": "placeholder_requires_user_confirmation"
+    }
+  ]
+}

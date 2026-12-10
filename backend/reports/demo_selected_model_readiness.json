@@ -1,0 +1,17 @@
+{
+  "chromadb_version": "1.5.9",
+  "installed_models": [
+    "qwen2.5:1.5b",
+    "qwen3:4b",
+    "bge-m3:latest",
+    "gemma3:270m",
+    "embeddinggemma:300m-qat-q4_0"
+  ],
+  "missing_models": [],
+  "approved_passages": 10,
+  "verified_passages": 0,
+  "mock": true,
+  "provider": "ollama",
+  "ready": true,
+  "note": "No downloads or provider activation performed"
+}

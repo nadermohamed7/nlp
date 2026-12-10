@@ -1,0 +1,9 @@
+{
+  "status": "transport_smoke_only",
+  "embedding_model": "bge-m3",
+  "chat_model": "qwen2.5:1.5b",
+  "embedding_dimensions": 1024,
+  "response": "أهلاً بكم!",
+  "policy_accuracy_tested": false,
+  "dialect_quality_tested": false
+}

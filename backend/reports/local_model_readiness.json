@@ -1,0 +1,15 @@
+{
+  "chromadb_version": "1.5.9",
+  "installed_models": [
+    "gemma3:270m",
+    "embeddinggemma:300m-qat-q4_0"
+  ],
+  "missing_models": [
+    "bge-m3",
+    "qwen3:4b"
+  ],
+  "verified_passages": 0,
+  "provider": "disabled",
+  "ready": false,
+  "note": "No downloads or provider activation performed"
+}

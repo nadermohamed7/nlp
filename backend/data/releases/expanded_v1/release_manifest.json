@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "active_release": "expanded_v1",
+  "kb_path": "backend/data/releases/expanded_v1/talabat_kb.json",
+  "index_path": "backend/.chroma-expanded-v1",
+  "activation_status": "blocked_validation_failed",
+  "reason": "Raw retrieval Top-1 failed the 90% acceptance target. This manifest is for explicit candidate review only; it is not the selected application default."
+}

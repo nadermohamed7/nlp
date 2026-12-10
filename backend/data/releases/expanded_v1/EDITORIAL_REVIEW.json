@@ -1,0 +1,17 @@
+{
+  "pre_review_hashes": {
+    "demo_company.json": "2c0752824f51fa530503289a60a627d305b5f5e1669381b8c2a2f1d26f03cbd0",
+    "development.json": "d3277bd30b3d137a5172d25bd0b2cbfca677570a32302b07a74482ece8da4a61",
+    "holdout.json": "71201e3f0646a42c2ef7e60041f9c0f9fadb048dd04600c1773bdd429ac6ba96"
+  },
+  "naming_changes": [
+    {
+      "id": "fact-cancel-cash",
+      "field": "renderings.en",
+      "before": "For an unpaid cash order there is nothing to refund and no cancellation fee. The refund excludes Plus subscription fees and follows the payment method and refund timing policy.",
+      "after": "For an unpaid cash order there is nothing to refund and no cancellation fee. The refund excludes devX Plus subscription fees and follows the payment method and refund timing policy."
+    }
+  ],
+  "reviewer": "implementing agent; no human review",
+  "reason": "Original questions rewritten to ask only their labeled facet, rather than broad titles; follow-ups made elliptical. Corrected before any expanded answering evaluation or tuning."
+}

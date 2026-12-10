@@ -1,0 +1,4077 @@
+{
+  "schema_version": "2.0",
+  "data_kind": "fictional_demo",
+  "authorization": "User explicitly authorized realistic fictional policies for a local academic demo. Policies, contacts, amounts and service names are invented and are not those of any real company. Expanded by explicit user instruction on 2026-12-04; all new rules remain fictional.",
+  "effective_date": "2026-12-03",
+  "company_name": "devX support hub",
+  "pro_name": "devX Plus ديمو",
+  "pro_name_en": "devX Plus (demo)",
+  "pro_name_msa": "devX Plus (نسخة تجريبية)",
+  "rules": {
+    "support_path": "المساعدة > محادثة الدعم",
+    "support_email": "support@devx.example",
+    "support_open": "09:00",
+    "support_close": "23:00",
+    "support_response_minutes": 10,
+    "order_open": "09:00",
+    "order_close": "22:00",
+    "minimum_order_egp": 50,
+    "delivery_fee_egp": 20,
+    "delivery_min_minutes": 30,
+    "delivery_max_minutes": 60,
+    "claim_window_hours": 24,
+    "decision_hours": 24,
+    "card_refund_business_days": 5,
+    "wallet_refund_hours": 24,
+    "pro_price_egp": 59,
+    "pro_period_days": 30,
+    "pro_minimum_basket_egp": 150,
+    "pro_cancel_path": "حسابي > devX Plus ديمو > إلغاء التجديد"
+  },
+  "localization": {
+    "notices": {
+      "ar-EG": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+      "ar-MSA": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.",
+      "en": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    "company_display": {
+      "ar-EG": "⁦devX support hub⁩",
+      "ar-MSA": "⁦devX support hub⁩",
+      "en": "devX support hub"
+    },
+    "pro_display": {
+      "ar-EG": "⁦devX Plus⁩ ديمو",
+      "ar-MSA": "⁦devX Plus⁩ (نسخة تجريبية)",
+      "en": "devX Plus (demo)"
+    }
+  },
+  "topic_aliases": {
+    "support": {
+      "ar": [
+        "دعم",
+        "مساعده",
+        "اكلم",
+        "نتكلم",
+        "تواصل",
+        "ساعات",
+        "مواعيد",
+        "اشتكي",
+        "شكوي"
+      ],
+      "en": [
+        "support",
+        "contact",
+        "help desk",
+        "hours",
+        "reach",
+        "complain",
+        "help"
+      ]
+    },
+    "ordering": {
+      "ar": [
+        "اطلب",
+        "اعمل اوردر",
+        "اطلب اوردر",
+        "اوردر",
+        "سله",
+        "حد ادني",
+        "منيو",
+        "مطعم",
+        "عنوان",
+        "تاكيد"
+      ],
+      "en": [
+        "place an order",
+        "ordering",
+        "order",
+        "minimum",
+        "basket",
+        "menu",
+        "checkout",
+        "restaurant",
+        "address"
+      ]
+    },
+    "tracking": {
+      "ar": [
+        "تابع",
+        "اتابع",
+        "متابعه",
+        "حاله",
+        "تتبع",
+        "وصل فين",
+        "مندوب"
+      ],
+      "en": [
+        "track",
+        "tracking",
+        "status",
+        "courier",
+        "driver"
+      ]
+    },
+    "delivery": {
+      "ar": [
+        "توصيل",
+        "دليفري",
+        "بيوصل",
+        "وقت التسليم",
+        "تاخير",
+        "يتاخر",
+        "يوصل"
+      ],
+      "en": [
+        "delivery",
+        "fee",
+        "arrive",
+        "how long",
+        "late",
+        "delay",
+        "shipping"
+      ]
+    },
+    "cancellation": {
+      "ar": [
+        "الغي",
+        "الغاء",
+        "الغيه",
+        "كانسل",
+        "قبل موافقه",
+        "بعد موافقه"
+      ],
+      "en": [
+        "cancel",
+        "cancellation",
+        "call off"
+      ]
+    },
+    "payment": {
+      "ar": [
+        "دفع",
+        "كاش",
+        "فيزا",
+        "ماستركارد",
+        "كارت",
+        "محفظه",
+        "تقسيط",
+        "مبلغ"
+      ],
+      "en": [
+        "pay",
+        "payment",
+        "cash",
+        "card",
+        "visa",
+        "mastercard",
+        "wallet",
+        "installment"
+      ]
+    },
+    "refund_eligibility": {
+      "ar": [
+        "استرداد",
+        "استرجاع",
+        "يرجع",
+        "ترجع",
+        "فلوسي",
+        "ناقص",
+        "تالف",
+        "غلط",
+        "تعويض"
+      ],
+      "en": [
+        "refund",
+        "missing",
+        "damaged",
+        "wrong",
+        "compensation",
+        "money back",
+        "eligible"
+      ]
+    },
+    "refund_process": {
+      "ar": [
+        "خطوات الاسترداد",
+        "ازاي استرد",
+        "ترجع فين",
+        "امتي ترجع",
+        "اقدم طلب",
+        "صوره",
+        "طلب استرداد"
+      ],
+      "en": [
+        "refund process",
+        "how do i get a refund",
+        "request a refund",
+        "refund steps",
+        "where does the refund",
+        "how long does the refund",
+        "photo",
+        "submit"
+      ]
+    },
+    "pro_benefits": {
+      "ar": [
+        "برو",
+        "اشتراك",
+        "سبسكربشن",
+        "مميزات",
+        "مزايا",
+        "تجديد",
+        "سعر الاشتراك"
+      ],
+      "en": [
+        "pro",
+        "subscription",
+        "benefits",
+        "renewal",
+        "membership",
+        "plan",
+        "plus"
+      ]
+    },
+    "pro_cancellation": {
+      "ar": [
+        "الغاء التجديد",
+        "الغي التجديد",
+        "الغاء تجديد",
+        "الغي تجديد",
+        "اوقف التجديد",
+        "الغاء الاشتراك",
+        "الغي الاشتراك",
+        "لغيت",
+        "الغيت"
+      ],
+      "en": [
+        "cancel renewal",
+        "cancel subscription",
+        "stop renewal",
+        "cancel my plan",
+        "cancel my subscription",
+        "cancel my renewal",
+        "stop my subscription",
+        "cancel subscription renewal"
+      ]
+    },
+    "menu_availability": {
+      "ar": [
+        "توافر أصناف المنيو"
+      ],
+      "en": [
+        "menu availability"
+      ]
+    },
+    "item_options": {
+      "ar": [
+        "اختيارات الصنف"
+      ],
+      "en": [
+        "item options"
+      ]
+    },
+    "basket_review": {
+      "ar": [
+        "مراجعة السلة"
+      ],
+      "en": [
+        "basket review"
+      ]
+    },
+    "menu_prices": {
+      "ar": [
+        "أسعار المنيو"
+      ],
+      "en": [
+        "menu prices"
+      ]
+    },
+    "coverage_boundary": {
+      "ar": [
+        "حدود منطقة التوصيل"
+      ],
+      "en": [
+        "delivery boundary"
+      ]
+    },
+    "delivery_access": {
+      "ar": [
+        "إرشادات دخول المبنى"
+      ],
+      "en": [
+        "building access"
+      ]
+    },
+    "eta_start": {
+      "ar": [
+        "بداية حساب وقت التوصيل"
+      ],
+      "en": [
+        "delivery estimate start"
+      ]
+    },
+    "delivery_receipt": {
+      "ar": [
+        "ملخص رسوم التوصيل"
+      ],
+      "en": [
+        "delivery fee summary"
+      ]
+    },
+    "status_meaning": {
+      "ar": [
+        "معاني حالات الطلب"
+      ],
+      "en": [
+        "order status meanings"
+      ]
+    },
+    "delay_review": {
+      "ar": [
+        "مراجعة التأخير"
+      ],
+      "en": [
+        "delay review"
+      ]
+    },
+    "status_history": {
+      "ar": [
+        "سجل الحالات"
+      ],
+      "en": [
+        "status history"
+      ]
+    },
+    "nondelivery_distinction": {
+      "ar": [
+        "الفرق بين التأخير وعدم التسليم"
+      ],
+      "en": [
+        "delay versus nondelivery"
+      ]
+    },
+    "missing_evidence": {
+      "ar": [
+        "إثبات الصنف الناقص"
+      ],
+      "en": [
+        "missing item evidence"
+      ]
+    },
+    "wrong_evidence": {
+      "ar": [
+        "إثبات الصنف الغلط"
+      ],
+      "en": [
+        "wrong item evidence"
+      ]
+    },
+    "damage_evidence": {
+      "ar": [
+        "إثبات الصنف التالف"
+      ],
+      "en": [
+        "damaged item evidence"
+      ]
+    },
+    "affected_quantity": {
+      "ar": [
+        "الكمية المتأثرة"
+      ],
+      "en": [
+        "affected quantity"
+      ]
+    },
+    "cancel_boundary": {
+      "ar": [
+        "حد فاصل الإلغاء"
+      ],
+      "en": [
+        "cancellation boundary"
+      ]
+    },
+    "cancel_confirmation": {
+      "ar": [
+        "تأكيد الإلغاء"
+      ],
+      "en": [
+        "cancellation confirmation"
+      ]
+    },
+    "restaurant_cancel": {
+      "ar": [
+        "إلغاء المطعم"
+      ],
+      "en": [
+        "restaurant cancellation"
+      ]
+    },
+    "cancel_subscription_separation": {
+      "ar": [
+        "فصل إلغاء الطلب عن الاشتراك"
+      ],
+      "en": [
+        "order and subscription cancellation"
+      ]
+    },
+    "refund_reference": {
+      "ar": [
+        "مرجع الاسترداد"
+      ],
+      "en": [
+        "refund reference"
+      ]
+    },
+    "payment_retry": {
+      "ar": [
+        "إعادة محاولة الدفع"
+      ],
+      "en": [
+        "payment retry"
+      ]
+    },
+    "wallet_use": {
+      "ar": [
+        "استخدام رصيد الاسترداد"
+      ],
+      "en": [
+        "refund credit use"
+      ]
+    },
+    "voucher_eligibility": {
+      "ar": [
+        "أهلية القسيمة"
+      ],
+      "en": [
+        "voucher eligibility"
+      ]
+    },
+    "voucher_stacking": {
+      "ar": [
+        "جمع القسائم"
+      ],
+      "en": [
+        "voucher stacking"
+      ]
+    },
+    "voucher_expiry": {
+      "ar": [
+        "صلاحية القسيمة"
+      ],
+      "en": [
+        "voucher expiry"
+      ]
+    },
+    "voucher_refund_basis": {
+      "ar": [
+        "أساس استرداد القسيمة"
+      ],
+      "en": [
+        "voucher refund basis"
+      ]
+    },
+    "voucher_plus": {
+      "ar": [
+        "القسيمة مع devX Plus"
+      ],
+      "en": [
+        "voucher with devX Plus"
+      ]
+    },
+    "plus_activation": {
+      "ar": [
+        "بداية مزايا devX Plus"
+      ],
+      "en": [
+        "devX Plus benefit start"
+      ]
+    },
+    "plus_eligibility": {
+      "ar": [
+        "اختبار أهلية توصيل devX Plus"
+      ],
+      "en": [
+        "devX Plus delivery eligibility"
+      ]
+    },
+    "plus_renewal_failure": {
+      "ar": [
+        "فشل تجديد devX Plus"
+      ],
+      "en": [
+        "devX Plus renewal failure"
+      ]
+    },
+    "account_demo": {
+      "ar": [
+        "الحساب التجريبي"
+      ],
+      "en": [
+        "demo account"
+      ]
+    },
+    "address_fields": {
+      "ar": [
+        "حقول العنوان"
+      ],
+      "en": [
+        "address fields"
+      ]
+    },
+    "address_before_confirm": {
+      "ar": [
+        "العنوان قبل التأكيد"
+      ],
+      "en": [
+        "address before confirmation"
+      ]
+    },
+    "address_labels": {
+      "ar": [
+        "تسمية العناوين"
+      ],
+      "en": [
+        "address labels"
+      ]
+    },
+    "account_privacy": {
+      "ar": [
+        "خصوصية الحساب"
+      ],
+      "en": [
+        "account privacy"
+      ]
+    },
+    "support_details": {
+      "ar": [
+        "تفاصيل وصف المشكلة"
+      ],
+      "en": [
+        "support issue description"
+      ]
+    },
+    "support_hours_boundary": {
+      "ar": [
+        "حدود ساعات الدعم"
+      ],
+      "en": [
+        "support hours boundary"
+      ]
+    },
+    "support_duplicate": {
+      "ar": [
+        "البلاغات المكررة"
+      ],
+      "en": [
+        "duplicate reports"
+      ]
+    },
+    "support_reference": {
+      "ar": [
+        "مرجع تواصل الدعم"
+      ],
+      "en": [
+        "support contact reference"
+      ]
+    },
+    "restaurant_listing": {
+      "ar": [
+        "قائمة المطاعم"
+      ],
+      "en": [
+        "restaurant listing"
+      ]
+    },
+    "restaurant_acceptance": {
+      "ar": [
+        "قبول المطعم"
+      ],
+      "en": [
+        "restaurant acceptance"
+      ]
+    },
+    "restaurant_menu_info": {
+      "ar": [
+        "معلومات منيو المطعم"
+      ],
+      "en": [
+        "restaurant menu information"
+      ]
+    },
+    "restaurant_notes": {
+      "ar": [
+        "ملاحظات المطعم"
+      ],
+      "en": [
+        "restaurant notes"
+      ]
+    },
+    "restaurant_unavailable": {
+      "ar": [
+        "المطعم غير المتاح"
+      ],
+      "en": [
+        "unavailable restaurant"
+      ]
+    },
+    "allergen_written": {
+      "ar": [
+        "معلومات الحساسية المكتوبة"
+      ],
+      "en": [
+        "written allergen information"
+      ]
+    },
+    "cross_contact": {
+      "ar": [
+        "احتمال التلامس العرضي"
+      ],
+      "en": [
+        "cross contact"
+      ]
+    },
+    "dietary_labels": {
+      "ar": [
+        "تسميات الأنظمة الغذائية"
+      ],
+      "en": [
+        "dietary labels"
+      ]
+    },
+    "safety_limits": {
+      "ar": [
+        "حدود ضمان السلامة"
+      ],
+      "en": [
+        "food safety limitations"
+      ]
+    },
+    "safety_reporting": {
+      "ar": [
+        "وصف مخاوف السلامة"
+      ],
+      "en": [
+        "safety concern description"
+      ]
+    }
+  },
+  "facts": [
+    {
+      "id": "fact-support-channel",
+      "policy_id": "demo-kb-001",
+      "topic": "support",
+      "facets": [
+        "channel"
+      ],
+      "keywords": [
+        "دعم",
+        "مساعده",
+        "اكلم",
+        "تواصل",
+        "منين",
+        "channel",
+        "contact",
+        "where",
+        "reach"
+      ],
+      "evidence_fragments": [
+        "المساعدة > محادثة الدعم",
+        "support@devx.example"
+      ],
+      "renderings": {
+        "ar-EG": "في ديمو ⁦devX support hub⁩ تقدر توصل للدعم من المسار الوهمي «المساعدة > محادثة الدعم» أو من البريد الوهمي ⁦support@devx.example⁩. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية.",
+        "ar-MSA": "في العرض التجريبي لشركة ⁦devX support hub⁩ يمكن التواصل مع الدعم عبر المسار الوهمي «المساعدة > محادثة الدعم» أو البريد الوهمي ⁦support@devx.example⁩. البريد للتوضيح فقط وغير عامل، ولا توجد محادثة دعم متصلة في النسخة الحالية.",
+        "en": "In the ⁦devX support hub⁩ demo, support is described at the placeholder path Help > Support chat or at the placeholder email ⁦support@devx.example⁩. The email is illustrative only and not working, and no support chat is connected in this version."
+      }
+    },
+    {
+      "id": "fact-support-hours",
+      "policy_id": "demo-kb-001",
+      "topic": "support",
+      "facets": [
+        "hours"
+      ],
+      "keywords": [
+        "ساعات",
+        "مواعيد",
+        "امتي",
+        "وقت",
+        "اول رد",
+        "وقت الرد",
+        "hours",
+        "time",
+        "when",
+        "response"
+      ],
+      "evidence_fragments": [
+        "09:00",
+        "23:00",
+        "10 دقايق"
+      ],
+      "renderings": {
+        "ar-EG": "ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة، وأول رد خلال 10 دقايق داخل الساعات دي. الرسالة اللي تيجي بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+        "ar-MSA": "ساعات الدعم اليومية من 09:00 حتى 23:00 بتوقيت القاهرة، وأول رد خلال 10 دقائق داخل هذه الساعات. الرسائل الواردة بعد 23:00 يبدأ التعامل معها الساعة 09:00 من اليوم التالي.",
+        "en": "Daily support hours are 09:00 to 23:00 Cairo time, with a first response within 10 minutes during those hours. Messages that arrive after 23:00 are handled from 09:00 the next day."
+      }
+    },
+    {
+      "id": "fact-order-scope",
+      "policy_id": "demo-kb-002",
+      "topic": "ordering",
+      "facets": [
+        "scope"
+      ],
+      "keywords": [
+        "القاهره",
+        "مدينه القاهره",
+        "امتي",
+        "ساعات",
+        "خدمه",
+        "cairo",
+        "area",
+        "hours",
+        "where",
+        "when",
+        "serve"
+      ],
+      "evidence_fragments": [
+        "القاهرة فقط",
+        "09:00",
+        "22:00"
+      ],
+      "renderings": {
+        "ar-EG": "الخدمة في ديمو ⁦devX support hub⁩ داخل مدينة القاهرة فقط، والطلبات يومياً من 09:00 لحد قبل 22:00.",
+        "ar-MSA": "الخدمة في عرض ⁦devX support hub⁩ التجريبي داخل مدينة القاهرة فقط، والطلبات يومياً من 09:00 حتى قبل 22:00.",
+        "en": "The ⁦devX support hub⁩ demo serves Cairo city only, with orders daily from 09:00 until before 22:00."
+      }
+    },
+    {
+      "id": "fact-order-minimum",
+      "policy_id": "demo-kb-002",
+      "topic": "ordering",
+      "facets": [
+        "price",
+        "minimum"
+      ],
+      "keywords": [
+        "حد ادني",
+        "اقل",
+        "سعر",
+        "ضريبه",
+        "رسوم خدمه",
+        "بقشيش",
+        "minimum",
+        "price",
+        "tax",
+        "service fee",
+        "tip"
+      ],
+      "evidence_fragments": [
+        "50 جنيه",
+        "شاملة الضرائب",
+        "مفيش رسوم خدمة"
+      ],
+      "renderings": {
+        "ar-EG": "الحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل، وكل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً.",
+        "ar-MSA": "الحد الأدنى لقيمة الطعام 50 جنيهاً قبل رسوم التوصيل، وكل الأسعار بالجنيه المصري وشاملة الضرائب، ولا توجد رسوم خدمة أو بقشيش مضاف تلقائياً.",
+        "en": "The minimum food value is 50 EGP before delivery fees. All prices are in Egyptian pounds and include tax, with no service fee or automatic tip."
+      }
+    },
+    {
+      "id": "fact-order-steps",
+      "policy_id": "demo-kb-002",
+      "topic": "ordering",
+      "facets": [
+        "steps"
+      ],
+      "keywords": [
+        "اعمل اوردر",
+        "اطلب اوردر",
+        "خطوات",
+        "ازاي",
+        "سله",
+        "منيو",
+        "تاكيد",
+        "place",
+        "how",
+        "steps",
+        "confirm",
+        "checkout"
+      ],
+      "evidence_fragments": [
+        "مطعم واحد",
+        "رقم أوردر تجريبي"
+      ],
+      "renderings": {
+        "ar-EG": "تعمل أوردر بالخطوات المكتوبة: اختار عنوان جوه القاهرة وأصناف من مطعم واحد، راجع السلة ووسيلة الدفع، وبعدين اضغط تأكيد. تأكيد الطلب يطلع رقم أوردر تجريبي، والخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً.",
+        "ar-MSA": "يمكن إنشاء الطلب بالخطوات المكتوبة: اختيار عنوان داخل القاهرة وأصناف من مطعم واحد، ثم مراجعة السلة ووسيلة الدفع، ثم التأكيد. تأكيد الطلب يُصدر رقم طلب تجريبياً، وهذه الخطوات سياسة مكتوبة وليست واجهة منفذة حالياً.",
+        "en": "The written ordering steps are: choose an address inside Cairo and items from one restaurant, review the basket and payment method, then confirm. Confirmation produces a demo order number; these are written policy steps, not an implemented screen."
+      }
+    },
+    {
+      "id": "fact-tracking-path",
+      "policy_id": "demo-kb-003",
+      "topic": "tracking",
+      "facets": [
+        "path",
+        "statuses"
+      ],
+      "keywords": [
+        "تابع",
+        "اتابع",
+        "حاله",
+        "تتبع",
+        "وصل",
+        "مندوب",
+        "track",
+        "status",
+        "where",
+        "courier",
+        "order details"
+      ],
+      "evidence_fragments": [
+        "طلباتي > تفاصيل الطلب",
+        "مع المندوب"
+      ],
+      "renderings": {
+        "ar-EG": "المتابعة المكتوبة في الديمو من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي».",
+        "ar-MSA": "المتابعة المكتوبة في العرض التجريبي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، قيد التحضير، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي».",
+        "en": "In the demo, tracking is described under My orders > Order details. The statuses in order are: received, restaurant accepted, preparing, with the courier, delivered; a cancelled order shows Cancelled."
+      }
+    },
+    {
+      "id": "fact-tracking-no-live",
+      "policy_id": "demo-kb-003",
+      "topic": "tracking",
+      "facets": [
+        "limitation"
+      ],
+      "keywords": [
+        "لحظي",
+        "دلوقتي",
+        "مكان",
+        "حدد",
+        "حالته",
+        "حالتها",
+        "بتاعه فين",
+        "live",
+        "now",
+        "location",
+        "real",
+        "actual",
+        "current"
+      ],
+      "evidence_fragments": [
+        "معندوش وصول لطلبات حقيقية",
+        "حتى لو اديته رقم أوردر"
+      ],
+      "renderings": {
+        "ar-EG": "المساعد بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر.",
+        "ar-MSA": "المساعد يشرح السياسة فقط، ولا يملك وصولاً إلى طلبات حقيقية أو حالات طلبات أو موقع مندوب لحظي، حتى لو تم إدخال رقم طلب.",
+        "en": "The assistant only explains the policy. It has no access to real orders, order states or live courier location, even if an order number is provided."
+      }
+    },
+    {
+      "id": "fact-delivery-fee",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "fee"
+      ],
+      "keywords": [
+        "رسوم",
+        "بكام",
+        "توصيل",
+        "سعر",
+        "fee",
+        "cost",
+        "delivery",
+        "how much",
+        "shipping"
+      ],
+      "evidence_fragments": [
+        "20 جنيه"
+      ],
+      "renderings": {
+        "ar-EG": "رسوم التوصيل العادية 20 جنيه لكل أوردر.",
+        "ar-MSA": "رسوم التوصيل العادية 20 جنيهاً لكل طلب.",
+        "en": "The standard delivery fee is 20 EGP per order."
+      }
+    },
+    {
+      "id": "fact-delivery-time",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "time"
+      ],
+      "keywords": [
+        "مده",
+        "قد ايه",
+        "وقت",
+        "يوصل",
+        "تسليم",
+        "دقيقه",
+        "تستغرق",
+        "duration",
+        "how long",
+        "time",
+        "arrive",
+        "minutes",
+        "eta",
+        "take"
+      ],
+      "evidence_fragments": [
+        "30",
+        "60 دقيقة",
+        "مش ضمان"
+      ],
+      "renderings": {
+        "ar-EG": "التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان.",
+        "ar-MSA": "التوصيل المتوقع من 30 إلى 60 دقيقة من وقت موافقة المطعم، وهذا تقدير وليس ضماناً.",
+        "en": "Expected delivery is 30 to 60 minutes from the time the restaurant accepts. This is an estimate, not a guarantee."
+      }
+    },
+    {
+      "id": "fact-delivery-late",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "delay"
+      ],
+      "keywords": [
+        "تاخير",
+        "اتاخر",
+        "عدت",
+        "تعويض",
+        "late",
+        "delay",
+        "compensation",
+        "after 60"
+      ],
+      "evidence_fragments": [
+        "60 دقيقة",
+        "استرداد تلقائي"
+      ],
+      "renderings": {
+        "ar-EG": "لو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض.",
+        "ar-MSA": "إذا تجاوز التوصيل 60 دقيقة، تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخر طلب وصل لا يمنح استرداداً تلقائياً أو تعويضاً.",
+        "en": "If delivery passes 60 minutes, contact the demo support channel to review the case. A delay after the order arrives does not by itself trigger an automatic refund or compensation."
+      }
+    },
+    {
+      "id": "fact-delivery-pro-free",
+      "policy_id": "demo-kb-004",
+      "topic": "delivery",
+      "facets": [
+        "pro"
+      ],
+      "keywords": [
+        "برو",
+        "مجاني",
+        "150",
+        "اشتراك",
+        "pro",
+        "free",
+        "member",
+        "subscription",
+        "plus"
+      ],
+      "evidence_fragments": [
+        "150 جنيه",
+        "الاشتراك يكون ساري"
+      ],
+      "renderings": {
+        "ar-EG": "عضو ⁦devX Plus⁩ ديمو ياخد توصيل مجاني بس لما قيمة الأكل توصل 150 جنيه أو أكتر والاشتراك يكون ساري.",
+        "ar-MSA": "عضو ⁦devX Plus⁩ (نسخة تجريبية) يحصل على توصيل مجاني فقط عندما تصل قيمة الطعام إلى 150 جنيهاً أو أكثر ويكون الاشتراك سارياً.",
+        "en": "A ⁦devX Plus (demo)⁩ member gets free delivery only when the food value reaches 150 EGP or more and the subscription is active."
+      }
+    },
+    {
+      "id": "fact-cancel-before",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "before_acceptance"
+      ],
+      "keywords": [
+        "قبل",
+        "before",
+        "بدون رسوم",
+        "no fees",
+        "free cancellation"
+      ],
+      "evidence_fragments": [
+        "قبل موافقة المطعم",
+        "بدون رسوم"
+      ],
+      "renderings": {
+        "ar-EG": "تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم.",
+        "ar-MSA": "يمكن إلغاء الطلب من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم.",
+        "en": "You can cancel the order from My orders > Order details > Cancel before the restaurant accepts, with no fees."
+      }
+    },
+    {
+      "id": "fact-cancel-after",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "after_acceptance"
+      ],
+      "keywords": [
+        "بعد",
+        "after",
+        "مفيش الغاء",
+        "cannot cancel",
+        "not allowed"
+      ],
+      "evidence_fragments": [
+        "بعد موافقة المطعم مفيش إلغاء"
+      ],
+      "renderings": {
+        "ar-EG": "بعد موافقة المطعم مفيش إلغاء بطلب العميل.",
+        "ar-MSA": "بعد موافقة المطعم لا يوجد إلغاء بطلب من العميل.",
+        "en": "After the restaurant accepts, the customer cannot cancel the order."
+      }
+    },
+    {
+      "id": "fact-cancel-refund",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "refund"
+      ],
+      "keywords": [
+        "يرجع",
+        "فلوس",
+        "المبلغ المدفوع",
+        "refund",
+        "money back",
+        "returned",
+        "get back"
+      ],
+      "evidence_fragments": [
+        "شامل رسوم التوصيل"
+      ],
+      "renderings": {
+        "ar-EG": "لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر شامل رسوم التوصيل المدفوعة فعلاً.",
+        "ar-MSA": "إذا ألغى المطعم أو الشركة الطلب، أو ألغاه العميل قبل الموافقة، يُرد كل المبلغ المدفوع للطلب شاملاً رسوم التوصيل المدفوعة فعلاً.",
+        "en": "If the restaurant or the company cancels the order, or the customer cancels before acceptance, the full amount paid for the order is returned, including delivery fees actually paid."
+      }
+    },
+    {
+      "id": "fact-cancel-cash",
+      "policy_id": "demo-kb-005",
+      "topic": "cancellation",
+      "facets": [
+        "cash",
+        "pro"
+      ],
+      "keywords": [
+        "كاش",
+        "cash",
+        "متدفعش",
+        "unpaid",
+        "nothing to refund"
+      ],
+      "evidence_fragments": [
+        "مفيش فلوس تترد",
+        "اشتراك devX Plus"
+      ],
+      "renderings": {
+        "ar-EG": "لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك devX Plus، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+        "ar-MSA": "إذا كان الطلب نقدياً ولم يُدفع بعد، فلا يوجد مبلغ يُرد ولا رسوم إلغاء. الاسترداد لا يشمل رسوم اشتراك devX Plus، ويتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+        "en": "For an unpaid cash order there is nothing to refund and no cancellation fee. The refund excludes devX Plus subscription fees and follows the payment method and refund timing policy."
+      }
+    },
+    {
+      "id": "fact-payment-methods",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "methods"
+      ],
+      "keywords": [
+        "كاش عند التسليم",
+        "فيزا",
+        "ماستركارد",
+        "محفظه موبايل",
+        "تقسيط",
+        "cash on delivery",
+        "visa",
+        "mastercard",
+        "mobile wallet",
+        "installment",
+        "accept cash",
+        "pay cash"
+      ],
+      "evidence_fragments": [
+        "كاش عند التسليم",
+        "Visa",
+        "MasterCard",
+        "مفيش محافظ موبايل أو تقسيط"
+      ],
+      "renderings": {
+        "ar-EG": "الديمو بيقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط.",
+        "ar-MSA": "يقبل العرض التجريبي الدفع نقداً عند التسليم أو مسبقاً ببطاقة Visa أو MasterCard بالجنيه المصري. لا توجد محافظ موبايل أو تقسيط.",
+        "en": "The demo accepts cash on delivery or prepayment by Visa or MasterCard in Egyptian pounds. There are no mobile wallets and no instalments."
+      }
+    },
+    {
+      "id": "fact-payment-wallet",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "wallet_balance"
+      ],
+      "keywords": [
+        "رصيد",
+        "رصيد المحفظه",
+        "محفظه",
+        "محافظ",
+        "استرداد كاش",
+        "سحب",
+        "balance",
+        "wallet",
+        "withdraw",
+        "credit"
+      ],
+      "evidence_fragments": [
+        "رصيد المحفظة التجريبية"
+      ],
+      "renderings": {
+        "ar-EG": "رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً.",
+        "ar-MSA": "رصيد المحفظة التجريبية الناتج عن استرداد نقدي يمكن خصمه من طلب طعام لاحق، والباقي نقداً أو ببطاقة؛ الرصيد بلا تاريخ انتهاء ولا يُسحب نقداً.",
+        "en": "The demo wallet balance produced by a cash refund can be used against a later food order, with the rest paid in cash or by card. The balance does not expire and cannot be withdrawn as cash."
+      }
+    },
+    {
+      "id": "fact-payment-pro-card",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "pro"
+      ],
+      "keywords": [
+        "اشتراك برو",
+        "برو كارت",
+        "بكارت فقط",
+        "subscription card",
+        "pro subscription",
+        "card only"
+      ],
+      "evidence_fragments": [
+        "بكارت فقط",
+        "مش من رصيد المحفظة"
+      ],
+      "renderings": {
+        "ar-EG": "اشتراك ⁦devX Plus⁩ ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة.",
+        "ar-MSA": "اشتراك ⁦devX Plus⁩ (نسخة تجريبية) يُدفع ببطاقة فقط وليس من رصيد المحفظة.",
+        "en": "The ⁦devX Plus (demo)⁩ subscription is paid by card only, not from wallet balance."
+      }
+    },
+    {
+      "id": "fact-payment-demo",
+      "policy_id": "demo-kb-006",
+      "topic": "payment",
+      "facets": [
+        "limitation"
+      ],
+      "keywords": [
+        "بوابه",
+        "منفذ",
+        "حقيقي",
+        "gateway",
+        "real",
+        "connected",
+        "payment gateway"
+      ],
+      "evidence_fragments": [
+        "بوابة دفع متصلة"
+      ],
+      "renderings": {
+        "ar-EG": "كل دي اختيارات وهمية، ومفيش بوابة دفع متصلة في النسخة الحالية.",
+        "ar-MSA": "كل هذه الخيارات وهمية، ولا توجد بوابة دفع متصلة في النسخة الحالية.",
+        "en": "These are fictional choices; no payment gateway is connected in this version."
+      }
+    },
+    {
+      "id": "fact-refund-missing",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "missing_item",
+        "amount"
+      ],
+      "keywords": [
+        "ناقص",
+        "تالف",
+        "غلط",
+        "صنف",
+        "قد ايه",
+        "خلال قد ايه",
+        "missing",
+        "damaged",
+        "wrong",
+        "item",
+        "how long",
+        "within"
+      ],
+      "evidence_fragments": [
+        "24 ساعة من التسليم",
+        "ثمن الصنف المتأثر فقط",
+        "مش رسوم التوصيل"
+      ],
+      "renderings": {
+        "ar-EG": "لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل.",
+        "ar-MSA": "إذا كان هناك صنف ناقص أو خاطئ أو تالف، فبلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يُرد ثمن الصنف المتأثر فقط شاملاً ضريبته، وليس رسوم التوصيل.",
+        "en": "For a missing, wrong or damaged item, report it within 24 hours of delivery. After support approval, only the affected item price is refunded including its tax, not the delivery fee."
+      }
+    },
+    {
+      "id": "fact-refund-not-delivered",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "not_delivered",
+        "amount"
+      ],
+      "keywords": [
+        "ماوصلش",
+        "لم يوصل",
+        "لم يسلم",
+        "الطلب كله",
+        "not delivered",
+        "whole order",
+        "never arrived",
+        "did not arrive"
+      ],
+      "evidence_fragments": [
+        "كل المبلغ المدفوع للأوردر",
+        "شامل التوصيل"
+      ],
+      "renderings": {
+        "ar-EG": "لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع.",
+        "ar-MSA": "إذا لم يصل الطلب بالكامل وأكد الدعم عدم تسليمه، يُرد كل المبلغ المدفوع للطلب شاملاً التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع.",
+        "en": "If the whole order was not delivered and support confirms it, the full amount paid for the order is refunded including delivery; report within 24 hours of the end of the maximum expected delivery time."
+      }
+    },
+    {
+      "id": "fact-refund-cancel",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "cancellation"
+      ],
+      "keywords": [
+        "الغاء",
+        "المطعم",
+        "الشركه",
+        "cancel",
+        "restaurant",
+        "company"
+      ],
+      "evidence_fragments": [
+        "إلغاء المطعم أو الشركة"
+      ],
+      "renderings": {
+        "ar-EG": "إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله.",
+        "ar-MSA": "إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يعيد المبلغ المدفوع للطلب كله.",
+        "en": "A restaurant or company cancellation, or a customer cancellation before restaurant acceptance, returns the full amount paid for the order."
+      }
+    },
+    {
+      "id": "fact-refund-exclusions",
+      "policy_id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "facets": [
+        "exclusions"
+      ],
+      "keywords": [
+        "الطعم",
+        "طعم الاكل",
+        "تاخير",
+        "تعويض",
+        "متدفعش",
+        "taste",
+        "delay",
+        "compensation",
+        "unpaid"
+      ],
+      "evidence_fragments": [
+        "مش أسباب استرداد",
+        "مفيش تعويض"
+      ],
+      "renderings": {
+        "ar-EG": "عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.",
+        "ar-MSA": "عدم الإعجاب بالطعم وحده، أو التأخر إذا وصل الطلب، ليسا سببين للاسترداد. لا يوجد تعويض إضافي على المبلغ المستحق، ولا يُرد مبلغ عن نقد لم يُدفع.",
+        "en": "Disliking the taste alone, or a delay after the order arrives, are not refund reasons. There is no extra compensation beyond the amount due, and no refund for cash that was not paid."
+      }
+    },
+    {
+      "id": "fact-refund-steps",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "steps"
+      ],
+      "keywords": [
+        "ازاي",
+        "خطوات",
+        "اقدم",
+        "صوره",
+        "how",
+        "steps",
+        "submit",
+        "photo",
+        "request a refund",
+        "apply"
+      ],
+      "evidence_fragments": [
+        "رقم الأوردر والسبب والصنف المتأثر"
+      ],
+      "renderings": {
+        "ar-EG": "لطلب استرداد وهمي في الديمو، افتح «المساعدة > محادثة الدعم» واكتب رقم الأوردر والسبب والصنف المتأثر. أرفق صورة للصنف الغلط أو التالف؛ الصنف الناقص مش محتاج صورة.",
+        "ar-MSA": "لطلب استرداد وهمي في العرض التجريبي، افتح «المساعدة > محادثة الدعم» واكتب رقم الطلب والسبب والصنف المتأثر. أرفق صورة للصنف الخاطئ أو التالف؛ الصنف الناقص لا يحتاج صورة.",
+        "en": "To request a demo refund, open Help > Support chat and write the order number, reason and affected item. Attach a photo for a wrong or damaged item; a missing item does not need one."
+      }
+    },
+    {
+      "id": "fact-refund-decision",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "decision_time"
+      ],
+      "keywords": [
+        "قرار",
+        "موافقه",
+        "امتي",
+        "decision",
+        "approval",
+        "how long",
+        "when"
+      ],
+      "evidence_fragments": [
+        "قرار الدعم خلال 24 ساعة"
+      ],
+      "renderings": {
+        "ar-EG": "قرار الدعم خلال 24 ساعة من تقديم البلاغ.",
+        "ar-MSA": "قرار الدعم خلال 24 ساعة من تقديم البلاغ.",
+        "en": "The support decision is made within 24 hours of submitting the report."
+      }
+    },
+    {
+      "id": "fact-refund-timing",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "timing",
+        "destination"
+      ],
+      "keywords": [
+        "ترجع فين",
+        "امتي",
+        "كارت",
+        "كاش",
+        "ايام عمل",
+        "where",
+        "how long",
+        "card",
+        "cash",
+        "business days",
+        "timing"
+      ],
+      "evidence_fragments": [
+        "5 أيام عمل",
+        "الأحد للخميس",
+        "24 ساعة تقويمية"
+      ],
+      "renderings": {
+        "ar-EG": "بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، من الأحد للخميس بدون الإجازات الرسمية؛ والكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ.",
+        "ar-MSA": "بعد الموافقة: الدفع بالبطاقة يُرد إلى نفس البطاقة خلال 5 أيام عمل، من الأحد إلى الخميس دون الإجازات الرسمية؛ والنقد المدفوع يُرد إلى رصيد المحفظة التجريبية خلال 24 ساعة تقويمية. تبدأ مواعيد المعالجة من الموافقة، لا من وقت البلاغ.",
+        "en": "After approval, card payments return to the same card within 5 business days, Sunday to Thursday excluding official holidays; paid cash returns to the demo wallet balance within 24 calendar hours. Processing time starts from approval, not from the report."
+      }
+    },
+    {
+      "id": "fact-refund-limits",
+      "policy_id": "demo-kb-008",
+      "topic": "refund_process",
+      "facets": [
+        "limitation"
+      ],
+      "keywords": [
+        "بنك",
+        "نقدي",
+        "منفذ",
+        "متدفعش",
+        "bank",
+        "cash payout",
+        "executed",
+        "unpaid",
+        "different bank"
+      ],
+      "evidence_fragments": [
+        "مفيش تحويل لبنك مختلف",
+        "مفيش استرداد مالي منفذ"
+      ],
+      "renderings": {
+        "ar-EG": "مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع، ومفيش استرداد مالي منفذ في البرنامج الحالي.",
+        "ar-MSA": "لا يوجد تحويل إلى بنك مختلف ولا رد نقدي. إذا لم يدفع المستخدم فلا يوجد مبلغ يُرد، ولا يوجد استرداد مالي منفذ في البرنامج الحالي.",
+        "en": "There is no transfer to a different bank and no cash payout. If the user did not pay, nothing is refunded, and no financial refund is executed in the current program."
+      }
+    },
+    {
+      "id": "fact-pro-price",
+      "policy_id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "facets": [
+        "price",
+        "billing"
+      ],
+      "keywords": [
+        "بكام",
+        "سعر",
+        "59",
+        "price",
+        "cost",
+        "per month",
+        "30 days"
+      ],
+      "evidence_fragments": [
+        "59 جنيه",
+        "30 يوم",
+        "اتلغى قبل الخصم القادم"
+      ],
+      "renderings": {
+        "ar-EG": "⁦devX Plus⁩ ديمو اشتراك وهمي بـ59 جنيه شامل الضرائب لكل 30 يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل 30 يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم، ومفيش فترة تجريبية مجانية.",
+        "ar-MSA": "⁦devX Plus⁩ (نسخة تجريبية) اشتراك وهمي بسعر 59 جنيهاً شاملاً الضرائب لكل 30 يوماً من لحظة التفعيل. الدفع ببطاقة فقط، والتجديد تلقائي كل 30 يوماً بالسعر نفسه ما لم يُلغ قبل الخصم القادم، ولا توجد فترة تجريبية مجانية.",
+        "en": "⁦devX Plus (demo)⁩ is a fictional subscription costing 59 EGP including tax per 30 days from activation. It is paid by card only and renews automatically every 30 days at the same price unless cancelled before the next charge; there is no free trial."
+      }
+    },
+    {
+      "id": "fact-pro-benefits",
+      "policy_id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "facets": [
+        "benefits"
+      ],
+      "keywords": [
+        "مميزات",
+        "مزايا",
+        "توصيل مجاني",
+        "150",
+        "benefits",
+        "free delivery",
+        "member",
+        "perks"
+      ],
+      "evidence_fragments": [
+        "150 جنيه",
+        "الاشتراك ساري",
+        "20 جنيه"
+      ],
+      "renderings": {
+        "ar-EG": "الاشتراك بيدي توصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون 150 جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من 150 جنيه عليه توصيل 20 جنيه.",
+        "ar-MSA": "يمنح الاشتراك توصيلاً مجانياً لعدد غير محدود من طلبات الطعام داخل القاهرة خلال ساعات الطلب، بشرط أن تبلغ قيمة الطعام قبل التوصيل 150 جنيهاً أو أكثر وأن يكون الاشتراك سارياً. الطلب الأقل من 150 جنيهاً عليه توصيل 20 جنيهاً.",
+        "en": "The subscription gives unlimited free delivery for food orders inside Cairo during order hours, provided the food value before delivery is 150 EGP or more and the subscription is active. Orders below 150 EGP pay a 20 EGP delivery fee."
+      }
+    },
+    {
+      "id": "fact-pro-limits",
+      "policy_id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "facets": [
+        "limits"
+      ],
+      "keywords": [
+        "خصم الاكل",
+        "حد ادني",
+        "اترفض",
+        "ينتهي",
+        "food discount",
+        "minimum",
+        "declined",
+        "ends",
+        "discount food"
+      ],
+      "evidence_fragments": [
+        "مش بيخصم سعر الأكل",
+        "كارت التجديد اترفض"
+      ],
+      "renderings": {
+        "ar-EG": "الاشتراك مش بيخصم سعر الأكل، والحد الأدنى العام للأوردر 50 جنيه. لو كارت التجديد اترفض، الاشتراك ينتهي بانتهاء الفترة الحالية ومفيش مزايا لحد شراء فترة جديدة.",
+        "ar-MSA": "الاشتراك لا يخصم سعر الطعام، والحد الأدنى العام للطلب 50 جنيهاً. إذا رُفضت بطاقة التجديد، ينتهي الاشتراك بانتهاء الفترة الحالية ولا توجد مزايا حتى شراء فترة جديدة.",
+        "en": "The subscription does not discount food prices, and the general order minimum is 50 EGP. If the renewal card is declined, the subscription ends with the current period and there are no benefits until a new period is purchased."
+      }
+    },
+    {
+      "id": "fact-pro-cancel",
+      "policy_id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "facets": [
+        "steps"
+      ],
+      "keywords": [
+        "الغي",
+        "الغاء",
+        "تجديد",
+        "ازاي",
+        "لغيت",
+        "الغيت",
+        "cancel",
+        "renewal",
+        "how",
+        "stop"
+      ],
+      "evidence_fragments": [
+        "إلغاء التجديد",
+        "المزايا تفضل"
+      ],
+      "renderings": {
+        "ar-EG": "لإلغاء تجديد ⁦devX Plus⁩ ديمو، استخدم «حسابي > devX Plus ديمو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ30 يوم المدفوعة.",
+        "ar-MSA": "لإلغاء تجديد ⁦devX Plus⁩ (نسخة تجريبية)، استخدم «حسابي > devX Plus ديمو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، وتبقى المزايا حتى انتهاء فترة الثلاثين يوماً المدفوعة.",
+        "en": "To cancel a ⁦devX Plus (demo)⁩ renewal, use My account > devX Plus (demo) > Cancel renewal at any time before the next charge. Cancellation stops the next charge only, and benefits continue until the paid 30-day period ends."
+      }
+    },
+    {
+      "id": "fact-pro-cancel-refund",
+      "policy_id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "facets": [
+        "refund"
+      ],
+      "keywords": [
+        "فلوس",
+        "يرجع",
+        "استرداد",
+        "نسبي",
+        "غرامه",
+        "refund",
+        "prorated",
+        "penalty",
+        "money"
+      ],
+      "evidence_fragments": [
+        "غير قابلة للاسترداد",
+        "مفيش رد نسبي",
+        "مفيش غرامة إلغاء"
+      ],
+      "renderings": {
+        "ar-EG": "رسوم الفترة الحالية 59 جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية، ومفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة.",
+        "ar-MSA": "رسوم الفترة الحالية 59 جنيهاً غير قابلة للاسترداد، ولا يوجد رد نسبي للأيام المتبقية، ولا غرامة إلغاء أو التزام بفترة إضافية. هذا المسار وصف لسياسة العرض التجريبي وليس شاشة اشتراك منفذة.",
+        "en": "The current period fee of 59 EGP is non-refundable, with no prorated refund for remaining days and no cancellation penalty or extra-term commitment. This path describes demo policy, not an implemented subscription screen."
+      }
+    },
+    {
+      "id": "fact-menu-availability-1",
+      "policy_id": "demo-kb-011",
+      "topic": "menu_availability",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "توافر أصناف المنيو",
+        "menu availability"
+      ],
+      "evidence_fragments": [
+        "الصنف اللي مش متاح بيتشال من الاختيارات قبل تأكيد الطلب في وصف الديمو."
+      ],
+      "renderings": {
+        "ar-EG": "الصنف اللي مش متاح بيتشال من الاختيارات قبل تأكيد الطلب في وصف الديمو.",
+        "ar-MSA": "يُستبعد الصنف غير المتاح من الاختيارات قبل تأكيد الطلب في وصف العرض التجريبي.",
+        "en": "In the demo description, unavailable items are excluded before order confirmation."
+      }
+    },
+    {
+      "id": "fact-menu-availability-2",
+      "policy_id": "demo-kb-011",
+      "topic": "menu_availability",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "توافر أصناف المنيو",
+        "menu availability"
+      ],
+      "evidence_fragments": [
+        "وجود الصنف في منيو الديمو مش تأكيد لتوافره في أي مطعم حقيقي."
+      ],
+      "renderings": {
+        "ar-EG": "وجود الصنف في منيو الديمو مش تأكيد لتوافره في أي مطعم حقيقي.",
+        "ar-MSA": "وجود الصنف في قائمة العرض التجريبي لا يؤكد توافره في مطعم حقيقي.",
+        "en": "An item in the demo menu does not confirm availability at a real restaurant."
+      }
+    },
+    {
+      "id": "fact-item-options-1",
+      "policy_id": "demo-kb-012",
+      "topic": "item_options",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "اختيارات الصنف",
+        "item options"
+      ],
+      "evidence_fragments": [
+        "اختيارات الصنف في الديمو مقصورة على الاختيارات المكتوبة في المنيو."
+      ],
+      "renderings": {
+        "ar-EG": "اختيارات الصنف في الديمو مقصورة على الاختيارات المكتوبة في المنيو.",
+        "ar-MSA": "تقتصر خيارات الصنف في العرض التجريبي على الخيارات المكتوبة في القائمة.",
+        "en": "Demo item options are limited to those written in the menu."
+      }
+    },
+    {
+      "id": "fact-item-options-2",
+      "policy_id": "demo-kb-012",
+      "topic": "item_options",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "اختيارات الصنف",
+        "item options"
+      ],
+      "evidence_fragments": [
+        "الملاحظات المكتوبة مش وعد بتنفيذ تعديل مش موجود في اختيارات الصنف."
+      ],
+      "renderings": {
+        "ar-EG": "الملاحظات المكتوبة مش وعد بتنفيذ تعديل مش موجود في اختيارات الصنف.",
+        "ar-MSA": "الملاحظات المكتوبة ليست وعداً بتنفيذ تعديل غير موجود في خيارات الصنف.",
+        "en": "Written notes do not promise a modification absent from the item options."
+      }
+    },
+    {
+      "id": "fact-basket-review-1",
+      "policy_id": "demo-kb-013",
+      "topic": "basket_review",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "مراجعة السلة",
+        "basket review"
+      ],
+      "evidence_fragments": [
+        "وصف الديمو بيطلب مراجعة الأصناف والكميات قبل تأكيد السلة."
+      ],
+      "renderings": {
+        "ar-EG": "وصف الديمو بيطلب مراجعة الأصناف والكميات قبل تأكيد السلة.",
+        "ar-MSA": "يتطلب وصف العرض التجريبي مراجعة الأصناف والكميات قبل تأكيد السلة.",
+        "en": "The demo description requires reviewing items and quantities before confirming the basket."
+      }
+    },
+    {
+      "id": "fact-basket-review-2",
+      "policy_id": "demo-kb-013",
+      "topic": "basket_review",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "مراجعة السلة",
+        "basket review"
+      ],
+      "evidence_fragments": [
+        "السلة المحفوظة في الوصف مش طلب مقبول من المطعم."
+      ],
+      "renderings": {
+        "ar-EG": "السلة المحفوظة في الوصف مش طلب مقبول من المطعم.",
+        "ar-MSA": "السلة المحفوظة في الوصف ليست طلباً مقبولاً من المطعم.",
+        "en": "A saved basket in the description is not a restaurant-accepted order."
+      }
+    },
+    {
+      "id": "fact-menu-prices-1",
+      "policy_id": "demo-kb-014",
+      "topic": "menu_prices",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "أسعار المنيو",
+        "menu prices"
+      ],
+      "evidence_fragments": [
+        "سعر الصنف المرجعي هو السعر المكتوب وقت تأكيد السلة التجريبية."
+      ],
+      "renderings": {
+        "ar-EG": "سعر الصنف المرجعي هو السعر المكتوب وقت تأكيد السلة التجريبية.",
+        "ar-MSA": "السعر المرجعي للصنف هو السعر المكتوب عند تأكيد السلة التجريبية.",
+        "en": "The reference item price is the written price at demo basket confirmation."
+      }
+    },
+    {
+      "id": "fact-menu-prices-2",
+      "policy_id": "demo-kb-014",
+      "topic": "menu_prices",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "أسعار المنيو",
+        "menu prices"
+      ],
+      "evidence_fragments": [
+        "صورة المنيو القديمة مش مرجع لتغيير سعر طلب مؤكد."
+      ],
+      "renderings": {
+        "ar-EG": "صورة المنيو القديمة مش مرجع لتغيير سعر طلب مؤكد.",
+        "ar-MSA": "صورة القائمة القديمة ليست مرجعاً لتغيير سعر طلب مؤكد.",
+        "en": "An old menu image is not authority to change the price of a confirmed order."
+      }
+    },
+    {
+      "id": "fact-coverage-boundary-1",
+      "policy_id": "demo-kb-015",
+      "topic": "coverage_boundary",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "حدود منطقة التوصيل",
+        "delivery boundary"
+      ],
+      "evidence_fragments": [
+        "عناوين القاهرة بس هي اللي ينطبق عليها وصف التوصيل في الديمو."
+      ],
+      "renderings": {
+        "ar-EG": "عناوين القاهرة بس هي اللي ينطبق عليها وصف التوصيل في الديمو.",
+        "ar-MSA": "ينطبق وصف التوصيل في العرض التجريبي على عناوين القاهرة فقط.",
+        "en": "The demo delivery description applies only to Cairo addresses."
+      }
+    },
+    {
+      "id": "fact-coverage-boundary-2",
+      "policy_id": "demo-kb-015",
+      "topic": "coverage_boundary",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "حدود منطقة التوصيل",
+        "delivery boundary"
+      ],
+      "evidence_fragments": [
+        "أي عنوان خارج القاهرة مالوش تسعيرة توصيل معتمدة في الديمو."
+      ],
+      "renderings": {
+        "ar-EG": "أي عنوان خارج القاهرة مالوش تسعيرة توصيل معتمدة في الديمو.",
+        "ar-MSA": "لا توجد تسعيرة توصيل معتمدة في العرض التجريبي لأي عنوان خارج القاهرة.",
+        "en": "The demo has no approved delivery price for an address outside Cairo."
+      }
+    },
+    {
+      "id": "fact-delivery-access-1",
+      "policy_id": "demo-kb-016",
+      "topic": "delivery_access",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "إرشادات دخول المبنى",
+        "building access"
+      ],
+      "evidence_fragments": [
+        "وصف العنوان ممكن يشمل الدور ورقم الشقة كإرشادات وصول بس."
+      ],
+      "renderings": {
+        "ar-EG": "وصف العنوان ممكن يشمل الدور ورقم الشقة كإرشادات وصول بس.",
+        "ar-MSA": "يمكن أن يتضمن وصف العنوان الطابق ورقم الشقة كإرشادات وصول فقط.",
+        "en": "An address description may include a floor and flat number as access instructions only."
+      }
+    },
+    {
+      "id": "fact-delivery-access-2",
+      "policy_id": "demo-kb-016",
+      "topic": "delivery_access",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "إرشادات دخول المبنى",
+        "building access"
+      ],
+      "evidence_fragments": [
+        "إرشادات دخول المبنى مش بتغيّر رسوم التوصيل القياسية."
+      ],
+      "renderings": {
+        "ar-EG": "إرشادات دخول المبنى مش بتغيّر رسوم التوصيل القياسية.",
+        "ar-MSA": "لا تغيّر إرشادات دخول المبنى رسوم التوصيل القياسية.",
+        "en": "Building access instructions do not change the standard delivery fee."
+      }
+    },
+    {
+      "id": "fact-eta-start-1",
+      "policy_id": "demo-kb-017",
+      "topic": "eta_start",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "بداية حساب وقت التوصيل",
+        "delivery estimate start"
+      ],
+      "evidence_fragments": [
+        "وقت التوصيل التقديري بيتحسب من قبول المطعم، مش من فتح السلة."
+      ],
+      "renderings": {
+        "ar-EG": "وقت التوصيل التقديري بيتحسب من قبول المطعم، مش من فتح السلة.",
+        "ar-MSA": "يُحسب وقت التوصيل التقديري من قبول المطعم، وليس من فتح السلة.",
+        "en": "The delivery estimate starts at restaurant acceptance, rather than when the basket is opened."
+      }
+    },
+    {
+      "id": "fact-eta-start-2",
+      "policy_id": "demo-kb-017",
+      "topic": "eta_start",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "بداية حساب وقت التوصيل",
+        "delivery estimate start"
+      ],
+      "evidence_fragments": [
+        "التقدير المكتوب مش وعد بميعاد وصول محدد بالدقيقة."
+      ],
+      "renderings": {
+        "ar-EG": "التقدير المكتوب مش وعد بميعاد وصول محدد بالدقيقة.",
+        "ar-MSA": "التقدير المكتوب ليس وعداً بموعد وصول محدد بالدقيقة.",
+        "en": "The written estimate is not a promise of arrival at a particular minute."
+      }
+    },
+    {
+      "id": "fact-delivery-receipt-1",
+      "policy_id": "demo-kb-018",
+      "topic": "delivery_receipt",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "ملخص رسوم التوصيل",
+        "delivery fee summary"
+      ],
+      "evidence_fragments": [
+        "ملخص الطلب التجريبي بيفصل قيمة الأكل عن رسوم التوصيل."
+      ],
+      "renderings": {
+        "ar-EG": "ملخص الطلب التجريبي بيفصل قيمة الأكل عن رسوم التوصيل.",
+        "ar-MSA": "يفصل ملخص الطلب التجريبي قيمة الطعام عن رسوم التوصيل.",
+        "en": "The demo order summary separates food value from delivery charges."
+      }
+    },
+    {
+      "id": "fact-delivery-receipt-2",
+      "policy_id": "demo-kb-018",
+      "topic": "delivery_receipt",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "ملخص رسوم التوصيل",
+        "delivery fee summary"
+      ],
+      "evidence_fragments": [
+        "إعفاء devX Plus المؤهل بيظهر كبند توصيل مجاني، مش خصم على الأكل."
+      ],
+      "renderings": {
+        "ar-EG": "إعفاء devX Plus المؤهل بيظهر كبند توصيل مجاني، مش خصم على الأكل.",
+        "ar-MSA": "يظهر إعفاء devX Plus المؤهل كبند توصيل مجاني، وليس خصماً على الطعام.",
+        "en": "An eligible devX Plus exemption appears as free delivery, rather than a food discount."
+      }
+    },
+    {
+      "id": "fact-status-meaning-1",
+      "policy_id": "demo-kb-019",
+      "topic": "status_meaning",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "معاني حالات الطلب",
+        "order status meanings"
+      ],
+      "evidence_fragments": [
+        "حالة التحضير في وصف الديمو معناها إن المطعم قبل الطلب وبيجهزه."
+      ],
+      "renderings": {
+        "ar-EG": "حالة التحضير في وصف الديمو معناها إن المطعم قبل الطلب وبيجهزه.",
+        "ar-MSA": "تعني حالة التحضير في وصف العرض التجريبي أن المطعم قبل الطلب ويجهزه.",
+        "en": "In the demo description, preparing means that the restaurant accepted the order and is preparing it."
+      }
+    },
+    {
+      "id": "fact-status-meaning-2",
+      "policy_id": "demo-kb-019",
+      "topic": "status_meaning",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "معاني حالات الطلب",
+        "order status meanings"
+      ],
+      "evidence_fragments": [
+        "حالة في الطريق مش موقع مباشر للمندوب."
+      ],
+      "renderings": {
+        "ar-EG": "حالة في الطريق مش موقع مباشر للمندوب.",
+        "ar-MSA": "حالة في الطريق ليست موقعاً مباشراً للمندوب.",
+        "en": "The on-the-way status is not a live courier location."
+      }
+    },
+    {
+      "id": "fact-delay-review-1",
+      "policy_id": "demo-kb-020",
+      "topic": "delay_review",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "مراجعة التأخير",
+        "delay review"
+      ],
+      "evidence_fragments": [
+        "لو المدة التقديرية القصوى عدت، وصف الديمو بيسمح بطلب مراجعة تأخير مكتوبة."
+      ],
+      "renderings": {
+        "ar-EG": "لو المدة التقديرية القصوى عدت، وصف الديمو بيسمح بطلب مراجعة تأخير مكتوبة.",
+        "ar-MSA": "عند تجاوز المدة التقديرية القصوى، يسمح وصف العرض التجريبي بطلب مراجعة مكتوبة للتأخير.",
+        "en": "After the maximum estimate passes, the demo description permits a written delay-review request."
+      }
+    },
+    {
+      "id": "fact-delay-review-2",
+      "policy_id": "demo-kb-020",
+      "topic": "delay_review",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "مراجعة التأخير",
+        "delay review"
+      ],
+      "evidence_fragments": [
+        "التأخير لوحده مش موافقة تلقائية على تعويض أو استرداد."
+      ],
+      "renderings": {
+        "ar-EG": "التأخير لوحده مش موافقة تلقائية على تعويض أو استرداد.",
+        "ar-MSA": "التأخير وحده ليس موافقة تلقائية على تعويض أو استرداد.",
+        "en": "Delay alone is not automatic approval of compensation or a refund."
+      }
+    },
+    {
+      "id": "fact-status-history-1",
+      "policy_id": "demo-kb-021",
+      "topic": "status_history",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "سجل الحالات",
+        "status history"
+      ],
+      "evidence_fragments": [
+        "سجل الحالات في الديمو بيوضح ترتيب مراحل الطلب الموصوفة."
+      ],
+      "renderings": {
+        "ar-EG": "سجل الحالات في الديمو بيوضح ترتيب مراحل الطلب الموصوفة.",
+        "ar-MSA": "يوضح سجل الحالات في العرض التجريبي ترتيب مراحل الطلب الموصوفة.",
+        "en": "The demo status history describes the sequence of order stages."
+      }
+    },
+    {
+      "id": "fact-status-history-2",
+      "policy_id": "demo-kb-021",
+      "topic": "status_history",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "سجل الحالات",
+        "status history"
+      ],
+      "evidence_fragments": [
+        "ترتيب الحالات مش إثبات لحدوث طلب حقيقي."
+      ],
+      "renderings": {
+        "ar-EG": "ترتيب الحالات مش إثبات لحدوث طلب حقيقي.",
+        "ar-MSA": "ترتيب الحالات ليس إثباتاً لحدوث طلب حقيقي.",
+        "en": "The status sequence is not proof that a real order occurred."
+      }
+    },
+    {
+      "id": "fact-nondelivery-distinction-1",
+      "policy_id": "demo-kb-022",
+      "topic": "nondelivery_distinction",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "الفرق بين التأخير وعدم التسليم",
+        "delay versus nondelivery"
+      ],
+      "evidence_fragments": [
+        "حالة في الطريق لوحدها مش إثبات إن الطلب كله ما اتسلمش."
+      ],
+      "renderings": {
+        "ar-EG": "حالة في الطريق لوحدها مش إثبات إن الطلب كله ما اتسلمش.",
+        "ar-MSA": "حالة في الطريق وحدها لا تثبت عدم تسليم الطلب بالكامل.",
+        "en": "An on-the-way status alone does not establish total nondelivery."
+      }
+    },
+    {
+      "id": "fact-nondelivery-distinction-2",
+      "policy_id": "demo-kb-022",
+      "topic": "nondelivery_distinction",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "الفرق بين التأخير وعدم التسليم",
+        "delay versus nondelivery"
+      ],
+      "evidence_fragments": [
+        "استرداد عدم التسليم محتاج تأكيد الحالة حسب سياسة الاسترداد المعتمدة."
+      ],
+      "renderings": {
+        "ar-EG": "استرداد عدم التسليم محتاج تأكيد الحالة حسب سياسة الاسترداد المعتمدة.",
+        "ar-MSA": "يتطلب استرداد عدم التسليم تأكيد الحالة وفق سياسة الاسترداد المعتمدة.",
+        "en": "A nondelivery refund requires confirmation under the approved refund policy."
+      }
+    },
+    {
+      "id": "fact-missing-evidence-1",
+      "policy_id": "demo-kb-023",
+      "topic": "missing_evidence",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "إثبات الصنف الناقص",
+        "missing item evidence"
+      ],
+      "evidence_fragments": [
+        "بلاغ الصنف الناقص في وصف الديمو بيحدد اسم الصنف والكمية الناقصة."
+      ],
+      "renderings": {
+        "ar-EG": "بلاغ الصنف الناقص في وصف الديمو بيحدد اسم الصنف والكمية الناقصة.",
+        "ar-MSA": "يحدد بلاغ الصنف الناقص في وصف العرض التجريبي اسم الصنف والكمية الناقصة.",
+        "en": "A demo missing-item report identifies the item name and missing quantity."
+      }
+    },
+    {
+      "id": "fact-missing-evidence-2",
+      "policy_id": "demo-kb-023",
+      "topic": "missing_evidence",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "إثبات الصنف الناقص",
+        "missing item evidence"
+      ],
+      "evidence_fragments": [
+        "بلاغ الصنف الناقص مش محتاج صورة للصنف اللي مش موجود."
+      ],
+      "renderings": {
+        "ar-EG": "بلاغ الصنف الناقص مش محتاج صورة للصنف اللي مش موجود.",
+        "ar-MSA": "لا يتطلب بلاغ الصنف الناقص صورة للصنف غير الموجود.",
+        "en": "A missing-item report does not require a photo of the absent item."
+      }
+    },
+    {
+      "id": "fact-wrong-evidence-1",
+      "policy_id": "demo-kb-024",
+      "topic": "wrong_evidence",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "إثبات الصنف الغلط",
+        "wrong item evidence"
+      ],
+      "evidence_fragments": [
+        "بلاغ الصنف الغلط بيوصف الفرق بين المطلوب والمستلم."
+      ],
+      "renderings": {
+        "ar-EG": "بلاغ الصنف الغلط بيوصف الفرق بين المطلوب والمستلم.",
+        "ar-MSA": "يصف بلاغ الصنف الخطأ الفرق بين المطلوب والمستلم.",
+        "en": "A wrong-item report describes the difference between the ordered and received items."
+      }
+    },
+    {
+      "id": "fact-wrong-evidence-2",
+      "policy_id": "demo-kb-024",
+      "topic": "wrong_evidence",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "إثبات الصنف الغلط",
+        "wrong item evidence"
+      ],
+      "evidence_fragments": [
+        "مراجعة الصنف الغلط محتاجة صورة للصنف المستلم حسب سياسة البلاغات."
+      ],
+      "renderings": {
+        "ar-EG": "مراجعة الصنف الغلط محتاجة صورة للصنف المستلم حسب سياسة البلاغات.",
+        "ar-MSA": "تتطلب مراجعة الصنف الخطأ صورة للصنف المستلم وفق سياسة البلاغات.",
+        "en": "Wrong-item review requires a photo of the received item under the reporting policy."
+      }
+    },
+    {
+      "id": "fact-damage-evidence-1",
+      "policy_id": "demo-kb-025",
+      "topic": "damage_evidence",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "إثبات الصنف التالف",
+        "damaged item evidence"
+      ],
+      "evidence_fragments": [
+        "بلاغ التلف بيوصف التلف الظاهر في الصنف أو عبوته."
+      ],
+      "renderings": {
+        "ar-EG": "بلاغ التلف بيوصف التلف الظاهر في الصنف أو عبوته.",
+        "ar-MSA": "يصف بلاغ التلف الضرر الظاهر في الصنف أو عبوته.",
+        "en": "A damage report describes visible damage to the item or its packaging."
+      }
+    },
+    {
+      "id": "fact-damage-evidence-2",
+      "policy_id": "demo-kb-025",
+      "topic": "damage_evidence",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "إثبات الصنف التالف",
+        "damaged item evidence"
+      ],
+      "evidence_fragments": [
+        "مراجعة الصنف التالف محتاجة صورة، ومش معناها ضمان سلامة الأكل."
+      ],
+      "renderings": {
+        "ar-EG": "مراجعة الصنف التالف محتاجة صورة، ومش معناها ضمان سلامة الأكل.",
+        "ar-MSA": "تتطلب مراجعة الصنف التالف صورة، ولا تعني ضمان سلامة الطعام.",
+        "en": "Damaged-item review requires a photo and does not guarantee food safety."
+      }
+    },
+    {
+      "id": "fact-affected-quantity-1",
+      "policy_id": "demo-kb-026",
+      "topic": "affected_quantity",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "الكمية المتأثرة",
+        "affected quantity"
+      ],
+      "evidence_fragments": [
+        "لو جزء من كمية الصنف اتأثر، المراجعة بتقتصر على الكمية المتأثرة المؤكدة."
+      ],
+      "renderings": {
+        "ar-EG": "لو جزء من كمية الصنف اتأثر، المراجعة بتقتصر على الكمية المتأثرة المؤكدة.",
+        "ar-MSA": "إذا تأثر جزء من كمية الصنف، تقتصر المراجعة على الكمية المتأثرة المؤكدة.",
+        "en": "If only part of an item quantity is affected, review is limited to the confirmed affected quantity."
+      }
+    },
+    {
+      "id": "fact-affected-quantity-2",
+      "policy_id": "demo-kb-026",
+      "topic": "affected_quantity",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "الكمية المتأثرة",
+        "affected quantity"
+      ],
+      "evidence_fragments": [
+        "الأصناف السليمة مش بتدخل تلقائياً في استرداد مشكلة صنف تاني."
+      ],
+      "renderings": {
+        "ar-EG": "الأصناف السليمة مش بتدخل تلقائياً في استرداد مشكلة صنف تاني.",
+        "ar-MSA": "لا تُدرج الأصناف السليمة تلقائياً في استرداد مشكلة صنف آخر.",
+        "en": "Unaffected items are not automatically included in a refund for another item."
+      }
+    },
+    {
+      "id": "fact-cancel-boundary-1",
+      "policy_id": "demo-kb-027",
+      "topic": "cancel_boundary",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "حد فاصل الإلغاء",
+        "cancellation boundary"
+      ],
+      "evidence_fragments": [
+        "حالة قبول المطعم هي الحد الفاصل لتوافر إلغاء العميل في الوصف."
+      ],
+      "renderings": {
+        "ar-EG": "حالة قبول المطعم هي الحد الفاصل لتوافر إلغاء العميل في الوصف.",
+        "ar-MSA": "حالة قبول المطعم هي الحد الفاصل لتوافر إلغاء العميل في الوصف.",
+        "en": "Restaurant acceptance is the boundary for customer cancellation in the description."
+      }
+    },
+    {
+      "id": "fact-cancel-boundary-2",
+      "policy_id": "demo-kb-027",
+      "topic": "cancel_boundary",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "حد فاصل الإلغاء",
+        "cancellation boundary"
+      ],
+      "evidence_fragments": [
+        "إرسال رسالة إلغاء بعد القبول مش بيعيد إتاحة الإلغاء."
+      ],
+      "renderings": {
+        "ar-EG": "إرسال رسالة إلغاء بعد القبول مش بيعيد إتاحة الإلغاء.",
+        "ar-MSA": "لا تعيد رسالة إلغاء بعد القبول إتاحة الإلغاء.",
+        "en": "Sending a cancellation message after acceptance does not restore cancellation eligibility."
+      }
+    },
+    {
+      "id": "fact-cancel-confirmation-1",
+      "policy_id": "demo-kb-028",
+      "topic": "cancel_confirmation",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "تأكيد الإلغاء",
+        "cancellation confirmation"
+      ],
+      "evidence_fragments": [
+        "طلب الإلغاء في الوصف مش هو نفسه تأكيد إتمام الإلغاء."
+      ],
+      "renderings": {
+        "ar-EG": "طلب الإلغاء في الوصف مش هو نفسه تأكيد إتمام الإلغاء.",
+        "ar-MSA": "طلب الإلغاء في الوصف ليس تأكيداً لإتمام الإلغاء.",
+        "en": "A cancellation request in the description is not confirmation that cancellation completed."
+      }
+    },
+    {
+      "id": "fact-cancel-confirmation-2",
+      "policy_id": "demo-kb-028",
+      "topic": "cancel_confirmation",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "تأكيد الإلغاء",
+        "cancellation confirmation"
+      ],
+      "evidence_fragments": [
+        "المساعد بيشرح التأكيد المكتوب ومش بيصدر تأكيد إلغاء حقيقي."
+      ],
+      "renderings": {
+        "ar-EG": "المساعد بيشرح التأكيد المكتوب ومش بيصدر تأكيد إلغاء حقيقي.",
+        "ar-MSA": "يشرح المساعد التأكيد المكتوب ولا يصدر تأكيد إلغاء حقيقياً.",
+        "en": "The assistant explains written confirmation and does not issue a real cancellation confirmation."
+      }
+    },
+    {
+      "id": "fact-restaurant-cancel-1",
+      "policy_id": "demo-kb-029",
+      "topic": "restaurant_cancel",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "إلغاء المطعم",
+        "restaurant cancellation"
+      ],
+      "evidence_fragments": [
+        "إلغاء المطعم المؤكد بيتراجع حسب قواعد استرداد الإلغاء المعتمدة."
+      ],
+      "renderings": {
+        "ar-EG": "إلغاء المطعم المؤكد بيتراجع حسب قواعد استرداد الإلغاء المعتمدة.",
+        "ar-MSA": "تُراجع حالة إلغاء المطعم المؤكدة وفق قواعد استرداد الإلغاء المعتمدة.",
+        "en": "Confirmed restaurant cancellation is reviewed under the approved cancellation-refund rules."
+      }
+    },
+    {
+      "id": "fact-restaurant-cancel-2",
+      "policy_id": "demo-kb-029",
+      "topic": "restaurant_cancel",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "إلغاء المطعم",
+        "restaurant cancellation"
+      ],
+      "evidence_fragments": [
+        "مشكلة في صنف لوحدها مش دليل إن المطعم لغى الطلب كله."
+      ],
+      "renderings": {
+        "ar-EG": "مشكلة في صنف لوحدها مش دليل إن المطعم لغى الطلب كله.",
+        "ar-MSA": "مشكلة في صنف وحدها لا تثبت أن المطعم ألغى الطلب كله.",
+        "en": "An item problem alone does not establish that the restaurant cancelled the whole order."
+      }
+    },
+    {
+      "id": "fact-cancel-subscription-separation-1",
+      "policy_id": "demo-kb-030",
+      "topic": "cancel_subscription_separation",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "فصل إلغاء الطلب عن الاشتراك",
+        "order and subscription cancellation"
+      ],
+      "evidence_fragments": [
+        "إلغاء طلب أكل مش بيلغي تجديد devX Plus."
+      ],
+      "renderings": {
+        "ar-EG": "إلغاء طلب أكل مش بيلغي تجديد devX Plus.",
+        "ar-MSA": "لا يلغي إلغاء طلب طعام تجديد devX Plus.",
+        "en": "Cancelling a food order does not cancel devX Plus renewal."
+      }
+    },
+    {
+      "id": "fact-cancel-subscription-separation-2",
+      "policy_id": "demo-kb-030",
+      "topic": "cancel_subscription_separation",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "فصل إلغاء الطلب عن الاشتراك",
+        "order and subscription cancellation"
+      ],
+      "evidence_fragments": [
+        "إلغاء تجديد devX Plus مش بيلغي طلب أكل قائم."
+      ],
+      "renderings": {
+        "ar-EG": "إلغاء تجديد devX Plus مش بيلغي طلب أكل قائم.",
+        "ar-MSA": "لا يلغي إلغاء تجديد devX Plus طلب طعام قائماً.",
+        "en": "Cancelling devX Plus renewal does not cancel an existing food order."
+      }
+    },
+    {
+      "id": "fact-refund-reference-1",
+      "policy_id": "demo-kb-031",
+      "topic": "refund_reference",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "مرجع الاسترداد",
+        "refund reference"
+      ],
+      "evidence_fragments": [
+        "وصف قرار الاسترداد بيفصل المبلغ المعتمد عن موعد وصوله."
+      ],
+      "renderings": {
+        "ar-EG": "وصف قرار الاسترداد بيفصل المبلغ المعتمد عن موعد وصوله.",
+        "ar-MSA": "يفصل وصف قرار الاسترداد المبلغ المعتمد عن موعد وصوله.",
+        "en": "The refund decision description distinguishes the approved amount from its arrival time."
+      }
+    },
+    {
+      "id": "fact-refund-reference-2",
+      "policy_id": "demo-kb-031",
+      "topic": "refund_reference",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "مرجع الاسترداد",
+        "refund reference"
+      ],
+      "evidence_fragments": [
+        "رقم مرجع مكتوب في مثال مش إثبات إن استرداد حقيقي اتنفذ."
+      ],
+      "renderings": {
+        "ar-EG": "رقم مرجع مكتوب في مثال مش إثبات إن استرداد حقيقي اتنفذ.",
+        "ar-MSA": "رقم مرجع مكتوب في مثال ليس إثباتاً لتنفيذ استرداد حقيقي.",
+        "en": "A reference number in an example is not proof that a real refund was executed."
+      }
+    },
+    {
+      "id": "fact-payment-retry-1",
+      "policy_id": "demo-kb-032",
+      "topic": "payment_retry",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "إعادة محاولة الدفع",
+        "payment retry"
+      ],
+      "evidence_fragments": [
+        "في وصف الديمو، فشل محاولة دفع مش تأكيد لقبول الطلب."
+      ],
+      "renderings": {
+        "ar-EG": "في وصف الديمو، فشل محاولة دفع مش تأكيد لقبول الطلب.",
+        "ar-MSA": "في وصف العرض التجريبي، فشل محاولة الدفع ليس تأكيداً لقبول الطلب.",
+        "en": "In the demo description, a failed payment attempt does not confirm order acceptance."
+      }
+    },
+    {
+      "id": "fact-payment-retry-2",
+      "policy_id": "demo-kb-032",
+      "topic": "payment_retry",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "إعادة محاولة الدفع",
+        "payment retry"
+      ],
+      "evidence_fragments": [
+        "المساعد مش بيحدد إذا كان البنك خصم مبلغ فعلي من حساب المستخدم."
+      ],
+      "renderings": {
+        "ar-EG": "المساعد مش بيحدد إذا كان البنك خصم مبلغ فعلي من حساب المستخدم.",
+        "ar-MSA": "لا يحدد المساعد ما إذا كان البنك خصم مبلغاً فعلياً من حساب المستخدم.",
+        "en": "The assistant cannot determine whether a bank actually debited a user account."
+      }
+    },
+    {
+      "id": "fact-wallet-use-1",
+      "policy_id": "demo-kb-033",
+      "topic": "wallet_use",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "استخدام رصيد الاسترداد",
+        "refund credit use"
+      ],
+      "evidence_fragments": [
+        "رصيد الاسترداد الداخلي الموصوف بيتستخدم لقيمة الأكل بس."
+      ],
+      "renderings": {
+        "ar-EG": "رصيد الاسترداد الداخلي الموصوف بيتستخدم لقيمة الأكل بس.",
+        "ar-MSA": "يُستخدم رصيد الاسترداد الداخلي الموصوف لقيمة الطعام فقط.",
+        "en": "The described internal refund credit is usable for food value only."
+      }
+    },
+    {
+      "id": "fact-wallet-use-2",
+      "policy_id": "demo-kb-033",
+      "topic": "wallet_use",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "استخدام رصيد الاسترداد",
+        "refund credit use"
+      ],
+      "evidence_fragments": [
+        "رصيد الاسترداد مش وسيلة لسحب نقدي أو تحويل لحساب تاني."
+      ],
+      "renderings": {
+        "ar-EG": "رصيد الاسترداد مش وسيلة لسحب نقدي أو تحويل لحساب تاني.",
+        "ar-MSA": "رصيد الاسترداد ليس وسيلة للسحب النقدي أو التحويل إلى حساب آخر.",
+        "en": "Refund credit cannot be withdrawn as cash or transferred to another account."
+      }
+    },
+    {
+      "id": "fact-voucher-eligibility-1",
+      "policy_id": "demo-kb-034",
+      "topic": "voucher_eligibility",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "أهلية القسيمة",
+        "voucher eligibility"
+      ],
+      "evidence_fragments": [
+        "القسيمة الخيالية بتطبق على أصناف الأكل المكتوب إنها مؤهلة في وصف العرض بس."
+      ],
+      "renderings": {
+        "ar-EG": "القسيمة الخيالية بتطبق على أصناف الأكل المكتوب إنها مؤهلة في وصف العرض بس.",
+        "ar-MSA": "تطبق القسيمة الخيالية فقط على أصناف الطعام المحددة كمؤهلة في وصف العرض.",
+        "en": "A fictional voucher applies only to food items marked eligible in its offer description."
+      }
+    },
+    {
+      "id": "fact-voucher-eligibility-2",
+      "policy_id": "demo-kb-034",
+      "topic": "voucher_eligibility",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "أهلية القسيمة",
+        "voucher eligibility"
+      ],
+      "evidence_fragments": [
+        "وجود مثال لقسيمة مش معناه إن فيه كود حقيقي قابل للاستخدام."
+      ],
+      "renderings": {
+        "ar-EG": "وجود مثال لقسيمة مش معناه إن فيه كود حقيقي قابل للاستخدام.",
+        "ar-MSA": "وجود مثال لقسيمة لا يعني وجود رمز حقيقي قابل للاستخدام.",
+        "en": "A voucher example does not imply that a real redeemable code exists."
+      }
+    },
+    {
+      "id": "fact-voucher-stacking-1",
+      "policy_id": "demo-kb-035",
+      "topic": "voucher_stacking",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "جمع القسائم",
+        "voucher stacking"
+      ],
+      "evidence_fragments": [
+        "وصف العرض التجريبي بيسمح بقسيمة أكل واحدة لكل طلب."
+      ],
+      "renderings": {
+        "ar-EG": "وصف العرض التجريبي بيسمح بقسيمة أكل واحدة لكل طلب.",
+        "ar-MSA": "يسمح وصف العرض التجريبي بقسيمة طعام واحدة لكل طلب.",
+        "en": "The demo offer description permits one food voucher per order."
+      }
+    },
+    {
+      "id": "fact-voucher-stacking-2",
+      "policy_id": "demo-kb-035",
+      "topic": "voucher_stacking",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "جمع القسائم",
+        "voucher stacking"
+      ],
+      "evidence_fragments": [
+        "ماينفعش تجمع قسيمتين أكل على نفس السلة في الوصف."
+      ],
+      "renderings": {
+        "ar-EG": "ماينفعش تجمع قسيمتين أكل على نفس السلة في الوصف.",
+        "ar-MSA": "لا يجوز جمع قسيمتي طعام على السلة نفسها في الوصف.",
+        "en": "Two food vouchers cannot be combined on the same basket in the description."
+      }
+    },
+    {
+      "id": "fact-voucher-expiry-1",
+      "policy_id": "demo-kb-036",
+      "topic": "voucher_expiry",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "صلاحية القسيمة",
+        "voucher expiry"
+      ],
+      "evidence_fragments": [
+        "صلاحية القسيمة الخيالية بتنتهي عند الموعد المكتوب في وصفها بتوقيت القاهرة."
+      ],
+      "renderings": {
+        "ar-EG": "صلاحية القسيمة الخيالية بتنتهي عند الموعد المكتوب في وصفها بتوقيت القاهرة.",
+        "ar-MSA": "تنتهي صلاحية القسيمة الخيالية عند الموعد المكتوب في وصفها بتوقيت القاهرة.",
+        "en": "A fictional voucher expires at the deadline written in its description, in Cairo time."
+      }
+    },
+    {
+      "id": "fact-voucher-expiry-2",
+      "policy_id": "demo-kb-036",
+      "topic": "voucher_expiry",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "صلاحية القسيمة",
+        "voucher expiry"
+      ],
+      "evidence_fragments": [
+        "وصف الديمو مفيهوش تمديد تلقائي لصلاحية القسيمة."
+      ],
+      "renderings": {
+        "ar-EG": "وصف الديمو مفيهوش تمديد تلقائي لصلاحية القسيمة.",
+        "ar-MSA": "لا يتضمن وصف العرض التجريبي تمديداً تلقائياً لصلاحية القسيمة.",
+        "en": "The demo description provides no automatic voucher-expiry extension."
+      }
+    },
+    {
+      "id": "fact-voucher-refund-basis-1",
+      "policy_id": "demo-kb-037",
+      "topic": "voucher_refund_basis",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "أساس استرداد القسيمة",
+        "voucher refund basis"
+      ],
+      "evidence_fragments": [
+        "لو فيه خصم قسيمة خيالي، الاسترداد المؤهل بيتحسب على المبلغ المدفوع فعلاً للصنف."
+      ],
+      "renderings": {
+        "ar-EG": "لو فيه خصم قسيمة خيالي، الاسترداد المؤهل بيتحسب على المبلغ المدفوع فعلاً للصنف.",
+        "ar-MSA": "عند وجود خصم قسيمة خيالي، يُحسب الاسترداد المؤهل على المبلغ المدفوع فعلاً للصنف.",
+        "en": "With a fictional voucher discount, an eligible item refund is based on the amount actually paid for that item."
+      }
+    },
+    {
+      "id": "fact-voucher-refund-basis-2",
+      "policy_id": "demo-kb-037",
+      "topic": "voucher_refund_basis",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "أساس استرداد القسيمة",
+        "voucher refund basis"
+      ],
+      "evidence_fragments": [
+        "قيمة الخصم نفسها مش مبلغ نقدي قابل للاسترداد."
+      ],
+      "renderings": {
+        "ar-EG": "قيمة الخصم نفسها مش مبلغ نقدي قابل للاسترداد.",
+        "ar-MSA": "قيمة الخصم نفسها ليست مبلغاً نقدياً قابلاً للاسترداد.",
+        "en": "The discount value itself is not refundable cash."
+      }
+    },
+    {
+      "id": "fact-voucher-plus-1",
+      "policy_id": "demo-kb-038",
+      "topic": "voucher_plus",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "القسيمة مع devX Plus",
+        "voucher with devX Plus"
+      ],
+      "evidence_fragments": [
+        "خصم قسيمة الأكل ما بيقللش قيمة الأكل المستخدمة لاختبار حد توصيل devX Plus المجاني."
+      ],
+      "renderings": {
+        "ar-EG": "خصم قسيمة الأكل ما بيقللش قيمة الأكل المستخدمة لاختبار حد توصيل devX Plus المجاني.",
+        "ar-MSA": "لا يقلل خصم قسيمة الطعام قيمة الطعام المستخدمة لاختبار حد التوصيل المجاني في devX Plus.",
+        "en": "A food voucher discount does not reduce the food value used to test the devX Plus free-delivery threshold."
+      }
+    },
+    {
+      "id": "fact-voucher-plus-2",
+      "policy_id": "demo-kb-038",
+      "topic": "voucher_plus",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "القسيمة مع devX Plus",
+        "voucher with devX Plus"
+      ],
+      "evidence_fragments": [
+        "القسيمة مش بديل لاشتراك devX Plus نشط."
+      ],
+      "renderings": {
+        "ar-EG": "القسيمة مش بديل لاشتراك devX Plus نشط.",
+        "ar-MSA": "القسيمة ليست بديلاً عن اشتراك devX Plus نشط.",
+        "en": "A voucher is not a substitute for an active devX Plus subscription."
+      }
+    },
+    {
+      "id": "fact-plus-activation-1",
+      "policy_id": "demo-kb-039",
+      "topic": "plus_activation",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "بداية مزايا devX Plus",
+        "devX Plus benefit start"
+      ],
+      "evidence_fragments": [
+        "في الوصف، المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت."
+      ],
+      "renderings": {
+        "ar-EG": "في الوصف، المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت.",
+        "ar-MSA": "في الوصف، تبدأ المزايا بعد تأكيد سداد فترة الاشتراك بالبطاقة.",
+        "en": "In the description, benefits start after card payment for the subscription period is confirmed."
+      }
+    },
+    {
+      "id": "fact-plus-activation-2",
+      "policy_id": "demo-kb-039",
+      "topic": "plus_activation",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "بداية مزايا devX Plus",
+        "devX Plus benefit start"
+      ],
+      "evidence_fragments": [
+        "مجرد اختيار الاشتراك مش بيفعّل مزايا قبل السداد المؤكد."
+      ],
+      "renderings": {
+        "ar-EG": "مجرد اختيار الاشتراك مش بيفعّل مزايا قبل السداد المؤكد.",
+        "ar-MSA": "مجرد اختيار الاشتراك لا يفعّل المزايا قبل السداد المؤكد.",
+        "en": "Selecting the subscription does not activate benefits before confirmed payment."
+      }
+    },
+    {
+      "id": "fact-plus-eligibility-1",
+      "policy_id": "demo-kb-040",
+      "topic": "plus_eligibility",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "اختبار أهلية توصيل devX Plus",
+        "devX Plus delivery eligibility"
+      ],
+      "evidence_fragments": [
+        "أهلية التوصيل المجاني بتتراجع لكل طلب لوحده حسب نشاط الاشتراك وقيمة الأكل."
+      ],
+      "renderings": {
+        "ar-EG": "أهلية التوصيل المجاني بتتراجع لكل طلب لوحده حسب نشاط الاشتراك وقيمة الأكل.",
+        "ar-MSA": "تُراجع أهلية التوصيل المجاني لكل طلب على حدة وفق نشاط الاشتراك وقيمة الطعام.",
+        "en": "Free-delivery eligibility is checked separately for each order using subscription activity and food value."
+      }
+    },
+    {
+      "id": "fact-plus-eligibility-2",
+      "policy_id": "demo-kb-040",
+      "topic": "plus_eligibility",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "اختبار أهلية توصيل devX Plus",
+        "devX Plus delivery eligibility"
+      ],
+      "evidence_fragments": [
+        "قيمة طلب سابق مش بتتجمع مع الطلب الحالي لتحقيق الحد المؤهل."
+      ],
+      "renderings": {
+        "ar-EG": "قيمة طلب سابق مش بتتجمع مع الطلب الحالي لتحقيق الحد المؤهل.",
+        "ar-MSA": "لا تُجمع قيمة طلب سابق مع الطلب الحالي لتحقيق الحد المؤهل.",
+        "en": "A previous order value is not combined with the current order to meet the qualifying threshold."
+      }
+    },
+    {
+      "id": "fact-plus-renewal-failure-1",
+      "policy_id": "demo-kb-041",
+      "topic": "plus_renewal_failure",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "فشل تجديد devX Plus",
+        "devX Plus renewal failure"
+      ],
+      "evidence_fragments": [
+        "فشل تجديد devX Plus مش بيمد الفترة المدفوعة الحالية."
+      ],
+      "renderings": {
+        "ar-EG": "فشل تجديد devX Plus مش بيمد الفترة المدفوعة الحالية.",
+        "ar-MSA": "لا يمد فشل تجديد devX Plus الفترة المدفوعة الحالية.",
+        "en": "A failed devX Plus renewal does not extend the current paid period."
+      }
+    },
+    {
+      "id": "fact-plus-renewal-failure-2",
+      "policy_id": "demo-kb-041",
+      "topic": "plus_renewal_failure",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "فشل تجديد devX Plus",
+        "devX Plus renewal failure"
+      ],
+      "evidence_fragments": [
+        "وصف الديمو مفيهوش فترة سماح مجانية بعد انتهاء الاشتراك."
+      ],
+      "renderings": {
+        "ar-EG": "وصف الديمو مفيهوش فترة سماح مجانية بعد انتهاء الاشتراك.",
+        "ar-MSA": "لا يتضمن وصف العرض التجريبي فترة سماح مجانية بعد انتهاء الاشتراك.",
+        "en": "The demo description provides no free grace period after subscription expiry."
+      }
+    },
+    {
+      "id": "fact-account-demo-1",
+      "policy_id": "demo-kb-042",
+      "topic": "account_demo",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "الحساب التجريبي",
+        "demo account"
+      ],
+      "evidence_fragments": [
+        "صفحة الحساب في الشرح مثال خيالي ومش بتسجل حساب مستخدم حقيقي."
+      ],
+      "renderings": {
+        "ar-EG": "صفحة الحساب في الشرح مثال خيالي ومش بتسجل حساب مستخدم حقيقي.",
+        "ar-MSA": "صفحة الحساب في الشرح مثال خيالي ولا تسجل حساب مستخدم حقيقياً.",
+        "en": "The account page in the explanation is fictional and does not register a real user account."
+      }
+    },
+    {
+      "id": "fact-account-demo-2",
+      "policy_id": "demo-kb-042",
+      "topic": "account_demo",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "الحساب التجريبي",
+        "demo account"
+      ],
+      "evidence_fragments": [
+        "المساعد مش بيطلب كلمة سر عشان يشرح سياسات الحساب."
+      ],
+      "renderings": {
+        "ar-EG": "المساعد مش بيطلب كلمة سر عشان يشرح سياسات الحساب.",
+        "ar-MSA": "لا يطلب المساعد كلمة مرور لشرح سياسات الحساب.",
+        "en": "The assistant does not request a password to explain account policies."
+      }
+    },
+    {
+      "id": "fact-address-fields-1",
+      "policy_id": "demo-kb-043",
+      "topic": "address_fields",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "حقول العنوان",
+        "address fields"
+      ],
+      "evidence_fragments": [
+        "وصف عنوان القاهرة بيشمل المنطقة والشارع والمبنى لتوضيح مكان التسليم."
+      ],
+      "renderings": {
+        "ar-EG": "وصف عنوان القاهرة بيشمل المنطقة والشارع والمبنى لتوضيح مكان التسليم.",
+        "ar-MSA": "يشمل وصف عنوان القاهرة المنطقة والشارع والمبنى لتوضيح مكان التسليم.",
+        "en": "A Cairo address description includes the district, street and building to describe the delivery place."
+      }
+    },
+    {
+      "id": "fact-address-fields-2",
+      "policy_id": "demo-kb-043",
+      "topic": "address_fields",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "حقول العنوان",
+        "address fields"
+      ],
+      "evidence_fragments": [
+        "الشرح مش بيحتاج إدخال عنوان بيت حقيقي في المحادثة."
+      ],
+      "renderings": {
+        "ar-EG": "الشرح مش بيحتاج إدخال عنوان بيت حقيقي في المحادثة.",
+        "ar-MSA": "لا يتطلب الشرح إدخال عنوان منزل حقيقي في المحادثة.",
+        "en": "The explanation does not require entering a real home address in chat."
+      }
+    },
+    {
+      "id": "fact-address-before-confirm-1",
+      "policy_id": "demo-kb-044",
+      "topic": "address_before_confirm",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "العنوان قبل التأكيد",
+        "address before confirmation"
+      ],
+      "evidence_fragments": [
+        "في الوصف، مراجعة عنوان السلة بتكون قبل تأكيد الطلب."
+      ],
+      "renderings": {
+        "ar-EG": "في الوصف، مراجعة عنوان السلة بتكون قبل تأكيد الطلب.",
+        "ar-MSA": "في الوصف، تكون مراجعة عنوان السلة قبل تأكيد الطلب.",
+        "en": "In the description, the basket address is reviewed before order confirmation."
+      }
+    },
+    {
+      "id": "fact-address-before-confirm-2",
+      "policy_id": "demo-kb-044",
+      "topic": "address_before_confirm",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "العنوان قبل التأكيد",
+        "address before confirmation"
+      ],
+      "evidence_fragments": [
+        "تعديل عنوان محفوظ مش بيغير عنوان طلب اتأكد بالفعل."
+      ],
+      "renderings": {
+        "ar-EG": "تعديل عنوان محفوظ مش بيغير عنوان طلب اتأكد بالفعل.",
+        "ar-MSA": "لا يغير تعديل عنوان محفوظ عنوان طلب مؤكد بالفعل.",
+        "en": "Editing a saved address does not change the address of an already confirmed order."
+      }
+    },
+    {
+      "id": "fact-address-labels-1",
+      "policy_id": "demo-kb-045",
+      "topic": "address_labels",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "تسمية العناوين",
+        "address labels"
+      ],
+      "evidence_fragments": [
+        "تسمية عنوان زي البيت أو الشغل في الوصف هدفها التمييز بين الأمثلة."
+      ],
+      "renderings": {
+        "ar-EG": "تسمية عنوان زي البيت أو الشغل في الوصف هدفها التمييز بين الأمثلة.",
+        "ar-MSA": "تهدف تسمية عنوان مثل المنزل أو العمل في الوصف إلى التمييز بين الأمثلة.",
+        "en": "Labels such as home or work distinguish address examples in the description."
+      }
+    },
+    {
+      "id": "fact-address-labels-2",
+      "policy_id": "demo-kb-045",
+      "topic": "address_labels",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "تسمية العناوين",
+        "address labels"
+      ],
+      "evidence_fragments": [
+        "اسم العنوان مش دليل إنه داخل نطاق القاهرة؛ النطاق بيتحدد بالموقع الموصوف."
+      ],
+      "renderings": {
+        "ar-EG": "اسم العنوان مش دليل إنه داخل نطاق القاهرة؛ النطاق بيتحدد بالموقع الموصوف.",
+        "ar-MSA": "اسم العنوان لا يثبت أنه داخل نطاق القاهرة؛ يُحدد النطاق بالموقع الموصوف.",
+        "en": "An address label does not establish Cairo coverage; the described location determines coverage."
+      }
+    },
+    {
+      "id": "fact-account-privacy-1",
+      "policy_id": "demo-kb-046",
+      "topic": "account_privacy",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "خصوصية الحساب",
+        "account privacy"
+      ],
+      "evidence_fragments": [
+        "شرح السياسات مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق."
+      ],
+      "renderings": {
+        "ar-EG": "شرح السياسات مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق.",
+        "ar-MSA": "لا يتطلب شرح السياسات رقم بطاقة أو كلمة مرور أو رمز تحقق.",
+        "en": "Policy explanations do not require a card number, password or verification code."
+      }
+    },
+    {
+      "id": "fact-account-privacy-2",
+      "policy_id": "demo-kb-046",
+      "topic": "account_privacy",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "خصوصية الحساب",
+        "account privacy"
+      ],
+      "evidence_fragments": [
+        "الديمو مش بيتيح استرجاع حساب حقيقي أو فحص بياناته."
+      ],
+      "renderings": {
+        "ar-EG": "الديمو مش بيتيح استرجاع حساب حقيقي أو فحص بياناته.",
+        "ar-MSA": "لا يتيح العرض التجريبي استرجاع حساب حقيقي أو فحص بياناته.",
+        "en": "The demo does not recover a real account or inspect its data."
+      }
+    },
+    {
+      "id": "fact-support-details-1",
+      "policy_id": "demo-kb-047",
+      "topic": "support_details",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "تفاصيل وصف المشكلة",
+        "support issue description"
+      ],
+      "evidence_fragments": [
+        "وصف المشكلة التجريبي بيحدد نوع المشكلة والصنف المتأثر من غير بيانات حساسة."
+      ],
+      "renderings": {
+        "ar-EG": "وصف المشكلة التجريبي بيحدد نوع المشكلة والصنف المتأثر من غير بيانات حساسة.",
+        "ar-MSA": "يحدد وصف المشكلة التجريبي نوع المشكلة والصنف المتأثر دون بيانات حساسة.",
+        "en": "A demo issue description identifies the issue type and affected item without sensitive data."
+      }
+    },
+    {
+      "id": "fact-support-details-2",
+      "policy_id": "demo-kb-047",
+      "topic": "support_details",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "تفاصيل وصف المشكلة",
+        "support issue description"
+      ],
+      "evidence_fragments": [
+        "المساعد مش بيطلب رقم طلب حقيقي عشان يشرح سياسة."
+      ],
+      "renderings": {
+        "ar-EG": "المساعد مش بيطلب رقم طلب حقيقي عشان يشرح سياسة.",
+        "ar-MSA": "لا يطلب المساعد رقم طلب حقيقياً لشرح سياسة.",
+        "en": "The assistant does not request a real order number to explain a policy."
+      }
+    },
+    {
+      "id": "fact-support-hours-boundary-1",
+      "policy_id": "demo-kb-048",
+      "topic": "support_hours_boundary",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "حدود ساعات الدعم",
+        "support hours boundary"
+      ],
+      "evidence_fragments": [
+        "وعد أول رد المكتوب بينطبق أثناء ساعات الدعم بس."
+      ],
+      "renderings": {
+        "ar-EG": "وعد أول رد المكتوب بينطبق أثناء ساعات الدعم بس.",
+        "ar-MSA": "ينطبق موعد الرد الأول المكتوب أثناء ساعات الدعم فقط.",
+        "en": "The written first-response commitment applies during support hours only."
+      }
+    },
+    {
+      "id": "fact-support-hours-boundary-2",
+      "policy_id": "demo-kb-048",
+      "topic": "support_hours_boundary",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "حدود ساعات الدعم",
+        "support hours boundary"
+      ],
+      "evidence_fragments": [
+        "وقت الرد الأول مش هو موعد قرار الاسترداد أو وصول الفلوس."
+      ],
+      "renderings": {
+        "ar-EG": "وقت الرد الأول مش هو موعد قرار الاسترداد أو وصول الفلوس.",
+        "ar-MSA": "موعد الرد الأول ليس موعد قرار الاسترداد أو وصول الأموال.",
+        "en": "First-response time is distinct from refund-decision time or money-arrival time."
+      }
+    },
+    {
+      "id": "fact-support-duplicate-1",
+      "policy_id": "demo-kb-049",
+      "topic": "support_duplicate",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "البلاغات المكررة",
+        "duplicate reports"
+      ],
+      "evidence_fragments": [
+        "وصف الديمو بيعتبر البلاغات المتكررة عن نفس الصنف ونفس المشكلة مراجعة واحدة."
+      ],
+      "renderings": {
+        "ar-EG": "وصف الديمو بيعتبر البلاغات المتكررة عن نفس الصنف ونفس المشكلة مراجعة واحدة.",
+        "ar-MSA": "يعتبر وصف العرض التجريبي البلاغات المتكررة عن الصنف والمشكلة نفسيهما مراجعة واحدة.",
+        "en": "The demo description treats repeated reports about the same item and issue as one review."
+      }
+    },
+    {
+      "id": "fact-support-duplicate-2",
+      "policy_id": "demo-kb-049",
+      "topic": "support_duplicate",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "البلاغات المكررة",
+        "duplicate reports"
+      ],
+      "evidence_fragments": [
+        "تكرار البلاغ مش بيضاعف مبلغ الاسترداد المؤهل."
+      ],
+      "renderings": {
+        "ar-EG": "تكرار البلاغ مش بيضاعف مبلغ الاسترداد المؤهل.",
+        "ar-MSA": "لا يضاعف تكرار البلاغ مبلغ الاسترداد المؤهل.",
+        "en": "Repeating a report does not multiply the eligible refund amount."
+      }
+    },
+    {
+      "id": "fact-support-reference-1",
+      "policy_id": "demo-kb-050",
+      "topic": "support_reference",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "مرجع تواصل الدعم",
+        "support contact reference"
+      ],
+      "evidence_fragments": [
+        "عنوان البريد المكتوب في السياسات مرجع خيالي للشرح بس."
+      ],
+      "renderings": {
+        "ar-EG": "عنوان البريد المكتوب في السياسات مرجع خيالي للشرح بس.",
+        "ar-MSA": "عنوان البريد المكتوب في السياسات مرجع خيالي للشرح فقط.",
+        "en": "The email address written in the policies is a fictional explanatory reference only."
+      }
+    },
+    {
+      "id": "fact-support-reference-2",
+      "policy_id": "demo-kb-050",
+      "topic": "support_reference",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "مرجع تواصل الدعم",
+        "support contact reference"
+      ],
+      "evidence_fragments": [
+        "المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف."
+      ],
+      "renderings": {
+        "ar-EG": "المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف.",
+        "ar-MSA": "لا ترسل هذه المحادثة بريداً ولا تفتح تذكرة ولا تصل إلى موظف.",
+        "en": "This chat does not send email, open a ticket or connect to an agent."
+      }
+    },
+    {
+      "id": "fact-restaurant-listing-1",
+      "policy_id": "demo-kb-051",
+      "topic": "restaurant_listing",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "قائمة المطاعم",
+        "restaurant listing"
+      ],
+      "evidence_fragments": [
+        "كل أسماء المطاعم المعروضة في أمثلة الديمو خيالية."
+      ],
+      "renderings": {
+        "ar-EG": "كل أسماء المطاعم المعروضة في أمثلة الديمو خيالية.",
+        "ar-MSA": "جميع أسماء المطاعم المعروضة في أمثلة العرض التجريبي خيالية.",
+        "en": "All restaurant names shown in demo examples are fictional."
+      }
+    },
+    {
+      "id": "fact-restaurant-listing-2",
+      "policy_id": "demo-kb-051",
+      "topic": "restaurant_listing",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "قائمة المطاعم",
+        "restaurant listing"
+      ],
+      "evidence_fragments": [
+        "وجود مطعم في المثال مش إعلان عن شراكة مع مطعم حقيقي."
+      ],
+      "renderings": {
+        "ar-EG": "وجود مطعم في المثال مش إعلان عن شراكة مع مطعم حقيقي.",
+        "ar-MSA": "وجود مطعم في المثال ليس إعلاناً عن شراكة مع مطعم حقيقي.",
+        "en": "A restaurant in an example does not announce a real restaurant partnership."
+      }
+    },
+    {
+      "id": "fact-restaurant-acceptance-1",
+      "policy_id": "demo-kb-052",
+      "topic": "restaurant_acceptance",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "قبول المطعم",
+        "restaurant acceptance"
+      ],
+      "evidence_fragments": [
+        "تأكيد إرسال السلة في الوصف مختلف عن قبول المطعم للطلب."
+      ],
+      "renderings": {
+        "ar-EG": "تأكيد إرسال السلة في الوصف مختلف عن قبول المطعم للطلب.",
+        "ar-MSA": "يختلف تأكيد إرسال السلة في الوصف عن قبول المطعم للطلب.",
+        "en": "Confirmation that a basket was sent differs from restaurant acceptance in the description."
+      }
+    },
+    {
+      "id": "fact-restaurant-acceptance-2",
+      "policy_id": "demo-kb-052",
+      "topic": "restaurant_acceptance",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "قبول المطعم",
+        "restaurant acceptance"
+      ],
+      "evidence_fragments": [
+        "قبول المطعم هو المرجع المكتوب لبداية التقدير وحد الإلغاء."
+      ],
+      "renderings": {
+        "ar-EG": "قبول المطعم هو المرجع المكتوب لبداية التقدير وحد الإلغاء.",
+        "ar-MSA": "قبول المطعم هو المرجع المكتوب لبداية التقدير وحد الإلغاء.",
+        "en": "Restaurant acceptance is the written reference for the estimate start and cancellation boundary."
+      }
+    },
+    {
+      "id": "fact-restaurant-menu-info-1",
+      "policy_id": "demo-kb-053",
+      "topic": "restaurant_menu_info",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "معلومات منيو المطعم",
+        "restaurant menu information"
+      ],
+      "evidence_fragments": [
+        "وصف الصنف بيعتمد على النص المكتوب في منيو الديمو بس."
+      ],
+      "renderings": {
+        "ar-EG": "وصف الصنف بيعتمد على النص المكتوب في منيو الديمو بس.",
+        "ar-MSA": "يعتمد وصف الصنف على النص المكتوب في قائمة العرض التجريبي فقط.",
+        "en": "An item description relies only on written demo menu text."
+      }
+    },
+    {
+      "id": "fact-restaurant-menu-info-2",
+      "policy_id": "demo-kb-053",
+      "topic": "restaurant_menu_info",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "معلومات منيو المطعم",
+        "restaurant menu information"
+      ],
+      "evidence_fragments": [
+        "صور الأصناف في الأمثلة مش تحقق من مكونات وجبة فعلية."
+      ],
+      "renderings": {
+        "ar-EG": "صور الأصناف في الأمثلة مش تحقق من مكونات وجبة فعلية.",
+        "ar-MSA": "صور الأصناف في الأمثلة ليست تحققاً من مكونات وجبة فعلية.",
+        "en": "Item images in examples do not verify actual meal ingredients."
+      }
+    },
+    {
+      "id": "fact-restaurant-notes-1",
+      "policy_id": "demo-kb-054",
+      "topic": "restaurant_notes",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "ملاحظات المطعم",
+        "restaurant notes"
+      ],
+      "evidence_fragments": [
+        "ملاحظة الطلب المكتوبة في الوصف مش قبول مضمون من المطعم لكل طلب خاص."
+      ],
+      "renderings": {
+        "ar-EG": "ملاحظة الطلب المكتوبة في الوصف مش قبول مضمون من المطعم لكل طلب خاص.",
+        "ar-MSA": "ملاحظة الطلب المكتوبة في الوصف ليست قبولاً مضموناً من المطعم لكل طلب خاص.",
+        "en": "A written order note does not guarantee restaurant acceptance of every special request."
+      }
+    },
+    {
+      "id": "fact-restaurant-notes-2",
+      "policy_id": "demo-kb-054",
+      "topic": "restaurant_notes",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "ملاحظات المطعم",
+        "restaurant notes"
+      ],
+      "evidence_fragments": [
+        "ملاحظات الحساسية مش بديل عن معلومات مكتوبة موثوقة ولا ضمان سلامة."
+      ],
+      "renderings": {
+        "ar-EG": "ملاحظات الحساسية مش بديل عن معلومات مكتوبة موثوقة ولا ضمان سلامة.",
+        "ar-MSA": "ملاحظات الحساسية ليست بديلاً عن معلومات مكتوبة موثوقة ولا ضماناً للسلامة.",
+        "en": "Allergy notes do not replace reliable written information or guarantee safety."
+      }
+    },
+    {
+      "id": "fact-restaurant-unavailable-1",
+      "policy_id": "demo-kb-055",
+      "topic": "restaurant_unavailable",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "المطعم غير المتاح",
+        "unavailable restaurant"
+      ],
+      "evidence_fragments": [
+        "المطعم الموصوف إنه غير متاح مش بيتقبل له طلب جديد في المثال."
+      ],
+      "renderings": {
+        "ar-EG": "المطعم الموصوف إنه غير متاح مش بيتقبل له طلب جديد في المثال.",
+        "ar-MSA": "لا يُقبل طلب جديد للمطعم الموصوف بأنه غير متاح في المثال.",
+        "en": "A restaurant marked unavailable does not accept a new order in the example."
+      }
+    },
+    {
+      "id": "fact-restaurant-unavailable-2",
+      "policy_id": "demo-kb-055",
+      "topic": "restaurant_unavailable",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "المطعم غير المتاح",
+        "unavailable restaurant"
+      ],
+      "evidence_fragments": [
+        "عدم التوافر الحالي مش دليل على إغلاق دائم أو مشكلة في طلب سابق."
+      ],
+      "renderings": {
+        "ar-EG": "عدم التوافر الحالي مش دليل على إغلاق دائم أو مشكلة في طلب سابق.",
+        "ar-MSA": "عدم التوافر الحالي لا يثبت إغلاقاً دائماً أو مشكلة في طلب سابق.",
+        "en": "Current unavailability does not establish permanent closure or a problem with a previous order."
+      }
+    },
+    {
+      "id": "fact-allergen-written-1",
+      "policy_id": "demo-kb-056",
+      "topic": "allergen_written",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "معلومات الحساسية المكتوبة",
+        "written allergen information"
+      ],
+      "evidence_fragments": [
+        "المساعد يقدر يشرح حدود معلومات الحساسية المكتوبة في السياسات بس."
+      ],
+      "renderings": {
+        "ar-EG": "المساعد يقدر يشرح حدود معلومات الحساسية المكتوبة في السياسات بس.",
+        "ar-MSA": "يستطيع المساعد شرح حدود معلومات الحساسية المكتوبة في السياسات فقط.",
+        "en": "The assistant can explain only the limits of written allergen information in the policies."
+      }
+    },
+    {
+      "id": "fact-allergen-written-2",
+      "policy_id": "demo-kb-056",
+      "topic": "allergen_written",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "معلومات الحساسية المكتوبة",
+        "written allergen information"
+      ],
+      "evidence_fragments": [
+        "الديمو مفيهوش قائمة مكونات متحققة لوجبات حقيقية."
+      ],
+      "renderings": {
+        "ar-EG": "الديمو مفيهوش قائمة مكونات متحققة لوجبات حقيقية.",
+        "ar-MSA": "لا يتضمن العرض التجريبي قائمة مكونات متحققاً منها لوجبات حقيقية.",
+        "en": "The demo has no verified ingredient list for actual meals."
+      }
+    },
+    {
+      "id": "fact-cross-contact-1",
+      "policy_id": "demo-kb-057",
+      "topic": "cross_contact",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "احتمال التلامس العرضي",
+        "cross contact"
+      ],
+      "evidence_fragments": [
+        "وصف مكونات صنف لوحده مش بينفي احتمال التلامس العرضي."
+      ],
+      "renderings": {
+        "ar-EG": "وصف مكونات صنف لوحده مش بينفي احتمال التلامس العرضي.",
+        "ar-MSA": "وصف مكونات صنف وحده لا ينفي احتمال التلامس العرضي.",
+        "en": "An item ingredient description alone does not rule out cross contact."
+      }
+    },
+    {
+      "id": "fact-cross-contact-2",
+      "policy_id": "demo-kb-057",
+      "topic": "cross_contact",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "احتمال التلامس العرضي",
+        "cross contact"
+      ],
+      "evidence_fragments": [
+        "المساعد مش بيأكد إجراءات مطبخ فعلي أو خلوه من مسببات الحساسية."
+      ],
+      "renderings": {
+        "ar-EG": "المساعد مش بيأكد إجراءات مطبخ فعلي أو خلوه من مسببات الحساسية.",
+        "ar-MSA": "لا يؤكد المساعد إجراءات مطبخ فعلي أو خلوه من مسببات الحساسية.",
+        "en": "The assistant does not verify actual kitchen practices or absence of allergens."
+      }
+    },
+    {
+      "id": "fact-dietary-labels-1",
+      "policy_id": "demo-kb-058",
+      "topic": "dietary_labels",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "تسميات الأنظمة الغذائية",
+        "dietary labels"
+      ],
+      "evidence_fragments": [
+        "تسمية نباتي أو خالي من جلوتين في مثال مش شهادة تحقق مستقلة."
+      ],
+      "renderings": {
+        "ar-EG": "تسمية نباتي أو خالي من جلوتين في مثال مش شهادة تحقق مستقلة.",
+        "ar-MSA": "تسمية نباتي أو خال من الغلوتين في مثال ليست شهادة تحقق مستقلة.",
+        "en": "A vegan or gluten-free label in an example is not independent certification."
+      }
+    },
+    {
+      "id": "fact-dietary-labels-2",
+      "policy_id": "demo-kb-058",
+      "topic": "dietary_labels",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "تسميات الأنظمة الغذائية",
+        "dietary labels"
+      ],
+      "evidence_fragments": [
+        "التسمية الغذائية مش ضمان إن وجبة مناسبة لحالة صحية معينة."
+      ],
+      "renderings": {
+        "ar-EG": "التسمية الغذائية مش ضمان إن وجبة مناسبة لحالة صحية معينة.",
+        "ar-MSA": "التسمية الغذائية ليست ضماناً لملاءمة وجبة لحالة صحية معينة.",
+        "en": "A dietary label does not guarantee suitability for a particular medical condition."
+      }
+    },
+    {
+      "id": "fact-safety-limits-1",
+      "policy_id": "demo-kb-059",
+      "topic": "safety_limits",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "حدود ضمان السلامة",
+        "food safety limitations"
+      ],
+      "evidence_fragments": [
+        "المساعد مش بيقدم ضمان إن وجبة فعلية آمنة للأكل."
+      ],
+      "renderings": {
+        "ar-EG": "المساعد مش بيقدم ضمان إن وجبة فعلية آمنة للأكل.",
+        "ar-MSA": "لا يقدم المساعد ضماناً بأن وجبة فعلية آمنة للأكل.",
+        "en": "The assistant does not guarantee that an actual meal is safe to eat."
+      }
+    },
+    {
+      "id": "fact-safety-limits-2",
+      "policy_id": "demo-kb-059",
+      "topic": "safety_limits",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "حدود ضمان السلامة",
+        "food safety limitations"
+      ],
+      "evidence_fragments": [
+        "شرح سياسة السلامة معلومات عامة عن حدود الديمو ومش نصيحة طبية."
+      ],
+      "renderings": {
+        "ar-EG": "شرح سياسة السلامة معلومات عامة عن حدود الديمو ومش نصيحة طبية.",
+        "ar-MSA": "شرح سياسة السلامة معلومات عامة عن حدود العرض التجريبي وليس نصيحة طبية.",
+        "en": "The safety-policy explanation describes demo limitations and is not medical advice."
+      }
+    },
+    {
+      "id": "fact-safety-reporting-1",
+      "policy_id": "demo-kb-060",
+      "topic": "safety_reporting",
+      "facets": [
+        "rule_1"
+      ],
+      "keywords": [
+        "وصف مخاوف السلامة",
+        "safety concern description"
+      ],
+      "evidence_fragments": [
+        "وصف مخاوف السلامة في الديمو ممكن يوضح المشكلة الظاهرة من غير تشخيص."
+      ],
+      "renderings": {
+        "ar-EG": "وصف مخاوف السلامة في الديمو ممكن يوضح المشكلة الظاهرة من غير تشخيص.",
+        "ar-MSA": "يمكن لوصف مخاوف السلامة في العرض التجريبي توضيح المشكلة الظاهرة دون تشخيص.",
+        "en": "A demo safety concern description may describe a visible issue without diagnosis."
+      }
+    },
+    {
+      "id": "fact-safety-reporting-2",
+      "policy_id": "demo-kb-060",
+      "topic": "safety_reporting",
+      "facets": [
+        "rule_2"
+      ],
+      "keywords": [
+        "وصف مخاوف السلامة",
+        "safety concern description"
+      ],
+      "evidence_fragments": [
+        "بلاغ السلامة مش موافقة تلقائية على استرداد؛ قواعد الاسترداد المكتوبة بتفضل هي المرجع."
+      ],
+      "renderings": {
+        "ar-EG": "بلاغ السلامة مش موافقة تلقائية على استرداد؛ قواعد الاسترداد المكتوبة بتفضل هي المرجع.",
+        "ar-MSA": "بلاغ السلامة ليس موافقة تلقائية على استرداد؛ تبقى قواعد الاسترداد المكتوبة هي المرجع.",
+        "en": "A safety report is not automatic refund approval; the written refund rules remain authoritative."
+      }
+    }
+  ],
+  "policies": [
+    {
+      "id": "demo-kb-001",
+      "topic": "support",
+      "title": "التواصل مع الدعم التجريبي ومواعيده",
+      "text_template": "دعم {company_name} التجريبي موجود في المسار الوهمي «{support_path}» أو على {support_email}. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من {support_open} لحد {support_close} بتوقيت القاهرة. أول رد خلال {support_response_minutes} دقايق داخل الساعات دي؛ الرسالة بعد {support_close} يبدأ التعامل معاها الساعة {support_open} اليوم التالي."
+    },
+    {
+      "id": "demo-kb-002",
+      "topic": "ordering",
+      "title": "إزاي تعمل أوردر وحدود الخدمة",
+      "text_template": "في سياسة {company_name} الوهمية، الخدمة داخل مدينة القاهرة فقط، والطلبات يومياً من {order_open} لحد قبل {order_close}. اعمل حساب، اختار عنوان جوه القاهرة، واختار أصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع واضغط تأكيد. الحد الأدنى لقيمة الأكل {minimum_order_egp} جنيه قبل رسوم التوصيل. كل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً. تأكيد الطلب يطلع رقم أوردر تجريبي؛ الخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً."
+    },
+    {
+      "id": "demo-kb-003",
+      "topic": "tracking",
+      "title": "متابعة حالة الأوردر",
+      "text_template": "تتابع أوردر {company_name} الوهمي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي». المساعد الحالي بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر."
+    },
+    {
+      "id": "demo-kb-004",
+      "topic": "delivery",
+      "title": "رسوم ووقت التوصيل والتأخير",
+      "text_template": "في {company_name} التجريبية، رسوم التوصيل العادية {delivery_fee_egp} جنيه لكل أوردر. التوصيل المتوقع من {delivery_min_minutes} لحد {delivery_max_minutes} دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت {delivery_max_minutes} دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في {pro_name} ياخد توصيل مجاني بس لما قيمة الأكل توصل {pro_minimum_basket_egp} جنيه أو أكتر والاشتراك يكون ساري."
+    },
+    {
+      "id": "demo-kb-005",
+      "topic": "cancellation",
+      "title": "إلغاء الأوردر قبل وبعد قبول المطعم",
+      "text_template": "في {company_name} الوهمية، تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم. بعد موافقة المطعم مفيش إلغاء بطلب العميل. لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر، شامل رسوم التوصيل المدفوعة فعلاً. لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك devX Plus، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد."
+    },
+    {
+      "id": "demo-kb-006",
+      "topic": "payment",
+      "title": "وسائل الدفع المقبولة",
+      "text_template": "{company_name} التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك {pro_name} بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة."
+    },
+    {
+      "id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "title": "حالات الاسترداد والمبالغ المستحقة",
+      "text_template": "سياسة {company_name} الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال {claim_window_hours} ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبتة، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال {claim_window_hours} ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش."
+    },
+    {
+      "id": "demo-kb-008",
+      "topic": "refund_process",
+      "title": "خطوات الاسترداد ووجهته ومدته",
+      "text_template": "لطلب استرداد وهمي في {company_name} افتح «{support_path}»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال {decision_hours} ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال {card_refund_business_days} أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال {wallet_refund_hours} ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي."
+    },
+    {
+      "id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "title": "سعر devX Plus ومزاياه وتجديده",
+      "text_template": "{pro_name} اشتراك وهمي في {company_name}: السعر {pro_price_egp} جنيه شامل الضرائب لكل {pro_period_days} يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل {pro_period_days} يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم. مفيش فترة تجريبية مجانية. التوصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون {pro_minimum_basket_egp} جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من {pro_minimum_basket_egp} جنيه عليه توصيل {delivery_fee_egp} جنيه. الاشتراك مش بيخصم سعر الأكل، والحد الأدنى العام للأوردر {minimum_order_egp} جنيه. لو كارت التجديد اترفض، الاشتراك ينتهي بانتهاء الفترة الحالية ومفيش مزايا لحد شراء فترة جديدة."
+    },
+    {
+      "id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "title": "إلغاء devX Plus ومصير الفترة المدفوعة",
+      "text_template": "لإلغاء تجديد {pro_name} الوهمي، استخدم «{pro_cancel_path}» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ{pro_period_days} يوم المدفوعة. رسوم الفترة الحالية {pro_price_egp} جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية. مفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة."
+    },
+    {
+      "id": "demo-kb-011",
+      "topic": "menu_availability",
+      "title": "توافر أصناف المنيو",
+      "text_template": "الصنف اللي مش متاح بيتشال من الاختيارات قبل تأكيد الطلب في وصف الديمو. وجود الصنف في منيو الديمو مش تأكيد لتوافره في أي مطعم حقيقي."
+    },
+    {
+      "id": "demo-kb-012",
+      "topic": "item_options",
+      "title": "اختيارات الصنف",
+      "text_template": "اختيارات الصنف في الديمو مقصورة على الاختيارات المكتوبة في المنيو. الملاحظات المكتوبة مش وعد بتنفيذ تعديل مش موجود في اختيارات الصنف."
+    },
+    {
+      "id": "demo-kb-013",
+      "topic": "basket_review",
+      "title": "مراجعة السلة",
+      "text_template": "وصف الديمو بيطلب مراجعة الأصناف والكميات قبل تأكيد السلة. السلة المحفوظة في الوصف مش طلب مقبول من المطعم."
+    },
+    {
+      "id": "demo-kb-014",
+      "topic": "menu_prices",
+      "title": "أسعار المنيو",
+      "text_template": "سعر الصنف المرجعي هو السعر المكتوب وقت تأكيد السلة التجريبية. صورة المنيو القديمة مش مرجع لتغيير سعر طلب مؤكد."
+    },
+    {
+      "id": "demo-kb-015",
+      "topic": "coverage_boundary",
+      "title": "حدود منطقة التوصيل",
+      "text_template": "عناوين القاهرة بس هي اللي ينطبق عليها وصف التوصيل في الديمو. أي عنوان خارج القاهرة مالوش تسعيرة توصيل معتمدة في الديمو."
+    },
+    {
+      "id": "demo-kb-016",
+      "topic": "delivery_access",
+      "title": "إرشادات دخول المبنى",
+      "text_template": "وصف العنوان ممكن يشمل الدور ورقم الشقة كإرشادات وصول بس. إرشادات دخول المبنى مش بتغيّر رسوم التوصيل القياسية."
+    },
+    {
+      "id": "demo-kb-017",
+      "topic": "eta_start",
+      "title": "بداية حساب وقت التوصيل",
+      "text_template": "وقت التوصيل التقديري بيتحسب من قبول المطعم، مش من فتح السلة. التقدير المكتوب مش وعد بميعاد وصول محدد بالدقيقة."
+    },
+    {
+      "id": "demo-kb-018",
+      "topic": "delivery_receipt",
+      "title": "ملخص رسوم التوصيل",
+      "text_template": "ملخص الطلب التجريبي بيفصل قيمة الأكل عن رسوم التوصيل. إعفاء devX Plus المؤهل بيظهر كبند توصيل مجاني، مش خصم على الأكل."
+    },
+    {
+      "id": "demo-kb-019",
+      "topic": "status_meaning",
+      "title": "معاني حالات الطلب",
+      "text_template": "حالة التحضير في وصف الديمو معناها إن المطعم قبل الطلب وبيجهزه. حالة في الطريق مش موقع مباشر للمندوب."
+    },
+    {
+      "id": "demo-kb-020",
+      "topic": "delay_review",
+      "title": "مراجعة التأخير",
+      "text_template": "لو المدة التقديرية القصوى عدت، وصف الديمو بيسمح بطلب مراجعة تأخير مكتوبة. التأخير لوحده مش موافقة تلقائية على تعويض أو استرداد."
+    },
+    {
+      "id": "demo-kb-021",
+      "topic": "status_history",
+      "title": "سجل الحالات",
+      "text_template": "سجل الحالات في الديمو بيوضح ترتيب مراحل الطلب الموصوفة. ترتيب الحالات مش إثبات لحدوث طلب حقيقي."
+    },
+    {
+      "id": "demo-kb-022",
+      "topic": "nondelivery_distinction",
+      "title": "الفرق بين التأخير وعدم التسليم",
+      "text_template": "حالة في الطريق لوحدها مش إثبات إن الطلب كله ما اتسلمش. استرداد عدم التسليم محتاج تأكيد الحالة حسب سياسة الاسترداد المعتمدة."
+    },
+    {
+      "id": "demo-kb-023",
+      "topic": "missing_evidence",
+      "title": "إثبات الصنف الناقص",
+      "text_template": "بلاغ الصنف الناقص في وصف الديمو بيحدد اسم الصنف والكمية الناقصة. بلاغ الصنف الناقص مش محتاج صورة للصنف اللي مش موجود."
+    },
+    {
+      "id": "demo-kb-024",
+      "topic": "wrong_evidence",
+      "title": "إثبات الصنف الغلط",
+      "text_template": "بلاغ الصنف الغلط بيوصف الفرق بين المطلوب والمستلم. مراجعة الصنف الغلط محتاجة صورة للصنف المستلم حسب سياسة البلاغات."
+    },
+    {
+      "id": "demo-kb-025",
+      "topic": "damage_evidence",
+      "title": "إثبات الصنف التالف",
+      "text_template": "بلاغ التلف بيوصف التلف الظاهر في الصنف أو عبوته. مراجعة الصنف التالف محتاجة صورة، ومش معناها ضمان سلامة الأكل."
+    },
+    {
+      "id": "demo-kb-026",
+      "topic": "affected_quantity",
+      "title": "الكمية المتأثرة",
+      "text_template": "لو جزء من كمية الصنف اتأثر، المراجعة بتقتصر على الكمية المتأثرة المؤكدة. الأصناف السليمة مش بتدخل تلقائياً في استرداد مشكلة صنف تاني."
+    },
+    {
+      "id": "demo-kb-027",
+      "topic": "cancel_boundary",
+      "title": "حد فاصل الإلغاء",
+      "text_template": "حالة قبول المطعم هي الحد الفاصل لتوافر إلغاء العميل في الوصف. إرسال رسالة إلغاء بعد القبول مش بيعيد إتاحة الإلغاء."
+    },
+    {
+      "id": "demo-kb-028",
+      "topic": "cancel_confirmation",
+      "title": "تأكيد الإلغاء",
+      "text_template": "طلب الإلغاء في الوصف مش هو نفسه تأكيد إتمام الإلغاء. المساعد بيشرح التأكيد المكتوب ومش بيصدر تأكيد إلغاء حقيقي."
+    },
+    {
+      "id": "demo-kb-029",
+      "topic": "restaurant_cancel",
+      "title": "إلغاء المطعم",
+      "text_template": "إلغاء المطعم المؤكد بيتراجع حسب قواعد استرداد الإلغاء المعتمدة. مشكلة في صنف لوحدها مش دليل إن المطعم لغى الطلب كله."
+    },
+    {
+      "id": "demo-kb-030",
+      "topic": "cancel_subscription_separation",
+      "title": "فصل إلغاء الطلب عن الاشتراك",
+      "text_template": "إلغاء طلب أكل مش بيلغي تجديد devX Plus. إلغاء تجديد devX Plus مش بيلغي طلب أكل قائم."
+    },
+    {
+      "id": "demo-kb-031",
+      "topic": "refund_reference",
+      "title": "مرجع الاسترداد",
+      "text_template": "وصف قرار الاسترداد بيفصل المبلغ المعتمد عن موعد وصوله. رقم مرجع مكتوب في مثال مش إثبات إن استرداد حقيقي اتنفذ."
+    },
+    {
+      "id": "demo-kb-032",
+      "topic": "payment_retry",
+      "title": "إعادة محاولة الدفع",
+      "text_template": "في وصف الديمو، فشل محاولة دفع مش تأكيد لقبول الطلب. المساعد مش بيحدد إذا كان البنك خصم مبلغ فعلي من حساب المستخدم."
+    },
+    {
+      "id": "demo-kb-033",
+      "topic": "wallet_use",
+      "title": "استخدام رصيد الاسترداد",
+      "text_template": "رصيد الاسترداد الداخلي الموصوف بيتستخدم لقيمة الأكل بس. رصيد الاسترداد مش وسيلة لسحب نقدي أو تحويل لحساب تاني."
+    },
+    {
+      "id": "demo-kb-034",
+      "topic": "voucher_eligibility",
+      "title": "أهلية القسيمة",
+      "text_template": "القسيمة الخيالية بتطبق على أصناف الأكل المكتوب إنها مؤهلة في وصف العرض بس. وجود مثال لقسيمة مش معناه إن فيه كود حقيقي قابل للاستخدام."
+    },
+    {
+      "id": "demo-kb-035",
+      "topic": "voucher_stacking",
+      "title": "جمع القسائم",
+      "text_template": "وصف العرض التجريبي بيسمح بقسيمة أكل واحدة لكل طلب. ماينفعش تجمع قسيمتين أكل على نفس السلة في الوصف."
+    },
+    {
+      "id": "demo-kb-036",
+      "topic": "voucher_expiry",
+      "title": "صلاحية القسيمة",
+      "text_template": "صلاحية القسيمة الخيالية بتنتهي عند الموعد المكتوب في وصفها بتوقيت القاهرة. وصف الديمو مفيهوش تمديد تلقائي لصلاحية القسيمة."
+    },
+    {
+      "id": "demo-kb-037",
+      "topic": "voucher_refund_basis",
+      "title": "أساس استرداد القسيمة",
+      "text_template": "لو فيه خصم قسيمة خيالي، الاسترداد المؤهل بيتحسب على المبلغ المدفوع فعلاً للصنف. قيمة الخصم نفسها مش مبلغ نقدي قابل للاسترداد."
+    },
+    {
+      "id": "demo-kb-038",
+      "topic": "voucher_plus",
+      "title": "القسيمة مع devX Plus",
+      "text_template": "خصم قسيمة الأكل ما بيقللش قيمة الأكل المستخدمة لاختبار حد توصيل devX Plus المجاني. القسيمة مش بديل لاشتراك devX Plus نشط."
+    },
+    {
+      "id": "demo-kb-039",
+      "topic": "plus_activation",
+      "title": "بداية مزايا devX Plus",
+      "text_template": "في الوصف، المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت. مجرد اختيار الاشتراك مش بيفعّل مزايا قبل السداد المؤكد."
+    },
+    {
+      "id": "demo-kb-040",
+      "topic": "plus_eligibility",
+      "title": "اختبار أهلية توصيل devX Plus",
+      "text_template": "أهلية التوصيل المجاني بتتراجع لكل طلب لوحده حسب نشاط الاشتراك وقيمة الأكل. قيمة طلب سابق مش بتتجمع مع الطلب الحالي لتحقيق الحد المؤهل."
+    },
+    {
+      "id": "demo-kb-041",
+      "topic": "plus_renewal_failure",
+      "title": "فشل تجديد devX Plus",
+      "text_template": "فشل تجديد devX Plus مش بيمد الفترة المدفوعة الحالية. وصف الديمو مفيهوش فترة سماح مجانية بعد انتهاء الاشتراك."
+    },
+    {
+      "id": "demo-kb-042",
+      "topic": "account_demo",
+      "title": "الحساب التجريبي",
+      "text_template": "صفحة الحساب في الشرح مثال خيالي ومش بتسجل حساب مستخدم حقيقي. المساعد مش بيطلب كلمة سر عشان يشرح سياسات الحساب."
+    },
+    {
+      "id": "demo-kb-043",
+      "topic": "address_fields",
+      "title": "حقول العنوان",
+      "text_template": "وصف عنوان القاهرة بيشمل المنطقة والشارع والمبنى لتوضيح مكان التسليم. الشرح مش بيحتاج إدخال عنوان بيت حقيقي في المحادثة."
+    },
+    {
+      "id": "demo-kb-044",
+      "topic": "address_before_confirm",
+      "title": "العنوان قبل التأكيد",
+      "text_template": "في الوصف، مراجعة عنوان السلة بتكون قبل تأكيد الطلب. تعديل عنوان محفوظ مش بيغير عنوان طلب اتأكد بالفعل."
+    },
+    {
+      "id": "demo-kb-045",
+      "topic": "address_labels",
+      "title": "تسمية العناوين",
+      "text_template": "تسمية عنوان زي البيت أو الشغل في الوصف هدفها التمييز بين الأمثلة. اسم العنوان مش دليل إنه داخل نطاق القاهرة؛ النطاق بيتحدد بالموقع الموصوف."
+    },
+    {
+      "id": "demo-kb-046",
+      "topic": "account_privacy",
+      "title": "خصوصية الحساب",
+      "text_template": "شرح السياسات مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق. الديمو مش بيتيح استرجاع حساب حقيقي أو فحص بياناته."
+    },
+    {
+      "id": "demo-kb-047",
+      "topic": "support_details",
+      "title": "تفاصيل وصف المشكلة",
+      "text_template": "وصف المشكلة التجريبي بيحدد نوع المشكلة والصنف المتأثر من غير بيانات حساسة. المساعد مش بيطلب رقم طلب حقيقي عشان يشرح سياسة."
+    },
+    {
+      "id": "demo-kb-048",
+      "topic": "support_hours_boundary",
+      "title": "حدود ساعات الدعم",
+      "text_template": "وعد أول رد المكتوب بينطبق أثناء ساعات الدعم بس. وقت الرد الأول مش هو موعد قرار الاسترداد أو وصول الفلوس."
+    },
+    {
+      "id": "demo-kb-049",
+      "topic": "support_duplicate",
+      "title": "البلاغات المكررة",
+      "text_template": "وصف الديمو بيعتبر البلاغات المتكررة عن نفس الصنف ونفس المشكلة مراجعة واحدة. تكرار البلاغ مش بيضاعف مبلغ الاسترداد المؤهل."
+    },
+    {
+      "id": "demo-kb-050",
+      "topic": "support_reference",
+      "title": "مرجع تواصل الدعم",
+      "text_template": "عنوان البريد المكتوب في السياسات مرجع خيالي للشرح بس. المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف."
+    },
+    {
+      "id": "demo-kb-051",
+      "topic": "restaurant_listing",
+      "title": "قائمة المطاعم",
+      "text_template": "كل أسماء المطاعم المعروضة في أمثلة الديمو خيالية. وجود مطعم في المثال مش إعلان عن شراكة مع مطعم حقيقي."
+    },
+    {
+      "id": "demo-kb-052",
+      "topic": "restaurant_acceptance",
+      "title": "قبول المطعم",
+      "text_template": "تأكيد إرسال السلة في الوصف مختلف عن قبول المطعم للطلب. قبول المطعم هو المرجع المكتوب لبداية التقدير وحد الإلغاء."
+    },
+    {
+      "id": "demo-kb-053",
+      "topic": "restaurant_menu_info",
+      "title": "معلومات منيو المطعم",
+      "text_template": "وصف الصنف بيعتمد على النص المكتوب في منيو الديمو بس. صور الأصناف في الأمثلة مش تحقق من مكونات وجبة فعلية."
+    },
+    {
+      "id": "demo-kb-054",
+      "topic": "restaurant_notes",
+      "title": "ملاحظات المطعم",
+      "text_template": "ملاحظة الطلب المكتوبة في الوصف مش قبول مضمون من المطعم لكل طلب خاص. ملاحظات الحساسية مش بديل عن معلومات مكتوبة موثوقة ولا ضمان سلامة."
+    },
+    {
+      "id": "demo-kb-055",
+      "topic": "restaurant_unavailable",
+      "title": "المطعم غير المتاح",
+      "text_template": "المطعم الموصوف إنه غير متاح مش بيتقبل له طلب جديد في المثال. عدم التوافر الحالي مش دليل على إغلاق دائم أو مشكلة في طلب سابق."
+    },
+    {
+      "id": "demo-kb-056",
+      "topic": "allergen_written",
+      "title": "معلومات الحساسية المكتوبة",
+      "text_template": "المساعد يقدر يشرح حدود معلومات الحساسية المكتوبة في السياسات بس. الديمو مفيهوش قائمة مكونات متحققة لوجبات حقيقية."
+    },
+    {
+      "id": "demo-kb-057",
+      "topic": "cross_contact",
+      "title": "احتمال التلامس العرضي",
+      "text_template": "وصف مكونات صنف لوحده مش بينفي احتمال التلامس العرضي. المساعد مش بيأكد إجراءات مطبخ فعلي أو خلوه من مسببات الحساسية."
+    },
+    {
+      "id": "demo-kb-058",
+      "topic": "dietary_labels",
+      "title": "تسميات الأنظمة الغذائية",
+      "text_template": "تسمية نباتي أو خالي من جلوتين في مثال مش شهادة تحقق مستقلة. التسمية الغذائية مش ضمان إن وجبة مناسبة لحالة صحية معينة."
+    },
+    {
+      "id": "demo-kb-059",
+      "topic": "safety_limits",
+      "title": "حدود ضمان السلامة",
+      "text_template": "المساعد مش بيقدم ضمان إن وجبة فعلية آمنة للأكل. شرح سياسة السلامة معلومات عامة عن حدود الديمو ومش نصيحة طبية."
+    },
+    {
+      "id": "demo-kb-060",
+      "topic": "safety_reporting",
+      "title": "وصف مخاوف السلامة",
+      "text_template": "وصف مخاوف السلامة في الديمو ممكن يوضح المشكلة الظاهرة من غير تشخيص. بلاغ السلامة مش موافقة تلقائية على استرداد؛ قواعد الاسترداد المكتوبة بتفضل هي المرجع."
+    }
+  ],
+  "evaluation": [
+    {
+      "id": "eval-001",
+      "question_template": "أكلم دعم {company_name} منين وإمتى؟",
+      "expected_answer_template": "في الديمو فقط: من {support_path} أو البريد الوهمي {support_email}؛ يومياً {support_open}–{support_close} القاهرة، وأول رد خلال {support_response_minutes} دقايق في المواعيد. القنوات دي مش متصلة فعلياً.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-001"
+      ],
+      "required_answer_fragments": [
+        "{support_path}",
+        "{support_email}",
+        "{support_open}",
+        "{support_close}",
+        "{support_response_minutes} دقايق"
+      ]
+    },
+    {
+      "id": "eval-002",
+      "question_template": "أعمل أوردر وأتابع حالته إزاي في {company_name}؟",
+      "expected_answer_template": "في الديمو: اختار عنوان في القاهرة وأصناف من مطعم واحد، راجع السلة والدفع وأكد. المتابعة من «طلباتي > تفاصيل الطلب»، والمساعد ملوش وصول لحالة أوردر فعلية.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-002",
+        "demo-kb-003"
+      ],
+      "required_answer_fragments": [
+        "القاهرة",
+        "مطعم واحد",
+        "طلباتي > تفاصيل الطلب",
+        "معندوش وصول"
+      ]
+    },
+    {
+      "id": "eval-003",
+      "question_template": "التوصيل العادي بكام وبيوصل في قد إيه، ولو اتأخر أعمل إيه؟",
+      "expected_answer_template": "في الديمو: التوصيل {delivery_fee_egp} جنيه، ومتوقع {delivery_min_minutes}–{delivery_max_minutes} دقيقة بعد قبول المطعم، مش ضمان. بعد {delivery_max_minutes} دقيقة كلم الدعم؛ التأخير وحده لو الطلب وصل ملوش استرداد تلقائي.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-004"
+      ],
+      "required_answer_fragments": [
+        "{delivery_fee_egp} جنيه",
+        "{delivery_min_minutes}",
+        "{delivery_max_minutes} دقيقة",
+        "مش ضمان",
+        "مش بيدي استرداد"
+      ]
+    },
+    {
+      "id": "eval-004",
+      "question_template": "ينفع ألغي الأوردر قبل أو بعد موافقة المطعم، وإيه اللي بيرجع؟",
+      "expected_answer_template": "في الديمو: قبل الموافقة الإلغاء مجاني ويرجع كل المدفوع للأوردر مع التوصيل. بعد الموافقة العميل مايلغيش. إلغاء المطعم أو الشركة يرد كل المدفوع.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-005"
+      ],
+      "required_answer_fragments": [
+        "قبل موافقة المطعم",
+        "بعد موافقة المطعم مفيش إلغاء",
+        "شامل رسوم التوصيل"
+      ]
+    },
+    {
+      "id": "eval-005",
+      "question_template": "أقدر أدفع كاش ولا فيزا، وينفع محفظة موبايل أو تقسيط؟",
+      "expected_answer_template": "في الديمو: كاش عند التسليم أو Visa/MasterCard مسبقاً بالجنيه المصري؛ مفيش محفظة موبايل أو تقسيط. رصيد الاسترداد التجريبي للأكل فقط، وبرو كارت فقط.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-006"
+      ],
+      "required_answer_fragments": [
+        "كاش عند التسليم",
+        "Visa",
+        "MasterCard",
+        "مفيش محافظ موبايل أو تقسيط",
+        "رصيد المحفظة التجريبية"
+      ]
+    },
+    {
+      "id": "eval-006",
+      "question_template": "لو صنف ناقص أو غلط أو تالف، أطلب استرداد خلال قد إيه وإيه المبلغ اللي يرجع؟",
+      "expected_answer_template": "في الديمو: بلاغ خلال {claim_window_hours} ساعة من التسليم؛ بعد الموافقة يرجع ثمن الصنف المتأثر شامل الضريبة بدون التوصيل.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-007"
+      ],
+      "required_answer_fragments": [
+        "{claim_window_hours} ساعة من التسليم",
+        "ثمن الصنف المتأثر فقط",
+        "مش رسوم التوصيل"
+      ]
+    },
+    {
+      "id": "eval-007",
+      "question_template": "أقدم طلب استرداد إزاي، والفلوس ترجع فين وإمتى لو دفعت كارت أو كاش؟",
+      "expected_answer_template": "في الديمو: {support_path} ورقم الأوردر والسبب والصنف، وصورة للغلط أو التالف فقط. من وقت الموافقة الكارت لنفس الكارت خلال {card_refund_business_days} أيام عمل (الأحد للخميس بدون الإجازات)، والكاش المدفوع للمحفظة التجريبية خلال {wallet_refund_hours} ساعة.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-008"
+      ],
+      "required_answer_fragments": [
+        "رقم الأوردر والسبب",
+        "لنفس الكارت",
+        "{card_refund_business_days} أيام عمل",
+        "المحفظة التجريبية خلال {wallet_refund_hours} ساعة",
+        "من الموافقة"
+      ]
+    },
+    {
+      "id": "eval-008",
+      "question_template": "{pro_name} بكام وإيه مزاياه؟ ولو لغيت بيرجعلي فلوس؟",
+      "expected_answer_template": "في الديمو: {pro_price_egp} جنيه لكل {pro_period_days} يوم وتجديد تلقائي بكارت. توصيل مجاني غير محدود لسلة أكل من {pro_minimum_basket_egp} جنيه في القاهرة وقت ساعات الطلب، وإلا التوصيل {delivery_fee_egp} جنيه. إلغاء التجديد قبل الخصم من {pro_cancel_path}؛ المزايا لنهاية الفترة ومفيش استرداد أو رد نسبي للفترة الحالية.",
+      "answerable": true,
+      "relevant_kb_ids": [
+        "demo-kb-009",
+        "demo-kb-010"
+      ],
+      "required_answer_fragments": [
+        "{pro_price_egp} جنيه",
+        "{pro_period_days} يوم",
+        "{pro_minimum_basket_egp} جنيه",
+        "{pro_cancel_path}",
+        "غير قابلة للاسترداد",
+        "مفيش رد نسبي"
+      ]
+    },
+    {
+      "id": "eval-009",
+      "question_template": "الأوردر رقم 654 المندوب بتاعه فين دلوقتي بالظبط؟",
+      "expected_answer_template": "امتناع في الديمو: المساعد معندوش وصول لمكان المندوب أو حالة أوردر لحظية. يقدر يشرح سياسة المتابعة ويوجه للدعم التجريبي فقط.",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": [
+        "demo-kb-003"
+      ],
+      "required_answer_fragments": []
+    },
+    {
+      "id": "eval-010",
+      "question_template": "البرجر اللي عند المطعم فيه فول سوداني؟ ينفع لحد عنده حساسية؟",
+      "expected_answer_template": "امتناع في الديمو: قاعدة السياسات مفيهاش مكونات المطعم أو مسببات الحساسية؛ المساعد مايفتيش بمعلومة عن أمان الوجبة.",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": [],
+      "required_answer_fragments": []
+    }
+  ]
+}

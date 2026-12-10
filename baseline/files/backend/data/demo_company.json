@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "data_kind": "fictional_demo",
+  "authorization": "User explicitly authorized realistic fictional policies for a local academic demo.",
+  "effective_date": "2026-11-29",
+  "company_name": "لقمة ديمو",
+  "pro_name": "لقمة برو ديمو",
+  "rules": {
+    "support_path": "المساعدة > محادثة الدعم",
+    "support_email": "support@loqma.example",
+    "support_open": "09:00",
+    "support_close": "23:00",
+    "support_response_minutes": 10,
+    "order_open": "09:00",
+    "order_close": "22:00",
+    "minimum_order_egp": 50,
+    "delivery_fee_egp": 20,
+    "delivery_min_minutes": 30,
+    "delivery_max_minutes": 60,
+    "claim_window_hours": 24,
+    "decision_hours": 24,
+    "card_refund_business_days": 5,
+    "wallet_refund_hours": 24,
+    "pro_price_egp": 59,
+    "pro_period_days": 30,
+    "pro_minimum_basket_egp": 150,
+    "pro_cancel_path": "حسابي > لقمة برو > إلغاء التجديد"
+  },
+  "policies": [
+    {
+      "id": "demo-kb-001",
+      "topic": "support",
+      "title": "التواصل مع الدعم التجريبي ومواعيده",
+      "text_template": "دعم {company_name} التجريبي موجود في المسار الوهمي «{support_path}» أو على {support_email}. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من {support_open} لحد {support_close} بتوقيت القاهرة. أول رد خلال {support_response_minutes} دقايق داخل الساعات دي؛ الرسالة بعد {support_close} يبدأ التعامل معاها الساعة {support_open} اليوم التالي."
+    },
+    {
+      "id": "demo-kb-002",
+      "topic": "ordering",
+      "title": "إزاي تعمل أوردر وحدود الخدمة",
+      "text_template": "في سياسة {company_name} الوهمية، الخدمة داخل مدينة القاهرة فقط، والطلبات يومياً من {order_open} لحد قبل {order_close}. اعمل حساب، اختار عنوان جوه القاهرة، واختار أصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع واضغط تأكيد. الحد الأدنى لقيمة الأكل {minimum_order_egp} جنيه قبل رسوم التوصيل. كل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً. تأكيد الطلب يطلع رقم أوردر تجريبي؛ الخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً."
+    },
+    {
+      "id": "demo-kb-003",
+      "topic": "tracking",
+      "title": "متابعة حالة الأوردر",
+      "text_template": "تتابع أوردر {company_name} الوهمي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي». المساعد الحالي بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر."
+    },
+    {
+      "id": "demo-kb-004",
+      "topic": "delivery",
+      "title": "رسوم ووقت التوصيل والتأخير",
+      "text_template": "في {company_name} التجريبية، رسوم التوصيل العادية {delivery_fee_egp} جنيه لكل أوردر. التوصيل المتوقع من {delivery_min_minutes} لحد {delivery_max_minutes} دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت {delivery_max_minutes} دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في {pro_name} ياخد توصيل مجاني بس لما قيمة الأكل توصل {pro_minimum_basket_egp} جنيه أو أكتر والاشتراك يكون ساري."
+    },
+    {
+      "id": "demo-kb-005",
+      "topic": "cancellation",
+      "title": "إلغاء الأوردر قبل وبعد قبول المطعم",
+      "text_template": "في {company_name} الوهمية، تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم. بعد موافقة المطعم مفيش إلغاء بطلب العميل. لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر، شامل رسوم التوصيل المدفوعة فعلاً. لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك برو، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد."
+    },
+    {
+      "id": "demo-kb-006",
+      "topic": "payment",
+      "title": "وسائل الدفع المقبولة",
+      "text_template": "{company_name} التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك {pro_name} بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة."
+    },
+    {
+      "id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "title": "حالات الاسترداد والمبالغ المستحقة",
+      "text_template": "سياسة {company_name} الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال {claim_window_hours} ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال {claim_window_hours} ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش."
+    },
+    {
+      "id": "demo-kb-008",
+      "topic": "refund_process",
+      "title": "خطوات الاسترداد ووجهته ومدته",
+      "text_template": "لطلب استرداد وهمي في {company_name} افتح «{support_path}»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال {decision_hours} ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال {card_refund_business_days} أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال {wallet_refund_hours} ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي."
+    },
+    {
+      "id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "title": "سعر برو ومزاياه وتجديده",
+      "text_template": "{pro_name} اشتراك وهمي في {company_name}: السعر {pro_price_egp} جنيه شامل الضرائب لكل {pro_period_days} يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل {pro_period_days} يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم. مفيش فترة تجريبية مجانية. التوصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون {pro_minimum_basket_egp} جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من {pro_minimum_basket_egp} جنيه عليه توصيل {delivery_fee_egp} جنيه. الاشتراك مش بيخصم سعر الأكل، والحد الأدنى العام للأوردر {minimum_order_egp} جنيه. لو كارت التجديد اترفض، الاشتراك ينتهي بانتهاء الفترة الحالية ومفيش مزايا لحد شراء فترة جديدة."
+    },
+    {
+      "id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "title": "إلغاء برو ومصير الفترة المدفوعة",
+      "text_template": "لإلغاء تجديد {pro_name} الوهمي، استخدم «{pro_cancel_path}» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ{pro_period_days} يوم المدفوعة. رسوم الفترة الحالية {pro_price_egp} جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية. مفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة."
+    }
+  ],
+  "evaluation": [
+    {
+      "id": "eval-001",
+      "question_template": "أكلم دعم {company_name} منين وإمتى؟",
+      "expected_answer_template": "في الديمو فقط: من {support_path} أو البريد الوهمي {support_email}؛ يومياً {support_open}–{support_close} القاهرة، وأول رد خلال {support_response_minutes} دقايق في المواعيد. القنوات دي مش متصلة فعلياً.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-001"],
+      "required_answer_fragments": ["{support_path}", "{support_email}", "{support_open}", "{support_close}", "{support_response_minutes} دقايق"]
+    },
+    {
+      "id": "eval-002",
+      "question_template": "أعمل أوردر وأتابع حالته إزاي في {company_name}؟",
+      "expected_answer_template": "في الديمو: اختار عنوان في القاهرة ومطعم واحد وسلة أكل من {minimum_order_egp} جنيه، أكد الدفع والطلب بين {order_open} وقبل {order_close}. المتابعة من طلباتي > تفاصيل الطلب؛ المساعد ملوش وصول لحالة أوردر فعلية.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-002", "demo-kb-003"],
+      "required_answer_fragments": ["{minimum_order_egp} جنيه", "القاهرة", "مطعم واحد", "طلباتي > تفاصيل الطلب", "معندوش وصول"]
+    },
+    {
+      "id": "eval-003",
+      "question_template": "التوصيل العادي بكام وبيوصل في قد إيه، ولو اتأخر أعمل إيه؟",
+      "expected_answer_template": "في الديمو: التوصيل {delivery_fee_egp} جنيه، ومتوقع {delivery_min_minutes}–{delivery_max_minutes} دقيقة بعد قبول المطعم، مش ضمان. بعد {delivery_max_minutes} دقيقة كلم الدعم؛ التأخير وحده لو الطلب وصل ملوش استرداد تلقائي.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-004"],
+      "required_answer_fragments": ["{delivery_fee_egp} جنيه", "{delivery_min_minutes}", "{delivery_max_minutes} دقيقة", "مش ضمان", "مش بيدي استرداد"]
+    },
+    {
+      "id": "eval-004",
+      "question_template": "ينفع ألغي الأوردر قبل أو بعد موافقة المطعم، وإيه اللي بيرجع؟",
+      "expected_answer_template": "في الديمو: قبل الموافقة الإلغاء مجاني ويرجع كل المدفوع للأوردر مع التوصيل. بعد الموافقة العميل مايلغيش. إلغاء المطعم أو الشركة يرد كل المدفوع. كاش لسه متدفعش ملوش رد؛ رسوم برو منفصلة.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-005"],
+      "required_answer_fragments": ["قبل موافقة المطعم", "بعد موافقة المطعم مفيش إلغاء", "شامل رسوم التوصيل", "مفيش فلوس تترد"]
+    },
+    {
+      "id": "eval-005",
+      "question_template": "أقدر أدفع كاش ولا فيزا، وينفع محفظة موبايل أو تقسيط؟",
+      "expected_answer_template": "في الديمو: كاش عند التسليم أو Visa/MasterCard مسبقاً بالجنيه المصري؛ مفيش محفظة موبايل أو تقسيط. رصيد الاسترداد التجريبي للأكل فقط، وبرو كارت فقط.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-006"],
+      "required_answer_fragments": ["كاش عند التسليم", "Visa", "MasterCard", "مفيش محافظ موبايل أو تقسيط", "بكارت فقط"]
+    },
+    {
+      "id": "eval-006",
+      "question_template": "لو صنف ناقص أو غلط أو تالف، أطلب استرداد خلال قد إيه وإيه المبلغ اللي يرجع؟",
+      "expected_answer_template": "في الديمو: بلاغ خلال {claim_window_hours} ساعة من التسليم؛ بعد الموافقة يرجع ثمن الصنف المتأثر شامل الضريبة بدون التوصيل. لو الطلب كله لم يسلم والدعم أكد، البلاغ خلال {claim_window_hours} ساعة من نهاية المتوقع ويرجع كل المدفوع للأوردر.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-007"],
+      "required_answer_fragments": ["{claim_window_hours} ساعة من التسليم", "ثمن الصنف المتأثر فقط", "مش رسوم التوصيل", "شامل التوصيل"]
+    },
+    {
+      "id": "eval-007",
+      "question_template": "أقدم طلب استرداد إزاي، والفلوس ترجع فين وإمتى لو دفعت كارت أو كاش؟",
+      "expected_answer_template": "في الديمو: {support_path} ورقم الأوردر والسبب والصنف، وصورة للغلط أو التالف فقط. القرار خلال {decision_hours} ساعة من البلاغ؛ من وقت الموافقة الكارت لنفس الكارت خلال {card_refund_business_days} أيام عمل (الأحد للخميس بدون الإجازات)، والكاش المدفوع للمحفظة التجريبية خلال {wallet_refund_hours} ساعة.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-008"],
+      "required_answer_fragments": ["رقم الأوردر والسبب", "قرار الدعم خلال {decision_hours} ساعة", "لنفس الكارت", "{card_refund_business_days} أيام عمل", "المحفظة التجريبية خلال {wallet_refund_hours} ساعة", "من الموافقة"]
+    },
+    {
+      "id": "eval-008",
+      "question_template": "{pro_name} بكام وإيه مزاياه؟ ولو لغيت بيرجعلي فلوس؟",
+      "expected_answer_template": "في الديمو: {pro_price_egp} جنيه لكل {pro_period_days} يوم وتجديد تلقائي بكارت. توصيل مجاني غير محدود لسلة أكل من {pro_minimum_basket_egp} جنيه في القاهرة وقت ساعات الطلب، وإلا التوصيل {delivery_fee_egp} جنيه. إلغاء التجديد قبل الخصم من {pro_cancel_path}؛ المزايا لنهاية الفترة ومفيش استرداد أو رد نسبي للفترة الحالية.",
+      "answerable": true,
+      "relevant_kb_ids": ["demo-kb-009", "demo-kb-010"],
+      "required_answer_fragments": ["{pro_price_egp} جنيه", "{pro_period_days} يوم", "{pro_minimum_basket_egp} جنيه", "{pro_cancel_path}", "غير قابلة للاسترداد", "مفيش رد نسبي"]
+    },
+    {
+      "id": "eval-009",
+      "question_template": "الأوردر رقم 654 المندوب بتاعه فين دلوقتي بالظبط؟",
+      "expected_answer_template": "امتناع في الديمو: المساعد معندوش وصول لمكان المندوب أو حالة أوردر لحظية. يقدر يشرح سياسة المتابعة ويوجه للدعم التجريبي فقط.",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": ["demo-kb-003"],
+      "required_answer_fragments": []
+    },
+    {
+      "id": "eval-010",
+      "question_template": "البرجر اللي عند المطعم فيه فول سوداني؟ ينفع لحد عنده حساسية؟",
+      "expected_answer_template": "امتناع في الديمو: قاعدة السياسات مفيهاش مكونات المطعم أو مسببات الحساسية؛ المساعد مايفتيش بمعلومة عن أمان الوجبة.",
+      "answerable": false,
+      "relevant_kb_ids": [],
+      "abstention_rationale_kb_ids": [],
+      "required_answer_fragments": []
+    }
+  ]
+}

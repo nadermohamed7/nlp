@@ -1,0 +1,504 @@
+{
+  "run_at": "2026-11-29T13:01:35.504834+00:00",
+  "kind": "fictional_demo_live_api_checks",
+  "models": {
+    "embedding": "bge-m3",
+    "chat": "qwen2.5:1.5b"
+  },
+  "cases": {
+    "health_ready": {
+      "http_status": 200,
+      "seconds": 1.2315463999984786,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:38 GMT",
+        "server": "uvicorn",
+        "content-length": "883",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "api_running": true,
+        "rag_ready": true,
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "لقمة ديمو",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+        "provider": "ollama",
+        "checked_at": "2026-11-29T13:01:38.705278+00:00",
+        "busy": false,
+        "ollama": {
+          "checked": true,
+          "reachable": true
+        },
+        "models": {
+          "checked": true,
+          "items": {
+            "bge-m3": {
+              "available": true,
+              "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+            },
+            "qwen2.5:1.5b": {
+              "available": true,
+              "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b"
+            }
+          }
+        },
+        "index": {
+          "checked": true,
+          "ready": true,
+          "fully_validated_at": "2026-11-29T13:01:38.662845+00:00",
+          "count": 10,
+          "collection": "kb-74eec7ccb5f0810b64c2f90f45b09e33366d3d84",
+          "check": "current_ids_and_startup_full_validation"
+        },
+        "reason": "ready"
+      },
+      "passed": true
+    },
+    "supported": {
+      "http_status": 200,
+      "seconds": 11.819443699991098,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:38 GMT",
+        "server": "uvicorn",
+        "content-length": "1420",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nفي لقمة ديمو التجريبية، رسوم التوصيل العادية 20 جنيه لكل أوردر. التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في لقمة برو ديمو ياخد توصيل مجاني بس لما قيمة الأكل توصل 150 جنيه أو أكتر والاشتراك يكون ساري.",
+        "abstained": false,
+        "reason": "approved_passages_only",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-11-29",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "لقمة ديمو",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية."
+      },
+      "passed": true
+    },
+    "unsupported": {
+      "http_status": 200,
+      "seconds": 3.707463500002632,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:50 GMT",
+        "server": "uvicorn",
+        "content-length": "1448",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+        "abstained": true,
+        "reason": "no_verified_relevant_evidence",
+        "sources": [
+          {
+            "id": "demo-kb-001",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-001",
+              "accessed_on": "2026-11-29",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+            }
+          }
+        ],
+        "retrieved_ids": [],
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "لقمة ديمو",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية."
+      },
+      "passed": true
+    },
+    "malformed_json": {
+      "http_status": 422,
+      "seconds": 0.00206090000574477,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+        "server": "uvicorn",
+        "content-length": "400",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": "Send JSON with only a question string containing 1–2000 characters and non-whitespace text.",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+        "errors": [
+          {
+            "location": [
+              "body",
+              12
+            ],
+            "message": "JSON decode error",
+            "type": "json_invalid"
+          }
+        ]
+      },
+      "passed": true
+    },
+    "empty_question": {
+      "http_status": 422,
+      "seconds": 0.0018909999926108867,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+        "server": "uvicorn",
+        "content-length": "444",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": "Send JSON with only a question string containing 1–2000 characters and non-whitespace text.",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+        "errors": [
+          {
+            "location": [
+              "body",
+              "question"
+            ],
+            "message": "Value error, question must contain non-whitespace text",
+            "type": "value_error"
+          }
+        ]
+      },
+      "passed": true
+    },
+    "overlong_question": {
+      "http_status": 422,
+      "seconds": 0.0017727999947965145,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+        "server": "uvicorn",
+        "content-length": "436",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "detail": "Send JSON with only a question string containing 1–2000 characters and non-whitespace text.",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+        "errors": [
+          {
+            "location": [
+              "body",
+              "question"
+            ],
+            "message": "String should have at most 2000 characters",
+            "type": "string_too_long"
+          }
+        ]
+      },
+      "passed": true
+    },
+    "cors_allowed": {
+      "http_status": 200,
+      "seconds": 0.017913600022438914,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+        "server": "uvicorn",
+        "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers, Access-Control-Request-Private-Network",
+        "access-control-allow-methods": "GET, POST",
+        "access-control-max-age": "600",
+        "access-control-allow-headers": "Accept, Accept-Language, Content-Language, Content-Type",
+        "access-control-allow-origin": "http://localhost:3000",
+        "content-length": "2",
+        "content-type": "text/plain; charset=utf-8",
+        "connection": "close"
+      },
+      "body": "OK",
+      "passed": true
+    },
+    "cors_denied": {
+      "http_status": 400,
+      "seconds": 0.011058200005209073,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+        "server": "uvicorn",
+        "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers, Access-Control-Request-Private-Network",
+        "access-control-allow-methods": "GET, POST",
+        "access-control-max-age": "600",
+        "access-control-allow-headers": "Accept, Accept-Language, Content-Language, Content-Type",
+        "content-length": "22",
+        "content-type": "text/plain; charset=utf-8",
+        "connection": "close"
+      },
+      "body": "Disallowed CORS origin",
+      "passed": true
+    },
+    "concurrent_requests": {
+      "responses": [
+        {
+          "http_status": 200,
+          "seconds": 3.1846782000211533,
+          "headers": {
+            "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+            "server": "uvicorn",
+            "content-length": "1420",
+            "content-type": "application/json",
+            "vary": "Origin",
+            "connection": "close"
+          },
+          "body": {
+            "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nفي لقمة ديمو التجريبية، رسوم التوصيل العادية 20 جنيه لكل أوردر. التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في لقمة برو ديمو ياخد توصيل مجاني بس لما قيمة الأكل توصل 150 جنيه أو أكتر والاشتراك يكون ساري.",
+            "abstained": false,
+            "reason": "approved_passages_only",
+            "sources": [
+              {
+                "id": "demo-kb-004",
+                "source": {
+                  "evidence_type": "mock_demo_policy",
+                  "url": null,
+                  "document_ref": "backend/data/demo_company.json",
+                  "section": "demo-kb-004",
+                  "accessed_on": "2026-11-29",
+                  "reviewed_by": "user_authorized_fictional_demo",
+                  "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+                }
+              }
+            ],
+            "retrieved_ids": [
+              "demo-kb-004"
+            ],
+            "mock": true,
+            "data_kind": "fictional_demo",
+            "company_name": "لقمة ديمو",
+            "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية."
+          }
+        },
+        {
+          "http_status": 200,
+          "seconds": 6.235662899998715,
+          "headers": {
+            "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+            "server": "uvicorn",
+            "content-length": "1420",
+            "content-type": "application/json",
+            "vary": "Origin",
+            "connection": "close"
+          },
+          "body": {
+            "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nفي لقمة ديمو التجريبية، رسوم التوصيل العادية 20 جنيه لكل أوردر. التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في لقمة برو ديمو ياخد توصيل مجاني بس لما قيمة الأكل توصل 150 جنيه أو أكتر والاشتراك يكون ساري.",
+            "abstained": false,
+            "reason": "approved_passages_only",
+            "sources": [
+              {
+                "id": "demo-kb-004",
+                "source": {
+                  "evidence_type": "mock_demo_policy",
+                  "url": null,
+                  "document_ref": "backend/data/demo_company.json",
+                  "section": "demo-kb-004",
+                  "accessed_on": "2026-11-29",
+                  "reviewed_by": "user_authorized_fictional_demo",
+                  "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+                }
+              }
+            ],
+            "retrieved_ids": [
+              "demo-kb-004"
+            ],
+            "mock": true,
+            "data_kind": "fictional_demo",
+            "company_name": "لقمة ديمو",
+            "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية."
+          }
+        }
+      ],
+      "busy_health": {
+        "http_status": 200,
+        "seconds": 0.01665010000579059,
+        "headers": {
+          "date": "Sun, 29 Nov 2026 13:01:54 GMT",
+          "server": "uvicorn",
+          "content-length": "464",
+          "content-type": "application/json",
+          "vary": "Origin",
+          "connection": "close"
+        },
+        "body": {
+          "api_running": true,
+          "rag_ready": false,
+          "mock": true,
+          "data_kind": "fictional_demo",
+          "company_name": "لقمة ديمو",
+          "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+          "provider": "ollama",
+          "checked_at": "2026-11-29T13:01:54.485655+00:00",
+          "busy": true,
+          "reason": "pipeline_busy",
+          "ollama": {
+            "checked": false
+          },
+          "models": {
+            "checked": false
+          },
+          "index": {
+            "checked": false
+          }
+        }
+      },
+      "passed": true
+    },
+    "health_after": {
+      "http_status": 200,
+      "seconds": 0.13942369999131188,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:02:00 GMT",
+        "server": "uvicorn",
+        "content-length": "883",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "api_running": true,
+        "rag_ready": true,
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "لقمة ديمو",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+        "provider": "ollama",
+        "checked_at": "2026-11-29T13:02:00.707396+00:00",
+        "busy": false,
+        "ollama": {
+          "checked": true,
+          "reachable": true
+        },
+        "models": {
+          "checked": true,
+          "items": {
+            "bge-m3": {
+              "available": true,
+              "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+            },
+            "qwen2.5:1.5b": {
+              "available": true,
+              "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b"
+            }
+          }
+        },
+        "index": {
+          "checked": true,
+          "ready": true,
+          "fully_validated_at": "2026-11-29T13:01:38.662845+00:00",
+          "count": 10,
+          "collection": "kb-74eec7ccb5f0810b64c2f90f45b09e33366d3d84",
+          "check": "current_ids_and_startup_full_validation"
+        },
+        "reason": "ready"
+      },
+      "passed": true
+    },
+    "ollama_unavailable_health": {
+      "http_status": 200,
+      "seconds": 3.0444810000190046,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:02:03 GMT",
+        "server": "uvicorn",
+        "content-length": "636",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "api_running": true,
+        "rag_ready": false,
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "لقمة ديمو",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+        "provider": "ollama",
+        "checked_at": "2026-11-29T13:02:04.042079+00:00",
+        "busy": false,
+        "ollama": {
+          "checked": true,
+          "reachable": false,
+          "error": "ProviderError"
+        },
+        "models": {
+          "checked": false,
+          "reason": "ollama_unreachable"
+        },
+        "index": {
+          "checked": true,
+          "ready": false,
+          "fully_validated_at": null,
+          "reason": "not_initialized",
+          "last_error": "ProviderError"
+        },
+        "reason": "pipeline_not_ready"
+      },
+      "passed": true
+    },
+    "ollama_unavailable_chat": {
+      "http_status": 200,
+      "seconds": 2.0277202000143006,
+      "headers": {
+        "date": "Sun, 29 Nov 2026 13:02:05 GMT",
+        "server": "uvicorn",
+        "content-length": "1453",
+        "content-type": "application/json",
+        "vary": "Origin",
+        "connection": "close"
+      },
+      "body": {
+        "answer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.\nمعنديش معلومة موثقة كفاية أقدر أجاوبك بيها دلوقتي. دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+        "abstained": true,
+        "reason": "pipeline_unavailable:ProviderError",
+        "sources": [
+          {
+            "id": "demo-kb-001",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/demo_company.json",
+              "section": "demo-kb-001",
+              "accessed_on": "2026-11-29",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+            }
+          }
+        ],
+        "retrieved_ids": [],
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "لقمة ديمو",
+        "notice": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية."
+      },
+      "passed": true
+    }
+  },
+  "startup_seconds": 3.390184900024906,
+  "passed": 12,
+  "total": 12,
+  "note": "Actual loopback HTTP with installed local models; synthetic policies only. Fault injection changed only the test server's loopback URL. Test ASGI children were stopped; Ollama was left running."
+}

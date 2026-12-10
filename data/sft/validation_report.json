@@ -1,0 +1,73 @@
+{
+  "total": 1535,
+  "splits": {
+    "train": 1070,
+    "val": 172,
+    "test": 233,
+    "test_oos": 60
+  },
+  "by_type": {
+    "direct": {
+      "train": 200,
+      "val": 0,
+      "test": 0,
+      "test_oos": 0
+    },
+    "false_premise": {
+      "train": 100,
+      "val": 10,
+      "test": 10,
+      "test_oos": 0
+    },
+    "multihop": {
+      "train": 100,
+      "val": 10,
+      "test": 10,
+      "test_oos": 0
+    },
+    "multiturn": {
+      "train": 10,
+      "val": 2,
+      "test": 3,
+      "test_oos": 0
+    },
+    "no_live_access": {
+      "train": 80,
+      "val": 10,
+      "test": 10,
+      "test_oos": 20
+    },
+    "paraphrase": {
+      "train": 420,
+      "val": 120,
+      "test": 180,
+      "test_oos": 0
+    },
+    "refusal_oos": {
+      "train": 80,
+      "val": 10,
+      "test": 10,
+      "test_oos": 20
+    },
+    "refusal_uncovered": {
+      "train": 80,
+      "val": 10,
+      "test": 10,
+      "test_oos": 20
+    },
+    "style": {
+      "train": 0,
+      "val": 0,
+      "test": 0,
+      "test_oos": 0
+    }
+  },
+  "errors": [],
+  "warnings": [
+    "Language validation is script-based; Egyptian Arabic versus MSA and naturalness require human review.",
+    "Numeric checks validate source membership, not number-to-condition correctness or numerical reasoning.",
+    "Near-duplicate checks are lexical; semantic paraphrases require human review.",
+    "Question-wording split measures known-policy phrasing generalization, not unseen-policy knowledge.",
+    "No cached style samples were used."
+  ]
+}

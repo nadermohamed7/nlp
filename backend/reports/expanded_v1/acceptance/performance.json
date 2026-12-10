@@ -1,0 +1,88 @@
+{
+  "cold_existing_index_policy": {
+    "n": 1,
+    "p50_ms": 7760.861199989449,
+    "p95_ms": 7760.861199989449
+  },
+  "warm_uncached_policy": {
+    "n": 20,
+    "p50_ms": 145.3468500112649,
+    "p95_ms": 168.5157000028994
+  },
+  "cached_policy": {
+    "n": 100,
+    "p50_ms": 6.128549997811206,
+    "p95_ms": 9.383600001456216,
+    "calls": {
+      "index_build": 0,
+      "retrieval": 100,
+      "embedding": 0
+    }
+  },
+  "smalltalk": {
+    "n": 100,
+    "p50_ms": 0.9394500084454194,
+    "p95_ms": 1.6055000014603138,
+    "calls": {
+      "index_build": 0,
+      "retrieval": 0,
+      "embedding": 0
+    }
+  },
+  "fixed_refusal": {
+    "n": 100,
+    "p50_ms": 1.155499994638376,
+    "p95_ms": 1.239899982465431,
+    "calls": {
+      "index_build": 0,
+      "retrieval": 0,
+      "embedding": 0
+    }
+  },
+  "api_smalltalk": {
+    "n": 20,
+    "p50_ms": 2.3392500006593764,
+    "p95_ms": 3.4933999995701015,
+    "transport": "FastAPI TestClient; includes validation/serialization/threadpool, not browser HTTP"
+  },
+  "api_policy": {
+    "n": 20,
+    "p50_ms": 6.747799998265691,
+    "p95_ms": 7.05839999136515,
+    "transport": "FastAPI TestClient; includes validation/serialization/threadpool, not browser HTTP"
+  },
+  "process_memory": {
+    "working_set_bytes": 119992320,
+    "peak_working_set_bytes": 123805696
+  },
+  "gpu_snapshot": {
+    "returncode": 0,
+    "output": "NVIDIA GeForce RTX 3050 Laptop GPU, 755 MiB, 4096 MiB",
+    "error": "",
+    "scope": "whole GPU, not exclusive to this process"
+  },
+  "ollama_residency": {
+    "models": [
+      {
+        "name": "bge-m3:latest",
+        "model": "bge-m3:latest",
+        "size": 689187061,
+        "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "bert",
+          "families": [
+            "bert"
+          ],
+          "parameter_size": "566.70M",
+          "quantization_level": "F16"
+        },
+        "expires_at": "2026-12-04T12:59:15.9473506+02:00",
+        "size_vram": 689187061,
+        "context_length": 4096,
+        "runner": "llamacpp"
+      }
+    ]
+  }
+}

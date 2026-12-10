@@ -1,0 +1,10 @@
+{
+  "clean_profile": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\edge-offline-x_bznycw",
+  "external_policy": "all non-loopback page requests fail via Fetch; browser proxy refuses external traffic; localhost allowed",
+  "assets": {},
+  "surfaces": [],
+  "error": "WebSocketTimeoutException('Connection timed out')",
+  "blocked_external_requests": [],
+  "requests": [],
+  "runtime_errors": []
+}

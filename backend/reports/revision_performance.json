@@ -1,0 +1,737 @@
+{
+  "answering_mode": "approved_facts",
+  "chat_model": "",
+  "chat_calls": 0,
+  "index_path": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\backend\\.chroma-approved-validation",
+  "embedding_keep_alive": "5m",
+  "warmup_count": 8,
+  "cold_definition": "existing validated index, bge-m3 explicitly unloaded before each new runtime; excludes Python interpreter startup",
+  "cold": {
+    "summary": {
+      "count": 3,
+      "successes": 3,
+      "failures": 0,
+      "p50_seconds": 4.308813800002099,
+      "p95_seconds": 4.465903399992385
+    },
+    "samples": [
+      {
+        "seconds": 4.465903399992385,
+        "initialization_seconds": 1.1542371999967145,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "resident_before": {
+          "models": []
+        },
+        "embedding_metrics": [
+          {
+            "operation": "embed",
+            "model": "bge-m3",
+            "total_seconds": 3.2255094,
+            "load_seconds": 3.0734015,
+            "prompt_eval_count": 53
+          }
+        ]
+      },
+      {
+        "seconds": 4.308813800002099,
+        "initialization_seconds": 0.1122726000030525,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "resident_before": {
+          "models": []
+        },
+        "embedding_metrics": [
+          {
+            "operation": "embed",
+            "model": "bge-m3",
+            "total_seconds": 4.1246511,
+            "load_seconds": 3.9827827,
+            "prompt_eval_count": 53
+          }
+        ]
+      },
+      {
+        "seconds": 3.676676800008863,
+        "initialization_seconds": 0.10089840000728145,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "resident_before": {
+          "models": []
+        },
+        "embedding_metrics": [
+          {
+            "operation": "embed",
+            "model": "bge-m3",
+            "total_seconds": 3.5082136,
+            "load_seconds": 3.3565173,
+            "prompt_eval_count": 53
+          }
+        ]
+      }
+    ]
+  },
+  "warmups": [
+    {
+      "seconds": 0.102270999996108,
+      "status": "answered"
+    },
+    {
+      "seconds": 0.15144940000027418,
+      "status": "answered"
+    },
+    {
+      "seconds": 0.14399319999211002,
+      "status": "answered"
+    },
+    {
+      "seconds": 0.1527677000121912,
+      "status": "answered"
+    },
+    {
+      "seconds": 0.14379550000012387,
+      "status": "answered"
+    },
+    {
+      "seconds": 0.15617279999423772,
+      "status": "answered"
+    },
+    {
+      "seconds": 0.13118319999193773,
+      "status": "answered"
+    },
+    {
+      "seconds": 0.12418260000413284,
+      "status": "answered"
+    }
+  ],
+  "uncached": {
+    "summary": {
+      "count": 40,
+      "successes": 40,
+      "failures": 0,
+      "p50_seconds": 0.1286589000010281,
+      "p95_seconds": 0.16468950000125915
+    },
+    "samples": [
+      {
+        "id": "eval-001",
+        "seconds": 0.12409440000192262,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-support-channel",
+          "fact-support-hours"
+        ]
+      },
+      {
+        "id": "eval-002",
+        "seconds": 0.12119970000640023,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-order-steps",
+          "fact-tracking-path",
+          "fact-tracking-no-live"
+        ]
+      },
+      {
+        "id": "eval-003",
+        "seconds": 0.12326950000715442,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-delivery-fee",
+          "fact-delivery-time",
+          "fact-delivery-late"
+        ]
+      },
+      {
+        "id": "eval-004",
+        "seconds": 0.11368700000457466,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-cancel-before",
+          "fact-cancel-after",
+          "fact-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-005",
+        "seconds": 0.10896389999834355,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-payment-methods",
+          "fact-payment-wallet"
+        ]
+      },
+      {
+        "id": "eval-006",
+        "seconds": 0.12407570000505075,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-missing"
+        ]
+      },
+      {
+        "id": "eval-007",
+        "seconds": 0.14768379999441095,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-steps",
+          "fact-refund-timing"
+        ]
+      },
+      {
+        "id": "eval-008",
+        "seconds": 0.14264700000057928,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-pro-price",
+          "fact-pro-benefits",
+          "fact-pro-cancel",
+          "fact-pro-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-001",
+        "seconds": 0.1271056999976281,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-support-channel",
+          "fact-support-hours"
+        ]
+      },
+      {
+        "id": "eval-002",
+        "seconds": 0.12165030000323895,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-order-steps",
+          "fact-tracking-path",
+          "fact-tracking-no-live"
+        ]
+      },
+      {
+        "id": "eval-003",
+        "seconds": 0.14875069999834523,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-delivery-fee",
+          "fact-delivery-time",
+          "fact-delivery-late"
+        ]
+      },
+      {
+        "id": "eval-004",
+        "seconds": 0.13602070001070388,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-cancel-before",
+          "fact-cancel-after",
+          "fact-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-005",
+        "seconds": 0.14566870000271592,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-payment-methods",
+          "fact-payment-wallet"
+        ]
+      },
+      {
+        "id": "eval-006",
+        "seconds": 0.12931999999273103,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-missing"
+        ]
+      },
+      {
+        "id": "eval-007",
+        "seconds": 0.1286846000002697,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-steps",
+          "fact-refund-timing"
+        ]
+      },
+      {
+        "id": "eval-008",
+        "seconds": 0.11962550001044292,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-pro-price",
+          "fact-pro-benefits",
+          "fact-pro-cancel",
+          "fact-pro-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-001",
+        "seconds": 0.11573710000084247,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-support-channel",
+          "fact-support-hours"
+        ]
+      },
+      {
+        "id": "eval-002",
+        "seconds": 0.1071034999913536,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-order-steps",
+          "fact-tracking-path",
+          "fact-tracking-no-live"
+        ]
+      },
+      {
+        "id": "eval-003",
+        "seconds": 0.1453384000051301,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-delivery-fee",
+          "fact-delivery-time",
+          "fact-delivery-late"
+        ]
+      },
+      {
+        "id": "eval-004",
+        "seconds": 0.11246960000426043,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-cancel-before",
+          "fact-cancel-after",
+          "fact-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-005",
+        "seconds": 0.12808029999723658,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-payment-methods",
+          "fact-payment-wallet"
+        ]
+      },
+      {
+        "id": "eval-006",
+        "seconds": 0.12643730000127107,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-missing"
+        ]
+      },
+      {
+        "id": "eval-007",
+        "seconds": 0.12595010000222828,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-steps",
+          "fact-refund-timing"
+        ]
+      },
+      {
+        "id": "eval-008",
+        "seconds": 0.14297640000586398,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-pro-price",
+          "fact-pro-benefits",
+          "fact-pro-cancel",
+          "fact-pro-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-001",
+        "seconds": 0.10225000001082662,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-support-channel",
+          "fact-support-hours"
+        ]
+      },
+      {
+        "id": "eval-002",
+        "seconds": 0.12096700000984129,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-order-steps",
+          "fact-tracking-path",
+          "fact-tracking-no-live"
+        ]
+      },
+      {
+        "id": "eval-003",
+        "seconds": 0.13351200000033714,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-delivery-fee",
+          "fact-delivery-time",
+          "fact-delivery-late"
+        ]
+      },
+      {
+        "id": "eval-004",
+        "seconds": 0.16468950000125915,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-cancel-before",
+          "fact-cancel-after",
+          "fact-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-005",
+        "seconds": 0.12476240000978578,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-payment-methods",
+          "fact-payment-wallet"
+        ]
+      },
+      {
+        "id": "eval-006",
+        "seconds": 0.16580770000291523,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-missing"
+        ]
+      },
+      {
+        "id": "eval-007",
+        "seconds": 0.17439590000140015,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-steps",
+          "fact-refund-timing"
+        ]
+      },
+      {
+        "id": "eval-008",
+        "seconds": 0.15964169999642763,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-pro-price",
+          "fact-pro-benefits",
+          "fact-pro-cancel",
+          "fact-pro-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-001",
+        "seconds": 0.12863320000178646,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-support-channel",
+          "fact-support-hours"
+        ]
+      },
+      {
+        "id": "eval-002",
+        "seconds": 0.14649529999587685,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-order-steps",
+          "fact-tracking-path",
+          "fact-tracking-no-live"
+        ]
+      },
+      {
+        "id": "eval-003",
+        "seconds": 0.14200059999711812,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-delivery-fee",
+          "fact-delivery-time",
+          "fact-delivery-late"
+        ]
+      },
+      {
+        "id": "eval-004",
+        "seconds": 0.14137769999797456,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-cancel-before",
+          "fact-cancel-after",
+          "fact-cancel-refund"
+        ]
+      },
+      {
+        "id": "eval-005",
+        "seconds": 0.15982119999534916,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-payment-methods",
+          "fact-payment-wallet"
+        ]
+      },
+      {
+        "id": "eval-006",
+        "seconds": 0.1291934000037145,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-missing"
+        ]
+      },
+      {
+        "id": "eval-007",
+        "seconds": 0.1213698000065051,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-refund-steps",
+          "fact-refund-timing"
+        ]
+      },
+      {
+        "id": "eval-008",
+        "seconds": 0.14990950000355951,
+        "status": "answered",
+        "reason": "approved_facts_only",
+        "fact_ids": [
+          "fact-pro-price",
+          "fact-pro-benefits",
+          "fact-pro-cancel",
+          "fact-pro-cancel-refund"
+        ]
+      }
+    ]
+  },
+  "cached": {
+    "summary": {
+      "count": 40,
+      "successes": 40,
+      "failures": 0,
+      "p50_seconds": 0.002526149997720495,
+      "p95_seconds": 0.00459739999496378
+    },
+    "samples": [
+      {
+        "seconds": 0.001341299997875467,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.001784899999620393,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0021659999911207706,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0032540999964112416,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0017553000070620328,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.003448000003118068,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.002818599998136051,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0025332999939564615,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0013937999901827425,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0014593999949283898,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.002161899989005178,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0029952999902889132,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.002139699994586408,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0034011000097962096,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.003523300008964725,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.002556499995989725,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0012516999995568767,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0016196999931707978,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0023029000003589317,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0025883000052999705,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0020941999973729253,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.004744499994558282,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0029057999927317724,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0024533000105293468,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.001221300000906922,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0017202000017277896,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0018345999997109175,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.002519000001484528,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0016001000039977953,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0033779999939724803,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.002752799991867505,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.003409299999475479,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0020366999960970134,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.002285099995788187,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0027857999957632273,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.004202900003292598,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.0027762000099755824,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.005302200006553903,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.00459739999496378,
+        "status": "answered"
+      },
+      {
+        "seconds": 0.004275900006177835,
+        "status": "answered"
+      }
+    ]
+  },
+  "dependency_outage": {
+    "summary": {
+      "count": 3,
+      "successes": 0,
+      "failures": 3,
+      "p50_seconds": null,
+      "p95_seconds": null
+    },
+    "samples": [
+      {
+        "seconds": 0.2515491999947699,
+        "status": "unavailable",
+        "reason": "pipeline_unavailable:ProviderError"
+      },
+      {
+        "seconds": 0.25434020000102464,
+        "status": "unavailable",
+        "reason": "pipeline_unavailable:ProviderError"
+      },
+      {
+        "seconds": 0.25117600000521634,
+        "status": "unavailable",
+        "reason": "pipeline_unavailable:ProviderError"
+      }
+    ]
+  },
+  "note": "Local authored workload; nearest-rank p95. No generation. Index creation cold start recorded separately in initial calibration timing."
+}

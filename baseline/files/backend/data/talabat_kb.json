@@ -1,0 +1,194 @@
+{
+  "schema_version": "2.0",
+  "market": "EG",
+  "language": "ar-EG",
+  "data_kind": "fictional_demo",
+  "company_name": "لقمة ديمو",
+  "mock": true,
+  "disclaimer": "ديمو خيالي لشركة لقمة ديمو؛ مش سياسات طلبات الحقيقية ومفيش تنفيذ مالي أو خدمة فعلية.",
+  "status": "approved_for_demo",
+  "accuracy_evaluation_ready": true,
+  "source_notes": "Entirely invented under explicit user authorization. Academic demo only; unrelated to Talabat or any real provider.",
+  "entries": [
+    {
+      "id": "demo-kb-001",
+      "topic": "support",
+      "title": "التواصل مع الدعم التجريبي ومواعيده",
+      "text": "دعم لقمة ديمو التجريبي موجود في المسار الوهمي «المساعدة > محادثة الدعم» أو على support@loqma.example. البريد للتوضيح فقط ومش شغال، ومفيش محادثة دعم متصلة في النسخة الحالية. ساعات الدعم اليومية من 09:00 لحد 23:00 بتوقيت القاهرة. أول رد خلال 10 دقايق داخل الساعات دي؛ الرسالة بعد 23:00 يبدأ التعامل معاها الساعة 09:00 اليوم التالي.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-001",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-002",
+      "topic": "ordering",
+      "title": "إزاي تعمل أوردر وحدود الخدمة",
+      "text": "في سياسة لقمة ديمو الوهمية، الخدمة داخل مدينة القاهرة فقط، والطلبات يومياً من 09:00 لحد قبل 22:00. اعمل حساب، اختار عنوان جوه القاهرة، واختار أصناف من مطعم واحد لكل أوردر، وراجع السلة ووسيلة الدفع واضغط تأكيد. الحد الأدنى لقيمة الأكل 50 جنيه قبل رسوم التوصيل. كل الأسعار بالجنيه المصري وشاملة الضرائب، ومفيش رسوم خدمة أو بقشيش مضاف تلقائياً. تأكيد الطلب يطلع رقم أوردر تجريبي؛ الخطوات دي سياسة مكتوبة ومش واجهة منفذة حالياً.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-002",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-003",
+      "topic": "tracking",
+      "title": "متابعة حالة الأوردر",
+      "text": "تتابع أوردر لقمة ديمو الوهمي من «طلباتي > تفاصيل الطلب». الحالات بالترتيب: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، تم التسليم؛ والطلب الملغي يظهر «ملغي». المساعد الحالي بيشرح السياسة بس، ومعندوش وصول لطلبات حقيقية أو حالات أوردرات أو مكان مندوب لحظي، حتى لو اديته رقم أوردر.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-003",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-004",
+      "topic": "delivery",
+      "title": "رسوم ووقت التوصيل والتأخير",
+      "text": "في لقمة ديمو التجريبية، رسوم التوصيل العادية 20 جنيه لكل أوردر. التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، وده تقدير مش ضمان. لو عدت 60 دقيقة تواصل مع الدعم التجريبي لمراجعة الحالة. مجرد تأخير طلب وصل مش بيدي استرداد تلقائي أو تعويض. العضو في لقمة برو ديمو ياخد توصيل مجاني بس لما قيمة الأكل توصل 150 جنيه أو أكتر والاشتراك يكون ساري.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-004",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-005",
+      "topic": "cancellation",
+      "title": "إلغاء الأوردر قبل وبعد قبول المطعم",
+      "text": "في لقمة ديمو الوهمية، تقدر تلغي الأوردر من «طلباتي > تفاصيل الطلب > إلغاء» قبل موافقة المطعم بدون رسوم. بعد موافقة المطعم مفيش إلغاء بطلب العميل. لو المطعم أو الشركة لغوا الأوردر، أو العميل لغاه قبل الموافقة، يرجع كل المبلغ المدفوع للأوردر، شامل رسوم التوصيل المدفوعة فعلاً. لو الأوردر كاش ولسه متدفعش، مفيش فلوس تترد ومفيش رسوم إلغاء. الاسترداد مايشملش رسوم اشتراك برو، وبيتم حسب وسيلة الدفع ومدد سياسة الاسترداد.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-005",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-006",
+      "topic": "payment",
+      "title": "وسائل الدفع المقبولة",
+      "text": "لقمة ديمو التجريبية بتقبل الدفع كاش عند التسليم أو مسبقاً بكارت Visa أو MasterCard بالجنيه المصري. مفيش محافظ موبايل أو تقسيط. رصيد المحفظة التجريبية الناتج عن استرداد كاش ينفع يتخصم من أوردر أكل لاحق، والباقي كاش أو كارت؛ الرصيد ملوش انتهاء ومش بيتسحب نقداً. اشتراك لقمة برو ديمو بيتدفع بكارت فقط ومش من رصيد المحفظة. دي اختيارات وهمية، ومفيش بوابة دفع متصلة.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-006",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-007",
+      "topic": "refund_eligibility",
+      "title": "حالات الاسترداد والمبالغ المستحقة",
+      "text": "سياسة لقمة ديمو الوهمية: لو فيه صنف ناقص أو غلط أو تالف، بلّغ خلال 24 ساعة من التسليم. بعد موافقة الدعم يرجع ثمن الصنف المتأثر فقط شامل ضريبته، ومش رسوم التوصيل. لو الطلب كله ماوصلش والدعم أكد عدم تسليمه، يرجع كل المبلغ المدفوع للأوردر شامل التوصيل؛ بلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. إلغاء المطعم أو الشركة، أو إلغاء العميل قبل موافقة المطعم، يرجّع المبلغ المدفوع للأوردر كله. عدم الإعجاب بالطعم لوحده، أو التأخير لو الطلب وصل، مش أسباب استرداد. مفيش تعويض زيادة على المبلغ المستحق، ومفيش فلوس تترد عن كاش متدفعش.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-007",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-008",
+      "topic": "refund_process",
+      "title": "خطوات الاسترداد ووجهته ومدته",
+      "text": "لطلب استرداد وهمي في لقمة ديمو افتح «المساعدة > محادثة الدعم»، واكتب رقم الأوردر والسبب والصنف المتأثر؛ أرفق صورة للصنف الغلط أو التالف، والصنف الناقص مش محتاج صورة. قرار الدعم خلال 24 ساعة من تقديم البلاغ. بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، وهي الأحد للخميس بدون الإجازات الرسمية؛ الكاش المدفوع يرجع لرصيد المحفظة التجريبية خلال 24 ساعة تقويمية. مفيش تحويل لبنك مختلف أو رد نقدي. لو المستخدم ما دفعش مفيش مبلغ يرجع. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ، ومفيش استرداد مالي منفذ في البرنامج الحالي.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-008",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-009",
+      "topic": "pro_benefits",
+      "title": "سعر برو ومزاياه وتجديده",
+      "text": "لقمة برو ديمو اشتراك وهمي في لقمة ديمو: السعر 59 جنيه شامل الضرائب لكل 30 يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل 30 يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم. مفيش فترة تجريبية مجانية. التوصيل مجاني لعدد غير محدود من أوردرات الأكل داخل القاهرة وقت ساعات الطلب، بشرط قيمة الأكل قبل التوصيل تكون 150 جنيه أو أكتر والاشتراك ساري. الأوردر الأقل من 150 جنيه عليه توصيل 20 جنيه. الاشتراك مش بيخصم سعر الأكل، والحد الأدنى العام للأوردر 50 جنيه. لو كارت التجديد اترفض، الاشتراك ينتهي بانتهاء الفترة الحالية ومفيش مزايا لحد شراء فترة جديدة.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-009",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    },
+    {
+      "id": "demo-kb-010",
+      "topic": "pro_cancellation",
+      "title": "إلغاء برو ومصير الفترة المدفوعة",
+      "text": "لإلغاء تجديد لقمة برو ديمو الوهمي، استخدم «حسابي > لقمة برو > إلغاء التجديد» في أي وقت قبل عملية الخصم القادمة. الإلغاء يوقف الخصم القادم فقط، والمزايا تفضل لحد انتهاء فترة الـ30 يوم المدفوعة. رسوم الفترة الحالية 59 جنيه غير قابلة للاسترداد، ومفيش رد نسبي للأيام الباقية. مفيش غرامة إلغاء أو التزام بفترة إضافية. المسار ده وصف لسياسة الديمو ومش شاشة اشتراك منفذة.",
+      "mock": true,
+      "status": "approved_for_demo",
+      "last_reviewed": "2026-11-29",
+      "source": {
+        "evidence_type": "mock_demo_policy",
+        "url": null,
+        "document_ref": "backend/data/demo_company.json",
+        "section": "demo-kb-010",
+        "accessed_on": "2026-11-29",
+        "reviewed_by": "user_authorized_fictional_demo",
+        "sha256": "62fc42425eeea5cfb513c372cdec407d2fb15110b9b89f7fc2b0b28b479d0002"
+      }
+    }
+  ]
+}

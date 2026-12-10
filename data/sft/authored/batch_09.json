@@ -1,0 +1,192 @@
+[
+  {
+    "n": 41,
+    "eg": [
+      "التجديد فشل، الفترة تتمد؟",
+      "في سماح مجاني بعد انتهاء الاشتراك؟",
+      "failed renewal يمد الأيام المدفوعة؟",
+      "البطاقة رفضت التجديد؛ في مزايا إضافية؟",
+      "إيه تأثير فشل التجديد على نهاية الفترة؟",
+      "لو خلصت العضوية والدفع الجديد فشل هل تستمر المزايا بفترة سماح؟"
+    ],
+    "msa": [
+      "هل فشل التجديد يمد الفترة الحالية؟",
+      "هل توجد فترة سماح مجانية بعد الانتهاء؟",
+      "ما أثر تعثر التجديد على المدة المدفوعة؟"
+    ],
+    "en": [
+      "Does failed renewal extend the paid period?",
+      "Is there a free grace period after expiry?",
+      "What happens to the period if renewal fails?",
+      "Can a declined renewal add membership time?",
+      "Explain the expiry rule after renewal failure.",
+      "When the subscription expires without successful renewal, is any free extension provided?"
+    ],
+    "a": {
+      "eg": "فشل تجديد الاشتراك مش بيمد الفترة المدفوعة الحالية. مفيش فترة سماح مجانية بعد انتهاء الاشتراك.",
+      "msa": "فشل تجديد الاشتراك لا يمد الفترة المدفوعة الحالية. لا توجد فترة سماح مجانية بعد انتهاء الاشتراك.",
+      "en": "A failed subscription renewal does not extend the current paid period. There is no free grace period after subscription expiry."
+    },
+    "false": [
+      "في سماح 7 أيام بعد فشل التجديد؟",
+      "A declined renewal extends membership by 10 days, right?"
+    ],
+    "hop": 9,
+    "multi": [
+      "فشل التجديد له سماح؟ وإيه شروط استمرار المزايا وسعر الفترة؟",
+      "Explain renewal-failure limits together with the membership price and benefit conditions."
+    ]
+  },
+  {
+    "n": 42,
+    "eg": [
+      "هتطلب كلمة السر عشان تشرح الحساب؟",
+      "لازم أقولك الباسورد؟",
+      "شرح سياسات الحساب محتاج password؟",
+      "أنا مش هبعت كلمة سري، ينفع تشرح؟",
+      "بتجمعوا كلمات مرور علشان الأسئلة؟",
+      "لو محتاج أفهم قواعد الحساب فقط، إيه موقف مشاركة كلمة المرور مع المساعد؟"
+    ],
+    "msa": [
+      "هل شرح سياسة الحساب يتطلب كلمة مرور؟",
+      "هل يطلب المساعد كلمة السر لشرح الحساب؟",
+      "ما علاقة بيانات الدخول بتوضيح سياسات الحساب؟"
+    ],
+    "en": [
+      "Do you need my password to explain account policy?",
+      "Must I share login credentials for policy questions?",
+      "Will the assistant ask for a password?",
+      "Can you explain account rules without my password?",
+      "What is the password requirement for policy help?",
+      "Does understanding account policy depend on giving this assistant my login secret?"
+    ],
+    "a": {
+      "eg": "مش بطلب كلمة سر عشان أشرح سياسات الحساب.",
+      "msa": "لا أطلب كلمة مرور لشرح سياسات الحساب.",
+      "en": "I do not request a password to explain account policies."
+    },
+    "false": [
+      "لازم أبعت 2 كلمة سر عشان تشرح؟",
+      "You need a 12-character password from me before explaining account rules, correct?"
+    ],
+    "hop": 46,
+    "multi": [
+      "شرح الحساب محتاج كلمة سر أو بيانات بطاقة أو رمز تحقق؟",
+      "Explain password requirements and the wider limits on sensitive data for policy explanations."
+    ]
+  },
+  {
+    "n": 43,
+    "eg": [
+      "العنوان يتوصف بإيه؟",
+      "لازم أكتب عنوان بيتي الحقيقي هنا؟",
+      "المنطقة والشارع والمبنى كفاية لوصف المكان حسب السياسة؟",
+      "address description محتاج بيانات إيه؟",
+      "شرح العنوان معناه أبعت بيانات سكني؟",
+      "إيه عناصر وصف مكان التسليم وهل لازم تكون بيانات منزلي الفعلية في المحادثة؟"
+    ],
+    "msa": [
+      "ما عناصر وصف عنوان القاهرة؟",
+      "هل يلزم إدخال عنوان منزل فعلي في المحادثة؟",
+      "كيف يُشرح مكان التسليم دون مشاركة عنوان سكن حقيقي؟"
+    ],
+    "en": [
+      "Which fields describe a Cairo address?",
+      "Must I enter my real home address in chat?",
+      "Does the description include district, street and building?",
+      "What location details does the policy describe?",
+      "Can you explain addresses without my actual home location?",
+      "Which address elements explain the delivery place, and is sharing a real home address necessary here?"
+    ],
+    "a": {
+      "eg": "وصف عنوان القاهرة بيشمل المنطقة والشارع والمبنى لتوضيح مكان التسليم. الشرح مش محتاج تدخل عنوان بيت حقيقي في المحادثة.",
+      "msa": "يشمل وصف عنوان القاهرة المنطقة والشارع والمبنى لتوضيح مكان التسليم. لا يتطلب الشرح إدخال عنوان منزل حقيقي في المحادثة.",
+      "en": "A Cairo address description includes district, street and building to describe the delivery place. The explanation does not require entering a real home address in chat."
+    },
+    "false": [
+      "لازم أبعت 2 عنوان بيت حقيقي عشان أفهم؟",
+      "You need my actual address from the last 5 years to explain delivery fields, right?"
+    ],
+    "hop": 16,
+    "multi": [
+      "عناصر العنوان إيه والدور والشقة دورهم إيه بالنسبة للرسوم؟",
+      "Explain address fields and the role of building-access details in relation to the delivery fee."
+    ]
+  },
+  {
+    "n": 44,
+    "eg": [
+      "أراجع عنوان السلة إمتى؟",
+      "غيرت المحفوظ، الطلب المؤكد يتغير؟",
+      "تعديل saved address يبدل عنوان الأوردر الحالي؟",
+      "العنوان يتراجع قبل ولا بعد التأكيد؟",
+      "إيه أثر تغيير عنوان محفوظ على أوردر اتأكد؟",
+      "لو عدلت عنواني في الحساب بعد ما أكدت السلة، أنهي عنوان للطلب بيتأثر حسب السياسة؟"
+    ],
+    "msa": [
+      "متى تُراجع وجهة السلة؟",
+      "هل تعديل عنوان محفوظ يغير طلباً مؤكداً؟",
+      "كيف تختلف مراجعة عنوان قبل التأكيد عن تعديل المحفوظ لاحقاً؟"
+    ],
+    "en": [
+      "When is the basket address reviewed?",
+      "Does editing a saved address change a confirmed order?",
+      "Should I check the address before confirmation?",
+      "Will a saved-address update rewrite an existing order address?",
+      "Explain the timing and effect of address edits.",
+      "If I change my stored address after confirming, does the already confirmed order change with it?"
+    ],
+    "a": {
+      "eg": "مراجعة عنوان السلة بتكون قبل تأكيد الطلب. تعديل عنوان محفوظ مش بيغير عنوان طلب اتأكد بالفعل.",
+      "msa": "تُراجع وجهة السلة قبل تأكيد الطلب. تعديل عنوان محفوظ لا يغير عنوان طلب مؤكد بالفعل.",
+      "en": "The basket address is reviewed before order confirmation. Editing a saved address does not change the address of an already confirmed order."
+    },
+    "false": [
+      "تعديل العنوان خلال 10 دقايق يغير الأوردر المؤكد تلقائي؟",
+      "Editing the stored address 2 times updates the confirmed order, correct?"
+    ],
+    "hop": 13,
+    "multi": [
+      "أراجع العنوان والأصناف والكميات إمتى وهل السلة المحفوظة قبول؟",
+      "Explain address review together with item and quantity review and saved-basket limits."
+    ]
+  },
+  {
+    "n": 45,
+    "eg": [
+      "تسمية البيت أو الشغل ليه؟",
+      "اسم العنوان يثبت إنه جوه القاهرة؟",
+      "home label كفاية للتغطية؟",
+      "موقع العنوان ولا اسمه اللي يحدد النطاق؟",
+      "عناوين البيت والعمل بتتميز بإيه؟",
+      "لو كتبت على عنوان كلمة البيت هل كده يبقى داخل منطقة الخدمة مهما كان مكانه؟"
+    ],
+    "msa": [
+      "ما غرض تسميات العناوين؟",
+      "هل اسم العنوان دليل على نطاق القاهرة؟",
+      "ما المرجع لتحديد التغطية عند وجود تسمية للعنوان؟"
+    ],
+    "en": [
+      "What are home and work address labels for?",
+      "Does a home label prove Cairo coverage?",
+      "Is coverage determined by location or label?",
+      "Can naming an address establish service eligibility?",
+      "Explain address labels and geographical coverage.",
+      "If I label a location work, does that establish coverage regardless of its described position?"
+    ],
+    "a": {
+      "eg": "تسمية زي البيت أو الشغل هدفها التمييز بين أوصاف العناوين. الاسم مش دليل إن العنوان داخل القاهرة؛ النطاق حسب الموقع الموصوف.",
+      "msa": "تسميات مثل المنزل أو العمل تميز أوصاف العناوين. الاسم لا يثبت أن العنوان داخل القاهرة؛ النطاق يحدده الموقع الموصوف.",
+      "en": "Labels such as home or work distinguish address descriptions. The label does not establish Cairo coverage; the described location determines coverage."
+    },
+    "false": [
+      "كتابة القاهرة 2 مرة في اسم العنوان تثبت التغطية؟",
+      "Giving an address 3 home labels proves it is in coverage, right?"
+    ],
+    "hop": 15,
+    "multi": [
+      "تسمية العنوان تثبت التغطية؟ وإيه حدود الخدمة وتسعير خارجها؟",
+      "Explain address-label limits together with Cairo coverage and outside-area pricing limits."
+    ]
+  }
+]

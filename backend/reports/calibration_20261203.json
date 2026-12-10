@@ -1,0 +1,288 @@
+{
+  "data_kind": "fictional_demo",
+  "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50",
+  "index_validation": {
+    "indexed": 10,
+    "collection": "kb-2cd63f36d6543c7bd9effe5439abb9695ee78a64",
+    "validated_ids": [
+      "demo-kb-001",
+      "demo-kb-002",
+      "demo-kb-003",
+      "demo-kb-004",
+      "demo-kb-005",
+      "demo-kb-006",
+      "demo-kb-007",
+      "demo-kb-008",
+      "demo-kb-009",
+      "demo-kb-010"
+    ],
+    "all_sources_match": true,
+    "data_kind": "fictional_demo",
+    "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50"
+  },
+  "embedding_model": "bge-m3",
+  "note": "Calibration on the authored synthetic demonstration set only; not held-out or real-world accuracy. A retrieval false positive still requires the answerability gate to abstain.",
+  "rankings": [
+    {
+      "id": "eval-001",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-001"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-001",
+          "score": 0.650813
+        },
+        {
+          "id": "demo-kb-006",
+          "score": 0.570665
+        },
+        {
+          "id": "demo-kb-008",
+          "score": 0.567293
+        }
+      ]
+    },
+    {
+      "id": "eval-002",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-002",
+        "demo-kb-003"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-003",
+          "score": 0.704052
+        },
+        {
+          "id": "demo-kb-001",
+          "score": 0.60429
+        },
+        {
+          "id": "demo-kb-008",
+          "score": 0.6041
+        }
+      ]
+    },
+    {
+      "id": "eval-003",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-004"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-004",
+          "score": 0.624093
+        },
+        {
+          "id": "demo-kb-007",
+          "score": 0.529695
+        },
+        {
+          "id": "demo-kb-008",
+          "score": 0.505781
+        }
+      ]
+    },
+    {
+      "id": "eval-004",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-005"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-005",
+          "score": 0.737148
+        },
+        {
+          "id": "demo-kb-007",
+          "score": 0.621736
+        },
+        {
+          "id": "demo-kb-002",
+          "score": 0.587115
+        }
+      ]
+    },
+    {
+      "id": "eval-005",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-006"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-006",
+          "score": 0.677994
+        },
+        {
+          "id": "demo-kb-002",
+          "score": 0.493008
+        },
+        {
+          "id": "demo-kb-008",
+          "score": 0.492684
+        }
+      ]
+    },
+    {
+      "id": "eval-006",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-007"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-007",
+          "score": 0.731601
+        },
+        {
+          "id": "demo-kb-008",
+          "score": 0.638218
+        },
+        {
+          "id": "demo-kb-005",
+          "score": 0.509618
+        }
+      ]
+    },
+    {
+      "id": "eval-007",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-008"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-008",
+          "score": 0.600479
+        },
+        {
+          "id": "demo-kb-007",
+          "score": 0.561202
+        },
+        {
+          "id": "demo-kb-006",
+          "score": 0.503278
+        }
+      ]
+    },
+    {
+      "id": "eval-008",
+      "answerable": true,
+      "gold_ids": [
+        "demo-kb-009",
+        "demo-kb-010"
+      ],
+      "candidates": [
+        {
+          "id": "demo-kb-006",
+          "score": 0.588431
+        },
+        {
+          "id": "demo-kb-009",
+          "score": 0.574559
+        },
+        {
+          "id": "demo-kb-010",
+          "score": 0.554985
+        }
+      ]
+    },
+    {
+      "id": "eval-009",
+      "answerable": false,
+      "gold_ids": [],
+      "candidates": [
+        {
+          "id": "demo-kb-003",
+          "score": 0.349904
+        },
+        {
+          "id": "demo-kb-007",
+          "score": 0.294446
+        },
+        {
+          "id": "demo-kb-008",
+          "score": 0.284132
+        }
+      ]
+    },
+    {
+      "id": "eval-010",
+      "answerable": false,
+      "gold_ids": [],
+      "candidates": [
+        {
+          "id": "demo-kb-002",
+          "score": 0.452542
+        },
+        {
+          "id": "demo-kb-007",
+          "score": 0.449946
+        },
+        {
+          "id": "demo-kb-009",
+          "score": 0.415722
+        }
+      ]
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "threshold": 0.35,
+      "hit_at_3": 1.0,
+      "mean_recall_at_3": 0.9375,
+      "unanswerable_retrieval_false_positive_rate": 0.5
+    },
+    {
+      "threshold": 0.4,
+      "hit_at_3": 1.0,
+      "mean_recall_at_3": 0.9375,
+      "unanswerable_retrieval_false_positive_rate": 0.5
+    },
+    {
+      "threshold": 0.45,
+      "hit_at_3": 1.0,
+      "mean_recall_at_3": 0.9375,
+      "unanswerable_retrieval_false_positive_rate": 0.5
+    },
+    {
+      "threshold": 0.5,
+      "hit_at_3": 1.0,
+      "mean_recall_at_3": 0.9375,
+      "unanswerable_retrieval_false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.55,
+      "hit_at_3": 1.0,
+      "mean_recall_at_3": 0.9375,
+      "unanswerable_retrieval_false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "hit_at_3": 0.875,
+      "mean_recall_at_3": 0.8125,
+      "unanswerable_retrieval_false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.65,
+      "hit_at_3": 0.625,
+      "mean_recall_at_3": 0.5625,
+      "unanswerable_retrieval_false_positive_rate": 0.0
+    }
+  ],
+  "embedding_metrics": [
+    {
+      "operation": "embed",
+      "model": "bge-m3",
+      "total_seconds": 5.0658152,
+      "load_seconds": 4.8397324,
+      "prompt_eval_count": 234
+    }
+  ]
+}

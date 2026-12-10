@@ -1,0 +1,9 @@
+{
+  "status": "transport_smoke_only",
+  "embedding_model": "embeddinggemma:300m-qat-q4_0",
+  "chat_model": "gemma3:270m",
+  "embedding_dimensions": 768,
+  "response": "أهلاً! كيف يمكنني مساعدتك اليوم؟\n",
+  "policy_accuracy_tested": false,
+  "dialect_quality_tested": false
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "n": 11,
+    "eg": [
+      "الصنف مش متاح، أحطه في الطلب؟",
+      "المنيو كفاية عشان أضمن التوافر؟",
+      "بعمل السلة وفيه حاجة unavailable، أعمل إيه؟",
+      "ليه الصنف ظاهر ومش متاح؟",
+      "إيه قاعدة استبعاد الأصناف قبل التأكيد؟",
+      "لو شفت وجبة في القائمة هل ده إثبات إن المطعم يقدر يوفرها فعلاً؟"
+    ],
+    "msa": [
+      "كيف تُعامل الأصناف غير المتاحة قبل التأكيد؟",
+      "هل ظهور صنف في القائمة يؤكد توافره؟",
+      "ما الفرق بين إدراج الوجبة وتأكيد وجودها لدى المطعم؟"
+    ],
+    "en": [
+      "Can I confirm an unavailable item?",
+      "Does a menu listing guarantee availability?",
+      "What happens to unavailable items before confirmation?",
+      "I see a meal listed; is that proof it is available?",
+      "How should unavailable basket items be treated?",
+      "Does inclusion in menu text establish actual restaurant availability?"
+    ],
+    "a": {
+      "eg": "الصنف غير المتاح بيتستبعد قبل تأكيد الطلب. وجوده في المنيو لوحده مش تأكيد إنه متاح فعلاً في المطعم.",
+      "msa": "يُستبعد الصنف غير المتاح قبل تأكيد الطلب. إدراجه في القائمة وحده لا يؤكد توافره الفعلي في المطعم.",
+      "en": "Unavailable items are excluded before order confirmation. A menu listing alone does not confirm actual restaurant availability."
+    },
+    "false": [
+      "لو أضفت 2 صنف غير متاح بيتأكدوا عادي؟",
+      "Listing a meal in 3 menu sections guarantees availability, right?"
+    ],
+    "hop": 55,
+    "multi": [
+      "الصنف غير المتاح والمطعم غير المتاح بيتعاملوا إزاي؟",
+      "Compare an unavailable menu item with a restaurant marked unavailable."
+    ]
+  },
+  {
+    "n": 12,
+    "eg": [
+      "أغير مكونات الصنف إزاي؟",
+      "ينفع أطلب اختيار مش مكتوب؟",
+      "كتبت ملاحظة، التعديل مضمون؟",
+      "عايز extra مش موجود في options",
+      "إيه حدود تخصيص الوجبة؟",
+      "هل التعليق في الطلب يضمن تعديل ملوش اختيار بالقائمة؟"
+    ],
+    "msa": [
+      "ما حدود خيارات تخصيص الصنف؟",
+      "هل الملاحظة تضمن تعديلاً غير مدرج؟",
+      "ما مرجع التعديلات التي يمكن اختيارها للطعام؟"
+    ],
+    "en": [
+      "Which item modifications are supported?",
+      "Can notes add an option missing from the menu?",
+      "Are written modification requests guaranteed?",
+      "I want an extra that is not listed; is that promised?",
+      "What defines the allowed item options?",
+      "Can a basket comment ensure a modification absent from the published choices?"
+    ],
+    "a": {
+      "eg": "اختيارات الصنف محدودة بالمكتوب في المنيو. الملاحظات مش وعد بتعديل مش موجود ضمن الاختيارات.",
+      "msa": "تقتصر خيارات الصنف على المكتوب في القائمة. الملاحظات لا تضمن تعديلاً غير مدرج ضمن الخيارات.",
+      "en": "Item options are limited to those written in the menu. Notes do not promise modifications absent from those options."
+    },
+    "false": [
+      "كتابة الطلب 3 مرات تضمن تعديل مش موجود؟",
+      "Adding 2 notes guarantees an unlisted modification, correct?"
+    ],
+    "hop": 54,
+    "multi": [
+      "التعديلات المسموحة إيه وهل ملاحظة حساسية تضمن التنفيذ والسلامة؟",
+      "Explain menu-option limits together with the limits of special-request and allergy notes."
+    ]
+  },
+  {
+    "n": 13,
+    "eg": [
+      "أراجع السلة إمتى؟",
+      "السلة المحفوظة معناها المطعم وافق؟",
+      "العدد غلط في الباسكت، المراجعة قبل التأكيد؟",
+      "هل saved basket أوردر مقبول؟",
+      "إيه اللي المفروض أبص عليه قبل إرسال السلة؟",
+      "حفظت اختياراتي ومش فاهم ده يعتبر قبول من المطعم ولا مجرد سلة"
+    ],
+    "msa": [
+      "متى تُراجع الأصناف والكميات؟",
+      "هل حفظ السلة يعني قبول الطلب؟",
+      "ما المطلوب قبل التأكيد وما دلالة السلة المحفوظة؟"
+    ],
+    "en": [
+      "When do I review basket quantities?",
+      "Does a saved basket mean restaurant acceptance?",
+      "What should I inspect before confirmation?",
+      "Is my stored basket already accepted?",
+      "Explain the basket review requirement and the meaning of saving it.",
+      "Does retaining a selection establish an accepted order, or is review still required?"
+    ],
+    "a": {
+      "eg": "راجع الأصناف والكميات قبل تأكيد السلة. السلة المحفوظة مش طلب وافق عليه المطعم.",
+      "msa": "تجب مراجعة الأصناف والكميات قبل تأكيد السلة. السلة المحفوظة ليست طلباً قبله المطعم.",
+      "en": "Review items and quantities before confirming the basket. A saved basket is not a restaurant-accepted order."
+    },
+    "false": [
+      "حفظ السلة 2 مرة معناه قبول المطعم؟",
+      "Saving a basket for 10 minutes makes it accepted, right?"
+    ],
+    "hop": 52,
+    "multi": [
+      "أراجع السلة إمتى وهل تأكيد إرسالها نفس قبول المطعم؟",
+      "Explain basket review and distinguish sending confirmation from restaurant acceptance."
+    ]
+  },
+  {
+    "n": 14,
+    "eg": [
+      "أنهي سعر هو المرجع؟",
+      "صورة المنيو القديمة تغير سعر الأوردر؟",
+      "السعر اللي وقت التأكيد ولا لقطة قديمة؟",
+      "معايا screenshot أقدم، تمشوا سعره؟",
+      "إيه مرجع تمن الصنف بعد تأكيد السلة؟",
+      "لو اختلفت صورة قديمة عن السعر المكتوب عند تأكيد الطلب، أعتمد على أنهي؟"
+    ],
+    "msa": [
+      "ما السعر المرجعي للصنف؟",
+      "هل صورة قائمة قديمة تجيز تغيير سعر طلب مؤكد؟",
+      "أي وقت يحدد السعر المكتوب المعتمد للطلب؟"
+    ],
+    "en": [
+      "Which item price is authoritative?",
+      "Can an old menu photo change a confirmed price?",
+      "Is the confirmation-time written price the reference?",
+      "I found an older screenshot with another price; which applies?",
+      "What determines the reference charge for an item?",
+      "When historical menu imagery conflicts with basket confirmation text, which is authoritative?"
+    ],
+    "a": {
+      "eg": "المرجع هو سعر الصنف المكتوب وقت تأكيد السلة. صورة منيو قديمة مش مرجع لتغيير سعر طلب اتأكد.",
+      "msa": "المرجع هو سعر الصنف المكتوب عند تأكيد السلة. صورة قائمة قديمة لا تجيز تغيير سعر طلب مؤكد.",
+      "en": "The reference is the written item price at basket confirmation. An old menu image is not authority to change a confirmed order price."
+    },
+    "false": [
+      "صورة منيو من 2 سنة تلزمكم تغيروا السعر؟",
+      "A screenshot from 7 days earlier overrides the confirmed price, correct?"
+    ],
+    "hop": 13,
+    "multi": [
+      "أنهي سعر أعتمده وإيه اللي أراجعه في السلة قبل التأكيد؟",
+      "Explain the reference price and the pre-confirmation basket review."
+    ]
+  },
+  {
+    "n": 15,
+    "eg": [
+      "بتوصلوا بره القاهرة؟",
+      "فيه سعر توصيل لعنوان خارج المدينة؟",
+      "عايز شحن لغير القاهرة، بكام؟",
+      "إيه coverage بتاع العناوين؟",
+      "التوصيل الموصوف يشمل أنهي مدينة؟",
+      "لو العنوان مش داخل حدود القاهرة هل فيه تسعيرة معتمدة أقدر أعتمد عليها؟"
+    ],
+    "msa": [
+      "ما الحدود الجغرافية للتوصيل؟",
+      "هل توجد تسعيرة معتمدة لعنوان خارج القاهرة؟",
+      "كيف تُعامل طلبات التسعير لموقع خارج نطاق المدينة؟"
+    ],
+    "en": [
+      "Do you deliver outside Cairo?",
+      "Is there an approved fee for an address beyond Cairo?",
+      "Which city does the delivery description cover?",
+      "How much is delivery beyond the city boundary?",
+      "Explain your geographical coverage limit.",
+      "Can an outside-Cairo address be assigned a confirmed delivery price under these policies?"
+    ],
+    "a": {
+      "eg": "وصف التوصيل ينطبق على عناوين القاهرة بس. مفيش سعر توصيل معتمد لعنوان خارج القاهرة.",
+      "msa": "ينطبق وصف التوصيل على عناوين القاهرة فقط. لا توجد تسعيرة توصيل معتمدة لعنوان خارج القاهرة.",
+      "en": "The delivery description applies only to Cairo addresses. There is no approved delivery price for an address outside Cairo."
+    },
+    "false": [
+      "التوصيل خارج القاهرة ثابت 80 جنيه صح؟",
+      "You cover 5 cities under this delivery policy, right?"
+    ],
+    "hop": 45,
+    "multi": [
+      "حدود التوصيل إيه وهل تسمية العنوان البيت تكفي تثبت إنه جوه النطاق؟",
+      "Explain coverage boundaries and whether a home label proves an address is covered."
+    ]
+  }
+]

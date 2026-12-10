@@ -1,0 +1,9 @@
+{
+  "status": "transport_smoke_only",
+  "embedding_model": "bge-m3",
+  "chat_model": "qwen3:4b",
+  "embedding_dimensions": 1024,
+  "response": "Okay, the user wants a short greeting in Egyptian Arabic. Let me think.\n\nFirst, I need to recall common Egyptian Arabic phrases. In Egyptian, \"ahlan\" is like \"hello\" or \"welcome\". The phrase \"ahlan wa sahlan\" is \"welcome\" but maybe they want just a short one.\n\nWait, the user said \"قول أهلاً\" which translates to \"say hello\". So in Egyptian Arabic, the common greeting is \"أهلا\" (ahlan) but sometimes they add \"wa sahlan\" for \"welcome\". But the user wants it short.\n\nWait, in Egyptian, \"ahlan\" is used as a greeting, like \"ahlan\" for \"hello\". But maybe the standard phrase is \"أهلا\" (ahlan) followed by a comma or something.\n\nWait, let me check. In Egyptian Arabic, the phrase \"أهلا\" is used as a greeting, similar to \"hello\". For example, \"أهلا\" is the start of the phrase. But sometimes they say \"أهلا وسهلا\" which is \"welcome\". But the user wants it short.\n\nThe user said \"جملة قصيرة\" which means a short sentence. So maybe just",
+  "policy_accuracy_tested": false,
+  "dialect_quality_tested": false
+}

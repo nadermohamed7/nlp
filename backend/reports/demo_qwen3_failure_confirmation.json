@@ -1,0 +1,5 @@
+{
+  "status": "blocked",
+  "error_type": "ProviderError",
+  "message": "Chat output hit token limit (done_reason=length)"
+}

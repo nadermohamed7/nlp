@@ -1,0 +1,26 @@
+{
+  "ar-EG": {
+    "greeting": "أهلاً بيك! أنا كريم، أقدر أساعدك في إيه؟",
+    "thanks": "العفو، تحت أمرك!",
+    "goodbye": "مع السلامة، يومك جميل!",
+    "wellbeing": "أنا تمام، تسلم! إنت عامل إيه؟",
+    "identity": "أنا كريم، المساعد الافتراضي لمشروع devX support hub التجريبي.",
+    "capabilities": "أقدر أشرحلك سياسات الطلب والتوصيل والدفع والدعم والاشتراك، لكن مقدرش أنفذ عمليات حقيقية."
+  },
+  "ar-MSA": {
+    "greeting": "مرحباً بك! أنا كريم، كيف أستطيع مساعدتك؟",
+    "thanks": "على الرحب والسعة!",
+    "goodbye": "إلى اللقاء، أتمنى لك يوماً طيباً!",
+    "wellbeing": "أنا بخير، شكراً لك! كيف حالك؟",
+    "identity": "أنا كريم، المساعد الافتراضي لمشروع devX support hub التجريبي.",
+    "capabilities": "أستطيع شرح سياسات الطلب والتوصيل والدفع والدعم والاشتراك، ولا أستطيع تنفيذ عمليات حقيقية."
+  },
+  "en": {
+    "greeting": "Hello! I'm Kareem. How can I help?",
+    "thanks": "You're welcome!",
+    "goodbye": "Goodbye, have a lovely day!",
+    "wellbeing": "I'm well, thanks! How are you?",
+    "identity": "I'm Kareem, the virtual assistant for the devX support hub demo project.",
+    "capabilities": "I can explain ordering, delivery, payment, support and subscription policies, but I cannot perform real operations."
+  }
+}

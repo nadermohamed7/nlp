@@ -1,0 +1,37 @@
+{
+  "original_collections_unchanged": {
+    "backend\\.chroma\\chroma.sqlite3": [
+      [
+        "kb-2cd63f36d6543c7bd9effe5439abb9695ee78a64"
+      ],
+      [
+        "kb-74eec7ccb5f0810b64c2f90f45b09e33366d3d84"
+      ]
+    ],
+    "backend\\.chroma-approved-validation\\chroma.sqlite3": [
+      [
+        "kb-2cd63f36d6543c7bd9effe5439abb9695ee78a64"
+      ]
+    ]
+  },
+  "active_release": {
+    "schema_version": "1.0",
+    "active_release": "original",
+    "kb_path": "backend/data/talabat_kb.json",
+    "index_path": "backend/.chroma",
+    "reason": "Expanded candidate has not passed all release gates. Original corpus remains selected."
+  },
+  "original_data_unchanged": {
+    "backend\\data\\calibration_facts.json": true,
+    "backend\\data\\dataset_import_report.json": true,
+    "backend\\data\\demo_company.json": true,
+    "backend\\data\\eval.json": true,
+    "backend\\data\\final_acceptance.json": true,
+    "backend\\data\\final_facts.json": true,
+    "backend\\data\\final_release.json": true,
+    "backend\\data\\final_release_before_wording_review.json": true,
+    "backend\\data\\heldout_facts.json": true,
+    "backend\\data\\heldout_questions.json": true,
+    "backend\\data\\talabat_kb.json": true
+  }
+}

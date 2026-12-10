@@ -1,0 +1,980 @@
+[
+  {
+    "path": "backend/api_runtime.py",
+    "phase": "B/C",
+    "purpose": "Lazy shared dispatch before index initialization; optional bounded context.",
+    "sha256": "4ecd87b4d68d5ef7d6f75283e57795e87ca88a7e57365a7bb6d57762b3b45a6b"
+  },
+  {
+    "path": "backend/data/active_release.json",
+    "phase": "release",
+    "purpose": "Keep original corpus selected while candidate gates fail.",
+    "sha256": "fa08cc5f4fcdf33048ea67ef20572315abf1b7bd8973c5018a93b387bd1acd23"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/DEMO_POLICIES.md",
+    "phase": "D",
+    "purpose": "Generated readable candidate policy text with the selected source reference.",
+    "sha256": "52ba6842c812714972471c2052174719af53618581dd5302b39972be7cd08316"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/EDITORIAL_REVIEW.json",
+    "phase": "D",
+    "purpose": "Authoring corrections and pre-review hashes; explicitly no human-review claim.",
+    "sha256": "93827f1f2512f5c874780c982d52deb31631096a0cb2b8a31093290eb06c0cd4"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/RULES_LEDGER.json",
+    "phase": "D",
+    "purpose": "Original shared constants and all newly invented fictional rules and conditions.",
+    "sha256": "74d7292eff883edf27fef429fbc2f91a5a786c202d3016e45a7a91b923165e74"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/SCHEMAS.md",
+    "phase": "D",
+    "purpose": "Verified original schemas and minimal tooling extensions.",
+    "sha256": "6252a7c27e21697c7bd7c3babadab6ba0d1ade1a837b32ceb61e2152adb36ad3"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/WORDING_CHANGES.json",
+    "phase": "D",
+    "purpose": "Original-record candidate-only naming edits with before/after wording.",
+    "sha256": "421f00d621da51587f7fb32594287d73b2933470018debe317cdd66829b6d185"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v2/development.json",
+    "phase": "D",
+    "purpose": "Development evaluation questions with required/allowed/forbidden facts and grouped scenario metadata.",
+    "sha256": "cec75d82743dec15491c2c1d13432ded95ec497b30b42993253a885116d85111"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v2/dialogues_development.jsonl",
+    "phase": "D",
+    "purpose": "Development research/functional dialogue fixtures; no training.",
+    "sha256": "05233b55e0a46b34d8f47a223e9b0970dd608e72bcbc2a7c9dae3ae154cab1ec"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v2/dialogues_holdout.jsonl",
+    "phase": "D",
+    "purpose": "Held-out research dialogue fixtures grouped with associated policy scenarios; no training.",
+    "sha256": "13b591ff56acf0dfbf5d25efb552fcb01ad12eb98feb46ca38aad4c3b6b9eed8"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v2/holdout.json",
+    "phase": "D",
+    "purpose": "Frozen holdout evaluation labels; retained earlier versions or final grouped v3 as indicated by path.",
+    "sha256": "039cd8f710da3ce7304ba9388ed2b06dce55dc16d242f7eda09ed0050bcaaeee"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v2/split_manifest.json",
+    "phase": "D",
+    "purpose": "Deterministic split groups, freeze status, provenance and dataset SHA-256 hashes.",
+    "sha256": "3167a3c2d6cc46812fe0dac31a84138a5996f56338c1311856f6a9e09d7739d3"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v3/development.json",
+    "phase": "D",
+    "purpose": "Development evaluation questions with required/allowed/forbidden facts and grouped scenario metadata.",
+    "sha256": "cc2e94f861f8df794a37fc605e6cb9ba0224ef897e24460faf328e71df8cf3ae"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v3/dialogues_development.jsonl",
+    "phase": "D",
+    "purpose": "Development research/functional dialogue fixtures; no training.",
+    "sha256": "05233b55e0a46b34d8f47a223e9b0970dd608e72bcbc2a7c9dae3ae154cab1ec"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v3/dialogues_holdout.jsonl",
+    "phase": "D",
+    "purpose": "Held-out research dialogue fixtures grouped with associated policy scenarios; no training.",
+    "sha256": "13b591ff56acf0dfbf5d25efb552fcb01ad12eb98feb46ca38aad4c3b6b9eed8"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v3/holdout.json",
+    "phase": "D",
+    "purpose": "Frozen holdout evaluation labels; retained earlier versions or final grouped v3 as indicated by path.",
+    "sha256": "ee5b5e2d81ed14c3114852f627c567462ec38d393d3c141f4ed1b8ffdf7aa76f"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/acceptance_v3/split_manifest.json",
+    "phase": "D",
+    "purpose": "Deterministic split groups, freeze status, provenance and dataset SHA-256 hashes.",
+    "sha256": "c8e3e0cffce65f03dde094dab8b8b1236be14ef7447b13ff4e45ba314fd4de90"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/demo_company.json",
+    "phase": "D",
+    "purpose": "Versioned schema-2.0 fictional authority with preserved original facts and 50 new policies.",
+    "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/development.json",
+    "phase": "D",
+    "purpose": "Development evaluation questions with required/allowed/forbidden facts and grouped scenario metadata.",
+    "sha256": "b612fde4f58cedcd0eb1441992ebc29a5c8e0903f5d3f713f9590eb7ccc5b0a2"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/dialogues_development.jsonl",
+    "phase": "D",
+    "purpose": "Development research/functional dialogue fixtures; no training.",
+    "sha256": "cf230dd1a653eacb4677d1788b479ef6dfaedba8859943b92421a3bb343641fc"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/dialogues_holdout.jsonl",
+    "phase": "D",
+    "purpose": "Held-out research dialogue fixtures grouped with associated policy scenarios; no training.",
+    "sha256": "24c8d4de3bfb6f53dab9fbb02e9080cf64d2c0ad04e81527a73d63aceb097b56"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/eval.json",
+    "phase": "D",
+    "purpose": "Backward-compatible generated schema-3.0 evaluation bound to this candidate fingerprint.",
+    "sha256": "c2a0f2d111b73ecc34639ba3992f176f898ba3011991d1386cbce2fb00c43560"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/holdout.json",
+    "phase": "D",
+    "purpose": "Frozen holdout evaluation labels; retained earlier versions or final grouped v3 as indicated by path.",
+    "sha256": "7faafde234f036f163e70daa55489e2175943b5334671fbae206ea4fa7759ed4"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/inventory.json",
+    "phase": "D",
+    "purpose": "Policy/fact/rendering counts and policy-to-category allocation.",
+    "sha256": "aa821abd9a7675f939062feb12ca2553e67cf86be89a5a5babdfa05beb95e9b1"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/release_manifest.json",
+    "phase": "D",
+    "purpose": "Explicit candidate KB/index selection, marked blocked by validation.",
+    "sha256": "641060559664dc421f2a1fe7b4a74e038be51259a589ddff330d667c88616c99"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/split_manifest.json",
+    "phase": "D",
+    "purpose": "Deterministic split groups, freeze status, provenance and dataset SHA-256 hashes.",
+    "sha256": "3996ecfabad66c69ddb5bea421ec0a818e64ffc35fbf9619faed61310b7711dc"
+  },
+  {
+    "path": "backend/data/releases/expanded_v1/talabat_kb.json",
+    "phase": "D",
+    "purpose": "Generated schema-3.0 KB bound to the selected source hash; input to the isolated index.",
+    "sha256": "7f83fd72b12c793c2e977d4f792c7aa5c79d177927bc70989318ca2a092be130"
+  },
+  {
+    "path": "backend/main.py",
+    "phase": "B/C",
+    "purpose": "Smalltalk response status and bounded validated context contract.",
+    "sha256": "1b74264793fc476681e30c48d6e743ff657dec6244410443cb448ca8b740a379"
+  },
+  {
+    "path": "backend/rag/answering.py",
+    "phase": "B/C/E",
+    "purpose": "Shared dispatch, evidence-constrained focused facts and safe missing-facet codes.",
+    "sha256": "f8ea354c9c39c6450d2f35c7fcbcb4618a5ba6b2480948f1fc731c10434b8efb"
+  },
+  {
+    "path": "backend/rag/capabilities.py",
+    "phase": "C",
+    "purpose": "Central unsupported-operation registry.",
+    "sha256": "396f79ffd6e923438213fd196a234945bf26ed0471e5d375c1483e5b9d1e6d40"
+  },
+  {
+    "path": "backend/rag/config.py",
+    "phase": "D/release",
+    "purpose": "Explicit reversible manifest selection; preserve environment overrides.",
+    "sha256": "8681055c955e386c0b576f678e27e2761ee8247ec888e22baa239c99168b1ddf"
+  },
+  {
+    "path": "backend/rag/evaluation.py",
+    "phase": "B/C",
+    "purpose": "Use shared runtime with optional validated context.",
+    "sha256": "9dfecf4b9543e0574b1929ea05d667cd67eb5abce7b519f8ff22e2234bace9ef"
+  },
+  {
+    "path": "backend/rag/facets.py",
+    "phase": "E",
+    "purpose": "Reviewed facet cues; no factual answer text.",
+    "sha256": "d1343a9bc6b4bf838ff85a03ab742f4e0a8bacb32134fe8469b7f11e080360c1"
+  },
+  {
+    "path": "backend/rag/facts.py",
+    "phase": "D",
+    "purpose": "Selected-authority hash binding and source equality checks.",
+    "sha256": "7a080143670e6901228244b7f2a032b17e80bd55e8f959e400dff2ebdddffc94"
+  },
+  {
+    "path": "backend/rag/ingestion.py",
+    "phase": "D",
+    "purpose": "Safe versioned source authority resolution.",
+    "sha256": "c5508eb628c47a3cd9d20668bdcc7952c58f96d5718ed53a1e3b46d9f5937d69"
+  },
+  {
+    "path": "backend/rag/language.py",
+    "phase": "C/E",
+    "purpose": "Egyptian register cues and bounded token-aware Arabic matching.",
+    "sha256": "f33aad8b8ae38896f054e0c84b29132ff27bf6facf8840e2ca161f7d92ad3464"
+  },
+  {
+    "path": "backend/rag/messages.py",
+    "phase": "C/E",
+    "purpose": "Fixed localized wording; no reflected missing-clause user text.",
+    "sha256": "5a8a87bc903c26ef0f5a9713153ee72357770de24a04b4c7b9a108a773f7697a"
+  },
+  {
+    "path": "backend/rag/retrieval.py",
+    "phase": "D/E",
+    "purpose": "Preserve existing collections; expose digest/dimension/index diagnostics.",
+    "sha256": "680497a3e4512e3aa99bdf5a14f6ba7b2cf0d816b5c473d0b955d40aaa60c086"
+  },
+  {
+    "path": "backend/rag/routing.py",
+    "phase": "B/C",
+    "purpose": "Shared scope, operation, ambiguity and context dispatcher.",
+    "sha256": "7e00c53a3998c5d5f1f4fdb9ef573e8caf550b93eb193cf35e994f5a7d7a81b6"
+  },
+  {
+    "path": "backend/rag/scope.py",
+    "phase": "C",
+    "purpose": "Compatibility facade over shared classification.",
+    "sha256": "22dfa83b84bf8c9041ce9f1ca2a8a56e05cdc4ee2525847c08ad8eb3e9372806"
+  },
+  {
+    "path": "backend/rag/smalltalk.py",
+    "phase": "B",
+    "purpose": "Conservative six-intent matching with localized external templates.",
+    "sha256": "7f89744b138b35285175ba5d5291a760240837f9168113944a1c0598c0d329d9"
+  },
+  {
+    "path": "backend/reports/expanded_v1/SYSTEM_EXPLANATION.md",
+    "phase": "QA/report",
+    "purpose": "University-defense architecture, source references, actual examples and model-call explanation.",
+    "sha256": "9c530aab191e7df7c81805db9ce1d15da5d42afe6e720e230c6803800f8f8278"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance/development.json",
+    "phase": "QA/report",
+    "purpose": "Detailed live development results and answer diagnostics for the named version.",
+    "sha256": "f9c3b6d25975f4d5bf24f5ebee9475213c1e535582594f5885614285c5de3e43"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance/holdout.json",
+    "phase": "QA/report",
+    "purpose": "Detailed live frozen holdout results for the named version; no tuning from outcomes.",
+    "sha256": "7c2272f05f4e6bd6196fab1db7224966fb5c57ca30529c61fd64ba9182ecf3b9"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance/index.json",
+    "phase": "QA/report",
+    "purpose": "Verified active candidate collection, corpus/model fingerprints, dimension and document count.",
+    "sha256": "8fee21b216dc65e2d4ba0a79baaf8302943df93bbc9a3e71bd7b0861d04282af"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance/mandatory.json",
+    "phase": "QA/report",
+    "purpose": "Mandatory live request outcomes and per-route dependency-call deltas.",
+    "sha256": "ec05d30c47bb4f1b9fe6565f48d0648045e6315a549fbc217d746f2c6642ee16"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance/metrics.json",
+    "phase": "QA/report",
+    "purpose": "Actual live evaluation numerators, denominators, per-category results, gates and release decision.",
+    "sha256": "4b1e60fab89b60fa5fc8aade5067365f796ecf28e15c1d57c1069ad3e26421bd"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance/performance.json",
+    "phase": "QA/report",
+    "purpose": "Measured latency samples, model-call counters, process memory, GPU snapshot and model residency.",
+    "sha256": "c587cac9aeebb7ec3c4edcd247427927f61179af99c877353acf4754ea4633a0"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance/raw_retrieval.json",
+    "phase": "QA/report",
+    "purpose": "Actual raw Chroma candidate IDs/scores and Hit@3/Top-1 diagnostics, separate from routed accuracy.",
+    "sha256": "fdd780e4bc6b8d90b393a11a5be1d41f9621a81bcabbc0fb8855dfd672ebb62c"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final/development.json",
+    "phase": "QA/report",
+    "purpose": "Detailed live development results and answer diagnostics for the named version.",
+    "sha256": "ee223be678864b5f29f68c2633224a2f17dde4794262f262e89b3ddf2735d5d2"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final/holdout.json",
+    "phase": "QA/report",
+    "purpose": "Detailed live frozen holdout results for the named version; no tuning from outcomes.",
+    "sha256": "4672cfa5b49712b7cfb6135536330f08d6827e354e446cf657082748bc7d7045"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final/index.json",
+    "phase": "QA/report",
+    "purpose": "Verified active candidate collection, corpus/model fingerprints, dimension and document count.",
+    "sha256": "8fee21b216dc65e2d4ba0a79baaf8302943df93bbc9a3e71bd7b0861d04282af"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final/mandatory.json",
+    "phase": "QA/report",
+    "purpose": "Mandatory live request outcomes and per-route dependency-call deltas.",
+    "sha256": "66de88cdc615332d16d607a06509ea0a34e639f39269da5e55b13cbb106c4181"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final/metrics.json",
+    "phase": "QA/report",
+    "purpose": "Actual live evaluation numerators, denominators, per-category results, gates and release decision.",
+    "sha256": "3b4ca0a2dab48006ed007e8324584aac520c563e5c00bc7125948c7fc5b466bf"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final/performance.json",
+    "phase": "QA/report",
+    "purpose": "Measured latency samples, model-call counters, process memory, GPU snapshot and model residency.",
+    "sha256": "d1170fcb3d7a286aaf13056f21c8ad2a7492658b9db5513cb17a89b42f4999bd"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final/raw_retrieval.json",
+    "phase": "QA/report",
+    "purpose": "Actual raw Chroma candidate IDs/scores and Hit@3/Top-1 diagnostics, separate from routed accuracy.",
+    "sha256": "fdd780e4bc6b8d90b393a11a5be1d41f9621a81bcabbc0fb8855dfd672ebb62c"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_final_stdout.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "6d105079a7e7d547584577d67bdea4dc556f9dd46a41711d3f0992b278a9afa1"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_stdout.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "02d9c78256805f0a1f93c98b0edc0aced82870e79dfdd7dfa4eb8e86c8c7b4ad"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3/development.json",
+    "phase": "QA/report",
+    "purpose": "Detailed live development results and answer diagnostics for the named version.",
+    "sha256": "de5676c49cbac11a3118a5f7b10529149e352d07b5315f2cafb63d08262f692f"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3/holdout.json",
+    "phase": "QA/report",
+    "purpose": "Detailed live frozen holdout results for the named version; no tuning from outcomes.",
+    "sha256": "7ff7555574532a4611a8b8095dab20a178dbc3c5087aaf9a9499ab180703b75f"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3/index.json",
+    "phase": "QA/report",
+    "purpose": "Verified active candidate collection, corpus/model fingerprints, dimension and document count.",
+    "sha256": "8fee21b216dc65e2d4ba0a79baaf8302943df93bbc9a3e71bd7b0861d04282af"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3/mandatory.json",
+    "phase": "QA/report",
+    "purpose": "Mandatory live request outcomes and per-route dependency-call deltas.",
+    "sha256": "9a2f005e249f8551c565c16de9b61a762edb3828fb3db0ae400b2d1cd253561a"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3/metrics.json",
+    "phase": "QA/report",
+    "purpose": "Actual live evaluation numerators, denominators, per-category results, gates and release decision.",
+    "sha256": "c4b3dfcb336ddbfd0d881026f12a1c2bc30638311ba82d437cdf4df0a54903dd"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3/performance.json",
+    "phase": "QA/report",
+    "purpose": "Measured latency samples, model-call counters, process memory, GPU snapshot and model residency.",
+    "sha256": "bdccd962db23a0c84f75c4d92404358c632557de734c5c095a5cd554721f2d6f"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3/raw_retrieval.json",
+    "phase": "QA/report",
+    "purpose": "Actual raw Chroma candidate IDs/scores and Hit@3/Top-1 diagnostics, separate from routed accuracy.",
+    "sha256": "fdd780e4bc6b8d90b393a11a5be1d41f9621a81bcabbc0fb8855dfd672ebb62c"
+  },
+  {
+    "path": "backend/reports/expanded_v1/acceptance_v3_stdout.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "cec19933ef6a66682a6e58952f25dff42b08b4b2bfe4cf48247727733c5dd67f"
+  },
+  {
+    "path": "backend/reports/expanded_v1/backend_final.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "e0364d3a8d505d4d5a38da842058119e9864c99dface184a24ba4b3c06dab9d2"
+  },
+  {
+    "path": "backend/reports/expanded_v1/backend_release_regression.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "84c64f84858a217ac0a638b8b6a9649d83d458a1b5b3f6606795c66dd67a6bdf"
+  },
+  {
+    "path": "backend/reports/expanded_v1/baseline.json",
+    "phase": "QA/report",
+    "purpose": "Pre-edit file hashes, original collection names and restricted-sandbox availability observation.",
+    "sha256": "207d70d47749ad5eecf94eab30a2d4890b24c0dc5424ae7a1ae2b4d4c6c34263"
+  },
+  {
+    "path": "backend/reports/expanded_v1/baseline_full.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "109a5758a801411db2d55c3cca95dbf0f47f0dfc630bd3e744c378651099bcd3"
+  },
+  {
+    "path": "backend/reports/expanded_v1/baseline_system_python.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "fc512640155db3f60fa31cd886e9b24a10f149161fd023e191a96dc71e54eacd"
+  },
+  {
+    "path": "backend/reports/expanded_v1/baseline_tests.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "backend/reports/expanded_v1/baseline_venv_packages.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "8b8c77da0aef6bb1492fa3f251085b39f413b50867c93008959e6fd4fd10001c"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "0a582ccd7e93369e5fd9ef828b26477548f2c90584d737a0b41bec27f698d911"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_revision_home_offline.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "4b800d749f964e36121332dea4d0a8e633d965d4a8353dd07931a86b8c8bc506"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_revision_page_english.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "86c95efbabdfddcbfae2c89cb58bf8c7b7efdee0c2c188989a07322493bfd77c"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_revision_page_mobile.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "c303b65d8b71053b35668f495513100fd0808eaea5b18bae9d2d6b4514006c94"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_revision_page_recovered.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "1f44d4c43f7bd005ce7017c23822a7ed8d4ab4ed5541733a757891fc14b7907d"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_revision_widget_english.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "bfecb5111752c7586fe024d0cb379e02cb94846504863dabf0dffcbb0b5a9259"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_revision_widget_mobile.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "8812b5514c305b371dfc3f16a71545991989c53b7cc7a3c851d7e995fe9e7aa5"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_revision_widget_recovered.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "592cb945ad5f76645d9a48ffe973b690f42ebb7a7f148390a40894b043e6f655"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_services.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "80c54ad586f4200a1020ed669079c6e7ac1123bded8c8d2170b9b5657261247f"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_final_stdout.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "372e72aebaa1150a499aa363683931dda106484782475ad55bc653eaf9081e8a"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release.json",
+    "phase": "QA/report",
+    "purpose": "Final production-bundle desktop/mobile checks for both chat surfaces and actual HTTP integrations.",
+    "sha256": "38c576a6d3ca31920cb2cd625941d8ac45d48cac30b11229e867653671690231"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_revision_home_offline.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "e878ae7a46f55d201dd7c990f30a5a138fc906e0c6d30231cb14861558aaebdd"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_revision_page_english.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "fa8075e26c4316c6530328e8b83fcaa41896549cde9c5522b04b8ecdaa060318"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_revision_page_mobile.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "f19805df10a561257417c9528ab0201f2c10de4c60ee47a8cce7c836620a9b9e"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_revision_page_recovered.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "1353346448259e35f3eb943209303daeb1c70302f53887596f2bdc22823554b0"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_revision_widget_english.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "10b82f7a68968f707cc27108598cc4406bf9a0be0b09c0e59549cf861456b658"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_revision_widget_mobile.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "58dc064feba6835e744d3231873bd26e4435f62a231430a2104bf8d7e9e31176"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_revision_widget_recovered.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "e88901f2adb9a040b036223e36f1966e941418051aa0dfabf2bbe3e05eeea56b"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_services.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "62ef08303568d8fc8a2a8eb509a0379eae1e06d219b027aedd8d10d5ca326b91"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_release_stdout.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "bbea7f4e7a52646a76822c1d96e471e558a564f1e7092d0999bc19a481f2cca9"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_browser_failure.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "45ae36a4d04fd00fa01b630913020516656768de5f4d2442459576ef5e5b9840"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_home_offline.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "e878ae7a46f55d201dd7c990f30a5a138fc906e0c6d30231cb14861558aaebdd"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_page_english.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "d767dcd1eae3790fb48d5e00c4cec919b13b1b13c1a3521bbfb13da20320f48b"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_page_mobile.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "6e726fda10792f12271c1a6192cc606281a32696941bf7e24e9ae3326b034b0b"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_page_recovered.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "00144d696257ce5e7baca81c3c83deaa91a2c0968c0d9675f99e901b78a57920"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_widget_english.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "eebe95846eacef12ef5d240b29019b79cfbae0209e2ea36942693ca4fe9f889d"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_widget_mobile.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "e0fa2cdd2982c3dad564178697ba43adf306e1dfe17189c2f9af6b4fed2db28e"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_revision_widget_recovered.png",
+    "phase": "QA/report",
+    "purpose": "Actual isolated Edge screenshot of the surface/layout identified by the file name.",
+    "sha256": "a20d243bcfafb5ba86ae97dc9d57129452f7a027760d5bf0b9cb301625b401bf"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_services.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "6979dd9241ddd40186769e26654b914e6bf09dbb9933b22f0d2e8592b97e0e03"
+  },
+  {
+    "path": "backend/reports/expanded_v1/browser_stdout.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "5dd024016478718783b6b0f6f2f8c193f981965d8616b363a572e4544880a174"
+  },
+  {
+    "path": "backend/reports/expanded_v1/build_release.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "6fa7942dded15c94105c5b1bc2362814d0c802d6b16670338fb7b14685dd2c9f"
+  },
+  {
+    "path": "backend/reports/expanded_v1/candidate_index.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "4aba61c0fd035b3749c2bfbb4f6a679dab3960c479619ee5d73bfb30d8a74125"
+  },
+  {
+    "path": "backend/reports/expanded_v1/data_validation.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "176142d0e1291b4bfb0578e2d624701abafcad092786c117a15aed46c8920833"
+  },
+  {
+    "path": "backend/reports/expanded_v1/data_validation_final.json",
+    "phase": "QA/report",
+    "purpose": "Final source, references, counts, grouping, duplicate and original-data preservation checks.",
+    "sha256": "176142d0e1291b4bfb0578e2d624701abafcad092786c117a15aed46c8920833"
+  },
+  {
+    "path": "backend/reports/expanded_v1/development_replay_v2.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "e2a4d35894c3feb8d251b0165124363f20afab250d6729946d3adb3578900e45"
+  },
+  {
+    "path": "backend/reports/expanded_v1/development_replay_v3.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "f7ee3da07cae775fb8771aa874378904a556f3362ce9dcea050828bb3438c047"
+  },
+  {
+    "path": "backend/reports/expanded_v1/development_replay_v4.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "1e07b0e13f69da4b7b0a4987fc3b36c7f09c55ca802e935677558cc0f5c3073f"
+  },
+  {
+    "path": "backend/reports/expanded_v1/development_replay_v5.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "2b200a85064fc0383c658451b1580dfd6540156de4ba2cfb89def6557f8af2e7"
+  },
+  {
+    "path": "backend/reports/expanded_v1/development_v1.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "beecb876e775e47b016f9e94f6310d05946b4e23d185e8a28e8562a0f02b5457"
+  },
+  {
+    "path": "backend/reports/expanded_v1/development_v1.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "beecb876e775e47b016f9e94f6310d05946b4e23d185e8a28e8562a0f02b5457"
+  },
+  {
+    "path": "backend/reports/expanded_v1/early_route_matrix_final.json",
+    "phase": "QA/report",
+    "purpose": "57 fresh-runtime multilingual early routes with zero actual dependency-method entries.",
+    "sha256": "6a1ecfdcb645cd8d7fb9e69832ec6d8a1f8936d4457cac650e3ec17de1f8268d"
+  },
+  {
+    "path": "backend/reports/expanded_v1/early_route_matrix_v1.json",
+    "phase": "QA/report",
+    "purpose": "Actual log, measurement, trace, screenshot, preservation evidence or rollback artifact; earlier runs retained.",
+    "sha256": "2fc5f8414d4ad02a44fc2c42b3ced286bb4aa9a2f00fe38bec4f84e2d31df5a5"
+  },
+  {
+    "path": "backend/reports/expanded_v1/frontend_build.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "1fdcd8319da261dccb0537858aedfb0ed2e0d8f108e51c73ffa377f0d0c2660c"
+  },
+  {
+    "path": "backend/reports/expanded_v1/frontend_initial.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "006a5e72b3e4602f88c4b29988af1de99c0eec29919fc8ace5d9e25abf0ee766"
+  },
+  {
+    "path": "backend/reports/expanded_v1/frontend_release_regression.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "dbaa074d6c9e177c2bbddca0b808ffbb9553b87253dad5bf566ddf5a157c3773"
+  },
+  {
+    "path": "backend/reports/expanded_v1/frontend_tests.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "026717346974bd78c353f45c0018d2c55b472fac8d0eb3995b49ccf016f48ec7"
+  },
+  {
+    "path": "backend/reports/expanded_v1/frontend_typecheck.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "backend/reports/expanded_v1/original_runtime_check.json",
+    "phase": "QA/report",
+    "purpose": "Actual original-default-corpus BGE-M3 answer and reused index identity.",
+    "sha256": "ecf5edacff97c4d4f09453a8445f6822993b0c09b1837476201a5aafcf1de2df"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_a_build.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "8bd58e15b6a44b89825e4bdbc6742691bb37ae6aacf45e557ceca1564f0cd07c"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_a_typecheck.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "7f553397076e3c318ac3cb4bc5b06dfe3949222c5a8ba301a21d3c7ca509db49"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_a_typecheck_final.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_b_tests.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "5f3c3df91e146bb82f45f73efee2f05b0c48e71cfdbc76a99c03f75fa8e53a74"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_c_initial.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "fd8512d3e8b3cd6479773fc2ce6607897538d4e7ca1116e830705d21576adb44"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_c_pass.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "c73405c25762dd90f68a051b9fcf5fe3866c83b81889ef6ba2d340393c779946"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_c_tests.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "backend/reports/expanded_v1/phase_c_tests_local.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "6d10f982570425e9ddb37206b118692622434c75fb8c523c06af39ba1049ccc3"
+  },
+  {
+    "path": "backend/reports/expanded_v1/preservation_final.json",
+    "phase": "QA/report",
+    "purpose": "Proof that original JSON data hashes and original collection names are preserved.",
+    "sha256": "d0801ffbb40ff17aa6e67c04c35626e2fc62d91b445b12256c92ffe1a5658c84"
+  },
+  {
+    "path": "backend/reports/expanded_v1/regression_v1.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "bd9c738cd570997bb5af506912bcae364045700e800f376811f961f57e9743de"
+  },
+  {
+    "path": "backend/reports/expanded_v1/regression_v2.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "8915e507dd61eeb6d07a7a10a6d4ba4b3c06e5e9a6e161d736ee044121c390cf"
+  },
+  {
+    "path": "backend/reports/expanded_v1/regression_v3.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "719f3c03c925017cb6f91894d98f86a079eff7fcdce6951352a0dc12afb86490"
+  },
+  {
+    "path": "backend/reports/expanded_v1/regression_v4.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "3b504c4bdf056192bc72778076d2f050d58c2e44d968a61f74064ef309f64879"
+  },
+  {
+    "path": "backend/reports/expanded_v1/rollback.zip",
+    "phase": "QA/report",
+    "purpose": "Pre-edit code/data snapshot plus explicitly documented reconstructed original frontend-test content.",
+    "sha256": "81a88066944105d63eedb9c198b4e53dd85d5b024fb47e81f45e851a89648f60"
+  },
+  {
+    "path": "backend/reports/expanded_v1/trace_examples.json",
+    "phase": "QA/report",
+    "purpose": "Six actual public API request/response traces and captured embedding request payloads.",
+    "sha256": "268076b4770f2e2a8681cce8ef590d6a63f959fbbdb9cb1b849f68a16281cd5a"
+  },
+  {
+    "path": "backend/reports/expanded_v1/typecheck_release.log",
+    "phase": "QA/report",
+    "purpose": "Actual command/service/test stdout or stderr; successful and failed runs retained separately.",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "backend/scripts/accept_expanded_release.py",
+    "phase": "D/E/QA",
+    "purpose": "One final live acceptance run; reports are exclusive-create and never hidden.",
+    "sha256": "26c55716d774e194a39c97c5e933c3d7b166f0692f2c1a4399ce2d544c64dafe"
+  },
+  {
+    "path": "backend/scripts/author_expanded_release.py",
+    "phase": "D/E/QA",
+    "purpose": "Author a new, isolated fictional release; never rewrite original artifacts.",
+    "sha256": "c4d2ec1aa51c787535af8e235190a68af4ab37e692b30ac8aeed6d5b9c5e0663"
+  },
+  {
+    "path": "backend/scripts/check_built_offline.py",
+    "phase": "A/B/C/QA",
+    "purpose": "Clean Edge/CDP acceptance for the built app. Local traffic only, no downloads.",
+    "sha256": "859096132f35a139623cb70b1f715067708bb1aa7e4c676fca0a9c658947b214"
+  },
+  {
+    "path": "backend/scripts/check_early_routes.py",
+    "phase": "D/E/QA",
+    "purpose": "Cold route matrix over real runtime/dependency entry points; no warm cache.",
+    "sha256": "0b7c1da6347ef1aef2d7a0f90f5d9509501a15e2ec53051c127982805c41b238"
+  },
+  {
+    "path": "backend/scripts/freeze_acceptance_data.py",
+    "phase": "D/E/QA",
+    "purpose": "Freeze corrected authoring defects into NEW evaluation files before acceptance.",
+    "sha256": "4c96715c887780f06fcc7bc98497d6452d3c27b68a03a1e479bdb06ba672193f"
+  },
+  {
+    "path": "backend/scripts/group_acceptance_scenarios.py",
+    "phase": "D/E/QA",
+    "purpose": "Final leakage review: group equivalent bilingual OOS scenarios together.",
+    "sha256": "a2cc0e73b67590393706d58da0b3f29597b36d8325ea5c462135e8fccc13b7b0"
+  },
+  {
+    "path": "backend/scripts/prepare_demo_data.py",
+    "phase": "D",
+    "purpose": "Generate clearly fictional KB/eval/facts from one editable company definition.",
+    "sha256": "97c7dee8826f428a40179c141908d0ee64f5cfa686d03b1163e617eadd956868"
+  },
+  {
+    "path": "backend/scripts/replay_development.py",
+    "phase": "D/E/QA",
+    "purpose": "Fast selection-only development ablation over recorded live evidence IDs.",
+    "sha256": "d94c385bc17fa50ea933f1d83b701f5e0cbaaef96b1a8fca66be476e9ce11c38"
+  },
+  {
+    "path": "backend/scripts/review_expanded_data.py",
+    "phase": "D/E/QA",
+    "purpose": "Pre-evaluation editorial corrections; no runtime results used for labels.",
+    "sha256": "54a3a4d0ea2c5c440d71b7b47b5b0fea71bbb5bbbf4f467dcf84d9f6d08dcdb0"
+  },
+  {
+    "path": "backend/scripts/validate_expanded_release.py",
+    "phase": "D/E/QA",
+    "purpose": "Mechanical corpus, provenance, split, coverage and artifact preservation checks.",
+    "sha256": "c44692c021ea4d142dd1f9ba026596f9edf4624bc3984b32906f34da6de48ed0"
+  },
+  {
+    "path": "backend/tests/test_api.py",
+    "phase": "B/C",
+    "purpose": "Adjust readiness assertion to lazy initialization.",
+    "sha256": "7451194c40143cdd01391b9a58262da71ff229c7a27b9faea5a7954b86735a0d"
+  },
+  {
+    "path": "backend/tests/test_approved_runtime.py",
+    "phase": "B/E",
+    "purpose": "Distinguish deterministic refusal from outage and eligible rendering fixtures.",
+    "sha256": "693b963bfd08ad3b9200ab21a55c4b9f2fe1332e36a0ca01b0c340d669631adc"
+  },
+  {
+    "path": "backend/tests/test_evidence.py",
+    "phase": "E",
+    "purpose": "Wrong/empty evidence, focus, outage and recovery regressions.",
+    "sha256": "66e4a6a658ebf1a1f50165e741b562cb833f892fd55f93a567a98c88158fda41"
+  },
+  {
+    "path": "backend/tests/test_rag.py",
+    "phase": "B/E",
+    "purpose": "Explicit eligible rendering fixtures; keep zero-evidence refusals distinct.",
+    "sha256": "66013c90e38b8e126c8617166a65735b6d53da3aaa16b8fc22ec51b16d106b5b"
+  },
+  {
+    "path": "backend/tests/test_routing.py",
+    "phase": "B/C",
+    "purpose": "Cold dependency-independent routing, context and API tests.",
+    "sha256": "219bf25fed7f1ca1f61edc5a2854d20089b9fe13d3283d748fb54e9763e21852"
+  },
+  {
+    "path": "components/ChatHeader.tsx",
+    "phase": "C",
+    "purpose": "Small reset control using existing styling.",
+    "sha256": "9d53adc1cc98126832ee6055475d017266dcb4adbbc2377b0c5d2973550b1734"
+  },
+  {
+    "path": "components/ChatPage.tsx",
+    "phase": "C",
+    "purpose": "Wire page-specific reset.",
+    "sha256": "67d52f33d2d02ea4a252ede9df7ebdbe25f895bcc82987e82ddda8c66f44d174"
+  },
+  {
+    "path": "components/ChatWidget.tsx",
+    "phase": "C",
+    "purpose": "Wire widget-specific reset.",
+    "sha256": "0bb3196f0ba0c31c50bd74760731b97bc790fbf602003b953bb61bc9a6ef96f2"
+  },
+  {
+    "path": "components/Footer.tsx",
+    "phase": "A",
+    "purpose": "Remove four-column grid; retain compact disclaimer strip.",
+    "sha256": "39706c0fd923d23ee0e848a37dc3059a8ec1017190dab1e6c327690bce76647a"
+  },
+  {
+    "path": "hooks/useTextChat.ts",
+    "phase": "C",
+    "purpose": "Per-instance relevant references; reset and cancellation.",
+    "sha256": "9503b6ebbdff36d408d98ba600a3556a26d7f87274522d3d1b94a4a22ac2ce7d"
+  },
+  {
+    "path": "services/chatApi.ts",
+    "phase": "B/C",
+    "purpose": "Strict source-free status and optional reference-only context transport.",
+    "sha256": "0a4ac581bb51481144ddd96ebfa3d494e6da4f7197b69195685129ccd402a7a1"
+  },
+  {
+    "path": "tests/chatApi.test.ts",
+    "phase": "B/C",
+    "purpose": "Smalltalk and context-client contract coverage.",
+    "sha256": "f75550c0d517a361b68fee890a7e6461e99c0f5c64ef85d7c7dd4ad7e4284534"
+  },
+  {
+    "path": "types.ts",
+    "phase": "B",
+    "purpose": "Smalltalk message status.",
+    "sha256": "6b67c6a20b9e16f161eaa45586c70088570fa7332248d5162b9ae5f1a76b96e0"
+  },
+  {
+    "path": "backend/reports/expanded_v1/IMPLEMENTATION_REPORT.md",
+    "phase": "report",
+    "purpose": "Full implementation inventory, data/index/test report, failure table and NO-GO decision.",
+    "sha256": null
+  },
+  {
+    "path": "backend/reports/expanded_v1/change_inventory.json",
+    "phase": "report",
+    "purpose": "Per-file purpose, phase and content hashes for intentional source/data/report changes.",
+    "sha256": null
+  }
+]

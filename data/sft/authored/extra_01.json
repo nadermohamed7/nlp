@@ -1,0 +1,702 @@
+[
+  {
+    "q": "اكتبلي قصيدة عن البحر",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "حل معادلة من الدرجة التانية",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "رشحلي فيلم كوميدي",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح دورة حياة النجوم",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ازاي أتعلم جيتار؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هات وصفة كيكة برتقال",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "مين كسب ماتش امبارح؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اعرفلي سعر الذهب النهارده",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اكتب برنامج لحساب المساحة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ترجملي عقد شغل",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه عاصمة الأرجنتين؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ساعدني أكتب سيرة ذاتية",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح نظرية التطور",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "أنهي موبايل أشتري؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عايز جدول تمارين جيم",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "فسرلي حلم السفر",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "احكي نكتة جديدة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ازاي أزرع نعناع؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "خططلي رحلة لليابان",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه أفضل سهم أشتريه؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "لخص تاريخ روما",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إزاي أصلح غسالة؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "ساعدني في واجب الكيمياء",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "علمني رسم بورتريه",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه توقعات طقس بكرة؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هات كلمات أغنية مشهورة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عايز خطة مذاكرة للثانوية",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "احسبلي عائد شهادة بنك",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "مين مؤلف الرواية دي؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إزاي أتعامل مع صداع؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اكتب إعلان لشقة للبيع",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "أنهي فريق أكتر بطولات؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "إيه سبب كسوف الشمس؟",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "عايز معلومات عن تربية قطط",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "رشحلي كورس تصوير",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "هات تمرين تنفس للنوم",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اعمللي شعار لنادي",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح قواعد الشطرنج",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "صنفلي أنواع الصخور",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "احكي عن اختراع الطباعة",
+    "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
+    "type": "refusal_oos",
+    "lang": "ar-EG",
+    "split": "train"
+  },
+  {
+    "q": "اشرح بنية الذرة",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما أسباب المد والجزر؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اكتب خطاباً للتقدم لوظيفة",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد تلخيص مسرحية عالمية",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أتعلم اللغة الإسبانية؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما الفرق بين الكتلة والوزن؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "خطط لحديقة منزلية",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اشرح آلية عمل المحرك",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أراجع امتحان الفيزياء؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد قصة قصيرة للأطفال",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "قارن بين مدرستين فلسفيتين",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما تاريخ اكتشاف الكهرباء؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اكتب دالة لترتيب قائمة",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أعزف على الكمان؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد تفسيراً للتضخم الاقتصادي",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "صف عمارة الأندلس",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "اشرح طريقة صنع الزجاج",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "ما قواعد تنس الطاولة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "أريد مساراً سياحياً في أوروبا",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "كيف أنظم مكتب الدراسة؟",
+    "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
+    "type": "refusal_oos",
+    "lang": "ar-MSA",
+    "split": "train"
+  },
+  {
+    "q": "Write a sonnet about winter",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain how volcanoes form",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Recommend a detective novel",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Help me debug my JavaScript loop",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What won the latest film award?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Plan a mountain hiking holiday",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Teach me a piano chord",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Compare mirrorless cameras",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Give me a lesson on fractions",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do migrating birds navigate?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Draft my resignation letter",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is the exchange rate today?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Tell me about ancient pottery",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Make a crossword puzzle",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain public-key encryption",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How should I prune roses?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Summarize a famous opera",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Suggest a birthday party theme",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Calculate a mortgage payment",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Which football club should I follow?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Describe the water cycle",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Help me study world geography",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What makes a rainbow appear?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Create a cycling workout",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do I knit a scarf?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain plate tectonics",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Write dialogue for a play",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What is a balanced chemical equation?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Teach me a magic trick",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Recommend a language-learning routine",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Help me choose a telescope",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain musical time signatures",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "What are the rules of cricket?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Draft an apartment rental advertisement",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do I photograph the moon?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Give me a history of railways",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Describe the structure of DNA",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Suggest a name for my band",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "How do I repair a bicycle chain?",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  },
+  {
+    "q": "Explain the difference between prose and poetry",
+    "a": "I do not have confirmed information on that topic. I can help with company policies only.",
+    "type": "refusal_oos",
+    "lang": "en",
+    "split": "train"
+  }
+]

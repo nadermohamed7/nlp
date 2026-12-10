@@ -1,0 +1,74 @@
+{
+  "kb_path": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\backend\\data\\talabat_kb.json",
+  "policy_count": 10,
+  "fact_count": 32,
+  "answer": {
+    "answer": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service.\nThe standard delivery fee is 20 EGP per order.",
+    "abstained": false,
+    "reason": "approved_facts_only",
+    "sources": [
+      {
+        "id": "demo-kb-004",
+        "source": {
+          "evidence_type": "mock_demo_policy",
+          "url": null,
+          "document_ref": "backend/data/demo_company.json",
+          "section": "demo-kb-004",
+          "accessed_on": "2026-12-03",
+          "reviewed_by": "user_authorized_fictional_demo",
+          "sha256": "5bb0af970cf0819ea6338257614daf0c32864f541ab60f33c7b26aa28370be4d"
+        }
+      }
+    ],
+    "retrieved_ids": [
+      "demo-kb-004"
+    ],
+    "fact_ids": [
+      "fact-delivery-fee"
+    ],
+    "retrieval_status": "ok",
+    "candidate_ids": [
+      "demo-kb-004",
+      "demo-kb-007",
+      "demo-kb-009",
+      "demo-kb-002",
+      "demo-kb-001",
+      "demo-kb-006"
+    ],
+    "status": "answered",
+    "partial": false,
+    "missing": [],
+    "language": "en",
+    "detected_language": "en",
+    "dir": "ltr",
+    "mock": true,
+    "company_name": "devX support hub",
+    "data_kind": "fictional_demo",
+    "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+  },
+  "index": {
+    "indexed": 10,
+    "collection": "kb-2cd63f36d6543c7bd9effe5439abb9695ee78a64",
+    "embedding_model": "bge-m3",
+    "model_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "vector_dimension": 1024,
+    "normalization_version": "arabic-v2",
+    "index_path": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\backend\\.chroma",
+    "index_fingerprint": "2cd63f36d6543c7bd9effe5439abb9695ee78a6473cc59714f2876f6dbab60e3",
+    "validated_ids": [
+      "demo-kb-001",
+      "demo-kb-002",
+      "demo-kb-003",
+      "demo-kb-004",
+      "demo-kb-005",
+      "demo-kb-006",
+      "demo-kb-007",
+      "demo-kb-008",
+      "demo-kb-009",
+      "demo-kb-010"
+    ],
+    "all_sources_match": true,
+    "data_kind": "fictional_demo",
+    "corpus_fingerprint": "3c157afc187e42e2870cf04e9b1266ed611b423e5ae1f987878515ae3e1b4d50"
+  }
+}

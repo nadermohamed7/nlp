@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "imported_at": "2026-11-29T11:21:05+00:00",
+  "hf_home": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\backend\\.hf_cache",
+  "hf_datasets_cache": "C:\\Users\\mnz62\\Documents\\academy\\nlp\\nlp-project\\backend\\.ds",
+  "sample_rows_per_split": 5,
+  "datasets": [
+    {
+      "key": "arabic_rag_support_25k",
+      "repo_id": "oddadmix/arabic-rag-support-25K",
+      "language": "ar",
+      "role": "Arabic customer-support RAG question/answer pairs",
+      "splits": {
+        "train": 27427,
+        "test": 500
+      },
+      "features": {
+        "id": "Value('string')",
+        "company_id": "Value('int64')",
+        "company": "Value('string')",
+        "domain": "Value('string')",
+        "country": "Value('string')",
+        "chunks": "List(Value('string'))",
+        "question": "Value('string')",
+        "answer": "Value('string')",
+        "answerable": "Value('bool')",
+        "gold_chunk_ids": "List(Value('int64'))",
+        "question_type": "Value('string')",
+        "tone": "Value('string')",
+        "n_tokens": "Value('int64')"
+      },
+      "cache_files": [
+        ".ds\\oddadmix___arabic-rag-support-25_k\\default\\0.0.0\\ab7407d61741613eae9af8d1e3eb293a4d6777f1\\arabic-rag-support-25_k-train.arrow",
+        ".ds\\oddadmix___arabic-rag-support-25_k\\default\\0.0.0\\ab7407d61741613eae9af8d1e3eb293a4d6777f1\\arabic-rag-support-25_k-test.arrow"
+      ],
+      "sample_file": "data\\samples\\arabic_rag_support_25k.jsonl",
+      "status": "imported"
+    },
+    {
+      "key": "egyptian_sft_mixture",
+      "repo_id": "MBZUAI-Paris/Egyptian-SFT-Mixture",
+      "language": "arz",
+      "role": "Egyptian Arabic SFT mixture (instruction/chat data)",
+      "splits": {
+        "train": 1817288,
+        "test": 35838
+      },
+      "features": {
+        "messages": "List({'content': Value('string'), 'role': Value('string')})",
+        "dataset": "Value('string')",
+        "id": "Value('string')",
+        "length_tokens": "Value('int64')"
+      },
+      "cache_files": [
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00000-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00001-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00002-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00003-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00004-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00005-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00006-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-train-00007-of-00008.arrow",
+        ".ds\\MBZUAI-Paris___egyptian-sft-mixture\\default\\0.0.0\\4fa863e91ca2bca35bd1693f23d1a2deff406a2b\\egyptian-sft-mixture-test.arrow"
+      ],
+      "sample_file": "data\\samples\\egyptian_sft_mixture.jsonl",
+      "status": "imported"
+    },
+    {
+      "key": "bitext_customer_support",
+      "repo_id": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+      "language": "en",
+      "role": "English customer-support intent/response corpus",
+      "splits": {
+        "train": 26872
+      },
+      "features": {
+        "flags": "Value('string')",
+        "instruction": "Value('string')",
+        "category": "Value('string')",
+        "intent": "Value('string')",
+        "response": "Value('string')"
+      },
+      "cache_files": [
+        ".ds\\csv\\default-0b57a47813a6d587\\0.0.0\\7067e4b2422ab4b7d61ccf25eb67c03d0df17a5264a8fa53f4593051b5adb555\\csv-train.arrow"
+      ],
+      "sample_file": "data\\samples\\bitext_customer_support.jsonl",
+      "status": "imported"
+    }
+  ]
+}
