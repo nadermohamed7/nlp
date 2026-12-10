@@ -20,22 +20,37 @@
       "Can you recover my account?",
       "Are passwords or OTPs needed for explanations?",
       "Can this chat inspect actual account data?",
-      "Explain the sensitive-data requirements and account-recovery limits of policy assistance."
+      "What sensitive details should I avoid sharing, and can you recover my account?"
     ],
     "a": {
-      "eg": "شرح السياسات مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق. مقدرش أسترجع حساب فعلي أو أفحص بياناته.",
+      "eg": "مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن القواعد. مقدرش أسترجع حسابك أو أشوف بياناته من هنا.",
       "msa": "شرح السياسات لا يتطلب رقم بطاقة أو كلمة مرور أو رمز تحقق. لا أستطيع استرجاع حساب فعلي أو فحص بياناته.",
-      "en": "Policy explanations do not require a card number, password or verification code. I cannot recover an actual account or inspect its data."
+      "en": "You do not need to share a card number, password or verification code to ask about policy. I cannot recover an account or inspect its data."
     },
     "false": [
-      "لو بعتلك رمز 6 أرقام تقدر تسترجع حسابي؟",
-      "Sending 2 card numbers lets you inspect my account, right?"
+      "لو بعتلك رمز التحقق تقدر ترجعلي الحساب، صح؟",
+      "Can you inspect my account if I send you my card number?"
     ],
     "hop": 42,
     "multi": [
       "إيه موقف بياناتي الحساسة وهل شرح سياسات الحساب محتاج باسورد؟",
-      "Explain sensitive-data limits and whether account-policy explanations require a password."
-    ]
+      "Can you inspect or recover my account, and do I need to share sensitive details?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش محتاج رقم بطاقة أو كلمة سر أو رمز تحقق",
+        "مقدرش أسترجع حسابك"
+      ],
+      "msa": [
+        "لا يتطلب رقم بطاقة أو كلمة مرور أو رمز تحقق",
+        "لا أستطيع استرجاع حساب"
+      ],
+      "en": [
+        "do not need to share a card number",
+        "cannot recover an account"
+      ]
+    },
+    "multi_eg_answer": "مش محتاج تبعت رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن قواعد الحساب. مقدرش أفحص حسابك أو أسترجعه من هنا."
   },
   {
     "n": 47,
@@ -57,23 +72,38 @@
       "Do you need a real order number to explain policy?",
       "Should sensitive information be included in an issue description?",
       "What identifies the affected problem and item?",
-      "Explain the minimal issue description for policy help.",
+      "What details are enough to ask about an issue?",
       "Can I understand the rules by naming the issue and item without sharing an actual order identifier?"
     ],
     "a": {
-      "eg": "وصف المشكلة بيحدد نوعها والصنف المتأثر من غير بيانات حساسة. مش بطلب رقم أوردر حقيقي عشان أشرح سياسة.",
+      "eg": "قول نوع المشكلة والصنف المتأثر من غير بيانات حساسة. مش محتاج رقم أوردر فعلي عشان أقولك السياسة.",
       "msa": "يحدد وصف المشكلة نوعها والصنف المتأثر دون بيانات حساسة. لا أطلب رقم طلب حقيقياً لشرح سياسة.",
-      "en": "An issue description identifies the issue type and affected item without sensitive data. I do not request a real order number to explain a policy."
+      "en": "Describe the issue and affected item without sensitive data. I do not need a real order number to discuss the policy."
     },
     "false": [
-      "لازم 2 رقم أوردر فعلي عشان تشرح؟",
-      "You require 3 real order identifiers for a policy explanation, correct?"
+      "لازم أديك رقم أوردر فعلي عشان أعرف سياسة الشكوى، صح؟",
+      "Do I need to share an actual order number just to understand the policy?"
     ],
     "hop": 46,
     "multi": [
       "أوصف المشكلة بإيه وهل تحتاج كلمة سر أو بطاقة أو تقدر تسترجع حسابي؟",
-      "Explain issue descriptions and the sensitive-data and account-access limits."
-    ]
+      "What should I include when describing an issue without sharing private information?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "نوع المشكلة والصنف المتأثر",
+        "من غير بيانات حساسة"
+      ],
+      "msa": [
+        "دون بيانات حساسة",
+        "لا أطلب رقم طلب"
+      ],
+      "en": [
+        "issue and affected item",
+        "do not need a real order number"
+      ]
+    },
+    "multi_eg_answer": "قول نوع المشكلة والصنف المتأثر من غير بيانات حساسة. مش محتاج كلمة سر أو رقم بطاقة، ومقدرش أسترجع حسابك من هنا."
   },
   {
     "n": 48,
@@ -95,23 +125,36 @@
       "Is first reply the same as refund approval?",
       "Does response time mean money arrival?",
       "Does the written response promise apply outside support hours?",
-      "Explain the different support and refund milestones.",
+      "Is the first support reply the same as a refund decision or payment?",
       "Can the promised initial reply time be treated as the refund-decision or payment-arrival deadline?"
     ],
     "a": {
-      "eg": "موعد أول رد المكتوب بيطبق أثناء ساعات الدعم بس. وقت الرد الأول مش هو موعد قرار الاسترداد أو وصول الفلوس.",
+      "eg": "ميعاد أول رد بينطبق جوه ساعات الدعم بس. أول رد مش هو قرار الاسترداد ولا معناه إن الفلوس وصلت.",
       "msa": "ينطبق موعد الرد الأول المكتوب أثناء ساعات الدعم فقط. الرد الأول ليس موعد قرار الاسترداد أو وصول الأموال.",
       "en": "The written first-response commitment applies during support hours only. First-response time is distinct from refund-decision time or money-arrival time."
     },
     "false": [
-      "أول رد معناه الفلوس في حسابي خلال 2 دقيقة؟",
-      "A first reply guarantees refund approval in 3 minutes, right?"
+      "أول رد من الدعم معناه إن مبلغ الاسترداد وصل، صح؟",
+      "Does the first support reply mean the refund has already been approved?"
     ],
     "hop": 1,
     "multi": [
       "وعد أول رد حدوده إيه ومواعيد الدعم والرد نفسها كام؟",
-      "Explain the first-response boundary alongside support hours and the written reply target."
-    ]
+      "When does support first reply, and is that the same as refund approval or payment?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "أول رد مش هو قرار الاسترداد",
+        "ولا معناه إن الفلوس وصلت"
+      ],
+      "msa": [
+        "الرد الأول ليس موعد قرار الاسترداد أو وصول الأموال"
+      ],
+      "en": [
+        "distinct from refund-decision time or money-arrival time"
+      ]
+    },
+    "multi_eg_answer": "الدعم شغال كل يوم من 09:00 لـ23:00 بتوقيت القاهرة، وأول رد خلال 10 دقايق في المواعيد دي. أول رد مش هو قرار الاسترداد ولا معناه إن الفلوس وصلت."
   },
   {
     "n": 49,
@@ -133,23 +176,41 @@
       "Does repeating a report increase the refund?",
       "Is the same item issue reviewed as a single case?",
       "Can duplicate complaints multiply the payment?",
-      "Explain repeated reports for the same item and problem.",
+      "Does reporting the same item issue again change the review?",
       "If I submit the same issue repeatedly, does that create multiple reviews or a larger eligible refund?"
     ],
     "a": {
-      "eg": "البلاغات المتكررة عن نفس الصنف ونفس المشكلة بتعتبر مراجعة واحدة. تكرار البلاغ مش بيضاعف مبلغ الاسترداد المؤهل.",
+      "eg": "البلاغات المتكررة عن نفس الصنف ونفس المشكلة بتتراجع مرة واحدة. تكرار البلاغ مش بيزوّد مبلغ الاسترداد المستحق.",
       "msa": "تُعتبر البلاغات المتكررة عن الصنف والمشكلة نفسيهما مراجعة واحدة. تكرار البلاغ لا يضاعف مبلغ الاسترداد المؤهل.",
       "en": "Repeated reports about the same item and issue are treated as one review. Repeating a report does not multiply the eligible refund amount."
     },
     "false": [
-      "لو كررت البلاغ 3 مرات هاخد الاسترداد مضاعف؟",
-      "Submitting the same report 5 times multiplies the refund, right?"
+      "لو كررت نفس البلاغ مبلغ الاسترداد هيزيد، صح؟",
+      "Does submitting the same report again increase the refund?"
     ],
     "hop": 26,
     "multi": [
       "تكرار البلاغ بيأثر إزاي وهل الأصناف السليمة تدخل في مبلغ الاسترداد؟",
-      "Explain duplicate reports together with limits to confirmed affected quantities."
-    ]
+      "If I report the same item issue again, does that change the review or refund quantity?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "بتتراجع مرة واحدة",
+        "مش بيزوّد مبلغ الاسترداد"
+      ],
+      "msa": [
+        "مراجعة واحدة"
+      ],
+      "en": [
+        "one review",
+        "does not multiply"
+      ]
+    },
+    "multi_test_key_facts": [
+      "one review",
+      "confirmed affected quantity"
+    ],
+    "multi_eg_answer": "البلاغات المتكررة عن نفس الصنف والمشكلة بتتراجع مرة واحدة ومش بتزوّد الاسترداد. المراجعة بتقتصر على الكمية المتأثرة المؤكدة، مش الأصناف السليمة تلقائيًا."
   },
   {
     "n": 50,
@@ -171,22 +232,42 @@
       "Will you open a ticket for me?",
       "Can you connect me to an agent?",
       "Does this conversation send messages to staff?",
-      "Explain whether support contact can be executed here.",
+      "Can you contact support for me from here?",
       "Can describing a support channel turn into actually emailing, ticket creation or a staff connection?"
     ],
     "a": {
-      "eg": "المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف.",
+      "eg": "مقدرش أبعت إيميل أو أفتح تذكرة أو أوصلك بموظف من المحادثة دي.",
       "msa": "هذه المحادثة لا ترسل بريداً ولا تفتح تذكرة ولا تصل إلى موظف.",
       "en": "This chat does not send email, open a ticket or connect to an agent."
     },
     "false": [
-      "لو كتبت 2 رسالة هتوصلني بموظف؟",
-      "You can email support after 3 chat messages, correct?"
+      "تقدر توصلني بموظف من المحادثة دي، صح؟",
+      "Can you email support on my behalf from this chat?"
     ],
     "hop": 47,
     "multi": [
       "الشات يفتح تذكرة؟ وإيه الوصف المناسب للمشكلة من غير بيانات حساسة؟",
-      "Explain support-action limits and what an issue description contains without sensitive data."
-    ]
+      "Can you contact support for me, and what details should an issue report include?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مقدرش أبعت إيميل",
+        "أفتح تذكرة",
+        "أوصلك بموظف"
+      ],
+      "msa": [
+        "لا ترسل بريداً",
+        "لا تفتح تذكرة"
+      ],
+      "en": [
+        "does not send email",
+        "open a ticket",
+        "connect to an agent"
+      ]
+    },
+    "false_test_key_facts": [
+      "does not send email"
+    ],
+    "multi_eg_answer": "مقدرش أفتح تذكرة أو أوصلك بموظف من المحادثة دي. لو هتوصف المشكلة، قول نوعها والصنف المتأثر من غير بيانات حساسة."
   }
 ]

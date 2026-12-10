@@ -4,699 +4,999 @@
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "حل معادلة من الدرجة التانية",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "رشحلي فيلم كوميدي",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اشرح دورة حياة النجوم",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "ازاي أتعلم جيتار؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "هات وصفة كيكة برتقال",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "مين كسب ماتش امبارح؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اعرفلي سعر الذهب النهارده",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اكتب برنامج لحساب المساحة",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "ترجملي عقد شغل",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "إيه عاصمة الأرجنتين؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "ساعدني أكتب سيرة ذاتية",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اشرح نظرية التطور",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "أنهي موبايل أشتري؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "عايز جدول تمارين جيم",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "فسرلي حلم السفر",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "احكي نكتة جديدة",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "ازاي أزرع نعناع؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "خططلي رحلة لليابان",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "إيه أفضل سهم أشتريه؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "لخص تاريخ روما",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "إزاي أصلح غسالة؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "ساعدني في واجب الكيمياء",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "علمني رسم بورتريه",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "إيه توقعات طقس بكرة؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "هات كلمات أغنية مشهورة",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "عايز خطة مذاكرة للثانوية",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "احسبلي عائد شهادة بنك",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "مين مؤلف الرواية دي؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "إزاي أتعامل مع صداع؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اكتب إعلان لشقة للبيع",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "أنهي فريق أكتر بطولات؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "إيه سبب كسوف الشمس؟",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "عايز معلومات عن تربية قطط",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "رشحلي كورس تصوير",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "هات تمرين تنفس للنوم",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اعمللي شعار لنادي",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اشرح قواعد الشطرنج",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "صنفلي أنواع الصخور",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "احكي عن اختراع الطباعة",
     "a": "معنديش معلومات مؤكدة عن الموضوع ده؛ أقدر أساعدك في سياسات الشركة بس.",
     "type": "refusal_oos",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "معنديش معلومات مؤكدة"
+    ]
   },
   {
     "q": "اشرح بنية الذرة",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "ما أسباب المد والجزر؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "اكتب خطاباً للتقدم لوظيفة",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "أريد تلخيص مسرحية عالمية",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "كيف أتعلم اللغة الإسبانية؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "ما الفرق بين الكتلة والوزن؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "خطط لحديقة منزلية",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "اشرح آلية عمل المحرك",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "كيف أراجع امتحان الفيزياء؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "أريد قصة قصيرة للأطفال",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "قارن بين مدرستين فلسفيتين",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "ما تاريخ اكتشاف الكهرباء؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "اكتب دالة لترتيب قائمة",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "كيف أعزف على الكمان؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "أريد تفسيراً للتضخم الاقتصادي",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "صف عمارة الأندلس",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "اشرح طريقة صنع الزجاج",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "ما قواعد تنس الطاولة؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "أريد مساراً سياحياً في أوروبا",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "كيف أنظم مكتب الدراسة؟",
     "a": "لا تتوفر لدي معلومات مؤكدة عن هذا الموضوع؛ أستطيع المساعدة في سياسات الشركة فقط.",
     "type": "refusal_oos",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "لا تتوفر لدي معلومات مؤكدة"
+    ]
   },
   {
     "q": "Write a sonnet about winter",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Explain how volcanoes form",
+    "q": "How do volcanoes form?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Recommend a detective novel",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Help me debug my JavaScript loop",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "What won the latest film award?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Plan a mountain hiking holiday",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Teach me a piano chord",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Compare mirrorless cameras",
+    "q": "Which mirrorless camera should I choose?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Give me a lesson on fractions",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "How do migrating birds navigate?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Draft my resignation letter",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "What is the exchange rate today?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Tell me about ancient pottery",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Make a crossword puzzle",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Explain public-key encryption",
+    "q": "How does public-key encryption work?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "How should I prune roses?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Summarize a famous opera",
+    "q": "What happens in a famous opera?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Suggest a birthday party theme",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Calculate a mortgage payment",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Which football club should I follow?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Describe the water cycle",
+    "q": "How does the water cycle work?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Help me study world geography",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "What makes a rainbow appear?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Create a cycling workout",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "How do I knit a scarf?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Explain plate tectonics",
+    "q": "How do tectonic plates move?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Write dialogue for a play",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "What is a balanced chemical equation?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Teach me a magic trick",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Recommend a language-learning routine",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Help me choose a telescope",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Explain musical time signatures",
+    "q": "What do musical time signatures mean?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "What are the rules of cricket?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Draft an apartment rental advertisement",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "How do I photograph the moon?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Give me a history of railways",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Describe the structure of DNA",
+    "q": "What is the structure of DNA?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "Suggest a name for my band",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
     "q": "How do I repair a bicycle chain?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   },
   {
-    "q": "Explain the difference between prose and poetry",
+    "q": "How does prose differ from poetry?",
     "a": "I do not have confirmed information on that topic. I can help with company policies only.",
     "type": "refusal_oos",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "key_facts": [
+      "do not have confirmed information"
+    ]
   }
 ]

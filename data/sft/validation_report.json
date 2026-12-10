@@ -1,10 +1,10 @@
 {
-  "total": 1535,
+  "total": 1595,
   "splits": {
     "train": 1070,
     "val": 172,
     "test": 233,
-    "test_oos": 60
+    "test_oos": 120
   },
   "by_type": {
     "direct": {
@@ -53,13 +53,163 @@
       "train": 80,
       "val": 10,
       "test": 10,
-      "test_oos": 20
+      "test_oos": 80
     },
     "style": {
       "train": 0,
       "val": 0,
       "test": 0,
       "test_oos": 0
+    }
+  },
+  "by_type_language": {
+    "direct": {
+      "ar-EG": {
+        "train": 69,
+        "val": 0,
+        "test": 0,
+        "test_oos": 0
+      },
+      "ar-MSA": {
+        "train": 63,
+        "val": 0,
+        "test": 0,
+        "test_oos": 0
+      },
+      "en": {
+        "train": 68,
+        "val": 0,
+        "test": 0,
+        "test_oos": 0
+      }
+    },
+    "false_premise": {
+      "ar-EG": {
+        "train": 60,
+        "val": 0,
+        "test": 0,
+        "test_oos": 0
+      },
+      "en": {
+        "train": 40,
+        "val": 10,
+        "test": 10,
+        "test_oos": 0
+      }
+    },
+    "multihop": {
+      "ar-EG": {
+        "train": 60,
+        "val": 0,
+        "test": 0,
+        "test_oos": 0
+      },
+      "en": {
+        "train": 40,
+        "val": 10,
+        "test": 10,
+        "test_oos": 0
+      }
+    },
+    "multiturn": {
+      "ar-EG": {
+        "train": 5,
+        "val": 1,
+        "test": 1,
+        "test_oos": 0
+      },
+      "ar-MSA": {
+        "train": 1,
+        "val": 1,
+        "test": 1,
+        "test_oos": 0
+      },
+      "en": {
+        "train": 4,
+        "val": 0,
+        "test": 1,
+        "test_oos": 0
+      }
+    },
+    "no_live_access": {
+      "ar-EG": {
+        "train": 32,
+        "val": 4,
+        "test": 4,
+        "test_oos": 8
+      },
+      "ar-MSA": {
+        "train": 16,
+        "val": 2,
+        "test": 2,
+        "test_oos": 4
+      },
+      "en": {
+        "train": 32,
+        "val": 4,
+        "test": 4,
+        "test_oos": 8
+      }
+    },
+    "paraphrase": {
+      "ar-EG": {
+        "train": 180,
+        "val": 60,
+        "test": 60,
+        "test_oos": 0
+      },
+      "ar-MSA": {
+        "train": 60,
+        "val": 0,
+        "test": 60,
+        "test_oos": 0
+      },
+      "en": {
+        "train": 180,
+        "val": 60,
+        "test": 60,
+        "test_oos": 0
+      }
+    },
+    "refusal_oos": {
+      "ar-EG": {
+        "train": 32,
+        "val": 4,
+        "test": 4,
+        "test_oos": 8
+      },
+      "ar-MSA": {
+        "train": 16,
+        "val": 2,
+        "test": 2,
+        "test_oos": 4
+      },
+      "en": {
+        "train": 32,
+        "val": 4,
+        "test": 4,
+        "test_oos": 8
+      }
+    },
+    "refusal_uncovered": {
+      "ar-EG": {
+        "train": 32,
+        "val": 4,
+        "test": 4,
+        "test_oos": 38
+      },
+      "ar-MSA": {
+        "train": 16,
+        "val": 2,
+        "test": 2,
+        "test_oos": 4
+      },
+      "en": {
+        "train": 32,
+        "val": 4,
+        "test": 4,
+        "test_oos": 38
+      }
     }
   },
   "errors": [],

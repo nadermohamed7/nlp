@@ -19,23 +19,36 @@
       "Is voucher validity extended automatically?",
       "Which time zone applies to the offer deadline?",
       "Where is the expiry deadline specified?",
-      "Explain the expiry reference and extension rule.",
+      "Where can I find when a voucher expires, and is it extended?",
       "Can a voucher remain valid automatically beyond the deadline shown in its offer description?"
     ],
     "a": {
-      "eg": "القسيمة بتنتهي عند الموعد المكتوب في وصفها بتوقيت القاهرة. مفيش تمديد تلقائي للصلاحية.",
+      "eg": "القسيمة بتنتهي في الموعد المكتوب في وصفها بتوقيت القاهرة. مفيش تمديد تلقائي بعد الميعاد ده.",
       "msa": "تنتهي القسيمة عند الموعد المكتوب في وصفها بتوقيت القاهرة. لا يوجد تمديد تلقائي للصلاحية.",
       "en": "A voucher expires at the deadline written in its description, in Cairo time. There is no automatic expiry extension."
     },
     "false": [
-      "بعد الانتهاء بتتمدد 7 أيام تلقائي؟",
-      "Vouchers get an automatic 48-hour extension, right?"
+      "القسيمة بتتمدد تلقائي بعد ما تنتهي، صح؟",
+      "Does a voucher automatically remain valid after its expiry date?"
     ],
     "hop": 34,
     "multi": [
       "ميعاد القسيمة إيه وإزاي أعرف الأصناف المؤهلة ليها؟",
-      "Explain the expiry rule and how voucher-eligible food items are identified."
-    ]
+      "When does my voucher expire, and which food items can I use it on?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "بتوقيت القاهرة",
+        "مفيش تمديد تلقائي"
+      ],
+      "msa": [
+        "بتوقيت القاهرة"
+      ],
+      "en": [
+        "no automatic expiry extension"
+      ]
+    },
+    "multi_eg_answer": "القسيمة بتنتهي في الموعد المكتوب في وصفها بتوقيت القاهرة، من غير تمديد تلقائي. الأصناف المؤهلة بتكون مكتوبة في وصف العرض."
   },
   {
     "n": 37,
@@ -57,23 +70,41 @@
       "Is the discount itself refundable cash?",
       "Does the eligible item refund use the amount actually paid?",
       "Can I get the voucher saving back as cash?",
-      "Explain repayment for a discounted affected item.",
+      "How is a refund calculated if a voucher discounted the affected item?",
       "When a voucher reduces an item price, which amount underlies an eligible refund?"
     ],
     "a": {
-      "eg": "الاسترداد المؤهل للصنف مع خصم قسيمة بيتحسب على المدفوع فعلاً للصنف. قيمة الخصم نفسها مش مبلغ نقدي قابل للاسترداد.",
+      "eg": "استرداد الصنف اللي عليه قسيمة بيتحسب على اللي اتدفع فيه فعلاً. قيمة الخصم نفسها مش فلوس بتترجع كاش.",
       "msa": "يُحسب الاسترداد المؤهل للصنف المخفض بقسيمة على المبلغ المدفوع فعلاً للصنف. قيمة الخصم نفسها ليست نقداً قابلاً للاسترداد.",
       "en": "An eligible item refund with a voucher discount is based on the amount actually paid for that item. The discount value itself is not refundable cash."
     },
     "false": [
-      "خصم القسيمة يرجعلي كاش مضروب في 2؟",
-      "A voucher saving becomes a 100 EGP cash refund automatically, right?"
+      "قيمة خصم القسيمة بترجعلي فلوس مع الاسترداد، صح؟",
+      "Does the voucher discount itself become a cash refund?"
     ],
     "hop": 26,
     "multi": [
       "أساس الاسترداد مع خصم إيه وهل الكمية السليمة تدخل؟",
-      "Explain the discounted refund basis and limits to confirmed affected quantities."
-    ]
+      "If part of a discounted order is affected, what amount and quantity count for a refund?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "اللي اتدفع فيه فعلاً",
+        "مش فلوس بتترجع كاش"
+      ],
+      "msa": [
+        "المبلغ المدفوع فعلاً"
+      ],
+      "en": [
+        "amount actually paid",
+        "not refundable cash"
+      ]
+    },
+    "multi_test_key_facts": [
+      "amount actually paid",
+      "confirmed affected quantity"
+    ],
+    "multi_eg_answer": "استرداد الصنف المخفض بيتحسب على اللي اتدفع فيه فعلاً، مش قيمة الخصم. المراجعة للكمية المتأثرة المؤكدة ومش بتضم السليم تلقائيًا."
   },
   {
     "n": 38,
@@ -95,23 +126,41 @@
       "Can a voucher replace active membership?",
       "Is membership qualification based on food value reduced by the voucher?",
       "How do food vouchers interact with member delivery?",
-      "Explain voucher effects on the threshold test and active subscription requirement.",
+      "Does a voucher change the free-delivery threshold or replace membership?",
       "Does using an offer substitute for membership or reduce the value used to test free-delivery eligibility?"
     ],
     "a": {
-      "eg": "خصم قسيمة الأكل مش بيقلل قيمة الأكل المستخدمة لاختبار حد التوصيل المجاني للاشتراك. القسيمة مش بديل لاشتراك نشط.",
+      "eg": "خصم قسيمة الأكل مش بيقلل قيمة الأكل اللي بيتحسب عليها حد التوصيل المجاني. ولازم الاشتراك يكون ساري؛ القسيمة مش بديل عنه.",
       "msa": "لا يخفض خصم قسيمة الطعام قيمة الطعام المستخدمة لاختبار حد التوصيل المجاني للاشتراك. القسيمة ليست بديلاً عن اشتراك نشط.",
       "en": "A food voucher discount does not reduce the food value used to test the subscription free-delivery threshold. A voucher is not a substitute for an active subscription."
     },
     "false": [
-      "استخدام 2 قسيمة يغني عن الاشتراك النشط؟",
-      "A voucher lowers the free-delivery threshold basis by 50 EGP automatically, right?"
+      "القسيمة تغني عن اشتراك ساري للتوصيل المجاني، صح؟",
+      "Does a food voucher reduce the value used for the free-delivery threshold?"
     ],
     "hop": 9,
     "multi": [
       "القسيمة بتأثر إزاي على الاختبار وإيه سعر الاشتراك وحد التوصيل المجاني؟",
-      "Explain voucher interaction and the subscription price and free-delivery qualification."
-    ]
+      "Does using a voucher change the membership price or the value needed for free delivery?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش بيقلل قيمة الأكل",
+        "الاشتراك يكون ساري"
+      ],
+      "msa": [
+        "لا يخفض خصم قسيمة الطعام",
+        "ليست بديلاً عن اشتراك نشط"
+      ],
+      "en": [
+        "does not reduce the food value",
+        "not a substitute for an active subscription"
+      ]
+    },
+    "false_test_key_facts": [
+      "does not reduce the food value"
+    ],
+    "multi_eg_answer": "خصم القسيمة مش بيقلل قيمة الأكل اللي بيتحسب عليها حد التوصيل المجاني. الاشتراك بـ59 جنيه لكل 30 يوم، والتوصيل مجاني باشتراك ساري وأكل بـ150 جنيه على الأقل قبل التوصيل."
   },
   {
     "n": 39,
@@ -133,23 +182,37 @@
       "Does selecting the plan activate benefits?",
       "Can benefits begin before payment confirmation?",
       "Is confirmed card payment required for activation?",
-      "Explain the activation trigger.",
+      "When do subscription benefits become active?",
       "If I select membership without confirmed settlement, can I already use its benefits?"
     ],
     "a": {
-      "eg": "المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت. مجرد اختيار الاشتراك مش بيفعل مزايا قبل السداد المؤكد.",
+      "eg": "مزايا الاشتراك بتبدأ بعد تأكيد دفع الفترة بالكارت. اختيار الاشتراك لوحده مش بيشغل المزايا قبل تأكيد الدفع.",
       "msa": "تبدأ المزايا بعد تأكيد سداد فترة الاشتراك بالبطاقة. مجرد اختيار الاشتراك لا يفعّل المزايا قبل السداد المؤكد.",
       "en": "Benefits start after card payment for the subscription period is confirmed. Selecting the subscription does not activate benefits before confirmed payment."
     },
     "false": [
-      "بعد اختيار الاشتراك المزايا تشتغل تلقائي في 2 دقيقة بدون سداد؟",
-      "Selecting membership 3 times activates benefits without payment, right?"
+      "مزايا الاشتراك بتشتغل بمجرد اختياره قبل الدفع، صح؟",
+      "Do membership benefits start as soon as I select the plan, before payment?"
     ],
     "hop": 40,
     "multi": [
       "المزايا تبدأ إمتى وهل أهلية التوصيل بتتراجع لكل طلب؟",
-      "Explain benefit activation and the separate eligibility test for each order."
-    ]
+      "When do subscription benefits start, and how is each order checked for eligibility?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "بعد تأكيد دفع الفترة بالكارت",
+        "مش بيشغل المزايا قبل تأكيد الدفع"
+      ],
+      "msa": [
+        "بعد تأكيد سداد فترة الاشتراك"
+      ],
+      "en": [
+        "after card payment",
+        "does not activate benefits before confirmed payment"
+      ]
+    },
+    "multi_eg_answer": "المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت. أهلية التوصيل المجاني بتتحسب لكل طلب لوحده حسب الاشتراك وقيمة الأكل."
   },
   {
     "n": 40,
@@ -171,22 +234,35 @@
       "Can an earlier basket count toward this threshold?",
       "Do subscription activity and food value matter each time?",
       "May I combine past and current order values?",
-      "Explain the per-order member delivery check.",
+      "How is free delivery checked for each member order?",
       "Can purchase history make up the current basket shortfall for qualifying food value?"
     ],
     "a": {
-      "eg": "أهلية التوصيل المجاني بتتراجع لكل طلب لوحده حسب نشاط الاشتراك وقيمة الأكل. قيمة طلب سابق مش بتتجمع مع الحالي لتحقيق الحد.",
+      "eg": "أهلية التوصيل المجاني بتتحسب لكل طلب لوحده حسب الاشتراك وقيمة الأكل. قيمة طلب قديم مش بتتكمل بيها قيمة الطلب الحالي.",
       "msa": "تُراجع أهلية التوصيل المجاني لكل طلب على حدة وفق نشاط الاشتراك وقيمة الطعام. لا تُجمع قيمة طلب سابق مع الطلب الحالي لتحقيق الحد.",
       "en": "Free-delivery eligibility is checked separately for each order using subscription activity and food value. A previous order value is not combined with the current order to meet the threshold."
     },
     "false": [
-      "أجمع آخر 3 أوردرات عشان حد التوصيل؟",
-      "My last 2 baskets combine with this basket for free-delivery eligibility, correct?"
+      "قيمة أوردر قديم بتتكمل بيها قيمة الأوردر الحالي للتوصيل المجاني، صح؟",
+      "Can I combine a previous basket with this one to reach the free-delivery threshold?"
     ],
     "hop": 9,
     "multi": [
       "الفحص لكل طلب إزاي وإيه الحد والسعر الفعلي للاشتراك؟",
-      "Explain the per-order eligibility check alongside subscription pricing and the qualifying threshold."
-    ]
+      "What does membership cost, and can I combine orders to reach free delivery?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "لكل طلب لوحده",
+        "مش بتتكمل بيها"
+      ],
+      "msa": [
+        "لكل طلب على حدة"
+      ],
+      "en": [
+        "not combined with the current order"
+      ]
+    },
+    "multi_eg_answer": "أهلية التوصيل المجاني بتتحسب لكل طلب لوحده ومينفعش تجمع عليه قيمة طلب قديم. الاشتراك بـ59 جنيه لكل 30 يوم، والحد للأكل 150 جنيه قبل التوصيل مع اشتراك ساري."
   }
 ]

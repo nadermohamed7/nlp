@@ -23,19 +23,32 @@
       "Does inclusion in menu text establish actual restaurant availability?"
     ],
     "a": {
-      "eg": "الصنف غير المتاح بيتستبعد قبل تأكيد الطلب. وجوده في المنيو لوحده مش تأكيد إنه متاح فعلاً في المطعم.",
+      "eg": "الصنف اللي مش متاح بيتشال قبل تأكيد الطلب. مجرد وجوده في المنيو مش تأكيد إنه متوفر عند المطعم.",
       "msa": "يُستبعد الصنف غير المتاح قبل تأكيد الطلب. إدراجه في القائمة وحده لا يؤكد توافره الفعلي في المطعم.",
       "en": "Unavailable items are excluded before order confirmation. A menu listing alone does not confirm actual restaurant availability."
     },
     "false": [
-      "لو أضفت 2 صنف غير متاح بيتأكدوا عادي؟",
-      "Listing a meal in 3 menu sections guarantees availability, right?"
+      "الصنف اللي مش متاح ينفع يتأكد في الطلب عادي، صح؟",
+      "A menu listing guarantees the item is currently available, right?"
     ],
     "hop": 55,
     "multi": [
       "الصنف غير المتاح والمطعم غير المتاح بيتعاملوا إزاي؟",
-      "Compare an unavailable menu item with a restaurant marked unavailable."
-    ]
+      "What happens when a menu item or a restaurant is marked unavailable?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش متاح",
+        "مش تأكيد"
+      ],
+      "msa": [
+        "لا يؤكد توافره الفعلي"
+      ],
+      "en": [
+        "does not confirm actual restaurant availability"
+      ]
+    },
+    "multi_eg_answer": "الصنف غير المتاح بيتشال قبل تأكيد الطلب. والمطعم غير المتاح مينفعش تعمل له طلب جديد."
   },
   {
     "n": 12,
@@ -61,19 +74,31 @@
       "Can a basket comment ensure a modification absent from the published choices?"
     ],
     "a": {
-      "eg": "اختيارات الصنف محدودة بالمكتوب في المنيو. الملاحظات مش وعد بتعديل مش موجود ضمن الاختيارات.",
+      "eg": "تعديلات الصنف المتاحة هي اللي مكتوبة في المنيو. كتابة ملاحظة مش بتضمن تنفيذ تعديل مش موجود ضمن الاختيارات.",
       "msa": "تقتصر خيارات الصنف على المكتوب في القائمة. الملاحظات لا تضمن تعديلاً غير مدرج ضمن الخيارات.",
       "en": "Item options are limited to those written in the menu. Notes do not promise modifications absent from those options."
     },
     "false": [
-      "كتابة الطلب 3 مرات تضمن تعديل مش موجود؟",
-      "Adding 2 notes guarantees an unlisted modification, correct?"
+      "أي تعديل أكتبه في الملاحظات لازم المطعم ينفذه، صح؟",
+      "A special note guarantees a modification that is not on the menu, right?"
     ],
     "hop": 54,
     "multi": [
       "التعديلات المسموحة إيه وهل ملاحظة حساسية تضمن التنفيذ والسلامة؟",
-      "Explain menu-option limits together with the limits of special-request and allergy notes."
-    ]
+      "Can special or allergy notes request changes that aren't on the menu?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش بتضمن تنفيذ تعديل"
+      ],
+      "msa": [
+        "المكتوب في القائمة"
+      ],
+      "en": [
+        "do not promise modifications"
+      ]
+    },
+    "multi_eg_answer": "تعديلات الأكل المتاحة هي اللي مكتوبة في المنيو. ملاحظات الحساسية مش ضمان إن المطعم هيقبل الطلب الخاص أو إن الأكل آمن."
   },
   {
     "n": 13,
@@ -95,23 +120,42 @@
       "Does a saved basket mean restaurant acceptance?",
       "What should I inspect before confirmation?",
       "Is my stored basket already accepted?",
-      "Explain the basket review requirement and the meaning of saving it.",
+      "What should I check before confirming, and does saving the basket place the order?",
       "Does retaining a selection establish an accepted order, or is review still required?"
     ],
     "a": {
-      "eg": "راجع الأصناف والكميات قبل تأكيد السلة. السلة المحفوظة مش طلب وافق عليه المطعم.",
+      "eg": "راجع الأصناف والكميات قبل ما تأكد السلة. حفظ السلة لوحده مش معناه إن المطعم وافق على الطلب.",
       "msa": "تجب مراجعة الأصناف والكميات قبل تأكيد السلة. السلة المحفوظة ليست طلباً قبله المطعم.",
       "en": "Review items and quantities before confirming the basket. A saved basket is not a restaurant-accepted order."
     },
     "false": [
-      "حفظ السلة 2 مرة معناه قبول المطعم؟",
-      "Saving a basket for 10 minutes makes it accepted, right?"
+      "حفظ السلة معناه إن المطعم قبل الأوردر، صح؟",
+      "Saving a basket means the restaurant has accepted the order, right?"
     ],
     "hop": 52,
     "multi": [
       "أراجع السلة إمتى وهل تأكيد إرسالها نفس قبول المطعم؟",
-      "Explain basket review and distinguish sending confirmation from restaurant acceptance."
-    ]
+      "What should I check in my basket, and when has the restaurant actually accepted it?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "راجع الأصناف والكميات",
+        "مش معناه"
+      ],
+      "msa": [
+        "مراجعة الأصناف والكميات",
+        "ليست طلباً"
+      ],
+      "en": [
+        "Review items and quantities",
+        "not a restaurant-accepted order"
+      ]
+    },
+    "multi_test_key_facts": [
+      "Review items and quantities",
+      "differs from restaurant acceptance"
+    ],
+    "multi_eg_answer": "راجع الأصناف والكميات قبل ما تأكد السلة. تأكيد إرسالها غير موافقة المطعم، والسلة المحفوظة لوحدها مش طلب مقبول."
   },
   {
     "n": 14,
@@ -137,19 +181,34 @@
       "When historical menu imagery conflicts with basket confirmation text, which is authoritative?"
     ],
     "a": {
-      "eg": "المرجع هو سعر الصنف المكتوب وقت تأكيد السلة. صورة منيو قديمة مش مرجع لتغيير سعر طلب اتأكد.",
+      "eg": "السعر المعتمد هو المكتوب وقت تأكيد السلة. صورة قديمة للمنيو مش بتغيّر سعر طلب اتأكد.",
       "msa": "المرجع هو سعر الصنف المكتوب عند تأكيد السلة. صورة قائمة قديمة لا تجيز تغيير سعر طلب مؤكد.",
       "en": "The reference is the written item price at basket confirmation. An old menu image is not authority to change a confirmed order price."
     },
     "false": [
-      "صورة منيو من 2 سنة تلزمكم تغيروا السعر؟",
-      "A screenshot from 7 days earlier overrides the confirmed price, correct?"
+      "صورة المنيو القديمة هي المرجع حتى لو السعر اتغير وقت التأكيد، صح؟",
+      "An older menu screenshot overrides the price confirmed in my basket, right?"
     ],
     "hop": 13,
     "multi": [
       "أنهي سعر أعتمده وإيه اللي أراجعه في السلة قبل التأكيد؟",
-      "Explain the reference price and the pre-confirmation basket review."
-    ]
+      "Which price counts when I confirm my basket, and what should I review first?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "وقت تأكيد السلة"
+      ],
+      "msa": [
+        "عند تأكيد السلة"
+      ],
+      "en": [
+        "written item price at basket confirmation"
+      ]
+    },
+    "false_test_key_facts": [
+      "written item price at basket confirmation"
+    ],
+    "multi_eg_answer": "السعر المعتمد هو المكتوب وقت تأكيد السلة، مش صورة منيو قديمة. قبل التأكيد راجع الأصناف والكميات."
   },
   {
     "n": 15,
@@ -171,22 +230,35 @@
       "Is there an approved fee for an address beyond Cairo?",
       "Which city does the delivery description cover?",
       "How much is delivery beyond the city boundary?",
-      "Explain your geographical coverage limit.",
+      "What area does delivery cover?",
       "Can an outside-Cairo address be assigned a confirmed delivery price under these policies?"
     ],
     "a": {
-      "eg": "وصف التوصيل ينطبق على عناوين القاهرة بس. مفيش سعر توصيل معتمد لعنوان خارج القاهرة.",
+      "eg": "التوصيل الموصوف للعناوين جوه القاهرة بس. معنديش سعر توصيل معتمد لعنوان بره القاهرة.",
       "msa": "ينطبق وصف التوصيل على عناوين القاهرة فقط. لا توجد تسعيرة توصيل معتمدة لعنوان خارج القاهرة.",
       "en": "The delivery description applies only to Cairo addresses. There is no approved delivery price for an address outside Cairo."
     },
     "false": [
-      "التوصيل خارج القاهرة ثابت 80 جنيه صح؟",
-      "You cover 5 cities under this delivery policy, right?"
+      "عندي عنوان خارج القاهرة، ليه سعر توصيل مؤكد هنا؟",
+      "Is there a confirmed delivery price for an address outside Cairo?"
     ],
     "hop": 45,
     "multi": [
       "حدود التوصيل إيه وهل تسمية العنوان البيت تكفي تثبت إنه جوه النطاق؟",
-      "Explain coverage boundaries and whether a home label proves an address is covered."
-    ]
+      "Where do you deliver, and does calling an address home mean it's covered?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "معنديش سعر توصيل معتمد",
+        "بره القاهرة"
+      ],
+      "msa": [
+        "لا توجد تسعيرة توصيل معتمدة"
+      ],
+      "en": [
+        "no approved delivery price"
+      ]
+    },
+    "multi_eg_answer": "التوصيل للعناوين جوه القاهرة بس، ومفيش سعر معتمد لعنوان بره القاهرة. تسمية العنوان «البيت» لوحدها مش بتثبت إنه جوه التغطية."
   }
 ]
