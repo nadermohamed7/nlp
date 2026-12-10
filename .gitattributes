@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Keep portable training inputs and notebooks identical across fresh checkouts.
+data/sft/** text eol=lf
+kaggle/** text eol=lf
+scripts/*.py text eol=lf
+tests/*.py text eol=lf
+*.md text eol=lf
+.github/** text eol=lf

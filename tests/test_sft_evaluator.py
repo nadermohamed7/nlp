@@ -115,7 +115,8 @@ class KagglePackageTests(unittest.TestCase):
 
     def test_packaged_inputs_match_validated_sources(self):
         for name in ('train.jsonl', 'val.jsonl', 'test.jsonl', 'test_oos.jsonl', 'system_prompt.txt'):
-            self.assertEqual((ROOT / 'data/sft' / name).read_bytes(), (ROOT / 'kaggle/dataset' / name).read_bytes())
+            self.assertEqual((ROOT / 'data/sft' / name).read_bytes().replace(b'\r\n', b'\n'),
+                             (ROOT / 'kaggle/dataset' / name).read_bytes())
         self.assertEqual((ROOT / 'kaggle/train_kareem_kaggle.ipynb').read_bytes(),
                          (ROOT / 'kaggle/kernel/train_kareem_kaggle.ipynb').read_bytes())
 

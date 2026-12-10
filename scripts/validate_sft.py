@@ -50,14 +50,14 @@ def numbers(t):
 def check(folder):
     folder=Path(folder)
     system=(folder/'system_prompt.txt').read_text(encoding='utf-8')
-    raw=(folder/'policies_frozen.json').read_bytes()
+    raw=(folder/'policies_frozen.json').read_bytes().replace(b'\r\n', b'\n')
     kb=json.loads(raw)
     manifest=json.loads((folder/'build_manifest.json').read_text(encoding='utf-8'))
     errors=[]
     warnings=[]
     if hashlib.sha256(raw).hexdigest()!=manifest['sha256']: errors.append('Frozen source hash mismatch')
     source=ROOT/manifest['source']
-    if source.exists() and source.read_bytes()!=raw: warnings.append('Upstream release changed; frozen copy was retained.')
+    if source.exists() and source.read_bytes().replace(b'\r\n', b'\n')!=raw: warnings.append('Upstream release changed; frozen copy was retained.')
     ids={p['id'] for p in kb['entries']}
     if len(ids)!=60: errors.append('Expected exactly 60 source policies')
     if not manifest['complete']: errors.append('Authoring is incomplete')
@@ -165,7 +165,7 @@ def check(folder):
     for w in warnings: print('WARNING:',w)
     for e in errors: print('ERROR:',e)
     print(f'Validation: {len(errors)} errors, {len(warnings)} warnings')
-    file_sha256={name:hashlib.sha256((folder/name).read_bytes()).hexdigest()
+    file_sha256={name:hashlib.sha256((folder/name).read_bytes().replace(b'\r\n', b'\n')).hexdigest()
                  for name in ('train.jsonl','val.jsonl','test.jsonl','test_oos.jsonl','system_prompt.txt')}
     report=dict(total=sum(splits.values()),splits=dict(splits),by_type={t:{s:counts[(s,t)] for s in splits} for t in sorted(TYPES)},
                 by_type_language={t:{l:{s:by_type_lang_split[(t,l,s)] for s in ('train','val','test','test_oos')}

@@ -12,8 +12,8 @@ FROZEN = OUT / 'policies_frozen.json'
 
 def build():
     # This input is immutable: never create, edit or overwrite it here.
-    raw = FROZEN.read_bytes()
-    if SOURCE.exists() and SOURCE.read_bytes() != raw:
+    raw = FROZEN.read_bytes().replace(b'\r\n', b'\n')
+    if SOURCE.exists() and SOURCE.read_bytes().replace(b'\r\n', b'\n') != raw:
         raise ValueError('Frozen source differs from the expanded release; do not overwrite either.')
     kb = json.loads(raw)
     company = kb['company_name']  # Preserve the source spelling and casing verbatim.

@@ -23,21 +23,32 @@ The test set shares policy knowledge with training: it measures generalization t
 
 These reports use different items, routing and metrics from the planned SFT test, so their numbers are context rather than a controlled head-to-head comparison.
 
-## Planned run and blockers
+## Current preparation and remote checks
 
-- Planned base: `unsloth/Qwen2.5-3B-Instruct-bnb-4bit`; single-GPU QLoRA, rank 32, alpha 32, 3 epochs, learning rate 0.0002, maximum length 1,536, batch size 1 and gradient accumulation 16. These settings have **not** been GPU-tested here.
-- Kaggle kernel URL: **not created**. Account-specific metadata is generated only after `KAGGLE_USERNAME` is supplied through the environment; the current local metadata contains non-runnable placeholders.
-- `KAGGLE_USERNAME` and/or `KAGGLE_KEY` are missing. No authenticated request was made.
-- One unauthenticated network check failed:
+- Planned base: `unsloth/Qwen2.5-3B-Instruct-bnb-4bit`; single-GPU QLoRA, rank/alpha 32, 3 epochs, learning rate 0.0002, maximum length 1,536, batch 1 and gradient accumulation 16. These settings have not yet been GPU-tested.
+- The user authorized the existing local Kaggle access-token file. After installing the modern CPU-only CLI (`kaggle 2.2.5` plus its missing `six` dependency) under Python 3.14, authenticated `datasets list --mine` succeeded for account `nadermohamed11` and returned no datasets. No token value was logged or copied into the repository.
+- An existing user notebook is listed at `nadermohamed11/notebook4eb1bc3978`; its code, secret bindings and GPU state have not been inspected. The project kernel `policy-sft-qlora` has **not been confirmed created**; a generated metadata URL is not evidence of a running job.
+- The first dataset upload encountered a Windows CLI path bug in upload-state filenames. Switching CLI input paths to absolute native paths corrected that local error. The subsequent attempt stopped with the exact response below; the owned-dataset listing still returned no datasets, so training was not submitted:
 
   ```text
-  curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.kaggle.com:443
-  HTTP 000
+  403 Client Error: Forbidden for url: https://api.kaggle.com/v1/datasets.DatasetApiService/GetDatasetStatus
+  You don't have access to this resource.
   ```
 
-  The likely cause is the sandbox's outbound host restrictions. Direct access to Hugging Face also failed with `curl: (35) OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection to huggingface.co:443`; the two user-supplied datasets were reviewed by their public cards but were not downloaded or mixed into the policy set.
-- The Kaggle API documentation supports `machine_shape: NvidiaTeslaT4` and `--accelerator NvidiaTeslaT4`; the requested shape provides two T4s, while the notebook exposes only one GPU and requires compute capability >= 7.0. See `kaggle/README.md` for the documentation links and package details.
-- The notebook saves its adapter before held-out generation, produces both prediction files, and exports `q4_k_m` GGUF. These remote steps and Unsloth/TRL compatibility remain unverified until a Kaggle run succeeds.
+  The cause is not established. Account verification, endpoint permissions or failed dataset creation must be checked; this is not evidence that the token itself is invalid. Submission was not repeatedly retried. The runner now records sanitized orchestration output and catches CLI API failures that return exit status zero.
+- No `HF_TOKEN` is available to this process. The user reports it is saved in Kaggle Secrets. That does not establish access from a new notebook or from GitHub Actions. The loader supports a pinned HF dataset plus verified Kaggle fallback, with optional private HF model upload. No HF repo was created by this session.
+- The local API credential file is outside Git. Repository credentials are never written into metadata/notebooks; Actions secrets remain separate. The GitHub connector returned 404 for Actions runs and workflow-directory reads, so the reported GitHub integration could not be independently verified. Remote Git HEAD was still `24c0565` during inspection; new workflow files are local changes.
+- Both notebook copies parse, the workflow YAML parses, and offline integrity/transport tests pass. Training dependency compatibility, GPU runtime, predictions and GGUF export remain unverified.
+
+## Validation warnings reviewed
+
+1. Script-based language labels cannot distinguish natural Egyptian from MSA: retain as a manual dialect-review limitation.
+2. Numeric source membership does not verify the condition associated with a number: retain semantic/manual review.
+3. Lexical duplicate checks cannot rule out semantic overlap: expected for shared policy knowledge; held-out wording still requires review.
+4. The split measures paraphrase generalization, not unseen-policy learning: explicitly reported as the evaluation scope.
+5. No cached general-style samples were used: intentional, to avoid importing unrelated business-policy claims.
+
+The frozen policy file and runtime code are unchanged. CRLF/LF differences are normalized for SHA-256 checks only; all other content differences still fail integrity checks. The notebook checks hashes embedded from validation as well as the downloaded manifest.
 
 ## Pending evaluation
 

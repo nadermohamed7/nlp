@@ -22,7 +22,7 @@ def main():
     samples, index = [], []
     for split in SPLITS:
         path = DATA / f'{split}.jsonl'
-        if hashlib.sha256(path.read_bytes()).hexdigest() != report.get('file_sha256', {}).get(path.name):
+        if hashlib.sha256(path.read_bytes().replace(b'\r\n', b'\n')).hexdigest() != report.get('file_sha256', {}).get(path.name):
             raise ValueError(f'{path.name} changed since validation; validate before drawing a sample.')
         rows = path.read_text(encoding='utf-8').splitlines()
         if len(rows) < 5:

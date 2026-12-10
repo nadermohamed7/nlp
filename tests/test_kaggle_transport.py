@@ -1,0 +1,99 @@
+"""Exercise data integrity, fallback and upload privacy without network or a GPU."""
+import contextlib
+import hashlib
+import importlib.util
+import io
+import json
+import os
+from pathlib import Path
+import sys
+import tempfile
+from types import SimpleNamespace
+import unittest
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'kaggle'))
+from notebook_support import INPUT_FILES, input_hash, resolve_inputs, upload_results, verify_inputs
+
+
+class TransportTests(unittest.TestCase):
+    def fixture(self, directory):
+        folder = Path(directory) / 'kareem-data'
+        folder.mkdir()
+        for name in INPUT_FILES:
+            (folder / name).write_bytes(b'fixture\r\n')
+        expected = {name: hashlib.sha256(b'fixture\n').hexdigest() for name in INPUT_FILES}
+        (folder / 'manifest.json').write_text(json.dumps({'file_sha256': expected}))
+        return folder, expected
+
+    def test_windows_and_linux_inputs_hash_identically(self):
+        with tempfile.TemporaryDirectory() as directory:
+            folder, expected = self.fixture(directory)
+            self.assertEqual(verify_inputs(folder, expected), expected)
+            (folder / 'train.jsonl').write_bytes(b'fixture\n')
+            self.assertEqual(input_hash(folder / 'train.jsonl'), expected['train.jsonl'])
+            (folder / 'train.jsonl').write_bytes(b'tampered\n')
+            with self.assertRaisesRegex(ValueError, 'differ'):
+                verify_inputs(folder, expected)
+
+    def test_no_secret_uses_verified_kaggle_data(self):
+        with tempfile.TemporaryDirectory() as directory:
+            folder, expected = self.fixture(directory)
+            found, hashes, source = resolve_inputs({'expected_sha256': expected}, None, directory)
+            self.assertEqual((found, hashes, source), (folder, expected, 'kaggle'))
+
+    def test_failed_hf_download_falls_back_without_logging_credentials(self):
+        fake = SimpleNamespace(snapshot_download=mock.Mock(side_effect=RuntimeError('sensitive-value')))
+        with tempfile.TemporaryDirectory() as directory:
+            folder, expected = self.fixture(directory)
+            config = dict(expected_sha256=expected, hf_dataset_repo='user/data', hf_dataset_revision='abc')
+            with mock.patch.dict(sys.modules, {'huggingface_hub': fake}), contextlib.redirect_stdout(io.StringIO()) as logs:
+                found, _, source = resolve_inputs(config, 'sensitive-value', directory)
+            self.assertEqual((found, source), (folder, 'kaggle'))
+            self.assertNotIn('sensitive-value', logs.getvalue())
+            self.assertEqual(fake.snapshot_download.call_args.kwargs['revision'], 'abc')
+
+    def test_missing_trusted_hashes_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            folder, _ = self.fixture(directory)
+            with self.assertRaisesRegex(ValueError, 'trusted expected'):
+                verify_inputs(folder, {})
+
+    def test_public_model_repo_never_receives_upload(self):
+        api = mock.Mock()
+        api.repo_info.return_value.private = False
+        with mock.patch.dict(sys.modules, {'huggingface_hub': SimpleNamespace(HfApi=mock.Mock(return_value=api))}):
+            self.assertFalse(upload_results({'hf_model_repo': 'user/model'}, 'sensitive-value', '/unused'))
+        api.upload_folder.assert_not_called()
+
+    def test_notebook_helpers_match_the_tested_module(self):
+        notebook = json.loads((ROOT / 'kaggle/train_kareem_kaggle.ipynb').read_text(encoding='utf-8'))
+        helper = next(''.join(c['source']) for c in notebook['cells']
+                      if ''.join(c['source']).startswith('"""Standalone helpers'))
+        self.assertEqual(helper, (ROOT / 'kaggle/notebook_support.py').read_text(encoding='utf-8'))
+
+    def test_driver_redacts_credentials_and_missing_auth_submits_nothing(self):
+        spec = importlib.util.spec_from_file_location('run_kaggle', ROOT / 'scripts/run_kaggle.py')
+        driver = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(driver)
+        with mock.patch.dict(os.environ, {'HF_TOKEN': 'sensitive-value', 'KAGGLE_USERNAME': '',
+                                          'KAGGLE_KEY': '', 'KAGGLE_API_TOKEN': ''}):
+            self.assertEqual(driver.redact('oops sensitive-value'), 'oops [REDACTED]')
+            with mock.patch.object(driver, 'kaggle') as cli, mock.patch.object(Path, 'is_file', return_value=False):
+                with self.assertRaisesRegex(ValueError, 'KAGGLE_API_TOKEN'):
+                    driver.authenticated()
+                cli.assert_not_called()
+
+    def test_zero_exit_code_does_not_hide_kaggle_api_failure(self):
+        spec = importlib.util.spec_from_file_location('run_kaggle', ROOT / 'scripts/run_kaggle.py')
+        driver = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(driver)
+        with tempfile.TemporaryDirectory() as directory, mock.patch.object(driver, 'OUT', Path(directory)), \
+             mock.patch.object(driver, 'command', return_value=(0, 'Dataset creation error: account verification required')):
+            with self.assertRaisesRegex(RuntimeError, 'rejected'):
+                driver.kaggle('datasets', 'create')
+
+
+if __name__ == '__main__':
+    unittest.main()

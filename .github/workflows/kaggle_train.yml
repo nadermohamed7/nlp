@@ -1,0 +1,58 @@
+name: Train policy model on Kaggle
+
+on:
+  workflow_dispatch:
+    inputs:
+      collect_only:
+        description: Download and score the latest run without starting training
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kaggle-policy-training
+  cancel-in-progress: false
+
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install lightweight API clients (no training stack)
+        run: python -m pip install -r kaggle/requirements-api.txt
+      - name: Check policy data and offline evaluation
+        run: |
+          python scripts/validate_sft.py
+          python -m unittest discover -s tests -p 'test_sft*.py'
+          python -m unittest discover -s tests -p 'test_kaggle_transport.py'
+      - name: Publish inputs, submit GPU job, collect and evaluate
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO }}
+          HF_MODEL_REPO: ${{ vars.HF_MODEL_REPO }}
+          COLLECT_ONLY: ${{ inputs.collect_only }}
+        run: |
+          if [ "$COLLECT_ONLY" = "true" ]; then
+            python scripts/run_kaggle.py --collect-only
+          else
+            python scripts/run_kaggle.py
+          fi
+      - name: Save outputs and evaluation, including partial failure logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kaggle-policy-results
+          path: |
+            kaggle/out/
+            reports/sft/
+          if-no-files-found: warn
+          retention-days: 7

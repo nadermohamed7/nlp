@@ -22,7 +22,7 @@ def verify_dataset_hashes(data_dir, metadata):
         expected = hashes.get(name)
         if not isinstance(expected, str) or not re.fullmatch(r'[0-9a-f]{64}', expected):
             raise ValueError(f'Run metadata is missing a valid SHA-256 for {name}.')
-        actual = hashlib.sha256((Path(data_dir) / name).read_bytes()).hexdigest()
+        actual = hashlib.sha256((Path(data_dir) / name).read_bytes().replace(b'\r\n', b'\n')).hexdigest()
         if actual != expected:
             raise ValueError(f'{name} differs from the data used in the recorded run.')
     return True

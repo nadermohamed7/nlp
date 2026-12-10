@@ -39,6 +39,7 @@ tmp-chroma-*/
 train/.venv/
 train/out/
 kaggle/out/
+kaggle/run_config.json
 *.gguf
 *.safetensors
 *.ckpt

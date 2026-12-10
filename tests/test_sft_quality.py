@@ -28,13 +28,13 @@ class SftQuality(unittest.TestCase):
         self.assertIsNone(FORBIDDEN_ANSWER.search('أقدر أشرح سياسة الاسترداد.'))
 
     def test_frozen_hash_and_system_name(self):
-        raw = (DATA / 'policies_frozen.json').read_bytes()
+        raw = (DATA / 'policies_frozen.json').read_bytes().replace(b'\r\n', b'\n')
         kb = json.loads(raw)
         manifest = json.loads((DATA / 'build_manifest.json').read_text(encoding='utf-8'))
         self.assertEqual(hashlib.sha256(raw).hexdigest(), manifest['sha256'])
         report = json.loads((DATA / 'validation_report.json').read_text(encoding='utf-8'))
         for name, expected in report['file_sha256'].items():
-            self.assertEqual(hashlib.sha256((DATA / name).read_bytes()).hexdigest(), expected)
+            self.assertEqual(hashlib.sha256((DATA / name).read_bytes().replace(b'\r\n', b'\n')).hexdigest(), expected)
         first_line = (DATA / 'system_prompt.txt').read_text(encoding='utf-8').splitlines()[0]
         self.assertEqual(first_line, f"أنت مساعد دعم متعاون لشركة {kb['company_name']}.")
 

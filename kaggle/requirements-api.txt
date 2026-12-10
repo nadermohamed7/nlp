@@ -1,0 +1,5 @@
+# CPU-side orchestration only, independent of the notebook training environment.
+kaggle==2.2.5
+huggingface_hub==2.7.0
+# Kaggle imports six but does not currently declare it as a dependency.
+six==1.17.0
