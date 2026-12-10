@@ -1,0 +1,7 @@
+{
+  "title": "Policy SFT Training Data",
+  "id": "${KAGGLE_USERNAME}/kareem-data",
+  "isPrivate": true,
+  "licenses": [{"name": "copyright-authors"}],
+  "description": "Private policy SFT splits and system prompt."
+}

@@ -2,40 +2,54 @@
   {
     "n": 51,
     "eg": [
-      "اسم المطعم في مثال يعني شراكة؟",
-      "ظهور المطعم إعلان تعاون فعلي؟",
-      "أفهم من الاسم إن فيه اتفاق معاه؟",
-      "restaurant listing دليل شراكة؟",
-      "وجود مطعم في الشرح يثبت علاقة تجارية؟",
-      "لو قرأت اسم مكان في مثال هل ينفع أعتبره إعلان رسمي عن شراكة حقيقية؟"
+      "اسم المطعم يعني إن بينكم شراكة؟",
+      "اسم مطعم في القائمة يثبت شراكة رسمية؟",
+      "هل فيه اتفاق مع كل مطعم ظاهر؟",
+      "هل ظهور المطعم دليل تعاون تجاري؟",
+      "ذكر اسم مطعم معناه شراكة مؤكدة؟",
+      "لو قرأت اسم مطعم في القائمة هل ده إعلان رسمي عن شراكة معاه؟"
     ],
     "msa": [
-      "هل ظهور مطعم في مثال إعلان شراكة؟",
-      "هل يمكن استنتاج علاقة فعلية من اسم مطعم في الشرح؟",
-      "ما حدود الاستدلال على الشراكات من أمثلة المطاعم؟"
+      "هل ظهور اسم مطعم إعلان عن شراكة؟",
+      "هل يمكن استنتاج علاقة تجارية من اسم المطعم وحده؟",
+      "ما الذي يثبته ظهور اسم المطعم عن الشراكة؟"
     ],
     "en": [
-      "Does a restaurant example announce a partnership?",
-      "Is a listed example proof of a real restaurant agreement?",
-      "Can I infer commercial cooperation from an example name?",
-      "Does restaurant inclusion establish an actual partnership?",
-      "What can a restaurant name in an example establish about partnerships?",
-      "Should I treat an example listing as an official announcement of a real restaurant relationship?"
+      "Does a restaurant name announce a partnership?",
+      "Is a restaurant listing proof of an official agreement?",
+      "Can I infer commercial cooperation from a restaurant name?",
+      "Does seeing a restaurant establish an official partnership?",
+      "What does a restaurant name tell me about a partnership?",
+      "Does listing a restaurant officially confirm a partnership with it?"
     ],
     "a": {
-      "eg": "وجود مطعم في مثال مش إعلان عن شراكة مع مطعم حقيقي.",
-      "msa": "وجود مطعم في مثال ليس إعلاناً عن شراكة مع مطعم حقيقي.",
-      "en": "A restaurant appearing in an example does not announce a real restaurant partnership."
+      "eg": "ظهور اسم مطعم لوحده مش تأكيد إن فيه شراكة رسمية معاه.",
+      "msa": "ظهور اسم مطعم وحده لا يؤكد وجود شراكة رسمية معه.",
+      "en": "A restaurant name alone does not confirm an official partnership."
     },
     "false": [
-      "لو الاسم ظهر في 3 أمثلة يبقى إعلان شراكة؟",
-      "Showing a restaurant in 2 examples proves a real partnership, correct?"
+      "وجود اسم مطعم معناه إن فيه شراكة رسمية معاه، صح؟",
+      "A restaurant name on its own confirms an official partnership, right?"
     ],
     "hop": 11,
     "multi": [
       "اسم المطعم يثبت شراكة؟ وظهور صنف في القائمة يثبت التوافر؟",
-      "Explain whether restaurant examples prove partnerships and whether menu listings prove availability."
-    ]
+      "Does a restaurant listing prove a partnership or that its menu items are available?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش تأكيد إن فيه شراكة رسمية"
+      ],
+      "msa": [
+        "لا يؤكد وجود شراكة رسمية"
+      ],
+      "en": [
+        "does not confirm an official partnership"
+      ]
+    },
+    "multi_eg_answer": "اسم المطعم لوحده مش تأكيد على شراكة رسمية. وكمان وجود صنف في المنيو مش تأكيد إنه متاح عند المطعم.",
+    "multi_en_answer": "A restaurant name alone does not confirm an official partnership. A menu listing alone does not confirm actual item availability.",
+    "false_en_intro": "No."
   },
   {
     "n": 52,
@@ -61,19 +75,34 @@
       "Can a submission receipt substitute for the restaurant acceptance used by timing and cancellation rules?"
     ],
     "a": {
-      "eg": "تأكيد إرسال السلة مختلف عن قبول المطعم للطلب. قبول المطعم هو المرجع لبداية التقدير وحد الإلغاء.",
+      "eg": "تأكيد إرسال السلة غير موافقة المطعم على الأوردر. من وقت الموافقة بيتحسب التوصيل المتوقع وبيتحدد حد إلغاء العميل.",
       "msa": "يختلف تأكيد إرسال السلة عن قبول المطعم للطلب. قبول المطعم هو المرجع لبداية التقدير وحد الإلغاء.",
       "en": "Confirmation that a basket was sent differs from restaurant acceptance. Acceptance is the reference for the estimate start and cancellation boundary."
     },
     "false": [
-      "بعد إرسال السلة بمدة 2 دقيقة تعتبر موافقة تلقائي؟",
-      "After 5 minutes a submission confirmation becomes restaurant acceptance, right?"
+      "رسالة إرسال السلة معناها إن المطعم وافق، صح؟",
+      "Because I sent the basket, the restaurant has already accepted it, right?"
     ],
     "hop": 27,
     "multi": [
       "إرسال السلة يختلف عن الموافقة إزاي ورسالة الإلغاء بعدها تنفع؟",
-      "Explain submission versus acceptance and whether a later cancellation message restores eligibility."
-    ]
+      "Does sending my basket count as restaurant acceptance, and can I cancel afterwards?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "تأكيد إرسال السلة غير موافقة المطعم"
+      ],
+      "msa": [
+        "يختلف تأكيد إرسال السلة عن قبول المطعم"
+      ],
+      "en": [
+        "differs from restaurant acceptance",
+        "cancellation boundary"
+      ]
+    },
+    "multi_eg_answer": "تأكيد إرسال السلة غير موافقة المطعم على الأوردر. بعد موافقة المطعم رسالة الإلغاء مش بترجع حق العميل في الإلغاء.",
+    "multi_en_answer": "Confirmation that the basket was sent is different from restaurant acceptance. A cancellation message after acceptance does not restore customer cancellation eligibility.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 53,
@@ -95,23 +124,37 @@
       "Do meal photos verify ingredients?",
       "Does description rely on written menu text?",
       "Can appearance establish actual meal ingredients?",
-      "Explain the text basis and image limitations for menu information.",
+      "Can I rely on a menu image to verify an item description?",
       "Can a photograph replace written menu information as verification of real ingredients?"
     ],
     "a": {
-      "eg": "وصف الصنف بيعتمد على نص المنيو المكتوب بس. صور الأصناف في الأمثلة مش تحقق من مكونات وجبة فعلية.",
-      "msa": "يعتمد وصف الصنف على نص القائمة المكتوب فقط. صور الأصناف في الأمثلة لا تتحقق من مكونات وجبة فعلية.",
-      "en": "An item description relies only on written menu text. Item images in examples do not verify actual meal ingredients."
+      "eg": "معلومات الصنف بتعتمد على المكتوب في المنيو. صورة الأكل لوحدها مش تأكيد لمكونات الوجبة.",
+      "msa": "تعتمد معلومات الصنف على النص المكتوب في القائمة. صورة الطعام وحدها لا تؤكد مكونات الوجبة.",
+      "en": "Item information relies on the written menu. A food photo alone does not verify the meal ingredients."
     },
     "false": [
-      "وجود 2 صورة يثبت كل المكونات؟",
-      "Seeing 3 meal photos verifies every ingredient, right?"
+      "صورة الوجبة بتأكد كل المكونات الموجودة فيها، صح؟",
+      "The meal photo verifies every ingredient, doesn't it?"
     ],
     "hop": 56,
     "multi": [
       "مصدر وصف الصنف إيه وهل عندك قائمة مكونات فعلية متحققة للحساسية؟",
-      "Explain menu-description sources and the limits of verified allergen ingredient information."
-    ]
+      "Can a menu photo verify ingredients or replace written allergen information?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "صورة الأكل لوحدها مش تأكيد لمكونات الوجبة"
+      ],
+      "msa": [
+        "لا تؤكد مكونات الوجبة"
+      ],
+      "en": [
+        "does not verify the meal ingredients"
+      ]
+    },
+    "multi_eg_answer": "معلومات الصنف بتعتمد على المكتوب في المنيو، والصورة لوحدها مش تأكيد للمكونات. معنديش قائمة مكونات متحقق منها لكل وجبة.",
+    "multi_en_answer": "Item information relies on the written menu; a photo alone does not verify the ingredients. I do not have a verified ingredient list for each meal.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 54,
@@ -133,23 +176,40 @@
       "Does an allergy note guarantee safety?",
       "Does a written request establish restaurant acceptance of it?",
       "Can notes replace reliable written allergy information?",
-      "Explain the limits of special instructions.",
+      "Are special instructions guaranteed to be followed?",
       "If I describe an allergy or modification in order notes, what guarantees follow?"
     ],
     "a": {
-      "eg": "ملاحظة الطلب مش ضمان إن المطعم هيقبل كل طلب خاص. ملاحظات الحساسية مش بديل عن معلومات مكتوبة موثوقة ولا ضمان سلامة.",
+      "eg": "ملاحظة الطلب مش ضمان إن المطعم هيقبل كل طلب خاص. وملاحظات الحساسية مش بديل عن معلومات موثوقة ولا ضمان لسلامة الأكل.",
       "msa": "ملاحظة الطلب لا تضمن قبول المطعم لكل طلب خاص. ملاحظات الحساسية ليست بديلاً للمعلومات المكتوبة الموثوقة ولا ضماناً للسلامة.",
       "en": "An order note does not guarantee restaurant acceptance of every special request. Allergy notes do not replace reliable written information or guarantee safety."
     },
     "false": [
-      "كتابة الحساسية 3 مرات تضمن السلامة؟",
-      "Repeating a special request 2 times guarantees it will be accepted, right?"
+      "لو كتبت حساسيتي في الملاحظات يبقى الأكل مضمون آمن، صح؟",
+      "If I add a special request in the notes, the restaurant has to accept it, right?"
     ],
     "hop": 12,
     "multi": [
       "الملاحظات تضمن التنفيذ؟ وأنهي تعديلات من المنيو مسموحة؟",
-      "Explain special-request limitations and the written menu-option boundary."
-    ]
+      "Are special requests and allergy notes guaranteed if the menu doesn't list the option?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش ضمان إن المطعم هيقبل",
+        "مش بديل عن معلومات موثوقة"
+      ],
+      "msa": [
+        "لا تضمن قبول المطعم",
+        "ولا ضماناً للسلامة"
+      ],
+      "en": [
+        "does not guarantee restaurant acceptance",
+        "do not replace reliable written information"
+      ]
+    },
+    "multi_eg_answer": "الملاحظة مش ضمان إن المطعم هيقبل الطلب الخاص. التعديلات المتاحة هي الاختيارات المكتوبة في المنيو.",
+    "multi_en_answer": "A special note does not guarantee that the restaurant will accept the request. Modifications are limited to the menu options, and an allergy note does not guarantee safety.",
+    "false_en_intro": "No."
   },
   {
     "n": 55,
@@ -171,22 +231,41 @@
       "Does unavailability mean permanent closure?",
       "Does current unavailability prove a previous order problem?",
       "What does unavailable mean for new orders?",
-      "Explain what cannot be inferred from a restaurant being unavailable.",
+      "Does an unavailable restaurant mean it has closed permanently?",
       "Can current unavailability establish permanent shutdown or failure of an earlier meal order?"
     ],
     "a": {
-      "eg": "المطعم الموصوف إنه غير متاح مش بيتقبل له طلب جديد. عدم التوافر الحالي مش دليل على إغلاق دائم أو مشكلة في طلب سابق.",
+      "eg": "لما المطعم يكون غير متاح، مينفعش تعمل له طلب جديد. ده لوحده مش دليل إنه قفل نهائي أو إن طلب قديم فيه مشكلة.",
       "msa": "لا يُقبل طلب جديد لمطعم موصوف بأنه غير متاح. عدم التوافر الحالي لا يثبت إغلاقاً دائماً أو مشكلة في طلب سابق.",
       "en": "A restaurant marked unavailable does not accept a new order. Current unavailability does not establish permanent closure or a problem with a previous order."
     },
     "false": [
-      "لو مش متاح لمدة 2 دقيقة يبقى قفل نهائي؟",
-      "An unavailable restaurant can still accept 3 new orders, correct?"
+      "المطعم غير المتاح دلوقتي أكيد قفل نهائي، صح؟",
+      "I can still place a new order with a restaurant marked unavailable, right?"
     ],
     "hop": 11,
     "multi": [
       "المطعم غير المتاح والصنف غير المتاح بيتعاملوا إزاي قبل الطلب؟",
-      "Explain the restrictions on an unavailable restaurant and on unavailable menu items."
-    ]
+      "Can I order from an unavailable restaurant or choose an unavailable menu item?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مينفعش تعمل له طلب جديد",
+        "مش دليل إنه قفل نهائي"
+      ],
+      "msa": [
+        "لا يثبت إغلاقاً دائماً"
+      ],
+      "en": [
+        "does not establish permanent closure or a problem with a previous order"
+      ]
+    },
+    "multi_test_key_facts": [
+      "does not accept a new order",
+      "excluded before order confirmation"
+    ],
+    "multi_eg_answer": "المطعم غير المتاح مينفعش تعمل له طلب جديد. والصنف غير المتاح بيتشال قبل تأكيد الطلب.",
+    "multi_en_answer": "A restaurant marked unavailable does not accept a new order. Unavailable items are excluded before order confirmation.",
+    "false_en_intro": "Not quite."
   }
 ]

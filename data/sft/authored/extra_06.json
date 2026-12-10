@@ -1,7 +1,7 @@
 [
   {
     "q": "قناة الدعم المكتوبة إيه وهل البريد شغال؟",
-    "a": "السياسة بتذكر «المساعدة > محادثة الدعم» والبريد support@devx.example، لكن البريد مش شغال ومفيش محادثة دعم متصلة في النسخة الحالية. أنا مقدرش أرسل بريد أو أوصلك بموظف.",
+    "a": "مسار الدعم «المساعدة > محادثة الدعم»، لكن المحادثة غير متصلة والبريد المذكور مش شغال. مقدرش أوصلك بموظف من هنا.",
     "ids": [
       "demo-kb-001"
     ],
@@ -11,7 +11,7 @@
   },
   {
     "q": "Which support contact is described, and is the email working?",
-    "a": "The policy describes Help > Support chat and support@devx.example, but the email is not working and no support chat is connected in this version. I cannot send email or connect you to an agent.",
+    "a": "The support path is Help > Support chat, but the chat is not connected and the listed email is not working. I cannot connect you to an agent.",
     "ids": [
       "demo-kb-001"
     ],
@@ -120,8 +120,8 @@
     "split": "train"
   },
   {
-    "q": "هل صفحة الحساب في الشرح تسجلني كمستخدم فعلي؟",
-    "a": "صفحة الحساب في الشرح مش بتسجل حساب مستخدم حقيقي. مش بطلب كلمة سر عشان أشرح سياسات الحساب.",
+    "q": "تقدر تسجلني في الحساب من المحادثة؟",
+    "a": "مقدرش أسجل حساب من هنا، ومش محتاج كلمة سر عشان أقولك قواعد الحساب.",
     "ids": [
       "demo-kb-042"
     ],
@@ -130,8 +130,8 @@
     "split": "train"
   },
   {
-    "q": "Does the account page described in the explanation register a real user?",
-    "a": "The account page in the explanation does not register a real user account. I do not request a password to explain account policies.",
+    "q": "Can you register an account for me in this chat?",
+    "a": "I cannot register an account from this chat, and I do not need your password to discuss account policies.",
     "ids": [
       "demo-kb-042"
     ],
@@ -141,7 +141,7 @@
   },
   {
     "q": "هل عنوان البريد المذكور قناة أقدر أعتمد عليها لتنفيذ بلاغ؟",
-    "a": "البريد المذكور مرجع للشرح بس ومش شغال حسب سياسة قناة الدعم. المحادثة هنا مش بتبعت بريد أو تفتح تذكرة أو توصل لموظف.",
+    "a": "البريد المذكور مش شغال حسب السياسة. مقدرش أبعت بريد أو أفتح تذكرة أو أوصلك بموظف من المحادثة دي.",
     "ids": [
       "demo-kb-001",
       "demo-kb-050"
@@ -152,7 +152,7 @@
   },
   {
     "q": "Does the email reference mean this conversation opens a support case?",
-    "a": "The email address is an explanatory reference only. This chat does not send email, open a ticket or connect to an agent.",
+    "a": "The listed email is not working. This chat cannot send email, open a ticket or connect to an agent.",
     "ids": [
       "demo-kb-050"
     ],
@@ -192,7 +192,7 @@
   },
   {
     "q": "هل أستنتج من وصف قسيمة وجود رمز فعلي صالح للاستبدال؟",
-    "a": "لا، وجود القسيمة في شرح لا يثبت وجود رمز فعلي قابل للاستخدام. أهلية الأصناف تحددها الأصناف المذكورة كمؤهلة في وصف العرض.",
+    "a": "ظهور عرض لا يضمن صلاحية رمز معين؛ أهلية الأصناف تتحدد بالمذكور في وصف العرض.",
     "ids": [
       "demo-kb-034"
     ],

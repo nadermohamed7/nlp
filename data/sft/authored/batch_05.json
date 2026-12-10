@@ -19,23 +19,37 @@
       "Does a stage sequence prove an actual order occurred?",
       "What is the purpose of order history stages?",
       "Is a status progression evidence of a real transaction?",
-      "Explain the limits of interpreting stage history.",
+      "What can I actually conclude from the status history?",
       "Can a displayed sequence establish that an individual order actually took place?"
     ],
     "a": {
-      "eg": "سجل الحالات بيوصف ترتيب مراحل الطلب. تسلسل الحالات لوحده مش إثبات إن طلب فعلي حصل.",
+      "eg": "سجل الحالات بيعرض ترتيب مراحل الطلب. ظهور المراحل لوحده مش دليل إن أوردر معين اتعمل بالفعل.",
       "msa": "يصف سجل الحالات تسلسل مراحل الطلب. هذا التسلسل وحده ليس إثباتاً لوقوع طلب فعلي.",
       "en": "Status history describes the sequence of order stages. The sequence alone is not proof that an actual order occurred."
     },
     "false": [
-      "عرض 5 مراحل دليل مؤكد على تنفيذ أوردر؟",
-      "A history with 7 entries proves an actual order occurred, right?"
+      "ظهور مراحل الطلب دليل إن الأوردر اتعمل فعلاً، صح؟",
+      "The tracking stages are listed, so that proves I placed an order, doesn't it?"
     ],
     "hop": 3,
     "multi": [
       "سجل الحالات بيقول إيه وإزاي أوصل لمسار المتابعة المكتوب؟",
-      "Explain status-history limits together with the described tracking path and stages."
-    ]
+      "What can tracking history tell me, and where can I see the order stages?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش دليل إن أوردر معين اتعمل بالفعل"
+      ],
+      "msa": [
+        "ليس إثباتاً"
+      ],
+      "en": [
+        "not proof"
+      ]
+    },
+    "multi_eg_answer": "تقدر تشوف ترتيب حالات الأوردر من «طلباتي > تفاصيل الطلب». ظهور المراحل لوحده مش إثبات لحالة أوردر معين عندي.",
+    "multi_en_answer": "Order history describes the sequence of stages but does not prove a particular order occurred. The tracking path is My orders > Order details.",
+    "false_en_intro": "No."
   },
   {
     "n": 22,
@@ -57,23 +71,38 @@
       "Is confirmation needed for a nondelivery refund?",
       "Does courier status alone qualify for repayment?",
       "What establishes a complete nondelivery case?",
-      "Distinguish a tracking stage from verified nondelivery.",
+      "Is a tracking stage the same as confirmed nondelivery?",
       "Can an on-the-way label by itself establish eligibility for a whole-order nondelivery refund?"
     ],
     "a": {
-      "eg": "حالة في الطريق لوحدها مش دليل إن الطلب كله موصلش. استرداد عدم التسليم محتاج تأكيد حسب سياسة الاسترداد المعتمدة.",
+      "eg": "حالة «في الطريق» لوحدها مش دليل إن الأوردر كله موصلش. استرداد عدم التسليم محتاج تأكيد حسب قواعد الاسترداد.",
       "msa": "حالة في الطريق وحدها لا تثبت عدم تسليم الطلب بالكامل. يتطلب استرداد عدم التسليم تأكيداً وفق سياسة الاسترداد المعتمدة.",
       "en": "On-the-way status alone does not establish total nondelivery. A nondelivery refund requires confirmation under the approved refund policy."
     },
     "false": [
-      "حالة في الطريق لمدة 2 دقيقة تثبت عدم التسليم؟",
-      "Seeing on the way 3 times guarantees a nondelivery refund, right?"
+      "حالة «في الطريق» لوحدها تثبت إن الأوردر كله موصلش، صح؟",
+      "The order says on the way, so that alone proves it wasn't delivered, right?"
     ],
     "hop": 7,
     "multi": [
       "إيه إثبات عدم التسليم وشروط وميعاد استرداده؟",
-      "Explain the need to confirm nondelivery together with refund eligibility and reporting deadlines."
-    ]
+      "When can a nondelivery refund be considered, and is an on-the-way label enough?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش دليل إن الأوردر كله موصلش",
+        "محتاج تأكيد"
+      ],
+      "msa": [
+        "لا تثبت عدم تسليم الطلب بالكامل"
+      ],
+      "en": [
+        "does not establish total nondelivery"
+      ]
+    },
+    "multi_eg_answer": "لازم الدعم يأكد إن الطلب كله موصلش، وتبلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. بعدها يرجع المدفوع للأوردر شامل التوصيل المدفوع حسب قواعد الاسترداد.",
+    "multi_en_answer": "An on-the-way status alone is not proof; support must confirm total nondelivery. Report it within 24 hours of the maximum estimated delivery time: the paid order amount, including paid delivery, is then eligible for refund under the policy.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 23,
@@ -99,19 +128,35 @@
       "Must I photograph something missing, and how should I identify the missing portion?"
     ],
     "a": {
-      "eg": "بلاغ الصنف الناقص بيحدد اسم الصنف والكمية الناقصة. مش مطلوب صورة للصنف اللي موصلش.",
+      "eg": "في بلاغ الناقص اكتب اسم الصنف والكمية اللي موصلتش. مش مطلوب صورة للصنف الناقص.",
       "msa": "يحدد بلاغ النقص اسم الصنف والكمية الناقصة. لا تُطلب صورة للصنف الغائب.",
       "en": "A missing-item report identifies the item name and missing quantity. A photo of the absent item is not required."
     },
     "false": [
-      "لازم 3 صور للصنف الناقص؟",
-      "A missing-item report requires 2 photos, correct?"
+      "لازم أصور الصنف اللي موصلنيش عشان أبلغ عنه، صح؟",
+      "Even if the item never arrived, I have to photograph it for the report, don't I?"
     ],
     "hop": 26,
     "multi": [
       "أوصف النقص إزاي وهل الاسترداد يشمل باقي الكمية السليمة؟",
-      "Explain missing-item reporting and whether unaffected quantities automatically qualify for refund."
-    ]
+      "What should I report for a missing item, and are unaffected quantities refunded too?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "اسم الصنف والكمية",
+        "مش مطلوب صورة"
+      ],
+      "msa": [
+        "اسم الصنف والكمية الناقصة"
+      ],
+      "en": [
+        "missing quantity",
+        "not required"
+      ]
+    },
+    "multi_eg_answer": "اكتب اسم الصنف والكمية الناقصة، ومش مطلوب صورة للصنف الغايب. المراجعة للكمية المتأثرة المؤكدة، ومش بتشمل السليم تلقائيًا.",
+    "multi_en_answer": "Name the item and missing quantity; a photo of the missing item is not required. Review covers the confirmed affected quantity and does not automatically include unaffected items.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 24,
@@ -133,23 +178,40 @@
       "Is a received-item photo required for a wrong-item review?",
       "Should I compare ordered and delivered items?",
       "What evidence accompanies an incorrect meal report?",
-      "Explain the written requirements for a wrong delivery.",
+      "What information and evidence do I need for a wrong item?",
       "If the delivered item differs from my selection, what description and evidence are required?"
     ],
     "a": {
-      "eg": "وضح الفرق بين الصنف اللي طلبته واللي استلمته. مراجعة الصنف الغلط محتاجة صورة للصنف المستلم حسب سياسة البلاغات.",
+      "eg": "اكتب الفرق بين الصنف اللي طلبته واللي وصلك. مراجعة الصنف الغلط محتاجة صورة للصنف اللي استلمته.",
       "msa": "بيّن الفرق بين الصنف المطلوب والمستلم. تتطلب مراجعة الصنف الخاطئ صورة للصنف المستلم وفق سياسة البلاغات.",
       "en": "Describe the difference between the ordered and received items. Wrong-item review requires a photo of the received item under the reporting policy."
     },
     "false": [
-      "بعد 2 بلاغ مش محتاج صورة للغلط؟",
-      "Sending 4 descriptions replaces the required wrong-item photo, right?"
+      "وصف الصنف الغلط يغني عن صورة الصنف اللي وصل، صح؟",
+      "My written description is enough for a wrong-item report; no photo is needed, right?"
     ],
     "hop": 8,
     "multi": [
       "أبلغ عن الغلط بإيه وبعد الموافقة الاسترداد بياخد قد إيه؟",
-      "Explain wrong-item evidence and the refund procedure and processing periods."
-    ]
+      "What proof is needed for a wrong item, and how long does a refund take?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "اللي طلبته واللي وصلك",
+        "محتاجة صورة"
+      ],
+      "msa": [
+        "الفرق بين الصنف المطلوب والمستلم",
+        "صورة"
+      ],
+      "en": [
+        "difference between the ordered and received items",
+        "requires a photo"
+      ]
+    },
+    "multi_eg_answer": "اكتب الفرق بين الصنف اللي طلبته واللي وصلك وارفق صورة للمستلم. بعد الموافقة، رد الكارت لنفسه خلال 5 أيام عمل والكاش المدفوع للمحفظة خلال 24 ساعة تقويمية.",
+    "multi_en_answer": "Describe the difference between what you ordered and received, and provide a photo of the received item. After approval, card refunds return within 5 business days and paid cash returns to wallet credit within 24 calendar hours.",
+    "false_en_intro": "No."
   },
   {
     "n": 25,
@@ -171,22 +233,44 @@
       "Is a photo required for damaged-item review?",
       "Does review guarantee food safety?",
       "Should visible packaging damage be included?",
-      "Explain evidence requirements and safety limits for damage.",
+      "What proof does a damage report need, and does it confirm food safety?",
       "Can documenting damaged packaging establish that the meal is safe to eat?"
     ],
     "a": {
-      "eg": "وصف بلاغ التلف يوضح الضرر الظاهر في الصنف أو عبوته. المراجعة محتاجة صورة ومش ضمان لسلامة الأكل.",
+      "eg": "بلّغ عن الضرر الظاهر في الأكل أو عبوته وارفق صورة للمراجعة. المراجعة مش ضمان إن الأكل آمن.",
       "msa": "يوضح بلاغ التلف الضرر الظاهر في الصنف أو تغليفه. تتطلب المراجعة صورة ولا تضمن سلامة الطعام.",
       "en": "A damage report describes visible damage to the item or its packaging. Review requires a photo and does not guarantee food safety."
     },
     "false": [
-      "إرسال 2 صورة للتلف يضمن سلامة الأكل؟",
-      "A damage review guarantees food safety for 24 hours, right?"
+      "مراجعة بلاغ التلف بتضمن إن الأكل آمن، صح؟",
+      "Once you review a damage report, that confirms the meal is safe to eat, right?"
     ],
     "hop": 59,
     "multi": [
       "أوصف التلف بإيه وهل تقدر تضمن إن الوجبة آمنة للأكل؟",
-      "Explain damage reporting together with the assistant limits on guaranteeing meal safety."
-    ]
+      "How do I report damage, and can you confirm whether the food is safe?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "الضرر الظاهر",
+        "صورة",
+        "مش ضمان"
+      ],
+      "msa": [
+        "صورة",
+        "لا تضمن سلامة الطعام"
+      ],
+      "en": [
+        "requires a photo",
+        "does not guarantee food safety"
+      ]
+    },
+    "multi_test_key_facts": [
+      "requires a photo",
+      "cannot guarantee"
+    ],
+    "multi_eg_answer": "اوصف الضرر الظاهر في الأكل أو العبوة وارفق صورة للمراجعة. مقدرش أضمن إن الوجبة آمنة للأكل.",
+    "multi_en_answer": "A damage report describes the visible damage and requires a photo. I cannot guarantee that the meal is safe to eat.",
+    "false_en_intro": "Not quite."
   }
 ]

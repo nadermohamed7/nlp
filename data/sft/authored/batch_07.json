@@ -19,23 +19,43 @@
       "Is a reference number proof of execution?",
       "Are approved amount and arrival time distinct?",
       "What does a refund decision describe?",
-      "Explain the limits of using a reference as payment evidence.",
+      "Can a reference number verify that the payment arrived?",
       "Can a reference number alone establish an actual refund transfer rather than a written decision?"
     ],
     "a": {
-      "eg": "قرار الاسترداد بيفرق بين المبلغ الموافق عليه وميعاد وصوله. رقم مرجعي في الشرح مش إثبات إن استرداد فعلي اتنفذ.",
-      "msa": "يميز قرار الاسترداد بين المبلغ الموافق عليه وموعد وصوله. الرقم المرجعي في الشرح ليس إثباتاً لتنفيذ استرداد فعلي.",
-      "en": "The refund decision distinguishes the approved amount from its arrival time. A reference number in an explanation is not proof that an actual refund was executed."
+      "eg": "قرار الاسترداد بيوضح المبلغ الموافق عليه، وميعاد وصوله حاجة تانية. الرقم المرجعي لوحده مش دليل إن تحويل الفلوس تم.",
+      "msa": "يميز قرار الاسترداد بين المبلغ الموافق عليه وموعد وصوله. الرقم المرجعي وحده ليس إثباتاً لتنفيذ تحويل الأموال.",
+      "en": "The approved refund amount and the arrival time are distinct. A reference number alone does not prove the money was transferred."
     },
     "false": [
-      "وجود 2 رقم مرجع يثبت إن الفلوس وصلت؟",
-      "A 6-digit reference proves a refund was executed, right?"
+      "الرقم المرجعي لوحده يثبت إن الفلوس وصلت، صح؟",
+      "A refund reference number means the money has definitely been transferred, right?"
     ],
     "hop": 8,
     "multi": [
       "المرجع يثبت التنفيذ؟ وإيه مدد القرار ورجوع الكارت والكاش؟",
-      "Explain refund reference limits together with the decision and payment-return timelines."
-    ]
+      "Does a refund reference prove payment, and when should the decision and return happen?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "الرقم المرجعي لوحده مش دليل"
+      ],
+      "msa": [
+        "المبلغ الموافق عليه",
+        "موعد وصوله"
+      ],
+      "en": [
+        "A reference number alone does not prove"
+      ]
+    },
+    "multi_test_key_facts": [
+      "does not prove",
+      "within 24 hours of reporting",
+      "5 business days"
+    ],
+    "multi_eg_answer": "رقم المرجع لوحده مش دليل إن التحويل تم، وقرار الدعم خلال 24 ساعة من البلاغ. بعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل والكاش المدفوع للمحفظة خلال 24 ساعة تقويمية.",
+    "multi_en_answer": "A reference number does not prove that money was transferred, and the support decision is due within 24 hours of reporting. After approval, card refunds return within 5 business days and paid cash returns to wallet credit within 24 calendar hours.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 32,
@@ -57,23 +77,43 @@
       "Can you check whether my bank debited me?",
       "Does payment failure establish restaurant acceptance?",
       "Can this assistant inspect an actual bank charge?",
-      "Explain the limits of a failed payment attempt.",
+      "What can I tell from a failed payment attempt?",
       "What can be concluded about order acceptance or bank debiting from a failed attempt?"
     ],
     "a": {
-      "eg": "محاولة الدفع الفاشلة مش تأكيد لقبول الطلب. أنا مقدرش أحدد إذا البنك خصم فعلاً من حسابك.",
+      "eg": "فشل محاولة الدفع مش تأكيد إن المطعم وافق على الأوردر. مقدرش أعرف إذا كان البنك خصم من حسابك بالفعل.",
       "msa": "محاولة الدفع الفاشلة لا تؤكد قبول الطلب. لا أستطيع تحديد ما إذا كان البنك خصم فعلياً من حسابك.",
       "en": "A failed payment attempt does not confirm order acceptance. I cannot determine whether a bank actually debited your account."
     },
     "false": [
-      "فشل الدفع 2 مرة يعني المطعم قبل؟",
-      "After 3 failed attempts you can verify the bank debit, right?"
+      "فشل الدفع معناه إن المطعم وافق على الأوردر، صح؟",
+      "Payment failed, so you can tell whether my bank actually debited me, right?"
     ],
     "hop": 52,
     "multi": [
       "فشل الدفع يثبت القبول؟ وإيه الفرق بين إرسال السلة وقبول المطعم؟",
-      "Explain failed-payment limits and distinguish submission confirmation from restaurant acceptance."
-    ]
+      "If payment fails, does a submitted basket still count as accepted by the restaurant?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "فشل محاولة الدفع مش تأكيد",
+        "مقدرش أعرف"
+      ],
+      "msa": [
+        "لا تؤكد قبول الطلب",
+        "لا أستطيع تحديد"
+      ],
+      "en": [
+        "does not confirm order acceptance",
+        "cannot determine"
+      ]
+    },
+    "false_test_key_facts": [
+      "cannot determine whether a bank actually debited"
+    ],
+    "multi_eg_answer": "فشل الدفع مش دليل إن المطعم قبل الطلب، ومقدرش أعرف إذا البنك خصم من حسابك. إرسال السلة غير موافقة المطعم على الأوردر.",
+    "multi_en_answer": "A failed payment does not confirm restaurant acceptance, and I cannot inspect your bank debit. Sending the basket is different from restaurant acceptance.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 33,
@@ -95,29 +135,45 @@
       "Can refund balance be withdrawn?",
       "May I transfer credit to another account?",
       "Is refund credit food-only?",
-      "Explain the allowed use and transfer limits of internal balance.",
+      "What can I use refund credit for, and can I transfer it?",
       "Can internal reimbursement credit cover anything beyond food value or leave the account?"
     ],
     "a": {
-      "eg": "رصيد الاسترداد الداخلي يستخدم لقيمة الأكل بس. مينفعش يتسحب نقداً أو يتحول لحساب تاني.",
+      "eg": "رصيد الاسترداد الداخلي ينفع لقيمة الأكل بس. مينفعش تسحبه كاش أو تحوّله لحساب تاني.",
       "msa": "يُستخدم رصيد الاسترداد الداخلي لقيمة الطعام فقط. لا يُسحب نقداً ولا يُحول إلى حساب آخر.",
       "en": "Internal refund credit is usable for food value only. It cannot be withdrawn as cash or transferred to another account."
     },
     "false": [
-      "ينفع أحول الرصيد على 2 حساب؟",
-      "You allow 50 EGP cash withdrawal from refund credit, correct?"
+      "ينفع أحوّل رصيد الاسترداد لحساب حد تاني، صح؟",
+      "I can withdraw my refund credit as cash, right?"
     ],
     "hop": 6,
     "multi": [
       "الرصيد استخدامه إيه وهل بينتهي أو ينفع أكمل الدفع بكاش؟",
-      "Explain food-only refund credit and the payment policy on expiry and paying the remainder."
-    ]
+      "What can I spend refund credit on, and can I pay the rest another way?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "لقيمة الأكل بس",
+        "مينفعش تسحبه كاش"
+      ],
+      "msa": [
+        "لقيمة الطعام فقط"
+      ],
+      "en": [
+        "food value only",
+        "cannot be withdrawn as cash"
+      ]
+    },
+    "multi_eg_answer": "رصيد الاسترداد لقيمة الأكل في طلب بعد كده، ومينفعش تسحبه أو تحوّله لحساب تاني. الرصيد مش بينتهي وتقدر تكمل الباقي كاش أو كارت.",
+    "multi_en_answer": "Refund credit is for food in a later order, does not expire and cannot be withdrawn or transferred. You can pay any remainder in cash or by card.",
+    "false_en_intro": "No."
   },
   {
     "n": 34,
     "eg": [
       "القسيمة تنفع على أنهي أصناف؟",
-      "أي كود في المثال يبقى صالح للاستخدام؟",
+      "ظهور عرض الخصم معناه إن الكود صالح دايمًا؟",
       "voucher بتشمل كل المنيو؟",
       "وصف العرض هو اللي يحدد الأهلية؟",
       "وجود كود مكتوب يضمن إنه شغال فعلياً؟",
@@ -125,31 +181,47 @@
     ],
     "msa": [
       "ما مرجع أهلية الأصناف للقسيمة؟",
-      "هل وجود قسيمة في شرح يثبت وجود كود صالح؟",
+      "هل ظهور عرض الخصم يضمن صلاحية الرمز؟",
       "هل يمتد الخصم إلى أصناف غير محددة في العرض؟"
     ],
     "en": [
       "Which items can a voucher cover?",
-      "Does a voucher example prove a redeemable code exists?",
+      "Does seeing an offer guarantee that the code is valid?",
       "Are all menu items automatically eligible?",
       "Where are voucher-eligible foods identified?",
-      "Explain eligibility without assuming a working code.",
+      "Which food items qualify for a voucher?",
       "Does seeing a voucher description establish a real usable code or universal item coverage?"
     ],
     "a": {
-      "eg": "القسيمة تخص أصناف الأكل المحددة كمؤهلة في وصف عرضها بس. وجود قسيمة في شرح مش معناه إن فيه كود فعلي قابل للاستخدام.",
-      "msa": "تطبق القسيمة على أصناف الطعام المحددة كمؤهلة في وصف العرض فقط. وجودها في شرح لا يثبت وجود كود فعلي قابل للاستخدام.",
-      "en": "A voucher applies only to food items marked eligible in its offer description. A voucher example does not imply a real redeemable code exists."
+      "eg": "القسيمة بتتطبق بس على أصناف الأكل المؤهلة المكتوبة في وصف العرض. ظهور عرض مش ضمان إن كود معين صالح للاستخدام.",
+      "msa": "تطبق القسيمة على أصناف الطعام المحددة كمؤهلة في وصف العرض فقط. ظهور عرض لا يضمن صلاحية رمز معين للاستخدام.",
+      "en": "A voucher applies only to food items marked eligible in its offer description. Seeing an offer does not guarantee that a particular code is valid."
     },
     "false": [
-      "لو الكود ظاهر 3 مرات يبقى مضمون شغال؟",
-      "A voucher description guarantees 100 percent of menu items qualify, right?"
+      "أي صنف في المنيو ينفع عليه كود الخصم، صح؟",
+      "A food voucher automatically applies to every item on the menu, doesn't it?"
     ],
     "hop": 35,
     "multi": [
       "أنهي أصناف مؤهلة وهل أقدر أجمع قسائم أكل في نفس السلة؟",
-      "Explain voucher item eligibility and the limit on combining food vouchers."
-    ]
+      "Which items qualify for a voucher, and can I use another food voucher with it?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "أصناف الأكل المؤهلة",
+        "مش ضمان"
+      ],
+      "msa": [
+        "أصناف الطعام المحددة كمؤهلة"
+      ],
+      "en": [
+        "only to food items marked eligible",
+        "does not guarantee that a particular code is valid"
+      ]
+    },
+    "multi_eg_answer": "القسيمة للأصناف المؤهلة المكتوبة في وصف العرض. مسموح بقسيمة أكل واحدة لكل أوردر، فمينفعش تجمع قسائم أكل في نفس السلة.",
+    "multi_en_answer": "A voucher applies to the food items marked eligible in its offer. Only one food voucher can be used per order.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 35,
@@ -175,18 +247,34 @@
       "If I hold multiple meal offers, may I redeem them together on the same order?"
     ],
     "a": {
-      "eg": "مسموح بقسيمة أكل واحدة لكل طلب. مينفعش تجمع قسيمتين أكل على نفس السلة.",
+      "eg": "مسموح بقسيمة أكل واحدة لكل أوردر. مينفعش تجمع قسيمتين أكل في نفس السلة.",
       "msa": "تُسمح قسيمة طعام واحدة لكل طلب. لا يجوز جمع قسيمتي طعام على السلة نفسها.",
       "en": "One food voucher is permitted per order. Two food vouchers cannot be combined on the same basket."
     },
     "false": [
-      "مسموح 3 قسائم أكل للأوردر صح؟",
-      "I may stack 4 food vouchers in a basket, correct?"
+      "ينفع أجمع قسائم الأكل على نفس الأوردر، صح؟",
+      "I can use two food vouchers together on the same order, right?"
     ],
     "hop": 36,
     "multi": [
       "أجمع قسائم ولا لأ وصلاحية القسيمة بتتحدد إزاي؟",
-      "Explain the voucher stacking limit and how voucher expiry is determined."
-    ]
+      "Can I combine food vouchers, and where do I find the expiry time?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "قسيمة أكل واحدة لكل أوردر",
+        "مينفعش تجمع"
+      ],
+      "msa": [
+        "لا يجوز جمع قسيمتي طعام"
+      ],
+      "en": [
+        "One food voucher",
+        "cannot be combined"
+      ]
+    },
+    "multi_eg_answer": "مسموح بقسيمة أكل واحدة لكل أوردر ومينفعش تجمع قسيمتين. صلاحيتها حسب الموعد المكتوب في وصف العرض بتوقيت القاهرة، من غير تمديد تلقائي.",
+    "multi_en_answer": "Only one food voucher is permitted per order. Its expiry is the deadline written in the offer, in Cairo time, with no automatic extension.",
+    "false_en_intro": "That's not correct."
   }
 ]

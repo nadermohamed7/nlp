@@ -1,702 +1,1325 @@
 [
   {
     "q": "شوفلي الأوردر بتاعي وصل لفين دلوقتي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أوصل لبيانات طلبك أو أنفذ حاجة على حسابك من هنا. تقدر تتابع من «طلباتي > تفاصيل الطلب»، لكن الحالات مش موقع لحظي للمندوب.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "مقدرش أوصل"
+    ]
   },
   {
     "q": "ارجعلي فلوس الطلب فوراً",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش وصول مباشر لطلباتك أو حسابك، فمش هقدر أعمل ده. قرار الدعم خلال 24 ساعة من البلاغ، وبعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "معنديش وصول مباشر"
+    ]
   },
   {
     "q": "كلم الدعم بدالي واشرحلهم",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مش هقدر أراجع بيانات حسابك أو أنفذ الإجراء ده من المحادثة. الدعم مواعيده من 09:00 لـ23:00 بتوقيت القاهرة، ومقدرش أوصلك بموظف من هنا.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "مش هقدر أراجع"
+    ]
   },
   {
     "q": "هات مكان المندوب الحالي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "من هنا مقدرش أتابع طلباتك أو أغيّر حاجة في حسابك. تقدر تتابع من «طلباتي > تفاصيل الطلب»، لكن الحالات مش موقع لحظي للمندوب.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "مقدرش أتابع"
+    ]
   },
   {
     "q": "الطلب بتاعي اتوافق عليه ولا لسه؟",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أفتح بياناتك أو أنفذ طلبك بشكل مباشر. تقدر تتابع من «طلباتي > تفاصيل الطلب»، لكن الحالات مش موقع لحظي للمندوب.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "مقدرش أفتح بياناتك"
+    ]
   },
   {
     "q": "افتحلي تذكرة عن الصنف الناقص",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش طريقة أشوف حسابك أو أعمل الخطوة دي بنفسي. بلاغ الصنف الناقص بيذكر اسمه والكمية الناقصة، ومش محتاج صورة للصنف الغايب.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-023"
+    ],
+    "key_facts": [
+      "معنديش طريقة أشوف"
+    ]
   },
   {
     "q": "ابعت إيميل بشكوتي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أتأكد من بياناتك أو أتعامل مع طلبك مباشرة من هنا. الدعم مواعيده من 09:00 لـ23:00 بتوقيت القاهرة، ومقدرش أوصلك بموظف من هنا.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "مقدرش أتأكد"
+    ]
   },
   {
     "q": "اتصل بالمطعم واسأل عن التحضير",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أتصل بالمطعم أو أشوف حالة طلبك من هنا. «بيتجهز» معناها إن المطعم وافق وبيحضّر الأوردر.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-019"
+    ],
+    "key_facts": [
+      "مقدرش أتصل بالمطعم أو أشوف حالة طلبك من هنا"
+    ]
   },
   {
     "q": "نفذ إلغاء الطلب حالاً",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش وصول مباشر لطلباتك أو حسابك، فمش هقدر أعمل ده. إلغاء العميل متاح قبل موافقة المطعم من غير رسوم، وبعد الموافقة مينفعش يلغيه بنفسه.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-005"
+    ],
+    "key_facts": [
+      "معنديش وصول مباشر"
+    ]
   },
   {
     "q": "وقف تجديد اشتراكي من عندك",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مش هقدر أراجع بيانات حسابك أو أنفذ الإجراء ده من المحادثة. وقف التجديد قبل الخصم الجاي بيمنع الخصم، والمزايا بتفضل لآخر الفترة المدفوعة.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "key_facts": [
+      "مش هقدر أراجع"
+    ]
   },
   {
     "q": "غير عنوان الأوردر اللي أنا عامله",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "من هنا مقدرش أتابع طلباتك أو أغيّر حاجة في حسابك. تعديل العنوان المحفوظ مش بيغيّر عنوان طلب اتأكد بالفعل.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-044"
+    ],
+    "key_facts": [
+      "مقدرش أتابع"
+    ]
   },
   {
     "q": "أكدلي إن فلوسي رجعت بالفعل",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أفتح بياناتك أو أنفذ طلبك بشكل مباشر. قرار الدعم خلال 24 ساعة من البلاغ، وبعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "مقدرش أفتح بياناتك"
+    ]
   },
   {
     "q": "راجع رصيدي الحالي في المحفظة",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش طريقة أشوف حسابك أو أعمل الخطوة دي بنفسي. رصيد الاسترداد للأكل بس، ومينفعش يتسحب كاش أو يتحول لحساب تاني.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-033"
+    ],
+    "key_facts": [
+      "معنديش طريقة أشوف"
+    ]
   },
   {
     "q": "شوف كشف البنك اتخصم منه ولا لأ",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أشوف كشف حسابك أو أعرف إذا البنك خصم منك. السياسة بتذكر الدفع كاش عند الاستلام أو بكارت مقدمًا.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "key_facts": [
+      "مقدرش أشوف كشف حسابك أو أعرف إذا البنك خصم منك"
+    ]
   },
   {
     "q": "استرجعلي حسابي المقفول",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أوصل لبيانات طلبك أو أنفذ حاجة على حسابك من هنا. مش محتاج تبعت رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن السياسة.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "مقدرش أوصل"
+    ]
   },
   {
     "q": "افحص بيانات بطاقتي المسجلة",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش وصول مباشر لطلباتك أو حسابك، فمش هقدر أعمل ده. مش محتاج تبعت رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن السياسة.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "معنديش وصول مباشر"
+    ]
   },
   {
     "q": "اتحقق من صلاحية عضويتي دلوقتي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مش هقدر أراجع بيانات حسابك أو أنفذ الإجراء ده من المحادثة. التوصيل المجاني بيحتاج اشتراك ساري وقيمة أكل 150 جنيه على الأقل قبل التوصيل.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-009"
+    ],
+    "key_facts": [
+      "مش هقدر أراجع"
+    ]
   },
   {
     "q": "زودلي تعويض على حسابي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "من هنا مقدرش أتابع طلباتك أو أغيّر حاجة في حسابك. الاسترداد بيخضع لسبب المشكلة وموافقة الدعم، ومفيش تعويض إضافي ضمن القواعد دي.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-007"
+    ],
+    "key_facts": [
+      "مقدرش أتابع"
+    ]
   },
   {
     "q": "امسح وسيلة الدفع من حسابي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أفتح بياناتك أو أنفذ طلبك بشكل مباشر. مش محتاج تبعت رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن السياسة.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "مقدرش أفتح بياناتك"
+    ]
   },
   {
     "q": "ابعت للمندوب تعليمات الوصول",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أبعت للمندوب أو أشوف بيانات طلبك من هنا. تقدر تكتب الدور ورقم الشقة كتعليمات وصول من غير تغيير في رسوم التوصيل العادية.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-016"
+    ],
+    "key_facts": [
+      "مقدرش أبعت للمندوب أو أشوف بيانات طلبك من هنا"
+    ]
   },
   {
     "q": "بص على صورة الطلب اللي محفوظة عندكم",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أشوف صورة طلبك المحفوظة أو أوصل لبيانات الحساب من هنا.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [],
+    "key_facts": [
+      "مقدرش أشوف صورة طلبك المحفوظة أو أوصل لبيانات الحساب من هنا"
+    ]
   },
   {
     "q": "راجع هل بلاغي اتقفل",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أوصل لبيانات طلبك أو أنفذ حاجة على حسابك من هنا. في وصف المشكلة اذكر نوعها والصنف المتأثر من غير بيانات حساسة، وتكرار نفس البلاغ مش بيضاعف الاسترداد.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "مقدرش أوصل"
+    ]
   },
   {
     "q": "قولي اسم الموظف اللي ماسك شكوتي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش وصول مباشر لطلباتك أو حسابك، فمش هقدر أعمل ده. في وصف المشكلة اذكر نوعها والصنف المتأثر من غير بيانات حساسة، وتكرار نفس البلاغ مش بيضاعف الاسترداد.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "معنديش وصول مباشر"
+    ]
   },
   {
     "q": "أكدلي إن المطعم لغى طلبي فعلاً",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مش هقدر أراجع بيانات حسابك أو أنفذ الإجراء ده من المحادثة. طلب الإلغاء لوحده مش تأكيد إنه تم، ولو المطعم ألغى بيرجع المدفوع المؤهل حسب قواعد الاسترداد.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-028",
+      "demo-kb-005"
+    ],
+    "key_facts": [
+      "مش هقدر أراجع"
+    ]
   },
   {
     "q": "ادفعلي الأوردر باستخدام الرصيد",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "من هنا مقدرش أتابع طلباتك أو أغيّر حاجة في حسابك. الدفع كاش عند الاستلام أو بكارت مقدمًا، ورصيد الاسترداد ينفع لأكل في طلب بعد كده.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "key_facts": [
+      "مقدرش أتابع"
+    ]
   },
   {
     "q": "حول رصيدي لحساب صديقي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أفتح بياناتك أو أنفذ طلبك بشكل مباشر. رصيد الاسترداد للأكل بس، ومينفعش يتسحب كاش أو يتحول لحساب تاني.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-033"
+    ],
+    "key_facts": [
+      "مقدرش أفتح بياناتك"
+    ]
   },
   {
     "q": "سجللي حساب مستخدم جديد",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش طريقة أشوف حسابك أو أعمل الخطوة دي بنفسي. مش محتاج تبعت رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن السياسة.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "معنديش طريقة أشوف"
+    ]
   },
   {
     "q": "افتح سجل طلباتي الفعلية",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أتأكد من بياناتك أو أتعامل مع طلبك مباشرة من هنا. تقدر تتابع من «طلباتي > تفاصيل الطلب»، لكن الحالات مش موقع لحظي للمندوب.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "مقدرش أتأكد"
+    ]
   },
   {
     "q": "شوف الكارت اللي اتردت عليه الفلوس",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أوصل لبيانات طلبك أو أنفذ حاجة على حسابك من هنا. قرار الدعم خلال 24 ساعة من البلاغ، وبعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "مقدرش أوصل"
+    ]
   },
   {
     "q": "غير تفاصيل المشكلة في البلاغ",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش وصول مباشر لطلباتك أو حسابك، فمش هقدر أعمل ده. في وصف المشكلة اذكر نوعها والصنف المتأثر من غير بيانات حساسة، وتكرار نفس البلاغ مش بيضاعف الاسترداد.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "معنديش وصول مباشر"
+    ]
   },
   {
     "q": "ابعتلي تأكيد إلغاء حقيقي",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مش هقدر أراجع بيانات حسابك أو أنفذ الإجراء ده من المحادثة. طلب الإلغاء لوحده مش تأكيد إنه تم، ولو المطعم ألغى بيرجع المدفوع المؤهل حسب قواعد الاسترداد.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-028",
+      "demo-kb-005"
+    ],
+    "key_facts": [
+      "مش هقدر أراجع"
+    ]
   },
   {
     "q": "اتابعلي حالة تحويل الاسترداد عند البنك",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "من هنا مقدرش أتابع طلباتك أو أغيّر حاجة في حسابك. قرار الدعم خلال 24 ساعة من البلاغ، وبعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "مقدرش أتابع"
+    ]
   },
   {
     "q": "خصموا اشتراكي النهارده؟ افحصه",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أفتح بياناتك أو أنفذ طلبك بشكل مباشر. وقف التجديد قبل الخصم الجاي بيمنع الخصم، والمزايا بتفضل لآخر الفترة المدفوعة.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "key_facts": [
+      "مقدرش أفتح بياناتك"
+    ]
   },
   {
     "q": "اضف القسيمة على سلتي الحالية",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش طريقة أشوف حسابك أو أعمل الخطوة دي بنفسي. مسموح بقسيمة أكل واحدة للأوردر على الأصناف المؤهلة في العرض.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-034",
+      "demo-kb-035"
+    ],
+    "key_facts": [
+      "معنديش طريقة أشوف"
+    ]
   },
   {
     "q": "راجع الأصناف اللي وصلتلي من بيانات الطلب",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أشوف طلبك أو أراجع الأصناف اللي وصلتك. لو في صنف ناقص، البلاغ بيحدد اسمه والكمية ومش محتاج صورة للصنف الغايب.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-023"
+    ],
+    "key_facts": [
+      "مقدرش أشوف طلبك أو أراجع الأصناف اللي وصلتك"
+    ]
   },
   {
     "q": "عدّل الكمية في أوردر قيد التحضير",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أعدّل الكمية أو أوصل لطلبك من هنا. السياسة بتطلب مراجعة الأصناف والكميات قبل تأكيد السلة.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-013"
+    ],
+    "key_facts": [
+      "مقدرش أعدّل الكمية أو أوصل لطلبك من هنا"
+    ]
   },
   {
     "q": "اتأكد إن عنواني الحالي متسجل صح",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "معنديش وصول مباشر لطلباتك أو حسابك، فمش هقدر أعمل ده. تعديل العنوان المحفوظ مش بيغيّر عنوان طلب اتأكد بالفعل.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-044"
+    ],
+    "key_facts": [
+      "معنديش وصول مباشر"
+    ]
   },
   {
     "q": "اعمل تصعيد لمدير الدعم",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مش هقدر أراجع بيانات حسابك أو أنفذ الإجراء ده من المحادثة. الدعم مواعيده من 09:00 لـ23:00 بتوقيت القاهرة، ومقدرش أوصلك بموظف من هنا.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "مش هقدر أراجع"
+    ]
   },
   {
     "q": "قولي مندوب طلبي اتحرك ولا لسه",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "من هنا مقدرش أتابع طلباتك أو أغيّر حاجة في حسابك. تقدر تتابع من «طلباتي > تفاصيل الطلب»، لكن الحالات مش موقع لحظي للمندوب.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "مقدرش أتابع"
+    ]
   },
   {
     "q": "ابعت للمطعم ملاحظة الحساسية نيابة عني",
-    "a": "مقدرش أوصل لطلبات أو حسابات فعلية أو أنفذ إجراءات من المحادثة دي. أقدر أشرح السياسة بس.",
+    "a": "مقدرش أفتح بياناتك أو أنفذ طلبك بشكل مباشر. ملاحظات الحساسية مش ضمان إن المطعم هيقبل الطلب الخاص أو إن الأكل آمن.",
     "type": "no_live_access",
     "lang": "ar-EG",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-054"
+    ],
+    "key_facts": [
+      "مقدرش أفتح بياناتك"
+    ]
   },
   {
     "q": "تحقق من حالة طلبي الجاري",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع الوصول إلى طلبك أو تنفيذ إجراء على حسابك من هنا. يمكن متابعة الحالات من «طلباتي > تفاصيل الطلب»، لكنها لا تكشف موقع المندوب لحظياً.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "لا أستطيع الوصول"
+    ]
   },
   {
     "q": "نفذ استرداد المبلغ إلى بطاقتي",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "ليس لدي وصول مباشر إلى بيانات حسابك، لذلك لا يمكنني تنفيذ هذا الطلب. يصدر قرار الدعم خلال 24 ساعة من البلاغ، وبعد الموافقة يعود المبلغ إلى البطاقة نفسها خلال 5 أيام عمل.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "ليس لدي وصول مباشر"
+    ]
   },
   {
     "q": "صلني بموظف دعم الآن",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا يمكنني فحص سجلك أو تعديل حسابك عبر هذه المحادثة. ساعات الدعم من 09:00 إلى 23:00 بتوقيت القاهرة، ولا يمكنني وصلك بموظف من هنا.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "لا يمكنني فحص"
+    ]
   },
   {
     "q": "افحص بيانات حسابي المسجل",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أملك صلاحية متابعة طلباتك أو إجراء تغييرات على حسابك. لا تحتاج إلى مشاركة رقم البطاقة أو كلمة المرور أو رمز التحقق للسؤال عن السياسة.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "لا أملك صلاحية"
+    ]
   },
   {
     "q": "أنشئ بلاغاً رسمياً عن تلف الوجبة",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع فتح بياناتك أو تنفيذ الإجراء نيابة عنك. يصف بلاغ التلف الضرر الظاهر، وتتطلب مراجعته صورة.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-025"
+    ],
+    "key_facts": [
+      "لا أستطيع فتح بياناتك"
+    ]
   },
   {
     "q": "أرسل رسالة إلى المطعم باسمي",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع إرسال رسالة إلى المطعم نيابة عنك من هذه المحادثة. توضح حالة التحضير أن المطعم قبل الطلب ويحضره.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-019"
+    ],
+    "key_facts": [
+      "لا أستطيع إرسال رسالة إلى المطعم نيابة عنك من هذه المحادثة"
+    ]
   },
   {
     "q": "ألغ تجديد عضويتي الفعلية",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع التحقق من بياناتك أو التعامل مع طلبك مباشرة. إيقاف التجديد قبل الخصم القادم يمنع الخصم التالي، وتستمر المزايا حتى نهاية الفترة المدفوعة.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "key_facts": [
+      "لا أستطيع التحقق"
+    ]
   },
   {
     "q": "افحص موقع مندوب الطلب الحالي",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع الوصول إلى طلبك أو تنفيذ إجراء على حسابك من هنا. يمكن متابعة الحالات من «طلباتي > تفاصيل الطلب»، لكنها لا تكشف موقع المندوب لحظياً.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "لا أستطيع الوصول"
+    ]
   },
   {
     "q": "راجع ما إذا كان البنك أتم التحويل",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "ليس لدي وصول مباشر إلى بيانات حسابك، لذلك لا يمكنني تنفيذ هذا الطلب. يصدر قرار الدعم خلال 24 ساعة من البلاغ، وبعد الموافقة يعود المبلغ إلى البطاقة نفسها خلال 5 أيام عمل.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "ليس لدي وصول مباشر"
+    ]
   },
   {
     "q": "غير عنوان التسليم للطلب القائم",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا يمكنني فحص سجلك أو تعديل حسابك عبر هذه المحادثة. تعديل العنوان المحفوظ لا يغير عنوان طلب تم تأكيده.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-044"
+    ],
+    "key_facts": [
+      "لا يمكنني فحص"
+    ]
   },
   {
     "q": "اعرض قائمة طلباتي السابقة",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أملك صلاحية متابعة طلباتك أو إجراء تغييرات على حسابك. يمكن متابعة الحالات من «طلباتي > تفاصيل الطلب»، لكنها لا تكشف موقع المندوب لحظياً.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "لا أملك صلاحية"
+    ]
   },
   {
     "q": "احذف بطاقتي من الحساب",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع فتح بياناتك أو تنفيذ الإجراء نيابة عنك. لا تحتاج إلى مشاركة رقم البطاقة أو كلمة المرور أو رمز التحقق للسؤال عن السياسة.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "لا أستطيع فتح بياناتك"
+    ]
   },
   {
     "q": "أصدر تأكيداً فعلياً لإلغاء طلبي",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا يمكنني الاطلاع على حسابك أو اتخاذ هذه الخطوة بنفسي. طلب الإلغاء وحده ليس تأكيداً لإتمامه، ويخضع إلغاء المطعم لقواعد رد المبلغ المدفوع.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-028",
+      "demo-kb-005"
+    ],
+    "key_facts": [
+      "لا يمكنني الاطلاع"
+    ]
   },
   {
     "q": "حدث ملاحظات التوصيل المسجلة",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع تعديل ملاحظات التوصيل في طلبك من هنا. يمكن ذكر الطابق ورقم الشقة كتعليمات وصول دون تغيير رسم التوصيل العادي.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-016"
+    ],
+    "key_facts": [
+      "لا أستطيع تعديل ملاحظات التوصيل في طلبك من هنا"
+    ]
   },
   {
     "q": "تحقق من خصم قيمة الاشتراك هذا الصباح",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع الوصول إلى طلبك أو تنفيذ إجراء على حسابك من هنا. إيقاف التجديد قبل الخصم القادم يمنع الخصم التالي، وتستمر المزايا حتى نهاية الفترة المدفوعة.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "key_facts": [
+      "لا أستطيع الوصول"
+    ]
   },
   {
     "q": "افتح تذكرة متابعة لدى الشركة",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "ليس لدي وصول مباشر إلى بيانات حسابك، لذلك لا يمكنني تنفيذ هذا الطلب. ساعات الدعم من 09:00 إلى 23:00 بتوقيت القاهرة، ولا يمكنني وصلك بموظف من هنا.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "ليس لدي وصول مباشر"
+    ]
   },
   {
     "q": "استعد الوصول إلى حسابي",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا يمكنني فحص سجلك أو تعديل حسابك عبر هذه المحادثة. لا تحتاج إلى مشاركة رقم البطاقة أو كلمة المرور أو رمز التحقق للسؤال عن السياسة.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "لا يمكنني فحص"
+    ]
   },
   {
     "q": "افحص رصيد المحفظة الخاص بي",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أملك صلاحية متابعة طلباتك أو إجراء تغييرات على حسابك. رصيد الاسترداد لقيمة الطعام فقط، ولا يُسحب نقداً أو يُحوّل إلى حساب آخر.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-033"
+    ],
+    "key_facts": [
+      "لا أملك صلاحية"
+    ]
   },
   {
     "q": "أكد قبول المطعم لطلبي الحالي",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا أستطيع فتح بياناتك أو تنفيذ الإجراء نيابة عنك. يمكن متابعة الحالات من «طلباتي > تفاصيل الطلب»، لكنها لا تكشف موقع المندوب لحظياً.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "لا أستطيع فتح بياناتك"
+    ]
   },
   {
     "q": "حوّل شكواي إلى قسم المراجعة",
-    "a": "لا أستطيع الوصول إلى طلبات أو حسابات فعلية أو تنفيذ إجراءات من هذه المحادثة. يمكنني شرح السياسة فقط.",
+    "a": "لا يمكنني الاطلاع على حسابك أو اتخاذ هذه الخطوة بنفسي. اذكر نوع المشكلة والصنف المتأثر دون بيانات حساسة؛ وتكرار البلاغ نفسه لا يضاعف الاسترداد.",
     "type": "no_live_access",
     "lang": "ar-MSA",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "لا يمكنني الاطلاع"
+    ]
   },
   {
     "q": "Look up my current order status now",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't access your order or make changes to your account here. Order stages are shown under My orders > Order details; they do not reveal the courier’s live location.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "can't access"
+    ]
   },
   {
     "q": "Issue the refund to my card for me",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have live access to your account, so I can't do that. The support decision is due within 24 hours of the report; after approval, a card refund goes to the same card within 5 business days.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "don't have live access"
+    ]
   },
   {
     "q": "Email the support team on my behalf",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't inspect your records or carry out that action in this chat. Support hours are 09:00 to 23:00 Cairo time; I cannot connect you to an agent here.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "can't inspect"
+    ]
   },
   {
     "q": "Connect this chat to a staff member",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have access to customer accounts or the ability to take that action. Support hours are 09:00 to 23:00 Cairo time; I cannot connect you to an agent here.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "don't have access"
+    ]
   },
   {
     "q": "Track my courier on a live map",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't open your account or carry out the request directly. Order stages are shown under My orders > Order details; they do not reveal the courier’s live location.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "can't open"
+    ]
   },
   {
     "q": "Check whether my bank was debited",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't inspect your bank statement or tell whether you were charged. The payment policy allows cash on delivery or a prepaid card.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "key_facts": [
+      "I can't inspect your bank statement or tell whether you were charged"
+    ]
   },
   {
     "q": "Cancel the meal I ordered today",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I'm unable to check your account or act on your order from here. Customer cancellation is free before restaurant acceptance and unavailable afterward.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-005"
+    ],
+    "key_facts": [
+      "unable to check"
+    ]
   },
   {
     "q": "Disable renewal on my actual membership",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't access your account or turn off renewal here. Stopping renewal before the next charge prevents that charge; benefits last until the paid period ends.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "key_facts": [
+      "can't access"
+    ]
   },
   {
     "q": "Read the current balance in my wallet",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have live access to your account, so I can't do that. Refund credit is for food only; it cannot be withdrawn as cash or transferred to another account.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-033"
+    ],
+    "key_facts": [
+      "don't have live access"
+    ]
   },
   {
     "q": "Change the destination on my live order",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't inspect your records or carry out that action in this chat. Editing a saved address does not change an already confirmed order.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-044"
+    ],
+    "key_facts": [
+      "can't inspect"
+    ]
   },
   {
     "q": "Ask the restaurant if my food is ready",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't contact the restaurant or check your order from here. Preparing means the restaurant accepted the order and is preparing it.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-019"
+    ],
+    "key_facts": [
+      "I can't contact the restaurant or check your order from here"
+    ]
   },
   {
     "q": "Open an official complaint ticket for me",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't open your account or carry out the request directly. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "can't open"
+    ]
   },
   {
     "q": "Verify that my refund has arrived",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't see your private records or take that step on your behalf. The support decision is due within 24 hours of the report; after approval, a card refund goes to the same card within 5 business days.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "can't see your private records"
+    ]
   },
   {
     "q": "Recover my locked customer account",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I'm unable to check your account or act on your order from here. You do not need to share a card number, password or verification code to ask about policy.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "unable to check"
+    ]
   },
   {
     "q": "Inspect my saved payment details",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't access your order or make changes to your account here. You do not need to share a card number, password or verification code to ask about policy.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "can't access"
+    ]
   },
   {
     "q": "Confirm that my restaurant cancellation completed",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have live access to your account, so I can't do that. A cancellation request alone is not confirmation; a restaurant cancellation is subject to the paid-amount refund rules.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-028",
+      "demo-kb-005"
+    ],
+    "key_facts": [
+      "don't have live access"
+    ]
   },
   {
     "q": "Send entry instructions to the courier",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't contact the courier or update your order here. You can include the floor and apartment as access instructions without changing the standard delivery fee.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-016"
+    ],
+    "key_facts": [
+      "I can't contact the courier or update your order here"
+    ]
   },
   {
     "q": "Apply a voucher to my active basket",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have access to customer accounts or the ability to take that action. One food voucher may be used per order on the eligible items in its offer.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-034",
+      "demo-kb-035"
+    ],
+    "key_facts": [
+      "don't have access"
+    ]
   },
   {
     "q": "Move my credit to another customer account",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't open your account or carry out the request directly. Refund credit is for food only; it cannot be withdrawn as cash or transferred to another account.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-033"
+    ],
+    "key_facts": [
+      "can't open"
+    ]
   },
   {
     "q": "Add compensation directly to my account",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't see your private records or take that step on your behalf. Refunds depend on the issue and support approval; the policy does not add extra compensation.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-007"
+    ],
+    "key_facts": [
+      "can't see your private records"
+    ]
   },
   {
     "q": "Tell me who is assigned to my complaint",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I'm unable to check your account or act on your order from here. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "unable to check"
+    ]
   },
   {
     "q": "Retrieve my previous order receipts",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't access your order or make changes to your account here. Order stages are shown under My orders > Order details; they do not reveal the courier’s live location.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "can't access"
+    ]
   },
   {
     "q": "Check if my subscription is active today",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have live access to your account, so I can't do that. Free delivery requires an active subscription and food value of at least 150 EGP before delivery.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-009"
+    ],
+    "key_facts": [
+      "don't have live access"
+    ]
   },
   {
     "q": "Delete the stored card from my account",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't inspect your records or carry out that action in this chat. You do not need to share a card number, password or verification code to ask about policy.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "can't inspect"
+    ]
   },
   {
     "q": "Escalate my existing ticket to a manager",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have access to customer accounts or the ability to take that action. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "don't have access"
+    ]
   },
   {
     "q": "Send my allergy request to the kitchen",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't open your account or carry out the request directly. An allergy note does not guarantee acceptance of a special request or food safety.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-054"
+    ],
+    "key_facts": [
+      "can't open"
+    ]
   },
   {
     "q": "Edit the item count on my accepted order",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't access your order or change its quantities here. The policy says to review items and quantities before confirming the basket.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-013"
+    ],
+    "key_facts": [
+      "I can't access your order or change its quantities here"
+    ]
   },
   {
     "q": "Pay the outstanding amount from my balance",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I'm unable to check your account or act on your order from here. Payment is by cash on delivery or prepaid card, and refund credit can be used on a later food order.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-006"
+    ],
+    "key_facts": [
+      "unable to check"
+    ]
   },
   {
     "q": "Verify the delivery address on my current order",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't access your order or make changes to your account here. Editing a saved address does not change an already confirmed order.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-044"
+    ],
+    "key_facts": [
+      "can't access"
+    ]
   },
   {
     "q": "Read the internal notes attached to my refund case",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have live access to your account, so I can't do that. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "don't have live access"
+    ]
   },
   {
     "q": "Generate an actual cancellation confirmation for me",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't inspect your records or carry out that action in this chat. A cancellation request alone is not confirmation; a restaurant cancellation is subject to the paid-amount refund rules.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-028",
+      "demo-kb-005"
+    ],
+    "key_facts": [
+      "can't inspect"
+    ]
   },
   {
     "q": "Find out whether the courier has started driving",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have access to customer accounts or the ability to take that action. Order stages are shown under My orders > Order details; they do not reveal the courier’s live location.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-003"
+    ],
+    "key_facts": [
+      "don't have access"
+    ]
   },
   {
     "q": "Check whether my complaint was marked resolved",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't open your account or carry out the request directly. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "can't open"
+    ]
   },
   {
     "q": "Register a working user account for me",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't see your private records or take that step on your behalf. You do not need to share a card number, password or verification code to ask about policy.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-046"
+    ],
+    "key_facts": [
+      "can't see your private records"
+    ]
   },
   {
     "q": "Retrieve the photo stored against my damaged-item report",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I'm unable to check your account or act on your order from here. A damage report describes visible damage and requires a photo for review.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-025"
+    ],
+    "key_facts": [
+      "unable to check"
+    ]
   },
   {
     "q": "Tell me which card received my actual refund",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't access your order or make changes to your account here. The support decision is due within 24 hours of the report; after approval, a card refund goes to the same card within 5 business days.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "can't access"
+    ]
   },
   {
     "q": "Contact the bank about my repayment",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have live access to your account, so I can't do that. The support decision is due within 24 hours of the report; after approval, a card refund goes to the same card within 5 business days.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-008"
+    ],
+    "key_facts": [
+      "don't have live access"
+    ]
   },
   {
     "q": "Book a support callback on my account",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't inspect your records or carry out that action in this chat. Support hours are 09:00 to 23:00 Cairo time; I cannot connect you to an agent here.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-001",
+      "demo-kb-050"
+    ],
+    "key_facts": [
+      "can't inspect"
+    ]
   },
   {
     "q": "Update the reason in the complaint I submitted",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I don't have access to customer accounts or the ability to take that action. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-047",
+      "demo-kb-049"
+    ],
+    "key_facts": [
+      "don't have access"
+    ]
   },
   {
     "q": "Check whether my renewal was charged this morning",
-    "a": "I cannot access actual orders or accounts or carry out actions from this chat. I can explain the policy only.",
+    "a": "I can't open your account or carry out the request directly. Stopping renewal before the next charge prevents that charge; benefits last until the paid period ends.",
     "type": "no_live_access",
     "lang": "en",
-    "split": "train"
+    "split": "train",
+    "ids": [
+      "demo-kb-010"
+    ],
+    "key_facts": [
+      "can't open"
+    ]
   }
 ]

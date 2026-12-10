@@ -19,23 +19,37 @@
       "Is there a free grace period after expiry?",
       "What happens to the period if renewal fails?",
       "Can a declined renewal add membership time?",
-      "Explain the expiry rule after renewal failure.",
+      "What happens to my benefits if renewal fails?",
       "When the subscription expires without successful renewal, is any free extension provided?"
     ],
     "a": {
-      "eg": "فشل تجديد الاشتراك مش بيمد الفترة المدفوعة الحالية. مفيش فترة سماح مجانية بعد انتهاء الاشتراك.",
+      "eg": "لو تجديد الاشتراك فشل، الفترة المدفوعة مش بتتمد. مفيش فترة سماح مجانية بعد ما الاشتراك ينتهي.",
       "msa": "فشل تجديد الاشتراك لا يمد الفترة المدفوعة الحالية. لا توجد فترة سماح مجانية بعد انتهاء الاشتراك.",
       "en": "A failed subscription renewal does not extend the current paid period. There is no free grace period after subscription expiry."
     },
     "false": [
-      "في سماح 7 أيام بعد فشل التجديد؟",
-      "A declined renewal extends membership by 10 days, right?"
+      "لو دفع التجديد فشل فيه فترة سماح مجانية، صح؟",
+      "If my renewal fails, I still get a free grace period after expiry, right?"
     ],
     "hop": 9,
     "multi": [
       "فشل التجديد له سماح؟ وإيه شروط استمرار المزايا وسعر الفترة؟",
-      "Explain renewal-failure limits together with the membership price and benefit conditions."
-    ]
+      "What happens if membership renewal fails, and when does free delivery apply?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مفيش فترة سماح مجانية"
+      ],
+      "msa": [
+        "لا يمد الفترة المدفوعة الحالية"
+      ],
+      "en": [
+        "no free grace period"
+      ]
+    },
+    "multi_eg_answer": "مفيش فترة سماح مجانية بعد انتهاء الاشتراك لو التجديد فشل. الفترة بـ59 جنيه لكل 30 يوم، والتوصيل المجاني محتاج اشتراك ساري وأكل بـ150 جنيه على الأقل قبل التوصيل.",
+    "multi_en_answer": "A failed renewal does not extend the paid period or create a free grace period. Free delivery in Cairo during ordering hours requires an active subscription and at least 150 EGP of food before delivery.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 42,
@@ -61,19 +75,33 @@
       "Does understanding account policy depend on giving this assistant my login secret?"
     ],
     "a": {
-      "eg": "مش بطلب كلمة سر عشان أشرح سياسات الحساب.",
+      "eg": "مش محتاج تبعت كلمة السر عشان أقولك قواعد الحساب.",
       "msa": "لا أطلب كلمة مرور لشرح سياسات الحساب.",
-      "en": "I do not request a password to explain account policies."
+      "en": "I do not need your password to discuss account policies."
     },
     "false": [
-      "لازم أبعت 2 كلمة سر عشان تشرح؟",
-      "You need a 12-character password from me before explaining account rules, correct?"
+      "لازم أبعث كلمة السر عشان أعرف قواعد الحساب، صح؟",
+      "I have to send my password before you can explain the account rules, don't I?"
     ],
     "hop": 46,
     "multi": [
       "شرح الحساب محتاج كلمة سر أو بيانات بطاقة أو رمز تحقق؟",
-      "Explain password requirements and the wider limits on sensitive data for policy explanations."
-    ]
+      "Do I need to share a password or other sensitive details to ask about my account?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش محتاج تبعت كلمة السر"
+      ],
+      "msa": [
+        "لا أطلب كلمة مرور"
+      ],
+      "en": [
+        "do not need your password"
+      ]
+    },
+    "multi_eg_answer": "مش محتاج تبعت كلمة سر أو رقم بطاقة أو رمز تحقق عشان تعرف قواعد الحساب. مقدرش أشوف بيانات حسابك أو أسترجعه من هنا.",
+    "multi_en_answer": "You do not need to share a password, card number or verification code to discuss account policy. I cannot inspect or recover your account here.",
+    "false_en_intro": "No."
   },
   {
     "n": 43,
@@ -99,19 +127,40 @@
       "Which address elements explain the delivery place, and is sharing a real home address necessary here?"
     ],
     "a": {
-      "eg": "وصف عنوان القاهرة بيشمل المنطقة والشارع والمبنى لتوضيح مكان التسليم. الشرح مش محتاج تدخل عنوان بيت حقيقي في المحادثة.",
+      "eg": "وصف عنوان القاهرة بيشمل المنطقة والشارع والمبنى عشان يحدد مكان التسليم. مش محتاج تبعت عنوان بيتك في المحادثة عشان تفهم القواعد.",
       "msa": "يشمل وصف عنوان القاهرة المنطقة والشارع والمبنى لتوضيح مكان التسليم. لا يتطلب الشرح إدخال عنوان منزل حقيقي في المحادثة.",
-      "en": "A Cairo address description includes district, street and building to describe the delivery place. The explanation does not require entering a real home address in chat."
+      "en": "A delivery address includes the district, street and building. You do not need to share your home address here to discuss the policy."
     },
     "false": [
-      "لازم أبعت 2 عنوان بيت حقيقي عشان أفهم؟",
-      "You need my actual address from the last 5 years to explain delivery fields, right?"
+      "لازم أكتب عنوان بيتي الحقيقي هنا عشان أفهم خانات العنوان، صح؟",
+      "You need my actual home address here just to explain the address fields, right?"
     ],
     "hop": 16,
     "multi": [
       "عناصر العنوان إيه والدور والشقة دورهم إيه بالنسبة للرسوم؟",
-      "Explain address fields and the role of building-access details in relation to the delivery fee."
-    ]
+      "Which delivery address details should I provide, and do access instructions change the fee?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "المنطقة والشارع والمبنى",
+        "مش محتاج تبعت عنوان بيتك"
+      ],
+      "msa": [
+        "المنطقة والشارع والمبنى",
+        "لا يتطلب الشرح إدخال عنوان"
+      ],
+      "en": [
+        "district, street and building",
+        "do not need to share your home address"
+      ]
+    },
+    "multi_test_key_facts": [
+      "district, street and building",
+      "do not change the standard delivery fee"
+    ],
+    "multi_eg_answer": "العنوان بيشمل المنطقة والشارع والمبنى، وممكن تضيف الدور ورقم الشقة عشان تسهّل الوصول. تعليمات دخول العمارة مش بتغيّر رسوم التوصيل العادية.",
+    "multi_en_answer": "A delivery address includes the district, street and building; floor and apartment details can help with access. Those instructions do not change the standard delivery fee.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 44,
@@ -133,23 +182,40 @@
       "Does editing a saved address change a confirmed order?",
       "Should I check the address before confirmation?",
       "Will a saved-address update rewrite an existing order address?",
-      "Explain the timing and effect of address edits.",
+      "When should I check my address, and do saved-address edits affect the order?",
       "If I change my stored address after confirming, does the already confirmed order change with it?"
     ],
     "a": {
-      "eg": "مراجعة عنوان السلة بتكون قبل تأكيد الطلب. تعديل عنوان محفوظ مش بيغير عنوان طلب اتأكد بالفعل.",
+      "eg": "راجع عنوان السلة قبل تأكيد الطلب. تعديل عنوانك المحفوظ بعد كده مش بيغيّر عنوان طلب اتأكد بالفعل.",
       "msa": "تُراجع وجهة السلة قبل تأكيد الطلب. تعديل عنوان محفوظ لا يغير عنوان طلب مؤكد بالفعل.",
       "en": "The basket address is reviewed before order confirmation. Editing a saved address does not change the address of an already confirmed order."
     },
     "false": [
-      "تعديل العنوان خلال 10 دقايق يغير الأوردر المؤكد تلقائي؟",
-      "Editing the stored address 2 times updates the confirmed order, correct?"
+      "لو غيرت العنوان المحفوظ بيتغير عنوان الطلب المؤكد تلقائي، صح؟",
+      "Changing my saved address automatically updates an order I already confirmed, right?"
     ],
     "hop": 13,
     "multi": [
       "أراجع العنوان والأصناف والكميات إمتى وهل السلة المحفوظة قبول؟",
-      "Explain address review together with item and quantity review and saved-basket limits."
-    ]
+      "What should I review before confirming my basket, and can I change its address afterwards?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "مش بيغيّر عنوان طلب اتأكد بالفعل"
+      ],
+      "msa": [
+        "لا يغير عنوان طلب مؤكد"
+      ],
+      "en": [
+        "does not change the address of an already confirmed order"
+      ]
+    },
+    "false_test_key_facts": [
+      "does not change the address of an already confirmed order"
+    ],
+    "multi_eg_answer": "راجع العنوان والأصناف والكميات قبل تأكيد السلة. حفظ السلة لوحده مش معناه إن المطعم وافق على الطلب.",
+    "multi_en_answer": "Review the address, items and quantities before confirming the basket. A saved basket is not restaurant acceptance, and changing a saved address does not change an already confirmed order.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 45,
@@ -171,22 +237,36 @@
       "Does a home label prove Cairo coverage?",
       "Is coverage determined by location or label?",
       "Can naming an address establish service eligibility?",
-      "Explain address labels and geographical coverage.",
+      "Does an address label determine whether delivery is available?",
       "If I label a location work, does that establish coverage regardless of its described position?"
     ],
     "a": {
-      "eg": "تسمية زي البيت أو الشغل هدفها التمييز بين أوصاف العناوين. الاسم مش دليل إن العنوان داخل القاهرة؛ النطاق حسب الموقع الموصوف.",
+      "eg": "تسميات زي «البيت» أو «الشغل» بس عشان تميّز العناوين. الاسم لوحده مش دليل إن العنوان جوه القاهرة؛ التغطية حسب مكانه.",
       "msa": "تسميات مثل المنزل أو العمل تميز أوصاف العناوين. الاسم لا يثبت أن العنوان داخل القاهرة؛ النطاق يحدده الموقع الموصوف.",
       "en": "Labels such as home or work distinguish address descriptions. The label does not establish Cairo coverage; the described location determines coverage."
     },
     "false": [
-      "كتابة القاهرة 2 مرة في اسم العنوان تثبت التغطية؟",
-      "Giving an address 3 home labels proves it is in coverage, right?"
+      "لو سميت العنوان «البيت» يبقى جوه التغطية أكيد، صح؟",
+      "Since I labelled my address home, that guarantees it's in the delivery area, right?"
     ],
     "hop": 15,
     "multi": [
       "تسمية العنوان تثبت التغطية؟ وإيه حدود الخدمة وتسعير خارجها؟",
-      "Explain address-label limits together with Cairo coverage and outside-area pricing limits."
-    ]
+      "Does naming an address home make it eligible for delivery outside Cairo?"
+    ],
+    "test_key_facts": {
+      "eg": [
+        "الاسم لوحده مش دليل"
+      ],
+      "msa": [
+        "لا يثبت أن العنوان داخل القاهرة"
+      ],
+      "en": [
+        "does not establish Cairo coverage"
+      ]
+    },
+    "multi_eg_answer": "تسمية العنوان «البيت» أو «الشغل» مش بتثبت إنه جوه التغطية. الخدمة جوه القاهرة بس ومفيش سعر معتمد لعنوان بره القاهرة.",
+    "multi_en_answer": "A home or work label does not establish coverage. Delivery is limited to Cairo, with no approved delivery price outside it.",
+    "false_en_intro": "No."
   }
 ]

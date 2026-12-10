@@ -1,6 +1,6 @@
 {
-  "source": "backend\\data\\releases\\expanded_v1\\talabat_kb.json",
-  "sha256": "7f83fd72b12c793c2e977d4f792c7aa5c79d177927bc70989318ca2a092be130",
+  "source": "backend/data/releases/expanded_v1/talabat_kb.json",
+  "sha256": "97f4bddbb3aca4e82aa594c7957dc339eb6c4652aea0ba6765f0430d1e812de9",
   "policies_authored": [
     1,
     2,
@@ -64,6 +64,6 @@
     60
   ],
   "complete": true,
-  "split_method": "authored wording slots; policy knowledge shared across splits; fixed interleaved false-premise and multihop slots; explicit refusal topic slots",
+  "split_method": "authored wording slots; policy knowledge shared across splits; fixed false-premise and multihop slots; explicit refusal topic slots; concrete-value questions held out in test_oos",
   "style_samples": 0
 }
