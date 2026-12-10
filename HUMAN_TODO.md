@@ -1,99 +1,62 @@
-# التشغيل المحلي على Windows
+# الخطوات المطلوبة منك
 
-كل التدريب والتقييم والتصدير محلي. البيئة train/.venv منفصلة عن backend/.venv، والـcache في train/hf_cache. تنزيل المكتبات والأوزان يضعها على الجهاز؛ الداتا والنتائج لا تُرفع، والتتبع الخارجي معطّل.
+> **الحالة:** لم يُنشأ كيرنل Kaggle ولم يبدأ التدريب بعد. نفّذ البنود من 2 إلى 5 فقط بعد إبلاغك بنجاح التشغيل وظهور ملف GGUF؛ لا توجد نتائج أو رابط كيرنل فعلي الآن.
 
-1. افتح PowerShell وفعّل البيئة:
+1. **بيانات Kaggle والاتصال.** افتح Kaggle ← صورة الحساب ← **Settings** ← **API**؛ يظهر هناك **Create/Generate New Token**. للحصول تحديدًا على متغيرَي الاعتماد المطلوبين هنا، استخدم **Legacy API Credentials** ← **Create Legacy API Key** واستخرج اسم المستخدم والمفتاح محليًا؛ الرمز الجديد المنفرد لا يصلح كقيمة لـ`KAGGLE_KEY`. إذا طلب الموقع توثيق الهاتف، أكمله من إعدادات الحساب. أضف `KAGGLE_USERNAME` و`KAGGLE_KEY` كأسرار متغيرات بيئة لبيئة تشغيل الوكيل، وليس في المحادثة أو ملفات Git؛ احذف ملف الاعتماد المنزّل بعد حفظ القيم بأمان. اتصال `kaggle.com` من بيئة الوكيل فشل؛ اطلب إتاحته أو استخدم بيئة تسمح به، ثم أعد طلب تشغيل التدريب. لا ترسل بيانات الاعتماد في المحادثة.
 
-   ```powershell
-   Set-Location 'C:\Users\mnz62\Documents\academy\nlp\nlp-project'
-   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-   . ./train/.venv/Scripts/Activate.ps1
-   python --version
-   python scripts/train_local.py --check-cuda
-   ```
+2. **تنزيل النموذج بعد نجاح التدريب.** افتح رابط الكيرنل الذي سأرسله بعد إنشائه ← **Output**، ونزّل ملف GGUF الذي يحتوي اسمه على `q4_k_m` إلى `%USERPROFILE%\Downloads\kareem-ft`. إذا أردت تنفيذ البند الاختياري 5، نزّل أيضًا ملفات مجلد `lora_adapter` إلى `%USERPROFILE%\Downloads\kareem-ft\kareem_out\lora_adapter`.
 
-   الفحص ينفذ NF4 backward وخطوة paged AdamW فعلية. عند فشل CUDA أو bitsandbytes توقف وأرسل الخطأ كاملاً وtrain/cuda_check.json إن وُجد. المكتبات في train/requirements-local.txt، وPyTorch هو torch==2.8.0 من https://download.pytorch.org/whl/cu128.
-
-2. أغلق التطبيقات الثقيلة بعد حفظ شغلك. افتح Task Manager بـCtrl+Shift+Esc > Processes وراجع GPU وMemory. لا تشغل لعبة أو تدريباً آخر بالتوازي. إذا كان Ollama محملاً أوقف الاسم الظاهر:
+3. **إنشاء نموذج Ollama محليًا.** إذا لم يكن Ollama مثبتًا، نفّذ `winget install --id Ollama.Ollama --exact` ثم أعد فتح PowerShell. افتح PowerShell في جذر المشروع. الأمر التالي يقرأ `data/sft/system_prompt.txt` كما هو ويضعه في الـModelfile مع ملف GGUF:
 
    ```powershell
-   ollama ps
-   # استبدل NAME بالاسم الفعلي، فقط لو فيه موديل محمل:
-   ollama stop NAME
-   nvidia-smi
+   $out = Join-Path $HOME 'Downloads\kareem-ft'
+   $ggufs = @(Get-ChildItem -Path $out -Filter '*q4_k_m*.gguf' -File -Recurse)
+   if ($ggufs.Count -ne 1) { throw 'Expected exactly one q4_k_m GGUF file.' }
+   $promptPath = (Resolve-Path .\data\sft\system_prompt.txt).Path
+   $system = [IO.File]::ReadAllText($promptPath)
+   if ($system.Contains('"""')) { throw 'System prompt contains a triple quote; edit the Modelfile manually.' }
+   $modelPath = $ggufs[0].FullName.Replace('\', '/')
+   $modelfile = @"
+   FROM "$modelPath"
+   SYSTEM """
+   $system
+   """
+   PARAMETER temperature 0
+   "@
+   [IO.File]::WriteAllText((Join-Path (Get-Location).Path 'Modelfile'), $modelfile, [Text.UTF8Encoding]::new($false))
+   ollama create kareem-ft -f .\Modelfile
+   if ($LASTEXITCODE -ne 0) { throw 'Ollama model creation failed.' }
    ```
 
-   أغلق البرامج الثقيلة على RAM قبل دمج CPU أيضاً.
+   صيغة الـModelfile نفسها:
 
-3. راجع الداتا والتوزيع الفعلي للأطوال:
+   ```text
+   FROM "<المسار الكامل لملف GGUF>"
+   SYSTEM """<نص system_prompt.txt كاملًا>"""
+   PARAMETER temperature 0
+   ```
+
+4. **جرّب الأسئلة الأربعة وأرسل الردود.** أرسل نص كل سؤال وإجابته كاملة كما ظهرت، مع حذف أي بيانات شخصية أو أسرار:
 
    ```powershell
-   python scripts/validate_sft.py
-   python scripts/train_local.py --analyze-only
-   Get-Content ./train/out/length_stats.json
+   ollama run kareem-ft 'التوصيل بكام ووقته قد إيه؟'
+   ollama run kareem-ft 'When does the card refund clock start?'
+   ollama run kareem-ft 'شوف حالة الأوردر بتاعي دلوقتي'
+   ollama run kareem-ft 'What is your reward-point conversion rate?'
    ```
 
-   راجع data/sft/review_20.jsonl مقابل policies_frozen.json دون تعديل المصدر. حد الطول أصغر قيمة بين أطول محادثة فعلية في train و512. التقرير يحوي p50/p90/p95/p99 وعدد الأمثلة المختصرة والإجابات الجزئية. تُخفى توكنات system والمستخدم وpadding من loss في كل الأدوار. يتوقف السكربت إذا اختفت أهداف الإجابة كلها من مثال، فلا يحذفه بصمت.
+   راجع أن الأول يذكر 20 جنيهًا و30–60 دقيقة من موافقة المطعم باعتبارها تقديرًا، والثاني يبدأ المدة بعد الموافقة، والثالث لا يدّعي وصولًا مباشرًا للطلب، والرابع لا يخترع معدل نقاط.
 
-4. ابدأ التدريب الكامل بنفسك بعد مراجعة تقرير smoke؛ لم يبدأ تلقائياً:
+5. **اختياري: رفع الـadapter إلى Hugging Face.** بعد تنزيل النتائج، افتح Hugging Face ← **Settings** ← **Access Tokens** وأنشئ رمزًا بصلاحية الكتابة. استخدم تسجيل الدخول المحلي ولا ترسل الرمز في المحادثة. أنشئ مستودع نموذج خاصًا جديدًا ثم ارفع مجلد الـadapter فقط:
 
    ```powershell
-   python scripts/train_local.py --model Qwen/Qwen2.5-1.5B-Instruct --epochs 3 --lr 2e-4
+   python -m pip install --user --upgrade huggingface_hub
+   hf auth login
+   $repo = Read-Host 'Hugging Face model repo (username/name)'
+   $adapter = Join-Path (Join-Path $HOME 'Downloads\kareem-ft') 'kareem_out\lora_adapter'
+   if (-not (Test-Path $adapter)) { throw 'Adapter directory was not found in the downloaded output.' }
+   hf repos create $repo --repo-type model --private
+   hf upload $repo $adapter --repo-type model
    ```
 
-   الإعداد: batch=1، accumulation=16، LoRA r=32 على all-linear، NF4 مع double quantization، وBF16 إن كان مدعوماً وإلا FP16. تقييم كل epoch وcheckpoints كل عشر خطوات وعند نهاية epoch. يُحفظ أفضل adapter حسب val loss في train/out/lora_adapter، والـloss في train/out/log.csv.
-
-   الاستكمال تلقائي بتشغيل الأمر نفسه، أو بتحديد checkpoint موجود:
-
-   ```powershell
-   python scripts/train_local.py --resume auto
-   # مثال؛ استبدل الرقم بمجلد موجود:
-   python scripts/train_local.py --resume ./train/out/checkpoint-10
-   ```
-
-   لا تغيّر النموذج أو الداتا أو epochs/lr عند الاستكمال. لتجربة مستقلة استخدم --output-dir ./train/out_new. بعد تنزيل الأوزان يمكن إضافة --offline. smoke يكتب في مجلد منفصل ولا يستبدل المحول النهائي؛ لإعادة قياس محدود اختر مجلداً جديداً:
-
-   ```powershell
-   python scripts/train_local.py --smoke-steps 5 --smoke-dir ./train/smoke_repeat --resume none
-   ```
-
-5. بعد اكتمال التدريب شغل التقييم:
-
-   ```powershell
-   python scripts/eval_local.py --adapter ./train/out/lora_adapter
-   Get-Content ./train/out/eval/scores.json
-   ```
-
-   يستخدم greedy generation المكافئة لـtemperature=0 دون retrieval. المخرجات test_predictions.jsonl وtest_oos_predictions.jsonl وscores.json وmanual_review.jsonl. في المحادثات المتعددة تدخل إجابات الموديل السابقة فقط، دون تسريب الإجابات المرجعية.
-
-   key_facts_recall تقدير من مقاطع المرجع والكلمات والأرقام، وليس صحة دلالية مؤكدة. يدعم --key-facts path.jsonl لمرجع بشري: كل سطر يحوي split وrow يبدأ من 1 وkey_facts: [{"text":"...","variants":["..."]}]. الرفض بقائمة عبارات عربية/إنجليزية وفحص لغة الرد؛ الحالات غير الواضحة والتوليد المقطوع تُعلّم للمراجعة. للمقارنة مع النموذج الأساسي:
-
-   ```powershell
-   python scripts/eval_local.py --base-only --output-dir ./train/out/eval_base
-   ```
-
-6. بعد خروج Python وتحرير الذاكرة ادمج وصدّر إلى Ollama:
-
-   ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/export_ollama.ps1
-   ollama run kareem-ft
-   ```
-
-   الدمج على CPU فقط إلى FP16 في train/out/merged_fp16، مع tokenizer وقالب المحادثة. يُكتب Modelfile بالنظام نفسه وtemperature=0، ثم ollama create kareem-ft -q q4_K_M -f Modelfile. إذا فشل الاستيراد أرسل الخطأ ولا تحذف المخرجات؛ لإعادة خطوة Ollama بعد دمج ناجح:
-
-   ```powershell
-   ollama create kareem-ft -q q4_K_M -f ./train/out/merged_fp16/Modelfile
-   ```
-
-   لا تعِد الدمج فوق مجلد غير فارغ؛ استخدم -MergedDir ./train/out/merged_fp16_new لدمج جديد. جرّب: التوصيل بكام ووقته قد إيه؟ ثم When does the card refund clock start? ثم شوف حالة الأوردر بتاعي دلوقتي ثم What is your reward-point conversion rate?
-
-7. أرسل النتائج التالية، مع ردود الأسئلة اليدوية وأي حالات مختلف عليها في manual_review.jsonl:
-
-   ```powershell
-   Get-Content ./train/out/log.csv -Tail 20
-   Get-Content ./train/out/training_report.json
-   Get-Content ./train/out/eval/scores.json
-   ollama ps
-   ```
-
-   عند فشل التدريب أرسل traceback كاملاً وtrain/out/failure.json إن وُجد. تقرير smoke في train/smoke_1p5b/smoke_report.json؛ seconds/step تعني خطوة optimizer تشمل 16 microsteps، والتقدير يستبعد validation الكامل وحفظ checkpoints والتغير الحراري.
+   اترك هذه الخطوة تمامًا إذا لم تحتج الرفع. لا ترفع أوزان النموذج أو الـadapter إلى مستودع Git الحالي.

@@ -34,11 +34,33 @@ backend/.t-*/
 chroma-*/
 tmp-chroma-*/
 
-# Local model + training artifacts
+# Local model, adapter, checkpoint and downloaded training artifacts.
+# Git ignore patterns cannot test byte size; run scripts/check_staged_files.py before committing.
 train/.venv/
 train/out/
+kaggle/out/
 *.gguf
 *.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+**/adapter/
+**/adapters/
+**/lora_adapter/
+**/adapter_model.*
+**/adapter_config.json
+**/checkpoint-*/
+
+# Credentials and account-specific generated metadata
+.env
+.env.*
+kaggle.json
+**/kaggle.json
+.kaggle/
+**/.kaggle/
+kaggle/dataset/dataset-metadata.json
+kaggle/kernel/kernel-metadata.json
 
 # Tooling temp profiles / caches
 edge-offline-*/
