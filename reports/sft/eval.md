@@ -1,10 +1,11 @@
-# SFT evaluation — Kaggle run in progress
+# SFT evaluation — runtime blocked before training
 
-The private dataset was created and became ready, then version 1 of the training notebook was accepted by Kaggle. Its latest observed API state is **RUNNING**. This state alone does not establish that optimizer steps have started: startup and package installation are included. No predictions, completed training losses, evaluation metrics or GGUF are available yet.
+The private dataset was created and became ready. Kaggle accepted version 1 of the notebook, but the run **failed before training**. Live logs showed DNS failures resolving `pypi.org`, an unsuccessful Unsloth install, and `AssertionError: CUDA GPU unavailable`. No optimizer steps, trained adapter, predictions, evaluation metrics or GGUF were produced.
 
-- Dataset: https://www.kaggle.com/datasets/nadermohamed11/kareem-data
+- Dataset (ready): https://www.kaggle.com/datasets/nadermohamed11/kareem-data
 - Kernel: https://www.kaggle.com/code/nadermohamed11/policy-sft-qlora
-- Initial preparation commit `66dcc2d` was pushed to GitHub main.
+- Version 1: failed before training; version 2: updated startup checks, saved with `--no-run` so no duplicate job or CPU training was launched.
+- GitHub main received preparation commit `66dcc2d` and license-fix commit `b5eb859`.
 
 ## Data and validation
 
@@ -35,7 +36,10 @@ These reports use different items, routing and metrics from the planned SFT test
 - The modern Kaggle CLI needs `six` installed explicitly in this environment. CPU API requirements are separate from the notebook training stack. Absolute native paths avoid a Windows upload-state path issue.
 - No `HF_TOKEN` is available to this local process. The user reports it is saved in Kaggle Secrets; access from the new notebook has not been confirmed. The current submitted configuration uses the attached verified private Kaggle dataset, so lack of HF access cannot block training. HF upload remains optional; no HF repository has been created by this session.
 - GitHub main received commit `66dcc2d`; the manually triggered workflow does not run automatically on push. A second Actions training job was not triggered, to avoid duplicate GPU work.
-- The notebook saves its adapter before held-out generation and GGUF export. Actual GPU allocation, optimizer progress, final output and dependency compatibility will be recorded from the remote logs/results rather than inferred from RUNNING status.
+- **Verified runtime blocker:** opening this exact account's notebook editor showed a disabled checkbox labelled `Internet off`, a `Get phone verified` link, and text offering GPU/TPU or internet after phone verification. These observations are inconsistent with the requested metadata but match the DNS/CUDA errors. The user may have verified a different account or verification may not yet be effective; this has not been inferred to be a credential error. The account in both the API and editor is `nadermohamed11`.
+- Human action required: complete/check phone verification for `nadermohamed11` and confirm GPU plus Internet are enabled in this editor. No verification code or phone number should be sent through the repository/chat.
+- Version 2 checks CUDA and connectivity before pip, uses a checked pip subprocess with bounded retries, and stops immediately when the runtime requirements are absent. Notebook cell IDs remove the nbformat missing-ID warning. All changes are static/CPU tested; GPU training is still unverified.
+- The notebook is prepared to save its adapter before held-out generation and GGUF export, once a GPU run actually starts. No training outcome is claimed from metadata or RUNNING status alone.
 
 ## Validation warnings reviewed
 

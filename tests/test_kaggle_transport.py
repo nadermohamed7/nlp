@@ -94,6 +94,21 @@ class TransportTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'rejected'):
                 driver.kaggle('datasets', 'create')
 
+    def test_startup_never_installs_on_cpu_or_without_network(self):
+        notebook = json.loads((ROOT / 'kaggle/train_kareem_kaggle.ipynb').read_text(encoding='utf-8'))
+        startup = compile(''.join(notebook['cells'][1]['source']), '<startup>', 'exec')
+        for cuda, network_error, message in ((False, None, 'did not allocate'),
+                                              (True, OSError('DNS unavailable'), 'cannot reach')):
+            with self.subTest(cuda=cuda), mock.patch.dict(os.environ), \
+                 mock.patch.dict(sys.modules, {'torch': SimpleNamespace(cuda=SimpleNamespace(is_available=lambda: cuda))}), \
+                 mock.patch('socket.create_connection', side_effect=network_error) as network, \
+                 mock.patch('subprocess.run') as install:
+                with self.assertRaisesRegex(RuntimeError, message):
+                    exec(startup, {})
+                install.assert_not_called()
+                if not cuda:
+                    network.assert_not_called()
+
 
 if __name__ == '__main__':
     unittest.main()
