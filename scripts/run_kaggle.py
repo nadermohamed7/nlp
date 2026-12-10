@@ -102,6 +102,7 @@ def publish_dataset(username):
         code, output = kaggle('datasets', 'metadata', ref, '-p', directory, check=False)
         if code == 0:
             meta = json.loads((Path(directory) / 'dataset-metadata.json').read_text(encoding='utf-8'))
+            meta = meta.get('info') or meta
             if meta.get('isPrivate') is not True:
                 raise ValueError('Existing Kaggle dataset is not confirmed private; refusing to upload.')
             kaggle('datasets', 'version', '-p', str(ROOT / 'kaggle/dataset'), '-m', 'Validated SFT inputs', '--keep-tabular')

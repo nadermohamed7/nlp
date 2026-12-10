@@ -109,6 +109,26 @@ class TransportTests(unittest.TestCase):
                 if not cuda:
                     network.assert_not_called()
 
+    def test_wrapped_kaggle_metadata_preserves_private_upload_guard(self):
+        spec = importlib.util.spec_from_file_location('run_kaggle', ROOT / 'scripts/run_kaggle.py')
+        driver = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(driver)
+        for private in (True, False):
+            calls = []
+            def fake_cli(*args, **kwargs):
+                calls.append(args[:2])
+                if args[:2] == ('datasets', 'metadata'):
+                    (Path(args[-1]) / 'dataset-metadata.json').write_text(json.dumps({'info': {'isPrivate': private}}))
+                return 0, 'ready'
+            with self.subTest(private=private), mock.patch.object(driver, 'kaggle', side_effect=fake_cli):
+                if private:
+                    driver.publish_dataset('fixture-user')
+                    self.assertIn(('datasets', 'version'), calls)
+                else:
+                    with self.assertRaisesRegex(ValueError, 'not confirmed private'):
+                        driver.publish_dataset('fixture-user')
+                    self.assertNotIn(('datasets', 'version'), calls)
+
 
 if __name__ == '__main__':
     unittest.main()
