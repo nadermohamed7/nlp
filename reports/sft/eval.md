@@ -1,6 +1,10 @@
-# SFT evaluation — training not run
+# SFT evaluation — Kaggle run in progress
 
-The data and Kaggle package are prepared, but no Kaggle kernel has been created or executed. Consequently there are **no model predictions or trained-model metrics** yet; the 15 worst failures, refusal-rate review cases, per-epoch losses, GPU runtime and GGUF are not available.
+The private dataset was created and became ready, then version 1 of the training notebook was accepted by Kaggle. Its latest observed API state is **RUNNING**. This state alone does not establish that optimizer steps have started: startup and package installation are included. No predictions, completed training losses, evaluation metrics or GGUF are available yet.
+
+- Dataset: https://www.kaggle.com/datasets/nadermohamed11/kareem-data
+- Kernel: https://www.kaggle.com/code/nadermohamed11/policy-sft-qlora
+- Initial preparation commit `66dcc2d` was pushed to GitHub main.
 
 ## Data and validation
 
@@ -25,20 +29,13 @@ These reports use different items, routing and metrics from the planned SFT test
 
 ## Current preparation and remote checks
 
-- Planned base: `unsloth/Qwen2.5-3B-Instruct-bnb-4bit`; single-GPU QLoRA, rank/alpha 32, 3 epochs, learning rate 0.0002, maximum length 1,536, batch 1 and gradient accumulation 16. These settings have not yet been GPU-tested.
-- The user authorized the existing local Kaggle access-token file. After installing the modern CPU-only CLI (`kaggle 2.2.5` plus its missing `six` dependency) under Python 3.14, authenticated `datasets list --mine` succeeded for account `nadermohamed11` and returned no datasets. No token value was logged or copied into the repository.
-- An existing user notebook is listed at `nadermohamed11/notebook4eb1bc3978`; its code, secret bindings and GPU state have not been inspected. The project kernel `policy-sft-qlora` has **not been confirmed created**; a generated metadata URL is not evidence of a running job.
-- The first dataset upload encountered a Windows CLI path bug in upload-state filenames. Switching CLI input paths to absolute native paths corrected that local error. The subsequent attempt stopped with the exact response below; the owned-dataset listing still returned no datasets, so training was not submitted:
-
-  ```text
-  403 Client Error: Forbidden for url: https://api.kaggle.com/v1/datasets.DatasetApiService/GetDatasetStatus
-  You don't have access to this resource.
-  ```
-
-  The cause is not established. Account verification, endpoint permissions or failed dataset creation must be checked; this is not evidence that the token itself is invalid. Submission was not repeatedly retried. The runner now records sanitized orchestration output and catches CLI API failures that return exit status zero.
-- No `HF_TOKEN` is available to this process. The user reports it is saved in Kaggle Secrets. That does not establish access from a new notebook or from GitHub Actions. The loader supports a pinned HF dataset plus verified Kaggle fallback, with optional private HF model upload. No HF repo was created by this session.
-- The local API credential file is outside Git. Repository credentials are never written into metadata/notebooks; Actions secrets remain separate. The GitHub connector returned 404 for Actions runs and workflow-directory reads, so the reported GitHub integration could not be independently verified. Remote Git HEAD was still `24c0565` during inspection; new workflow files are local changes.
-- Both notebook copies parse, the workflow YAML parses, and offline integrity/transport tests pass. Training dependency compatibility, GPU runtime, predictions and GGUF export remain unverified.
+- Planned base: `unsloth/Qwen2.5-3B-Instruct-bnb-4bit`; single-GPU QLoRA, rank/alpha 32, 3 epochs, learning rate 0.0002, maximum length 1,536, batch 1 and gradient accumulation 16.
+- Authenticated account: `nadermohamed11`, using the authorized access-token file outside Git. No credential value is present in the repository.
+- **Root cause of the earlier 403 is resolved.** Capturing the dataset-create response exposed `Dataset creation error: Please select a valid license`. Kaggle rejected the template's `copyright-authors` value even though it appears in its documentation. The template now uses `other` and explicitly retains original-author copyright/all rights reserved. Privacy remains enabled. After this change, creation succeeded, status was `ready`, notebook push succeeded, and its status became `KernelWorkerStatus.RUNNING`. The earlier status/metadata 403 referred to a dataset that had never been created; account verification was not the cause.
+- The modern Kaggle CLI needs `six` installed explicitly in this environment. CPU API requirements are separate from the notebook training stack. Absolute native paths avoid a Windows upload-state path issue.
+- No `HF_TOKEN` is available to this local process. The user reports it is saved in Kaggle Secrets; access from the new notebook has not been confirmed. The current submitted configuration uses the attached verified private Kaggle dataset, so lack of HF access cannot block training. HF upload remains optional; no HF repository has been created by this session.
+- GitHub main received commit `66dcc2d`; the manually triggered workflow does not run automatically on push. A second Actions training job was not triggered, to avoid duplicate GPU work.
+- The notebook saves its adapter before held-out generation and GGUF export. Actual GPU allocation, optimizer progress, final output and dependency compatibility will be recorded from the remote logs/results rather than inferred from RUNNING status.
 
 ## Validation warnings reviewed
 

@@ -108,6 +108,8 @@ class KagglePackageTests(unittest.TestCase):
         dataset = json.loads((path / 'dataset-metadata.json').read_text(encoding='utf-8'))
         kernel = json.loads((path / 'kernel-metadata.json').read_text(encoding='utf-8'))
         self.assertTrue(dataset['isPrivate'])
+        self.assertEqual(dataset['licenses'], [{'name': 'other'}])
+        self.assertIn('all rights reserved', dataset['description'])
         self.assertTrue(kernel['is_private'] and kernel['enable_gpu'] and kernel['enable_internet'])
         self.assertEqual(kernel['machine_shape'], 'NvidiaTeslaT4')
         self.assertEqual(kernel['dataset_sources'], ['${KAGGLE_USERNAME}/kareem-data'])

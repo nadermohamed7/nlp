@@ -38,3 +38,5 @@ python kaggle/prepare_kaggle.py --template-only
 The Unsloth install still follows its current package release; GPU compatibility has not been verified. Each real run records dependency versions and losses. Do not describe any version combination as tested until the first GPU run succeeds.
 
 For direct CPU-side orchestration on a supported Python (3.11+), install `python -m pip install -r kaggle/requirements-api.txt`. The notebook training dependencies are separate. The runner uses the current interpreter for CLI calls and absolute native paths to avoid old PATH entries and Windows upload-state path bugs. Sanitized API output is retained under the gitignored `kaggle/out/orchestration.log`.
+
+The live Kaggle create endpoint rejected `copyright-authors` with “Please select a valid license”, despite its presence in the documented license list. The template uses `other`, with original-author copyright/all rights reserved explicitly retained in the description. This resolved dataset creation; the fallback data remains private.

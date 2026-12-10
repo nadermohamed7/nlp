@@ -2,6 +2,6 @@
   "title": "Policy SFT Training Data",
   "id": "${KAGGLE_USERNAME}/kareem-data",
   "isPrivate": true,
-  "licenses": [{"name": "copyright-authors"}],
-  "description": "Private policy SFT splits and system prompt."
+  "licenses": [{"name": "other"}],
+  "description": "Private policy SFT splits and system prompt. Data files copyright their original authors; all rights reserved. No public redistribution license is granted."
 }
