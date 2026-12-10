@@ -29,7 +29,7 @@
     },
     "false": [
       "الرقم المرجعي لوحده يثبت إن الفلوس وصلت، صح؟",
-      "Does a refund reference alone prove the money was transferred?"
+      "A refund reference number means the money has definitely been transferred, right?"
     ],
     "hop": 8,
     "multi": [
@@ -53,7 +53,9 @@
       "within 24 hours of reporting",
       "5 business days"
     ],
-    "multi_eg_answer": "رقم المرجع لوحده مش دليل إن التحويل تم، وقرار الدعم خلال 24 ساعة من البلاغ. بعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل والكاش المدفوع للمحفظة خلال 24 ساعة تقويمية."
+    "multi_eg_answer": "رقم المرجع لوحده مش دليل إن التحويل تم، وقرار الدعم خلال 24 ساعة من البلاغ. بعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل والكاش المدفوع للمحفظة خلال 24 ساعة تقويمية.",
+    "multi_en_answer": "A reference number does not prove that money was transferred, and the support decision is due within 24 hours of reporting. After approval, card refunds return within 5 business days and paid cash returns to wallet credit within 24 calendar hours.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 32,
@@ -85,7 +87,7 @@
     },
     "false": [
       "فشل الدفع معناه إن المطعم وافق على الأوردر، صح؟",
-      "Does a failed payment tell you whether my bank actually debited me?"
+      "Payment failed, so you can tell whether my bank actually debited me, right?"
     ],
     "hop": 52,
     "multi": [
@@ -109,7 +111,9 @@
     "false_test_key_facts": [
       "cannot determine whether a bank actually debited"
     ],
-    "multi_eg_answer": "فشل الدفع مش دليل إن المطعم قبل الطلب، ومقدرش أعرف إذا البنك خصم من حسابك. إرسال السلة غير موافقة المطعم على الأوردر."
+    "multi_eg_answer": "فشل الدفع مش دليل إن المطعم قبل الطلب، ومقدرش أعرف إذا البنك خصم من حسابك. إرسال السلة غير موافقة المطعم على الأوردر.",
+    "multi_en_answer": "A failed payment does not confirm restaurant acceptance, and I cannot inspect your bank debit. Sending the basket is different from restaurant acceptance.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 33,
@@ -141,7 +145,7 @@
     },
     "false": [
       "ينفع أحوّل رصيد الاسترداد لحساب حد تاني، صح؟",
-      "Can refund credit be withdrawn in cash?"
+      "I can withdraw my refund credit as cash, right?"
     ],
     "hop": 6,
     "multi": [
@@ -161,7 +165,9 @@
         "cannot be withdrawn as cash"
       ]
     },
-    "multi_eg_answer": "رصيد الاسترداد لقيمة الأكل في طلب بعد كده، ومينفعش تسحبه أو تحوّله لحساب تاني. الرصيد مش بينتهي وتقدر تكمل الباقي كاش أو كارت."
+    "multi_eg_answer": "رصيد الاسترداد لقيمة الأكل في طلب بعد كده، ومينفعش تسحبه أو تحوّله لحساب تاني. الرصيد مش بينتهي وتقدر تكمل الباقي كاش أو كارت.",
+    "multi_en_answer": "Refund credit is for food in a later order, does not expire and cannot be withdrawn or transferred. You can pay any remainder in cash or by card.",
+    "false_en_intro": "No."
   },
   {
     "n": 34,
@@ -193,7 +199,7 @@
     },
     "false": [
       "أي صنف في المنيو ينفع عليه كود الخصم، صح؟",
-      "Does a food voucher apply to every menu item automatically?"
+      "A food voucher automatically applies to every item on the menu, doesn't it?"
     ],
     "hop": 35,
     "multi": [
@@ -210,10 +216,12 @@
       ],
       "en": [
         "only to food items marked eligible",
-        "does not guarantee"
+        "does not guarantee that a particular code is valid"
       ]
     },
-    "multi_eg_answer": "القسيمة للأصناف المؤهلة المكتوبة في وصف العرض. مسموح بقسيمة أكل واحدة لكل أوردر، فمينفعش تجمع قسائم أكل في نفس السلة."
+    "multi_eg_answer": "القسيمة للأصناف المؤهلة المكتوبة في وصف العرض. مسموح بقسيمة أكل واحدة لكل أوردر، فمينفعش تجمع قسائم أكل في نفس السلة.",
+    "multi_en_answer": "A voucher applies to the food items marked eligible in its offer. Only one food voucher can be used per order.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 35,
@@ -245,7 +253,7 @@
     },
     "false": [
       "ينفع أجمع قسائم الأكل على نفس الأوردر، صح؟",
-      "Can I combine food vouchers on the same order?"
+      "I can use two food vouchers together on the same order, right?"
     ],
     "hop": 36,
     "multi": [
@@ -265,6 +273,8 @@
         "cannot be combined"
       ]
     },
-    "multi_eg_answer": "مسموح بقسيمة أكل واحدة لكل أوردر ومينفعش تجمع قسيمتين. صلاحيتها حسب الموعد المكتوب في وصف العرض بتوقيت القاهرة، من غير تمديد تلقائي."
+    "multi_eg_answer": "مسموح بقسيمة أكل واحدة لكل أوردر ومينفعش تجمع قسيمتين. صلاحيتها حسب الموعد المكتوب في وصف العرض بتوقيت القاهرة، من غير تمديد تلقائي.",
+    "multi_en_answer": "Only one food voucher is permitted per order. Its expiry is the deadline written in the offer, in Cairo time, with no automatic extension.",
+    "false_en_intro": "That's not correct."
   }
 ]

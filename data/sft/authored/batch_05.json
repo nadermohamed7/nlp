@@ -29,7 +29,7 @@
     },
     "false": [
       "ظهور مراحل الطلب دليل إن الأوردر اتعمل فعلاً، صح؟",
-      "Does seeing the tracking sequence prove that a particular order was placed?"
+      "The tracking stages are listed, so that proves I placed an order, doesn't it?"
     ],
     "hop": 3,
     "multi": [
@@ -47,7 +47,9 @@
         "not proof"
       ]
     },
-    "multi_eg_answer": "تقدر تشوف ترتيب حالات الأوردر من «طلباتي > تفاصيل الطلب». ظهور المراحل لوحده مش إثبات لحالة أوردر معين عندي."
+    "multi_eg_answer": "تقدر تشوف ترتيب حالات الأوردر من «طلباتي > تفاصيل الطلب». ظهور المراحل لوحده مش إثبات لحالة أوردر معين عندي.",
+    "multi_en_answer": "Order history describes the sequence of stages but does not prove a particular order occurred. The tracking path is My orders > Order details.",
+    "false_en_intro": "No."
   },
   {
     "n": 22,
@@ -79,7 +81,7 @@
     },
     "false": [
       "حالة «في الطريق» لوحدها تثبت إن الأوردر كله موصلش، صح؟",
-      "Does an on-the-way status alone prove total nondelivery?"
+      "The order says on the way, so that alone proves it wasn't delivered, right?"
     ],
     "hop": 7,
     "multi": [
@@ -98,7 +100,9 @@
         "does not establish total nondelivery"
       ]
     },
-    "multi_eg_answer": "لازم الدعم يأكد إن الطلب كله موصلش، وتبلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. بعدها يرجع المدفوع للأوردر شامل التوصيل المدفوع حسب قواعد الاسترداد."
+    "multi_eg_answer": "لازم الدعم يأكد إن الطلب كله موصلش، وتبلّغ خلال 24 ساعة من نهاية أقصى وقت توصيل متوقع. بعدها يرجع المدفوع للأوردر شامل التوصيل المدفوع حسب قواعد الاسترداد.",
+    "multi_en_answer": "An on-the-way status alone is not proof; support must confirm total nondelivery. Report it within 24 hours of the maximum estimated delivery time: the paid order amount, including paid delivery, is then eligible for refund under the policy.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 23,
@@ -130,7 +134,7 @@
     },
     "false": [
       "لازم أصور الصنف اللي موصلنيش عشان أبلغ عنه، صح؟",
-      "Is a photo of the missing item required when I report it?"
+      "Even if the item never arrived, I have to photograph it for the report, don't I?"
     ],
     "hop": 26,
     "multi": [
@@ -150,7 +154,9 @@
         "not required"
       ]
     },
-    "multi_eg_answer": "اكتب اسم الصنف والكمية الناقصة، ومش مطلوب صورة للصنف الغايب. المراجعة للكمية المتأثرة المؤكدة، ومش بتشمل السليم تلقائيًا."
+    "multi_eg_answer": "اكتب اسم الصنف والكمية الناقصة، ومش مطلوب صورة للصنف الغايب. المراجعة للكمية المتأثرة المؤكدة، ومش بتشمل السليم تلقائيًا.",
+    "multi_en_answer": "Name the item and missing quantity; a photo of the missing item is not required. Review covers the confirmed affected quantity and does not automatically include unaffected items.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 24,
@@ -182,7 +188,7 @@
     },
     "false": [
       "وصف الصنف الغلط يغني عن صورة الصنف اللي وصل، صح؟",
-      "Can a written description replace the required photo of the wrong item?"
+      "My written description is enough for a wrong-item report; no photo is needed, right?"
     ],
     "hop": 8,
     "multi": [
@@ -203,7 +209,9 @@
         "requires a photo"
       ]
     },
-    "multi_eg_answer": "اكتب الفرق بين الصنف اللي طلبته واللي وصلك وارفق صورة للمستلم. بعد الموافقة، رد الكارت لنفسه خلال 5 أيام عمل والكاش المدفوع للمحفظة خلال 24 ساعة تقويمية."
+    "multi_eg_answer": "اكتب الفرق بين الصنف اللي طلبته واللي وصلك وارفق صورة للمستلم. بعد الموافقة، رد الكارت لنفسه خلال 5 أيام عمل والكاش المدفوع للمحفظة خلال 24 ساعة تقويمية.",
+    "multi_en_answer": "Describe the difference between what you ordered and received, and provide a photo of the received item. After approval, card refunds return within 5 business days and paid cash returns to wallet credit within 24 calendar hours.",
+    "false_en_intro": "No."
   },
   {
     "n": 25,
@@ -235,7 +243,7 @@
     },
     "false": [
       "مراجعة بلاغ التلف بتضمن إن الأكل آمن، صح؟",
-      "Does reviewing a damage report guarantee that the meal is safe?"
+      "Once you review a damage report, that confirms the meal is safe to eat, right?"
     ],
     "hop": 59,
     "multi": [
@@ -261,6 +269,8 @@
       "requires a photo",
       "cannot guarantee"
     ],
-    "multi_eg_answer": "اوصف الضرر الظاهر في الأكل أو العبوة وارفق صورة للمراجعة. مقدرش أضمن إن الوجبة آمنة للأكل."
+    "multi_eg_answer": "اوصف الضرر الظاهر في الأكل أو العبوة وارفق صورة للمراجعة. مقدرش أضمن إن الوجبة آمنة للأكل.",
+    "multi_en_answer": "A damage report describes the visible damage and requires a photo. I cannot guarantee that the meal is safe to eat.",
+    "false_en_intro": "Not quite."
   }
 ]

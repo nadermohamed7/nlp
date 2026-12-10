@@ -2,141 +2,141 @@
   {
     "review_line": 1,
     "source_file": "train.jsonl",
-    "source_line": 73,
+    "source_line": 99,
     "type": "paraphrase",
-    "seed": 15338723406860772965
+    "seed": 3966089179465312260
   },
   {
     "review_line": 2,
     "source_file": "train.jsonl",
-    "source_line": 808,
-    "type": "refusal_oos",
-    "seed": 15338723406860772965
+    "source_line": 404,
+    "type": "paraphrase",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 3,
     "source_file": "train.jsonl",
-    "source_line": 829,
-    "type": "refusal_oos",
-    "seed": 15338723406860772965
+    "source_line": 630,
+    "type": "false_premise",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 4,
     "source_file": "train.jsonl",
-    "source_line": 846,
-    "type": "refusal_oos",
-    "seed": 15338723406860772965
+    "source_line": 726,
+    "type": "multihop",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 5,
     "source_file": "train.jsonl",
-    "source_line": 1015,
-    "type": "no_live_access",
-    "seed": 15338723406860772965
+    "source_line": 936,
+    "type": "refusal_uncovered",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 6,
     "source_file": "val.jsonl",
-    "source_line": 105,
+    "source_line": 12,
     "type": "paraphrase",
-    "seed": 15338723406860772965
+    "seed": 3966089179465312260
   },
   {
     "review_line": 7,
     "source_file": "val.jsonl",
-    "source_line": 156,
-    "type": "refusal_uncovered",
-    "seed": 15338723406860772965
+    "source_line": 13,
+    "type": "paraphrase",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 8,
     "source_file": "val.jsonl",
-    "source_line": 159,
-    "type": "refusal_uncovered",
-    "seed": 15338723406860772965
+    "source_line": 14,
+    "type": "paraphrase",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 9,
     "source_file": "val.jsonl",
-    "source_line": 166,
-    "type": "no_live_access",
-    "seed": 15338723406860772965
+    "source_line": 49,
+    "type": "paraphrase",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 10,
     "source_file": "val.jsonl",
-    "source_line": 167,
-    "type": "no_live_access",
-    "seed": 15338723406860772965
+    "source_line": 86,
+    "type": "paraphrase",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 11,
     "source_file": "test.jsonl",
-    "source_line": 41,
+    "source_line": 49,
     "type": "paraphrase",
-    "seed": 15338723406860772965
+    "seed": 3966089179465312260
   },
   {
     "review_line": 12,
     "source_file": "test.jsonl",
-    "source_line": 47,
+    "source_line": 94,
     "type": "paraphrase",
-    "seed": 15338723406860772965
+    "seed": 3966089179465312260
   },
   {
     "review_line": 13,
     "source_file": "test.jsonl",
-    "source_line": 83,
-    "type": "false_premise",
-    "seed": 15338723406860772965
+    "source_line": 150,
+    "type": "paraphrase",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 14,
     "source_file": "test.jsonl",
-    "source_line": 93,
+    "source_line": 171,
     "type": "paraphrase",
-    "seed": 15338723406860772965
+    "seed": 3966089179465312260
   },
   {
     "review_line": 15,
     "source_file": "test.jsonl",
-    "source_line": 194,
-    "type": "multihop",
-    "seed": 15338723406860772965
+    "source_line": 220,
+    "type": "refusal_uncovered",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 16,
     "source_file": "test_oos.jsonl",
-    "source_line": 31,
-    "type": "refusal_uncovered",
-    "seed": 15338723406860772965
+    "source_line": 5,
+    "type": "refusal_oos",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 17,
     "source_file": "test_oos.jsonl",
-    "source_line": 69,
-    "type": "refusal_uncovered",
-    "seed": 15338723406860772965
+    "source_line": 9,
+    "type": "refusal_oos",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 18,
     "source_file": "test_oos.jsonl",
-    "source_line": 97,
-    "type": "refusal_uncovered",
-    "seed": 15338723406860772965
+    "source_line": 10,
+    "type": "refusal_oos",
+    "seed": 3966089179465312260
   },
   {
     "review_line": 19,
     "source_file": "test_oos.jsonl",
-    "source_line": 102,
+    "source_line": 27,
     "type": "refusal_uncovered",
-    "seed": 15338723406860772965
+    "seed": 3966089179465312260
   },
   {
     "review_line": 20,
     "source_file": "test_oos.jsonl",
-    "source_line": 109,
+    "source_line": 105,
     "type": "refusal_uncovered",
-    "seed": 15338723406860772965
+    "seed": 3966089179465312260
   }
 ]

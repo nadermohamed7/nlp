@@ -48,7 +48,9 @@
         "does not confirm actual restaurant availability"
       ]
     },
-    "multi_eg_answer": "الصنف غير المتاح بيتشال قبل تأكيد الطلب. والمطعم غير المتاح مينفعش تعمل له طلب جديد."
+    "multi_eg_answer": "الصنف غير المتاح بيتشال قبل تأكيد الطلب. والمطعم غير المتاح مينفعش تعمل له طلب جديد.",
+    "multi_en_answer": "An unavailable item is removed before order confirmation. A restaurant marked unavailable does not accept new orders.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 12,
@@ -98,7 +100,9 @@
         "do not promise modifications"
       ]
     },
-    "multi_eg_answer": "تعديلات الأكل المتاحة هي اللي مكتوبة في المنيو. ملاحظات الحساسية مش ضمان إن المطعم هيقبل الطلب الخاص أو إن الأكل آمن."
+    "multi_eg_answer": "تعديلات الأكل المتاحة هي اللي مكتوبة في المنيو. ملاحظات الحساسية مش ضمان إن المطعم هيقبل الطلب الخاص أو إن الأكل آمن.",
+    "multi_en_answer": "Available modifications are limited to the options in the menu. Special or allergy notes do not guarantee acceptance or food safety.",
+    "false_en_intro": "No."
   },
   {
     "n": 13,
@@ -140,7 +144,7 @@
     "test_key_facts": {
       "eg": [
         "راجع الأصناف والكميات",
-        "مش معناه"
+        "مش معناه إن المطعم وافق"
       ],
       "msa": [
         "مراجعة الأصناف والكميات",
@@ -155,7 +159,9 @@
       "Review items and quantities",
       "differs from restaurant acceptance"
     ],
-    "multi_eg_answer": "راجع الأصناف والكميات قبل ما تأكد السلة. تأكيد إرسالها غير موافقة المطعم، والسلة المحفوظة لوحدها مش طلب مقبول."
+    "multi_eg_answer": "راجع الأصناف والكميات قبل ما تأكد السلة. تأكيد إرسالها غير موافقة المطعم، والسلة المحفوظة لوحدها مش طلب مقبول.",
+    "multi_en_answer": "Review items and quantities before confirming the basket; confirmation it was sent differs from restaurant acceptance.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 14,
@@ -208,7 +214,9 @@
     "false_test_key_facts": [
       "written item price at basket confirmation"
     ],
-    "multi_eg_answer": "السعر المعتمد هو المكتوب وقت تأكيد السلة، مش صورة منيو قديمة. قبل التأكيد راجع الأصناف والكميات."
+    "multi_eg_answer": "السعر المعتمد هو المكتوب وقت تأكيد السلة، مش صورة منيو قديمة. قبل التأكيد راجع الأصناف والكميات.",
+    "multi_en_answer": "The written item price at basket confirmation is the price to use, not an old menu image. Review items and quantities before confirming.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 15,
@@ -240,7 +248,7 @@
     },
     "false": [
       "عندي عنوان خارج القاهرة، ليه سعر توصيل مؤكد هنا؟",
-      "Is there a confirmed delivery price for an address outside Cairo?"
+      "I live just outside Cairo; the standard delivery price still applies there, doesn't it?"
     ],
     "hop": 45,
     "multi": [
@@ -259,6 +267,8 @@
         "no approved delivery price"
       ]
     },
-    "multi_eg_answer": "التوصيل للعناوين جوه القاهرة بس، ومفيش سعر معتمد لعنوان بره القاهرة. تسمية العنوان «البيت» لوحدها مش بتثبت إنه جوه التغطية."
+    "multi_eg_answer": "التوصيل للعناوين جوه القاهرة بس، ومفيش سعر معتمد لعنوان بره القاهرة. تسمية العنوان «البيت» لوحدها مش بتثبت إنه جوه التغطية.",
+    "multi_en_answer": "Delivery covers Cairo addresses only, with no approved price outside Cairo. Calling an address home does not establish that it is within coverage.",
+    "false_en_intro": "No."
   }
 ]

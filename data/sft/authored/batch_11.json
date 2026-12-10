@@ -29,7 +29,7 @@
     },
     "false": [
       "وجود اسم مطعم معناه إن فيه شراكة رسمية معاه، صح؟",
-      "Does a restaurant name by itself confirm an official partnership?"
+      "A restaurant name on its own confirms an official partnership, right?"
     ],
     "hop": 11,
     "multi": [
@@ -47,7 +47,9 @@
         "does not confirm an official partnership"
       ]
     },
-    "multi_eg_answer": "اسم المطعم لوحده مش تأكيد على شراكة رسمية. وكمان وجود صنف في المنيو مش تأكيد إنه متاح عند المطعم."
+    "multi_eg_answer": "اسم المطعم لوحده مش تأكيد على شراكة رسمية. وكمان وجود صنف في المنيو مش تأكيد إنه متاح عند المطعم.",
+    "multi_en_answer": "A restaurant name alone does not confirm an official partnership. A menu listing alone does not confirm actual item availability.",
+    "false_en_intro": "No."
   },
   {
     "n": 52,
@@ -79,7 +81,7 @@
     },
     "false": [
       "رسالة إرسال السلة معناها إن المطعم وافق، صح؟",
-      "Does confirmation that I sent the basket mean the restaurant accepted it?"
+      "Because I sent the basket, the restaurant has already accepted it, right?"
     ],
     "hop": 27,
     "multi": [
@@ -98,7 +100,9 @@
         "cancellation boundary"
       ]
     },
-    "multi_eg_answer": "تأكيد إرسال السلة غير موافقة المطعم على الأوردر. بعد موافقة المطعم رسالة الإلغاء مش بترجع حق العميل في الإلغاء."
+    "multi_eg_answer": "تأكيد إرسال السلة غير موافقة المطعم على الأوردر. بعد موافقة المطعم رسالة الإلغاء مش بترجع حق العميل في الإلغاء.",
+    "multi_en_answer": "Confirmation that the basket was sent is different from restaurant acceptance. A cancellation message after acceptance does not restore customer cancellation eligibility.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 53,
@@ -130,7 +134,7 @@
     },
     "false": [
       "صورة الوجبة بتأكد كل المكونات الموجودة فيها، صح؟",
-      "Does a meal photo verify every ingredient?"
+      "The meal photo verifies every ingredient, doesn't it?"
     ],
     "hop": 56,
     "multi": [
@@ -148,7 +152,9 @@
         "does not verify the meal ingredients"
       ]
     },
-    "multi_eg_answer": "معلومات الصنف بتعتمد على المكتوب في المنيو، والصورة لوحدها مش تأكيد للمكونات. معنديش قائمة مكونات متحقق منها لكل وجبة."
+    "multi_eg_answer": "معلومات الصنف بتعتمد على المكتوب في المنيو، والصورة لوحدها مش تأكيد للمكونات. معنديش قائمة مكونات متحقق منها لكل وجبة.",
+    "multi_en_answer": "Item information relies on the written menu; a photo alone does not verify the ingredients. I do not have a verified ingredient list for each meal.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 54,
@@ -180,7 +186,7 @@
     },
     "false": [
       "لو كتبت حساسيتي في الملاحظات يبقى الأكل مضمون آمن، صح؟",
-      "Does a special request in the notes guarantee the restaurant will accept it?"
+      "If I add a special request in the notes, the restaurant has to accept it, right?"
     ],
     "hop": 12,
     "multi": [
@@ -201,7 +207,9 @@
         "do not replace reliable written information"
       ]
     },
-    "multi_eg_answer": "الملاحظة مش ضمان إن المطعم هيقبل الطلب الخاص. التعديلات المتاحة هي الاختيارات المكتوبة في المنيو."
+    "multi_eg_answer": "الملاحظة مش ضمان إن المطعم هيقبل الطلب الخاص. التعديلات المتاحة هي الاختيارات المكتوبة في المنيو.",
+    "multi_en_answer": "A special note does not guarantee that the restaurant will accept the request. Modifications are limited to the menu options, and an allergy note does not guarantee safety.",
+    "false_en_intro": "No."
   },
   {
     "n": 55,
@@ -233,7 +241,7 @@
     },
     "false": [
       "المطعم غير المتاح دلوقتي أكيد قفل نهائي، صح؟",
-      "Can a restaurant marked unavailable still accept a new order?"
+      "I can still place a new order with a restaurant marked unavailable, right?"
     ],
     "hop": 11,
     "multi": [
@@ -249,13 +257,15 @@
         "لا يثبت إغلاقاً دائماً"
       ],
       "en": [
-        "does not establish permanent closure"
+        "does not establish permanent closure or a problem with a previous order"
       ]
     },
     "multi_test_key_facts": [
       "does not accept a new order",
       "excluded before order confirmation"
     ],
-    "multi_eg_answer": "المطعم غير المتاح مينفعش تعمل له طلب جديد. والصنف غير المتاح بيتشال قبل تأكيد الطلب."
+    "multi_eg_answer": "المطعم غير المتاح مينفعش تعمل له طلب جديد. والصنف غير المتاح بيتشال قبل تأكيد الطلب.",
+    "multi_en_answer": "A restaurant marked unavailable does not accept a new order. Unavailable items are excluded before order confirmation.",
+    "false_en_intro": "Not quite."
   }
 ]

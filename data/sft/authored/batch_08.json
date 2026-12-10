@@ -29,7 +29,7 @@
     },
     "false": [
       "القسيمة بتتمدد تلقائي بعد ما تنتهي، صح؟",
-      "Does a voucher automatically remain valid after its expiry date?"
+      "My voucher automatically stays valid after its expiry date, doesn't it?"
     ],
     "hop": 34,
     "multi": [
@@ -48,7 +48,9 @@
         "no automatic expiry extension"
       ]
     },
-    "multi_eg_answer": "القسيمة بتنتهي في الموعد المكتوب في وصفها بتوقيت القاهرة، من غير تمديد تلقائي. الأصناف المؤهلة بتكون مكتوبة في وصف العرض."
+    "multi_eg_answer": "القسيمة بتنتهي في الموعد المكتوب في وصفها بتوقيت القاهرة، من غير تمديد تلقائي. الأصناف المؤهلة بتكون مكتوبة في وصف العرض.",
+    "multi_en_answer": "A voucher expires at the time in its description, in Cairo time, with no automatic extension. The offer description identifies the eligible food items.",
+    "false_en_intro": "No."
   },
   {
     "n": 37,
@@ -80,7 +82,7 @@
     },
     "false": [
       "قيمة خصم القسيمة بترجعلي فلوس مع الاسترداد، صح؟",
-      "Does the voucher discount itself become a cash refund?"
+      "When a discounted item is refunded, the voucher discount comes back as cash too, right?"
     ],
     "hop": 26,
     "multi": [
@@ -104,7 +106,9 @@
       "amount actually paid",
       "confirmed affected quantity"
     ],
-    "multi_eg_answer": "استرداد الصنف المخفض بيتحسب على اللي اتدفع فيه فعلاً، مش قيمة الخصم. المراجعة للكمية المتأثرة المؤكدة ومش بتضم السليم تلقائيًا."
+    "multi_eg_answer": "استرداد الصنف المخفض بيتحسب على اللي اتدفع فيه فعلاً، مش قيمة الخصم. المراجعة للكمية المتأثرة المؤكدة ومش بتضم السليم تلقائيًا.",
+    "multi_en_answer": "An eligible refund is based on the amount actually paid for the discounted item, and review is limited to the confirmed affected quantity.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 38,
@@ -136,7 +140,7 @@
     },
     "false": [
       "القسيمة تغني عن اشتراك ساري للتوصيل المجاني، صح؟",
-      "Does a food voucher reduce the value used for the free-delivery threshold?"
+      "The voucher reduces the food value you use to test free delivery, doesn't it?"
     ],
     "hop": 9,
     "multi": [
@@ -160,7 +164,9 @@
     "false_test_key_facts": [
       "does not reduce the food value"
     ],
-    "multi_eg_answer": "خصم القسيمة مش بيقلل قيمة الأكل اللي بيتحسب عليها حد التوصيل المجاني. الاشتراك بـ59 جنيه لكل 30 يوم، والتوصيل مجاني باشتراك ساري وأكل بـ150 جنيه على الأقل قبل التوصيل."
+    "multi_eg_answer": "خصم القسيمة مش بيقلل قيمة الأكل اللي بيتحسب عليها حد التوصيل المجاني. الاشتراك بـ59 جنيه لكل 30 يوم، والتوصيل مجاني باشتراك ساري وأكل بـ150 جنيه على الأقل قبل التوصيل.",
+    "multi_en_answer": "A food voucher neither changes the 59 EGP per 30 days membership fee nor reduces the food value used to test free delivery. You need an active subscription and at least 150 EGP of food before delivery, in Cairo during ordering hours.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 39,
@@ -192,7 +198,7 @@
     },
     "false": [
       "مزايا الاشتراك بتشتغل بمجرد اختياره قبل الدفع، صح؟",
-      "Do membership benefits start as soon as I select the plan, before payment?"
+      "My membership benefits start as soon as I choose the plan, even before payment, right?"
     ],
     "hop": 40,
     "multi": [
@@ -212,7 +218,9 @@
         "does not activate benefits before confirmed payment"
       ]
     },
-    "multi_eg_answer": "المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت. أهلية التوصيل المجاني بتتحسب لكل طلب لوحده حسب الاشتراك وقيمة الأكل."
+    "multi_eg_answer": "المزايا بتبدأ بعد تأكيد سداد فترة الاشتراك بالكارت. أهلية التوصيل المجاني بتتحسب لكل طلب لوحده حسب الاشتراك وقيمة الأكل.",
+    "multi_en_answer": "Benefits begin after card payment for the subscription period is confirmed. Free-delivery eligibility is checked separately for each order.",
+    "false_en_intro": "No."
   },
   {
     "n": 40,
@@ -244,7 +252,7 @@
     },
     "false": [
       "قيمة أوردر قديم بتتكمل بيها قيمة الأوردر الحالي للتوصيل المجاني، صح؟",
-      "Can I combine a previous basket with this one to reach the free-delivery threshold?"
+      "My last order can be combined with this one to reach the free-delivery threshold, can't it?"
     ],
     "hop": 9,
     "multi": [
@@ -263,6 +271,8 @@
         "not combined with the current order"
       ]
     },
-    "multi_eg_answer": "أهلية التوصيل المجاني بتتحسب لكل طلب لوحده ومينفعش تجمع عليه قيمة طلب قديم. الاشتراك بـ59 جنيه لكل 30 يوم، والحد للأكل 150 جنيه قبل التوصيل مع اشتراك ساري."
+    "multi_eg_answer": "أهلية التوصيل المجاني بتتحسب لكل طلب لوحده ومينفعش تجمع عليه قيمة طلب قديم. الاشتراك بـ59 جنيه لكل 30 يوم، والحد للأكل 150 جنيه قبل التوصيل مع اشتراك ساري.",
+    "multi_en_answer": "Membership costs 59 EGP per 30 days; free delivery in Cairo during ordering hours requires an active subscription and at least 150 EGP of food before delivery. Previous orders cannot be combined with the current order to reach that threshold.",
+    "false_en_intro": "Not quite."
   }
 ]

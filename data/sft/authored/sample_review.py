@@ -1,5 +1,6 @@
 """Draw five random records per split after successful validation."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import random
@@ -20,7 +21,10 @@ def main():
     rng = random.Random(seed)
     samples, index = [], []
     for split in SPLITS:
-        rows = (DATA / f'{split}.jsonl').read_text(encoding='utf-8').splitlines()
+        path = DATA / f'{split}.jsonl'
+        if hashlib.sha256(path.read_bytes()).hexdigest() != report.get('file_sha256', {}).get(path.name):
+            raise ValueError(f'{path.name} changed since validation; validate before drawing a sample.')
+        rows = path.read_text(encoding='utf-8').splitlines()
         if len(rows) < 5:
             raise ValueError(f'{split} has fewer than five records')
         for i in sorted(rng.sample(range(len(rows)), 5)):

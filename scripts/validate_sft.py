@@ -163,11 +163,13 @@ def check(folder):
     for w in warnings: print('WARNING:',w)
     for e in errors: print('ERROR:',e)
     print(f'Validation: {len(errors)} errors, {len(warnings)} warnings')
+    file_sha256={name:hashlib.sha256((folder/name).read_bytes()).hexdigest()
+                 for name in ('train.jsonl','val.jsonl','test.jsonl','test_oos.jsonl','system_prompt.txt')}
     report=dict(total=sum(splits.values()),splits=dict(splits),by_type={t:{s:counts[(s,t)] for s in splits} for t in sorted(TYPES)},
                 by_type_language={t:{l:{s:by_type_lang_split[(t,l,s)] for s in ('train','val','test','test_oos')}
                                       for l in ('ar-EG','ar-MSA','en','mixed') if any(by_type_lang_split[(t,l,s)] for s in splits)}
                                   for t in sorted(TYPES) if any(counts[(s,t)] for s in splits)},
-                errors=errors,warnings=warnings)
+                file_sha256=file_sha256,errors=errors,warnings=warnings)
     (folder/'validation_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     return not errors
 

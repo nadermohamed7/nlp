@@ -29,7 +29,7 @@
     },
     "false": [
       "لو جزء من الأوردر متأثر يرجع تمن الأصناف السليمة تلقائي، صح؟",
-      "Does a problem with one item automatically refund all the unaffected items?"
+      "One item is damaged, so you automatically refund the unaffected items too, right?"
     ],
     "hop": 37,
     "multi": [
@@ -52,7 +52,9 @@
     "false_test_key_facts": [
       "Unaffected items are not automatically included"
     ],
-    "multi_eg_answer": "المراجعة بتقتصر على الكمية المتأثرة المؤكدة، ومش بتضم السليم تلقائيًا. لو فيه قسيمة، الاسترداد بيتحسب على اللي اتدفع فعلاً للصنف."
+    "multi_eg_answer": "المراجعة بتقتصر على الكمية المتأثرة المؤكدة، ومش بتضم السليم تلقائيًا. لو فيه قسيمة، الاسترداد بيتحسب على اللي اتدفع فعلاً للصنف.",
+    "multi_en_answer": "Review is limited to the confirmed affected quantity, not unaffected items. An eligible refund for a discounted item is based on what was actually paid for it.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 27,
@@ -84,7 +86,7 @@
     },
     "false": [
       "أقدر ألغي بعد قبول المطعم طالما بعت رسالة للدعم، صح؟",
-      "Can I still cancel after acceptance just by sending a message?"
+      "Even after restaurant acceptance, I can cancel just by sending a message, can't I?"
     ],
     "hop": 28,
     "multi": [
@@ -102,7 +104,9 @@
         "after acceptance does not restore eligibility"
       ]
     },
-    "multi_eg_answer": "إلغاء العميل متاح قبل موافقة المطعم من غير رسوم. مجرد إرسال طلب الإلغاء مش تأكيد إنه تم."
+    "multi_eg_answer": "إلغاء العميل متاح قبل موافقة المطعم من غير رسوم. مجرد إرسال طلب الإلغاء مش تأكيد إنه تم.",
+    "multi_en_answer": "Customer cancellation is available before restaurant acceptance without a fee. Asking to cancel does not by itself confirm that cancellation happened.",
+    "false_en_intro": "No."
   },
   {
     "n": 28,
@@ -134,7 +138,7 @@
     },
     "false": [
       "مجرد إرسال طلب الإلغاء تأكيد إن الأوردر اتلغى، صح؟",
-      "Does requesting cancellation mean the order is already confirmed cancelled?"
+      "I sent a cancellation request, so the order is definitely cancelled now, right?"
     ],
     "hop": 5,
     "multi": [
@@ -153,7 +157,9 @@
         "cannot issue an actual cancellation confirmation"
       ]
     },
-    "multi_eg_answer": "طلب الإلغاء مش تأكيد إنه تم، وإلغاء العميل مسموح قبل موافقة المطعم من غير رسوم. لو الإلغاء مؤهل بيرجع المدفوع للأوردر والتوصيل المدفوع، من غير رسوم الاشتراك أو كاش متدفعش."
+    "multi_eg_answer": "طلب الإلغاء مش تأكيد إنه تم، وإلغاء العميل مسموح قبل موافقة المطعم من غير رسوم. لو الإلغاء مؤهل بيرجع المدفوع للأوردر والتوصيل المدفوع، من غير رسوم الاشتراك أو كاش متدفعش.",
+    "multi_en_answer": "A cancellation request is not confirmation of completion; customer cancellation is allowed before restaurant acceptance without a fee. Eligible cancellation refunds the amount paid for the order, including delivery actually paid but excluding subscription fees.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 29,
@@ -185,7 +191,7 @@
     },
     "false": [
       "لو صنف وصل غلط يبقى المطعم لغى الأوردر كله، صح؟",
-      "Does a wrong item prove the restaurant cancelled the whole order?"
+      "One item is wrong, so the restaurant must have cancelled my whole order, right?"
     ],
     "hop": 5,
     "multi": [
@@ -194,6 +200,7 @@
     ],
     "test_key_facts": {
       "eg": [
+        "قواعد الإلغاء والاسترداد",
         "مش دليل إن المطعم لغى الأوردر كله"
       ],
       "msa": [
@@ -203,7 +210,9 @@
         "does not establish that the restaurant cancelled the whole order"
       ]
     },
-    "multi_eg_answer": "إلغاء المطعم المؤكد بيتراجع حسب قواعد الإلغاء والاسترداد، ومشكلة صنف لوحدها مش دليل على إلغاء الأوردر كله. الإلغاء المؤكد بيرجع المدفوع للأوردر والتوصيل المدفوع من غير رسوم الاشتراك."
+    "multi_eg_answer": "إلغاء المطعم المؤكد بيتراجع حسب قواعد الإلغاء والاسترداد، ومشكلة صنف لوحدها مش دليل على إلغاء الأوردر كله. الإلغاء المؤكد بيرجع المدفوع للأوردر والتوصيل المدفوع من غير رسوم الاشتراك.",
+    "multi_en_answer": "I can't verify an actual cancellation here, and an item issue alone doesn't confirm cancellation. If restaurant cancellation is confirmed, the amount paid for the order, including delivery actually paid but excluding subscription fees, is returned.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 30,
@@ -235,7 +244,7 @@
     },
     "false": [
       "إلغاء أوردر الأكل بيوقف تجديد الاشتراك، صح؟",
-      "Does cancelling a food order also stop membership renewal?"
+      "Cancelling my food order also turns off my membership renewal, doesn't it?"
     ],
     "hop": 10,
     "multi": [
@@ -256,6 +265,8 @@
         "does not cancel an existing food order"
       ]
     },
-    "multi_eg_answer": "إلغاء الأكل مش بيوقف تجديد الاشتراك، والعكس صحيح. وقف التجديد من «حسابي > {pro} > إلغاء التجديد» قبل الخصم الجاي، ورسوم الفترة الحالية مش بترجع والمزايا تفضل لآخرها."
+    "multi_eg_answer": "إلغاء الأكل مش بيوقف تجديد الاشتراك، والعكس صحيح. وقف التجديد من «حسابي > {pro} > إلغاء التجديد» قبل الخصم الجاي، ورسوم الفترة الحالية مش بترجع والمزايا تفضل لآخرها.",
+    "multi_en_answer": "Food-order cancellation and subscription renewal are separate. Stop renewal through My account > {pro} > Cancel renewal before the next charge; the current-period fee is not refunded.",
+    "false_en_intro": "No."
   }
 ]

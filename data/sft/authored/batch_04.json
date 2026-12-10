@@ -29,7 +29,7 @@
     },
     "false": [
       "لو كتبت رقم الشقة هتتزود رسوم التوصيل، صح؟",
-      "Do building access instructions add an extra delivery charge?"
+      "Adding my floor and flat number means an extra delivery charge, right?"
     ],
     "hop": 4,
     "multi": [
@@ -47,7 +47,9 @@
         "do not change the standard delivery fee"
       ]
     },
-    "multi_eg_answer": "تعليمات دخول العمارة مش بتغيّر رسوم التوصيل العادية. التوصيل بـ20 جنيه ومتوقع من 30 لـ60 دقيقة بعد موافقة المطعم."
+    "multi_eg_answer": "تعليمات دخول العمارة مش بتغيّر رسوم التوصيل العادية. التوصيل بـ20 جنيه ومتوقع من 30 لـ60 دقيقة بعد موافقة المطعم.",
+    "multi_en_answer": "Access instructions do not change the standard delivery fee. Delivery costs 20 EGP and is estimated at 30 to 60 minutes after restaurant acceptance.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 17,
@@ -79,7 +81,7 @@
     },
     "false": [
       "وقت التوصيل بيتحسب من أول ما أفتح السلة، صح؟",
-      "Does the delivery estimate start when I open the basket?"
+      "I opened my basket already, so the delivery clock has started, right?"
     ],
     "hop": 52,
     "multi": [
@@ -99,7 +101,9 @@
         "does not promise arrival"
       ]
     },
-    "multi_eg_answer": "التقدير بيبدأ من موافقة المطعم، مش من فتح السلة. تأكيد إرسال السلة غير قبول المطعم للأوردر."
+    "multi_eg_answer": "التقدير بيبدأ من موافقة المطعم، مش من فتح السلة. تأكيد إرسال السلة غير قبول المطعم للأوردر.",
+    "multi_en_answer": "The delivery estimate starts when the restaurant accepts the order, not when you send the basket. Confirmation that a basket was sent is different from restaurant acceptance.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 18,
@@ -131,7 +135,7 @@
     },
     "false": [
       "توصيل العضوية المجاني بيظهر كخصم على الأكل، صح؟",
-      "Is free member delivery shown as a discount on the food price?"
+      "The free-delivery benefit is taken off my food price, isn't it?"
     ],
     "hop": 38,
     "multi": [
@@ -151,7 +155,9 @@
         "not a food discount"
       ]
     },
-    "multi_eg_answer": "الإعفاء المستحق بيظهر كتوصيل مجاني في ملخص الطلب، مش خصم على الأكل. قسيمة الأكل مش بتقلل القيمة اللي بيتحسب عليها حد التوصيل المجاني."
+    "multi_eg_answer": "الإعفاء المستحق بيظهر كتوصيل مجاني في ملخص الطلب، مش خصم على الأكل. قسيمة الأكل مش بتقلل القيمة اللي بيتحسب عليها حد التوصيل المجاني.",
+    "multi_en_answer": "An eligible subscription benefit appears as free delivery, not a food discount. A food voucher does not reduce the food value used for the free-delivery threshold.",
+    "false_en_intro": "No."
   },
   {
     "n": 19,
@@ -183,7 +189,7 @@
     },
     "false": [
       "حالة «في الطريق» بتوريني موقع المندوب لحظيًا، صح؟",
-      "Does the preparing status show the courier's live location?"
+      "While the food is preparing, I can see the courier’s live location, right?"
     ],
     "hop": 22,
     "multi": [
@@ -208,7 +214,9 @@
       "restaurant accepted",
       "does not establish total nondelivery"
     ],
-    "multi_eg_answer": "«بيتجهز» معناها إن المطعم وافق وبيحضّر الطلب. حالة «في الطريق» لوحدها مش إثبات إن الأوردر كله موصلش."
+    "multi_eg_answer": "«بيتجهز» معناها إن المطعم وافق وبيحضّر الطلب. حالة «في الطريق» لوحدها مش إثبات إن الأوردر كله موصلش.",
+    "multi_en_answer": "Preparing means the restaurant accepted the order and is preparing it. On-the-way status alone does not establish total nondelivery.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 20,
@@ -240,7 +248,7 @@
     },
     "false": [
       "لو التوصيل اتأخر يبقى الاسترداد اتوافق عليه تلقائي، صح؟",
-      "Does passing the delivery estimate automatically approve a refund?"
+      "My order arrived late, so the refund was approved automatically, wasn't it?"
     ],
     "hop": 4,
     "multi": [
@@ -263,6 +271,8 @@
     "false_test_key_facts": [
       "does not automatically approve compensation or a refund"
     ],
-    "multi_eg_answer": "بعد ما يعدّي أقصى وقت متوقع تقدر تطلب مراجعة مكتوبة للتأخير، مش استرداد تلقائي. التوصيل العادي بـ20 جنيه ومتوقع من 30 لـ60 دقيقة من موافقة المطعم."
+    "multi_eg_answer": "بعد ما يعدّي أقصى وقت متوقع تقدر تطلب مراجعة مكتوبة للتأخير، مش استرداد تلقائي. التوصيل العادي بـ20 جنيه ومتوقع من 30 لـ60 دقيقة من موافقة المطعم.",
+    "multi_en_answer": "Once the maximum estimate has passed, you can request a written delay review; a refund is not automatic. Standard delivery costs 20 EGP and is estimated at 30 to 60 minutes from restaurant acceptance.",
+    "false_en_intro": "That's not correct."
   }
 ]

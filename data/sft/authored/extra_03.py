@@ -529,8 +529,8 @@ rows = [{'q': 'شوفلي الأوردر بتاعي وصل لفين دلوقتي
   'ids': ['demo-kb-005'],
   'key_facts': ['unable to check']},
  {'q': 'Disable renewal on my actual membership',
-  'a': "I can't access your order or make changes to your account here. Stopping renewal before the next charge "
-       'prevents that charge; benefits last until the paid period ends.',
+  'a': "I can't access your account or turn off renewal here. Stopping renewal before the next charge prevents that "
+       'charge; benefits last until the paid period ends.',
   'type': 'no_live_access',
   'lang': 'en',
   'split': 'train',

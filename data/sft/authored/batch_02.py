@@ -34,7 +34,10 @@ rows = [{'n': 6,
                      'msa': ['الباقي نقداً أو ببطاقة'],
                      'en': ['does not expire', 'cannot be withdrawn as cash']},
   'multi_eg_answer': 'تقدر تدفع كاش عند الاستلام أو بكارت Visa أو MasterCard مقدمًا. رصيد الاسترداد لقيمة الأكل في '
-                     'طلب بعد كده، ومينفعش تستخدمه للتوصيل أو تحوّله لحساب تاني.'},
+                     'طلب بعد كده، ومينفعش تستخدمه للتوصيل أو تحوّله لحساب تاني.',
+  'multi_en_answer': 'Cash-refund credit can be used toward food in a later order, with the remainder paid in cash '
+                     'or by card. Credit cannot be withdrawn as cash or transferred to another account.',
+  'false_en_intro': 'No.'},
  {'n': 7,
   'eg': ['الصنف الناقص يترد إزاي؟',
          'الطلب كله موصلش، إيه شروط الاسترداد؟',
@@ -74,7 +77,11 @@ rows = [{'n': 6,
                      'en': ['confirmed total nondelivery', 'including delivery']},
   'multi_test_key_facts': ['affected item price including tax', 'A photo of the absent item is not required'],
   'multi_eg_answer': 'بلّغ عن الناقص خلال 24 ساعة من التسليم، وبعد الموافقة بيرجع ثمن الجزء المتأثر بضريبته من غير '
-                     'التوصيل. اكتب اسم الصنف والكمية الناقصة؛ مش محتاج صورة للصنف الغايب.'},
+                     'التوصيل. اكتب اسم الصنف والكمية الناقصة؛ مش محتاج صورة للصنف الغايب.',
+  'multi_en_answer': 'Report a missing item within 24 hours of delivery; after approval, the affected item price '
+                     'including tax is refunded without delivery fees. Identify the item and missing quantity; a '
+                     'photo of the absent item is not required.',
+  'false_en_intro': 'Not quite.'},
  {'n': 8,
   'eg': ['الاسترداد خطواته ومدته إيه؟',
          'لازم صورة للصنف الناقص؟',
@@ -105,17 +112,22 @@ rows = [{'n': 6,
               'card within 5 business days, Sunday to Thursday excluding official holidays, and paid cash returns to '
               'wallet balance within 24 calendar hours; I cannot execute refunds.'},
   'false': ['ميعاد رد الكارت بيتحسب من البلاغ مش من الموافقة، صح؟',
-            'Does the card-refund window start when I report the issue rather than when it is approved?'],
+            'I reported the issue yesterday, so the card-refund clock started then, not after approval?'],
   'hop': 31,
   'multi': ['إجراءات الاسترداد ومدته إيه وهل رقم المرجع دليل إن الفلوس وصلت؟',
             'How long do refunds take, and does a reference number prove the transfer happened?'],
   'test_key_facts': {'eg': ['قرار الدعم خلال 24 ساعة', 'بعد الموافقة', '5 أيام عمل'],
                      'msa': ['صورة للخاطئ أو التالف', 'النقد المدفوع إلى رصيد المحفظة'],
                      'en': ['within 24 hours of reporting', '5 business days', '24 calendar hours']},
-  'false_test_key_facts': ['within 24 hours of reporting'],
+  'false_test_key_facts': ['after approval', '5 business days'],
   'multi_eg_answer': 'بلاغ الاسترداد بيحتاج رقم الأوردر والسبب والصنف المتأثر وصورة للغلط أو التالف؛ قرار الدعم خلال '
                      '24 ساعة، وبعد الموافقة الكارت خلال 5 أيام عمل والكاش المدفوع للمحفظة خلال 24 ساعة تقويمية. '
-                     'الرقم المرجعي لوحده مش دليل إن الفلوس وصلت.'},
+                     'الرقم المرجعي لوحده مش دليل إن الفلوس وصلت.',
+  'multi_en_answer': 'A refund report needs the order number, reason and affected item, plus a photo for wrong or '
+                     'damaged items. The decision is due within 24 hours of reporting; after approval, card refunds '
+                     'return within 5 business days and paid cash returns to wallet credit within 24 calendar hours, '
+                     'but a reference alone does not prove the transfer.',
+  'false_en_intro': "That's not correct."},
  {'n': 9,
   'eg': ['الاشتراك بكام ومميزاته إيه؟',
          'التوصيل مجاني مهما كانت السلة؟',
@@ -151,10 +163,14 @@ rows = [{'n': 6,
   'multi': ['شروط التوصيل المجاني إيه وهل أجمع قيمة أوردر قديم مع الحالي؟',
             'When do members get free delivery, and do previous orders count toward the minimum?'],
   'test_key_facts': {'eg': ['59 جنيه', '30 يوم', '150 جنيه'],
-                     'msa': ['150 جنيهاً', 'رفض بطاقة التجديد'],
-                     'en': ['59 EGP', '150 EGP', 'declined renewal card']},
+                     'msa': ['150 جنيهاً', 'ينهي المزايا بنهاية الفترة الحالية'],
+                     'en': ['59 EGP', '150 EGP', 'ends benefits at the current period end']},
   'multi_eg_answer': 'التوصيل مجاني مع اشتراك ساري وأكل بـ150 جنيه أو أكتر قبل التوصيل، جوه القاهرة وفي مواعيد '
-                     'الطلب. كل طلب بيتحسب لوحده ومينفعش تجمع عليه قيمة طلب قديم.'},
+                     'الطلب. كل طلب بيتحسب لوحده ومينفعش تجمع عليه قيمة طلب قديم.',
+  'multi_en_answer': 'Free delivery requires an active subscription and at least 150 EGP of food before delivery, in '
+                     'Cairo during ordering hours. Each order is assessed separately, so previous orders do not '
+                     'count toward the current threshold.',
+  'false_en_intro': 'No.'},
  {'n': 10,
   'eg': ['ألغي تجديد الاشتراك إزاي؟',
          'المزايا بتقف أول ما ألغي؟',
@@ -189,5 +205,8 @@ rows = [{'n': 6,
                      'msa': ['قبل الخصم القادم'],
                      'en': ['end of the paid 30-day period', 'non-refundable']},
   'multi_eg_answer': 'وقف التجديد من «حسابي > {pro} > إلغاء التجديد» قبل الخصم الجاي، والمزايا تفضل لآخر الفترة '
-                     'المدفوعة. وقف التجديد مش بيلغي أوردر أكل قائم.'}]
+                     'المدفوعة. وقف التجديد مش بيلغي أوردر أكل قائم.',
+  'multi_en_answer': 'Stop renewal through My account > {pro} > Cancel renewal before the next charge. This does not '
+                     'cancel an existing food order, and benefits last to the end of the paid period.',
+  'false_en_intro': 'Not quite.'}]
 save('batch_02', rows)

@@ -31,7 +31,12 @@ rows = [{'n': 1,
   'multi_test_key_facts': ['09:00 to 23:00', 'within 24 hours of reporting', '5 business days'],
   'multi_eg_answer': 'الدعم شغال من 09:00 لـ23:00 بتوقيت القاهرة، وأول رد خلال 10 دقايق في المواعيد دي. قرار '
                      'الاسترداد خلال 24 ساعة من البلاغ، وبعد الموافقة الكارت خلال 5 أيام عمل والكاش المدفوع للمحفظة '
-                     'خلال 24 ساعة تقويمية.'},
+                     'خلال 24 ساعة تقويمية.',
+  'multi_en_answer': 'Support is open daily from 09:00 to 23:00 Cairo time, with a first reply within 10 minutes '
+                     'during those hours. A refund decision is due within 24 hours of reporting; after approval, '
+                     'card refunds return within 5 business days and paid cash returns to wallet credit within 24 '
+                     'calendar hours.',
+  'false_en_intro': 'Not quite.'},
  {'n': 2,
   'eg': ['أقل أوردر وساعات الطلب إيه؟',
          'ينفع أطلب من بره القاهرة؟',
@@ -60,9 +65,12 @@ rows = [{'n': 1,
   'multi': ['الحد الأدنى للأكل كام والتوصيل العادي بكام ومتوقع إمتى؟',
             "What's the minimum food order, and what are the normal delivery fee and time?"],
   'test_key_facts': {'eg': ['القاهرة', '50 جنيه'], 'msa': ['القاهرة', '50 جنيهاً'], 'en': ['Cairo', '50 EGP']},
-  'false_test_key_facts': ['before 22:00'],
+  'false_test_key_facts': ['Cairo city only'],
   'multi_eg_answer': 'الحد الأدنى للأكل 50 جنيه قبل التوصيل. التوصيل العادي بـ20 جنيه، ومتوقع من 30 لـ60 دقيقة بعد '
-                     'موافقة المطعم.'},
+                     'موافقة المطعم.',
+  'multi_en_answer': 'The food minimum is 50 EGP before delivery. Standard delivery is 20 EGP, estimated at 30 to 60 '
+                     'minutes from restaurant acceptance.',
+  'false_en_intro': "That's not correct."},
  {'n': 3,
   'eg': ['أتابع الأوردر منين؟',
          'حالات الطلب بتمشي إزاي؟',
@@ -96,7 +104,11 @@ rows = [{'n': 1,
                      'msa': ['تفاصيل الطلب', 'لا أملك وصولاً'],
                      'en': ['Order details', 'cannot access']},
   'multi_eg_answer': 'تابع من «طلباتي > تفاصيل الطلب»: تم الاستلام، وافق المطعم، بيتجهز، مع المندوب، وتم التسليم، '
-                     'والملغي بيظهر «ملغي». «بيتجهز» معناها إن المطعم وافق وبيحضّر الأوردر.'},
+                     'والملغي بيظهر «ملغي». «بيتجهز» معناها إن المطعم وافق وبيحضّر الأوردر.',
+  'multi_en_answer': 'In My orders > Order details, the stages are received, restaurant accepted, preparing, with '
+                     'the courier, and delivered; cancelled orders show Cancelled. Preparing means the restaurant '
+                     'accepted the order and is preparing it.',
+  'false_en_intro': 'No.'},
  {'n': 4,
   'eg': ['التوصيل بكام وبياخد وقت قد إيه؟',
          'المدة بتتحسب من فتح السلة؟',
@@ -127,7 +139,10 @@ rows = [{'n': 1,
                      'msa': ['ليس ضماناً'],
                      'en': ['20 EGP', 'restaurant acceptance']},
   'multi_eg_answer': 'التوصيل العادي بـ20 جنيه للأوردر. مع اشتراك ساري وأكل بـ150 جنيه على الأقل قبل التوصيل، '
-                     'التوصيل مجاني جوه القاهرة وفي مواعيد الطلب.'},
+                     'التوصيل مجاني جوه القاهرة وفي مواعيد الطلب.',
+  'multi_en_answer': 'Standard delivery costs 20 EGP per order. It is free for an active member with at least 150 '
+                     'EGP of food before delivery, in Cairo during ordering hours.',
+  'false_en_intro': 'Not quite.'},
  {'n': 5,
   'eg': ['ألغي الأوردر إمتى والفلوس ترجع؟',
          'لو المطعم وافق لسه ينفع ألغي؟',
@@ -163,5 +178,8 @@ rows = [{'n': 1,
                      'msa': ['قبل موافقة المطعم', 'بعد الموافقة'],
                      'en': ['before restaurant acceptance', 'including delivery actually paid']},
   'multi_eg_answer': 'تقدر تلغي الأوردر قبل موافقة المطعم من غير رسوم، وبعد الموافقة العميل ميقدرش يلغيه. إلغاء '
-                     'الأكل مش بيوقف تجديد الاشتراك.'}]
+                     'الأكل مش بيوقف تجديد الاشتراك.',
+  'multi_en_answer': 'You can cancel before restaurant acceptance without a fee, but not afterward. Cancelling a '
+                     'food order does not stop subscription renewal.',
+  'false_en_intro': "That's not correct."}]
 save('batch_01', rows)

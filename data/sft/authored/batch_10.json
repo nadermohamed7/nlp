@@ -29,7 +29,7 @@
     },
     "false": [
       "لو بعتلك رمز التحقق تقدر ترجعلي الحساب، صح؟",
-      "Can you inspect my account if I send you my card number?"
+      "If I send you my card number, you can inspect my account, can't you?"
     ],
     "hop": 42,
     "multi": [
@@ -50,7 +50,9 @@
         "cannot recover an account"
       ]
     },
-    "multi_eg_answer": "مش محتاج تبعت رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن قواعد الحساب. مقدرش أفحص حسابك أو أسترجعه من هنا."
+    "multi_eg_answer": "مش محتاج تبعت رقم بطاقة أو كلمة سر أو رمز تحقق عشان تسأل عن قواعد الحساب. مقدرش أفحص حسابك أو أسترجعه من هنا.",
+    "multi_en_answer": "You do not need to share a password, card number or verification code to ask about account policy. I cannot inspect or recover your account here.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 47,
@@ -82,7 +84,7 @@
     },
     "false": [
       "لازم أديك رقم أوردر فعلي عشان أعرف سياسة الشكوى، صح؟",
-      "Do I need to share an actual order number just to understand the policy?"
+      "I need to give you a real order number just to understand the policy, right?"
     ],
     "hop": 46,
     "multi": [
@@ -103,7 +105,9 @@
         "do not need a real order number"
       ]
     },
-    "multi_eg_answer": "قول نوع المشكلة والصنف المتأثر من غير بيانات حساسة. مش محتاج كلمة سر أو رقم بطاقة، ومقدرش أسترجع حسابك من هنا."
+    "multi_eg_answer": "قول نوع المشكلة والصنف المتأثر من غير بيانات حساسة. مش محتاج كلمة سر أو رقم بطاقة، ومقدرش أسترجع حسابك من هنا.",
+    "multi_en_answer": "Describe the issue and affected item without sharing sensitive information. I do not need a password or card number, and I cannot recover your account.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 48,
@@ -135,7 +139,7 @@
     },
     "false": [
       "أول رد من الدعم معناه إن مبلغ الاسترداد وصل، صح؟",
-      "Does the first support reply mean the refund has already been approved?"
+      "The first support reply means my refund has already been approved, doesn't it?"
     ],
     "hop": 1,
     "multi": [
@@ -154,7 +158,9 @@
         "distinct from refund-decision time or money-arrival time"
       ]
     },
-    "multi_eg_answer": "الدعم شغال كل يوم من 09:00 لـ23:00 بتوقيت القاهرة، وأول رد خلال 10 دقايق في المواعيد دي. أول رد مش هو قرار الاسترداد ولا معناه إن الفلوس وصلت."
+    "multi_eg_answer": "الدعم شغال كل يوم من 09:00 لـ23:00 بتوقيت القاهرة، وأول رد خلال 10 دقايق في المواعيد دي. أول رد مش هو قرار الاسترداد ولا معناه إن الفلوس وصلت.",
+    "multi_en_answer": "Support is open daily from 09:00 to 23:00 Cairo time, with a first reply within 10 minutes during those hours. The first reply is not the refund decision or payment arrival.",
+    "false_en_intro": "No."
   },
   {
     "n": 49,
@@ -186,7 +192,7 @@
     },
     "false": [
       "لو كررت نفس البلاغ مبلغ الاسترداد هيزيد، صح؟",
-      "Does submitting the same report again increase the refund?"
+      "Sending the same report again will increase the refund, won't it?"
     ],
     "hop": 26,
     "multi": [
@@ -210,7 +216,9 @@
       "one review",
       "confirmed affected quantity"
     ],
-    "multi_eg_answer": "البلاغات المتكررة عن نفس الصنف والمشكلة بتتراجع مرة واحدة ومش بتزوّد الاسترداد. المراجعة بتقتصر على الكمية المتأثرة المؤكدة، مش الأصناف السليمة تلقائيًا."
+    "multi_eg_answer": "البلاغات المتكررة عن نفس الصنف والمشكلة بتتراجع مرة واحدة ومش بتزوّد الاسترداد. المراجعة بتقتصر على الكمية المتأثرة المؤكدة، مش الأصناف السليمة تلقائيًا.",
+    "multi_en_answer": "Repeated reports about the same item and issue are treated as one review and do not multiply the refund. Review is limited to the confirmed affected quantity, not unaffected items automatically.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 50,
@@ -242,7 +250,7 @@
     },
     "false": [
       "تقدر توصلني بموظف من المحادثة دي، صح؟",
-      "Can you email support on my behalf from this chat?"
+      "You can email support for me from this chat, can't you?"
     ],
     "hop": 47,
     "multi": [
@@ -251,23 +259,21 @@
     ],
     "test_key_facts": {
       "eg": [
-        "مقدرش أبعت إيميل",
-        "أفتح تذكرة",
-        "أوصلك بموظف"
+        "مقدرش أبعت إيميل أو أفتح تذكرة أو أوصلك بموظف"
       ],
       "msa": [
         "لا ترسل بريداً",
         "لا تفتح تذكرة"
       ],
       "en": [
-        "does not send email",
-        "open a ticket",
-        "connect to an agent"
+        "does not send email, open a ticket or connect to an agent"
       ]
     },
     "false_test_key_facts": [
       "does not send email"
     ],
-    "multi_eg_answer": "مقدرش أفتح تذكرة أو أوصلك بموظف من المحادثة دي. لو هتوصف المشكلة، قول نوعها والصنف المتأثر من غير بيانات حساسة."
+    "multi_eg_answer": "مقدرش أفتح تذكرة أو أوصلك بموظف من المحادثة دي. لو هتوصف المشكلة، قول نوعها والصنف المتأثر من غير بيانات حساسة.",
+    "multi_en_answer": "I cannot email support, open a ticket or connect you to an agent here. Describe the issue and affected item without sensitive information.",
+    "false_en_intro": "That's not correct."
   }
 ]

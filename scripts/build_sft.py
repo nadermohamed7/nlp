@@ -57,7 +57,7 @@ def build():
                 facts = p['test_key_facts'][key] if split == 'test' else None
                 rows.append(row(q, p['a'][key], [pid], lang, 'direct' if i == 0 else 'paraphrase', split, facts))
         for key, q in zip(('eg', 'en'), p['false']):
-            prefix = 'لأ، ' if key == 'eg' else 'Not quite. '
+            prefix = 'لأ، ' if key == 'eg' else p['false_en_intro'] + ' '
             split = ('test' if p['n'] % 6 == 2 else 'val' if p['n'] % 6 == 3 else 'train') if key == 'en' else 'train'
             facts = p.get('false_test_key_facts') if split == 'test' else None
             rows.append(row(q, prefix + p['a'][key], [pid], 'ar-EG' if key == 'eg' else 'en', 'false_premise', split, facts))
@@ -68,7 +68,7 @@ def build():
         for key, q in zip(('eg', 'en'), p['multi']):
             split = ('test' if p['n'] % 6 == 1 else 'val' if p['n'] % 6 == 0 else 'train') if key == 'en' else 'train'
             facts = p.get('multi_test_key_facts') if split == 'test' else None
-            answer = p['multi_eg_answer'] if key == 'eg' else p['a'][key] + ' ' + other['a'][key]
+            answer = p['multi_eg_answer'] if key == 'eg' else p['multi_en_answer']
             rows.append(row(q, answer,
                             [source_ids[p['n']], source_ids[other['n']]],
                             'ar-EG' if key == 'eg' else 'en', 'multihop', split, facts))

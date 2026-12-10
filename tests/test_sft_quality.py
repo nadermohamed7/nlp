@@ -1,10 +1,13 @@
 """Offline checks for the policy SFT artifacts; no model or network required."""
 from collections import Counter
 import hashlib
+import importlib.util
 import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/sft'
@@ -29,6 +32,9 @@ class SftQuality(unittest.TestCase):
         kb = json.loads(raw)
         manifest = json.loads((DATA / 'build_manifest.json').read_text(encoding='utf-8'))
         self.assertEqual(hashlib.sha256(raw).hexdigest(), manifest['sha256'])
+        report = json.loads((DATA / 'validation_report.json').read_text(encoding='utf-8'))
+        for name, expected in report['file_sha256'].items():
+            self.assertEqual(hashlib.sha256((DATA / name).read_bytes()).hexdigest(), expected)
         first_line = (DATA / 'system_prompt.txt').read_text(encoding='utf-8').splitlines()[0]
         self.assertEqual(first_line, f"أنت مساعد دعم متعاون لشركة {kb['company_name']}.")
 
@@ -58,6 +64,32 @@ class SftQuality(unittest.TestCase):
                 for x in read_jsonl(name) if x['meta']['type'] == 'no_live_access']
         for lang in ('ar-EG', 'ar-MSA', 'en'):
             self.assertGreaterEqual(len({x['messages'][2]['content'] for x in rows if x['meta']['lang'] == lang}), 6)
+
+    def test_authored_multihop_regressions(self):
+        policies = {}
+        for path in sorted((DATA / 'authored').glob('batch_*.json')):
+            policies.update((row['n'], row) for row in json.loads(path.read_text(encoding='utf-8')))
+        for number in (1, 8, 24, 31):
+            with self.subTest(policy=number):
+                answer = policies[number]['multi_en_answer'].casefold()
+                self.assertIn('after approval', answer)
+                self.assertIn('within 5 business days', answer)
+        self.assertIn('not when you send the basket', policies[17]['multi_en_answer'])
+        self.assertIn('does not automatically approve a refund', policies[60]['multi_en_answer'])
+        self.assertIn('I can withdraw', policies[33]['false'][1])
+        self.assertGreaterEqual(len({p['false_en_intro'] for p in policies.values()}), 3)
+
+    def test_review_rejects_data_changed_since_validation(self):
+        spec = importlib.util.spec_from_file_location('sample_review', DATA / 'authored/sample_review.py')
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as directory:
+            data = Path(directory)
+            (data / 'validation_report.json').write_text(json.dumps({'errors': [], 'file_sha256': {}}))
+            (data / 'train.jsonl').write_text('changed', encoding='utf-8')
+            with mock.patch.object(module, 'DATA', data), mock.patch.object(sys, 'argv', ['sample_review']):
+                with self.assertRaisesRegex(ValueError, 'changed since validation'):
+                    module.main()
 
     def test_review_has_five_verifiable_rows_per_split(self):
         index = json.loads((DATA / 'review_20_index.json').read_text(encoding='utf-8'))

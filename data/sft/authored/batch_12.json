@@ -29,7 +29,7 @@
     },
     "false": [
       "عندك قائمة مكونات موثقة لكل الوجبات، صح؟",
-      "Do you have verified ingredient lists for every meal?"
+      "You have a verified list of ingredients for every meal, don't you?"
     ],
     "hop": 57,
     "multi": [
@@ -50,7 +50,9 @@
     "false_test_key_facts": [
       "do not have a verified ingredient list"
     ],
-    "multi_eg_answer": "أقدر أقولك حدود معلومات الحساسية المكتوبة، بس معنديش قائمة مكونات مؤكدة لكل وجبة. وصف المكونات لوحده مش بينفي احتمال التلامس العرضي."
+    "multi_eg_answer": "أقدر أقولك حدود معلومات الحساسية المكتوبة، بس معنديش قائمة مكونات مؤكدة لكل وجبة. وصف المكونات لوحده مش بينفي احتمال التلامس العرضي.",
+    "multi_en_answer": "I can discuss the limits of the written allergy information, but I do not have a verified ingredient list for each meal. An ingredient list alone does not rule out cross-contact.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 57,
@@ -82,7 +84,7 @@
     },
     "false": [
       "لو المكونات مكتوبة يبقى مفيش تلامس مع مسببات الحساسية، صح؟",
-      "Does an ingredient list certify that there is no allergen cross-contact?"
+      "The ingredient list guarantees there was no allergen cross-contact, right?"
     ],
     "hop": 58,
     "multi": [
@@ -101,7 +103,9 @@
         "does not rule out cross contact"
       ]
     },
-    "multi_eg_answer": "وصف المكونات لوحده مش بينفي التلامس العرضي وقت التحضير. ووصف الوجبة إنها خالية من الجلوتين مش شهادة مستقلة."
+    "multi_eg_answer": "وصف المكونات لوحده مش بينفي التلامس العرضي وقت التحضير. ووصف الوجبة إنها خالية من الجلوتين مش شهادة مستقلة.",
+    "multi_en_answer": "An ingredient list alone does not rule out cross-contact during preparation. A vegan or gluten-free label is not independent certification.",
+    "false_en_intro": "No."
   },
   {
     "n": 58,
@@ -133,7 +137,7 @@
     },
     "false": [
       "لو الوجبة مكتوب عليها نباتي تبقى مناسبة لأي حالة صحية، صح؟",
-      "Does a dietary label guarantee a meal is suitable for my medical condition?"
+      "A dietary label guarantees the meal is suitable for my medical condition, doesn't it?"
     ],
     "hop": 59,
     "multi": [
@@ -154,7 +158,9 @@
         "does not guarantee"
       ]
     },
-    "multi_eg_answer": "وصف الوجبة إنها نباتي أو خالية من الجلوتين مش شهادة مستقلة ولا ضمان إنها مناسبة لحالتك. مقدرش أضمن إن وجبة معينة آمنة للأكل."
+    "multi_eg_answer": "وصف الوجبة إنها نباتي أو خالية من الجلوتين مش شهادة مستقلة ولا ضمان إنها مناسبة لحالتك. مقدرش أضمن إن وجبة معينة آمنة للأكل.",
+    "multi_en_answer": "A vegan or gluten-free label is not independent certification or a guarantee of suitability for a medical condition. I cannot guarantee that a particular meal is safe to eat.",
+    "false_en_intro": "Not quite."
   },
   {
     "n": 59,
@@ -186,7 +192,7 @@
     },
     "false": [
       "كلامك عن السلامة تأكيد إن الوجبة آمنة للأكل، صح؟",
-      "Does your safety guidance guarantee that the meal is safe to eat?"
+      "Your safety guidance guarantees that this meal is safe to eat, right?"
     ],
     "hop": 60,
     "multi": [
@@ -195,7 +201,7 @@
     ],
     "test_key_facts": {
       "eg": [
-        "مقدرش أضمن",
+        "مقدرش أضمن إن وجبة معينة آمنة للأكل",
         "مش نصيحة طبية"
       ],
       "msa": [
@@ -207,7 +213,9 @@
         "not medical advice"
       ]
     },
-    "multi_eg_answer": "مقدرش أضمن سلامة وجبة معينة أو أقدم نصيحة طبية. تقدر توصف المشكلة الظاهرة من غير تشخيص، والبلاغ مش موافقة تلقائية على استرداد."
+    "multi_eg_answer": "مقدرش أضمن سلامة وجبة معينة أو أقدم نصيحة طبية. تقدر توصف المشكلة الظاهرة من غير تشخيص، والبلاغ مش موافقة تلقائية على استرداد.",
+    "multi_en_answer": "I cannot guarantee a meal is safe or provide medical advice. Describe a visible safety concern without diagnosis; the report does not automatically approve a refund.",
+    "false_en_intro": "That's not correct."
   },
   {
     "n": 60,
@@ -239,7 +247,7 @@
     },
     "false": [
       "مجرد ما أبلغ عن مشكلة سلامة بيتوافق على الاسترداد، صح؟",
-      "Does filing a safety report automatically approve a refund?"
+      "Once I file a safety report, the refund is automatically approved, right?"
     ],
     "hop": 25,
     "multi": [
@@ -259,6 +267,8 @@
         "written refund rules"
       ]
     },
-    "multi_eg_answer": "اوصف مشكلة السلامة والضرر الظاهر في الأكل أو العبوة من غير تشخيص، وارفق صورة لمراجعة التلف. المراجعة مش ضمان إن الوجبة آمنة."
+    "multi_eg_answer": "اوصف مشكلة السلامة والضرر الظاهر في الأكل أو العبوة من غير تشخيص، وارفق صورة لمراجعة التلف. المراجعة مش ضمان إن الوجبة آمنة.",
+    "multi_en_answer": "Describe the visible safety issue or damage to the food or packaging without diagnosing it, and provide a photo for damage review. A safety report does not automatically approve a refund.",
+    "false_en_intro": "No."
   }
 ]
