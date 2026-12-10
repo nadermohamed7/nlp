@@ -261,7 +261,7 @@
   },
   {
     "q": "إيه امتدادات الملفات المقبولة لصورة البلاغ؟",
-    "a": "المعلومة دي مش محددة عندي، فمش هقدر أأكد قيمة.",
+    "a": "معنديش معلومة مؤكدة عن صيغ الصور المقبولة في البلاغ.",
     "type": "refusal_uncovered",
     "lang": "ar-EG",
     "split": "test_oos",
@@ -271,7 +271,7 @@
   },
   {
     "q": "Which file extensions are accepted for a report photo?",
-    "a": "The available policies don't specify a confirmed figure for that.",
+    "a": "I don't have confirmed information about accepted photo file types.",
     "type": "refusal_uncovered",
     "lang": "en",
     "split": "test_oos",
@@ -361,7 +361,7 @@
   },
   {
     "q": "رقم تليفون الدعم كام؟",
-    "a": "مش لاقي قيمة مؤكدة للنقطة دي في المعلومات المتاحة.",
+    "a": "معنديش معلومة مؤكدة عن رقم تليفون الدعم.",
     "type": "refusal_uncovered",
     "lang": "ar-EG",
     "split": "test_oos",
@@ -371,7 +371,7 @@
   },
   {
     "q": "What is the support telephone number?",
-    "a": "I can't confirm a number for that from the available information.",
+    "a": "I don't have a confirmed support phone number.",
     "type": "refusal_uncovered",
     "lang": "en",
     "split": "test_oos",
@@ -561,7 +561,7 @@
   },
   {
     "q": "في أنهي يوم بالظبط هيوصل استرداد الكارت بعد الموافقة؟",
-    "a": "معنديش معلومة مؤكدة عن الرقم ده في السياسات المتاحة.",
+    "a": "معنديش معلومة مؤكدة عن يوم الوصول بالظبط. بعد الموافقة رد الكارت لنفسه خلال 5 أيام عمل من الأحد للخميس من غير الإجازات الرسمية.",
     "type": "refusal_uncovered",
     "lang": "ar-EG",
     "split": "test_oos",
@@ -571,7 +571,7 @@
   },
   {
     "q": "On exactly which day will a card refund arrive after approval?",
-    "a": "I don't have a confirmed value for that in the available policies.",
+    "a": "I can't confirm the exact arrival day. After approval, card refunds return to the same card within 5 business days, Sunday to Thursday excluding official holidays.",
     "type": "refusal_uncovered",
     "lang": "en",
     "split": "test_oos",

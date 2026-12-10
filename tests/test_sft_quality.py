@@ -58,6 +58,11 @@ class SftQuality(unittest.TestCase):
                  for x in read_jsonl(name)}
         self.assertTrue(questions <= heldout)
         self.assertFalse(questions & other)
+        by_question = {row['q']: row for row in authored}
+        arrival = by_question['On exactly which day will a card refund arrive after approval?']
+        self.assertIn("can't confirm the exact arrival day", arrival['a'])
+        self.assertIn('within 5 business days', arrival['a'])
+        self.assertEqual(arrival['ids'], ['demo-kb-008'])
 
     def test_live_access_replies_are_varied(self):
         rows = [x for name in ('train.jsonl', 'val.jsonl', 'test.jsonl', 'test_oos.jsonl')

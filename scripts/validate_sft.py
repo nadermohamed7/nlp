@@ -113,7 +113,9 @@ def check(folder):
                         if norm in seen: errors.append(f'{loc}: duplicate question with {seen[norm]}: {t}')
                         else: seen[norm]=loc
                         questions.append((split,loc,norm))
-                    elif meta['type'] not in REFUSALS|{'style'} or (meta['type']=='no_live_access' and meta['policy_ids']):
+                    elif meta['type'] != 'style':
+                        # Refusals can include useful known-policy facts, but must not
+                        # invent numbers even when the requested detail is unknown.
                         allowed=numbers(' '.join(evidence[p] for p in meta['policy_ids']))
                         extra=numbers(t)-allowed
                         if extra: errors.append(f'{loc}: unsupported assistant numbers {sorted(extra)}')
