@@ -1,8 +1,8 @@
 """Deterministic, approved-fact answering.
 
-Only reviewed fact renderings and approved passage text can reach an answer. The
-local chat model is never asked to write prose in the release path. Retrieval is
-a candidate signal; the fact selector decides answerability and coverage.
+Only reviewed facts, their checked presentation projections, and approved
+passages can reach an answer. The local chat model is never asked to write prose
+in the release path. Retrieval supplies candidates; the selector decides coverage.
 """
 import re
 from dataclasses import replace
@@ -20,9 +20,9 @@ ORDER_WORDS = ("اوردر", "طلب", "order")
 def label_mock(result, corpus, language="ar-EG"):
     if corpus.is_mock:
         notice = corpus.notice(language)
+        # Keep provenance available to API consumers without repeating it in
+        # the customer-facing message body.
         result.update(mock=True, company_name=corpus.company_name, data_kind="fictional_demo", notice=notice)
-        if notice and not result["answer"].startswith(notice):
-            result["answer"] = notice + "\n" + result["answer"]
     else:
         result.setdefault("notice", corpus.disclaimer)
     result.setdefault("language", language)
@@ -60,6 +60,10 @@ def _topic_words(catalog):
             for topic, aliases in catalog.topic_aliases.items()}
     words.setdefault("refund_process", []).extend([
         "refund timing", "business days", "مده الاسترداد", "ايام عمل"])
+    words.setdefault("refund_eligibility", []).extend([
+        "refunded", "returned", "مسترد", "تالفا", "خاطئ", "خاطئا"])
+    words.setdefault("cancellation", []).extend([
+        "cancels", "cancelled", "canceled", "cancelling", "canceling"])
     return words
 
 
@@ -166,7 +170,10 @@ def select_facts(question, catalog, candidate_topics=(), corpus=None, candidate_
         topic_facts = catalog.by_topic(topic)
         if topic_facts and all(int(f.policy_id[-3:]) > 10 for f in topic_facts) and not selected:
             selected.update(f.id for f in topic_facts)
-    if 'cancellation' in scores and any(contains(text,w) for w in ('ازاي', 'كيف', 'how')):
+    explained_cancellation = ('cancellation' in scores and
+        (any(contains(text, w) for w in ('ازاي', 'كيف')) or
+         (contains(text, 'how') and not any(contains(text, w) for w in ('how much', 'how long')))))
+    if explained_cancellation:
         selected.update(f.id for f in catalog.by_topic('cancellation') if f.id in {'fact-cancel-before','fact-cancel-after'})
     if any(contains(text,w) for w in ('how do refunds work','how refunds work','شرح الاسترداد')):
         selected.update(f.id for f in catalog.by_topic('refund_process') if f.id in {'fact-refund-steps','fact-refund-timing'})
@@ -211,12 +218,15 @@ def select_facts(question, catalog, candidate_topics=(), corpus=None, candidate_
             # Pure question words are not useful coverage signals.
             cleaned = re.sub(r"\b(?:ايه|هل|what|which|the|and|or|is|are|do|does|can|could|please)\b",
                              " ", raw).strip()
-            boilerplate = re.sub(r'\b(?:طب|اشتراك|devx|plus|subscription|التوصيل|توصيل|الدعم|دعم)\b', ' ', normalize(cleaned))
+            normalized = normalize(cleaned)
+            company = (getattr(corpus, 'company_name', '') or '').split() if corpus is not None else []
+            if company:
+                normalized = re.sub(r'(?<![a-z0-9])' + re.escape(normalize(company[0])) + r'(?![a-z0-9])', ' ', normalized)
+            boilerplate = re.sub(r'\b(?:طب|اشتراك|plus|subscription|التوصيل|توصيل|الدعم|دعم)\b', ' ', normalized)
             if _substantial(boilerplate):
                 missing.append(raw)
     if facts and all(int(f.policy_id[-3:]) > 10 for f in facts):
         missing = []
-    explained_cancellation = 'cancellation' in scores and any(contains(text,w) for w in ('ازاي','كيف','how'))
     explained_refund = any(contains(text,w) for w in ('how do refunds work','how refunds work','شرح الاسترداد'))
     if explained_cancellation or explained_refund:
         missing = []
@@ -280,11 +290,18 @@ def answer(question, retriever, config, ollama, *, reply_language="auto", catalo
                                          [hit["topic"] for hit in candidates], corpus,
                                          candidate_policy_ids=[hit["id"] for hit in candidates])
     except (RuntimeError, ValueError, TypeError, AttributeError, ImportError, OSError) as exc:
-        return abstain("pipeline_unavailable:" + type(exc).__name__, corpus, language, detected,
-                       status="unavailable")
+        result = abstain("pipeline_unavailable:" + type(exc).__name__, corpus, language, detected,
+                         status="unavailable")
+        if 'return_cost_clarification' in limitations:
+            result['answer'] = messages.for_reason('return_cost_clarification', language, corpus) + '\n' + result['answer']
+        return result
 
     def declined(reason, status="unsupported"):
-        result = abstain(reason, corpus, language, detected, status=status)
+        if 'return_cost_clarification' in limitations:
+            result = abstain('return_cost_clarification', corpus, language, detected, status='clarification')
+            result['answer'] += '\n' + messages.for_reason(reason, language, corpus)
+        else:
+            result = abstain(reason, corpus, language, detected, status=status)
         result.update(retrieval_status="ok", candidate_ids=[hit["id"] for hit in candidates])
         return result
 
@@ -292,10 +309,15 @@ def answer(question, retriever, config, ollama, *, reply_language="auto", catalo
         return declined("no_verified_relevant_evidence")
 
     missing = ["unsupported_detail"] if missing else []
-    parts = [fact.render(language) or fact.render("ar-EG") for fact in selected]
+    from .presentation import PresentationError, render_fact
+    try:
+        parts = [render_fact(fact, language) for fact in selected]
+    except PresentationError:
+        return abstain("pipeline_unavailable:PresentationError", corpus, language, detected, status="unavailable")
     if limitations:
         parts.extend(messages.for_reason(reason, language, corpus) for reason in limitations)
-        missing.extend(["unsupported_operation"] * len(limitations))
+        missing.extend('clarification_needed' if reason == 'return_cost_clarification' else 'unsupported_operation'
+                       for reason in limitations)
     status = "partial" if missing else "answered"
     if missing:
         parts.append(messages.partial_note(language, missing))

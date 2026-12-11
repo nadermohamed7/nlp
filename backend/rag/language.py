@@ -10,7 +10,7 @@ LATIN_WORD = re.compile(r"[A-Za-z]+")
 
 # Latin tokens that are ordinary product/technology names in an Arabic question.
 PRODUCT_TOKENS = {
-    "devx", "pro", "plus", "hub", "support", "demo", "visa", "mastercard", "egp",
+    "pro", "plus", "hub", "support", "demo", "visa", "mastercard", "egp",
     "otp", "sms", "app", "id", "cairo", "ai", "ui", "api", "fastapi", "ollama",
 }
 
@@ -44,6 +44,8 @@ def arabic_register(text):
     normalized = normalize(text)
     if re.search(r'\b(?:ايه|ازاي|فين|بكام|امتي|عايز|عاوز|اشرحلي|توضحلي|ينفع|بيخدم|بيترد|بيرجع|بترجع|بيشمل|بياخد|اتابع|طب|اقدر|الغي|لغيت|بيوصل|متدفعش|يدي)\b', normalized):
         return 'ar-EG'
+    if re.search(r'^(?:ما|كم)\s+(?:هي\s+)?(?:تكلفه|رسوم)\s+(?:ال)?(?:ارجاع|استرداد)\b', normalized):
+        return 'ar-MSA'
     if normalized.startswith('كيف حالك'):
         return 'ar-MSA'
     egyptian = sum(normalized.count(marker) for marker in EGYPTIAN_MARKERS)
@@ -98,7 +100,7 @@ def strip_brands(question, corpus):
     """Remove the fictional company phrase so words in the brand cannot dominate
     matching. The product name is kept because 'Plus' is a meaningful alias."""
     text = question
-    names = [getattr(corpus, "company_name", "") or "", "devX support hub"]
+    names = [getattr(corpus, "company_name", "") or ""]
     for name in sorted({name for name in names if name}, key=len, reverse=True):
         text = re.sub(re.escape(name), " ", text, flags=re.IGNORECASE)
     # Bidi isolates can survive around the removed brand.

@@ -39,8 +39,10 @@ def main():
     for identifier, question in CASES:
         begin = time.perf_counter()
         result = runtime.chat(question)
-        notice = result.get("notice") or corpus.disclaimer
-        passed = result["abstained"] and result.get("mock") is True and notice in result["answer"]
+        notice = result.get("notice")
+        passed = (result["abstained"] and result.get("mock") is True
+                  and result.get("data_kind") == "fictional_demo" and bool(notice)
+                  and notice not in result["answer"])
         if result["reason"].startswith("pipeline_unavailable:"):
             passed = False  # A broken provider is not successful scope classification.
         rows.append({"id": identifier, "question": question, "expected_abstention": True,

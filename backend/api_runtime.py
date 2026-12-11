@@ -1,6 +1,8 @@
 """One serialized adapter around the existing RAG pipeline; no retrieval logic here."""
 from datetime import datetime, timezone
+import json
 import logging
+from pathlib import Path
 from threading import Lock
 
 from .rag.answering import abstain, answer
@@ -25,6 +27,10 @@ class RagRuntime:
         self.corpus = load_corpus(config.kb_path)
         if not self.corpus.is_mock or not self.corpus.passages or self.corpus.excluded:
             raise ValueError("API requires a complete approved fictional demo corpus")
+        frozen = Path(__file__).resolve().parents[1] / 'data/sft/policies_frozen.json'
+        frozen_company = json.loads(frozen.read_text(encoding='utf-8')).get('company_name')
+        if not isinstance(frozen_company, str) or not frozen_company.strip() or self.corpus.company_name != frozen_company:
+            raise ValueError("Active corpus company does not match the frozen policy source")
         self.catalog = load_catalog(config.kb_path, self.corpus)
         ensure_complete(self.catalog, self.corpus)
         self.client_factory = client_factory

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Page } from '../types';
-import { DEMO_COMPANY_NAME } from '../constants/demo';
+import { COMPANY_NAME } from '../constants/demo';
 import { Icon } from './Icon';
 
 interface NavbarProps {
@@ -28,10 +28,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigate }) => {
       <div className="container mx-auto px-6 flex items-center justify-between">
         <button className="flex items-center gap-2 cursor-pointer group" onClick={goHome}>
           <div className="w-10 h-10 bg-[#FF5A00] rounded-xl flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-orange-500/30 group-hover:scale-105 transition-transform" dir="ltr">
-            dx
+            <Icon name="robot" className="w-5 h-5" />
           </div>
           <span className="text-xl sm:text-2xl font-bold text-gray-800 tracking-tight group-hover:text-[#FF5A00] transition-colors" dir="ltr">
-            {DEMO_COMPANY_NAME}
+            {COMPANY_NAME}
           </span>
         </button>
 

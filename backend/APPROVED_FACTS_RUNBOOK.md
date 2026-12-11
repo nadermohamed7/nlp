@@ -1,6 +1,6 @@
 # Current release: deterministic approved-fact answering
 
-This guide supersedes model-selector instructions in PHASE23/4/5 and DEMO_RUNBOOK. Policies, fictional branding and disclaimers are unchanged. No model or dataset download is required or performed. Use the existing backend virtual environment and installed **bge-m3**. No chat model is needed.
+This guide supersedes model-selector instructions in PHASE23/4/5 and DEMO_RUNBOOK. The approved policy sources and structured fictional-data provenance are unchanged; the customer-facing chat does not repeat the notice. Capability limitations remain visible. No model or dataset download is required or performed by these steps. Use the existing backend virtual environment and installed **bge-m3**. No chat model is needed.
 
 ## Configuration and readiness
 
@@ -39,7 +39,9 @@ npm run build
 npm run preview -- --host localhost --port 3000
 ```
 
-Open `http://localhost:3000`; CORS permits this exact origin. Both surfaces use `http://127.0.0.1:8000/api/chat`. Local fonts, SVG icons, favicon and illustration ship in dist. The asset test requires only the local static server. Actual answers additionally require FastAPI, Ollama, bge-m3 and Chroma. The service can create a missing separate index; it never pulls a model or deletes an existing index.
+Open `http://localhost:3000`. Both surfaces use same-origin `/api/chat`; Vite's dev and preview servers proxy `/api` to `http://127.0.0.1:8000`. A different server hosting `dist` must configure the same reverse proxy. Local fonts, SVG icons, favicon and illustration ship in dist. The asset test requires only the local static server. Most policy answers additionally require FastAPI, Ollama, bge-m3 and Chroma; small talk, fixed refusals and the return-cost clarification do not require the embedding service. The service can create a missing separate index; it never pulls a model or deletes an existing index.
+
+The approved source hashes were recorded for CRLF bytes. A fresh checkout honors `.gitattributes`; after pulling into an older checkout, `stale_demo_source_hash` can mean the source files still have LF endings. Back up local edits first, then run `git restore --worktree -- backend/data/demo_company.json backend/data/releases/expanded_v1/demo_company.json` to refresh the files using their required checkout endings.
 
 ## Reproduce checks
 
@@ -47,7 +49,7 @@ Use new output filenames; previous JSON reports are never overwritten by the CLI
 
 ```powershell
 backend/.venv/Scripts/python.exe -m unittest discover -s backend/tests -v
-node --test tests/chatApi.test.ts
+node --test tests/chatApi.test.ts tests/chatUi.test.mjs
 node_modules/.bin/tsc --noEmit
 backend/.venv/Scripts/python.exe -m backend.rag.cli --output backend/reports/new_calibration.json evaluate --eval backend/data/calibration_facts.json
 backend/.venv/Scripts/python.exe -m backend.rag.cli --output backend/reports/new_release.json evaluate --eval backend/data/final_release.json
@@ -58,7 +60,7 @@ backend/.venv/Scripts/python.exe -m backend.scripts.check_built_offline --output
 
 API, CLI ask, scope checks and evaluation use `RagRuntime.chat` with the same validated catalog. `evaluate` also wraps supplied mock retrievers/clients in that runtime when no runtime is passed. `retrieve` is a raw candidate diagnostic. `calibrate_demo_retrieval.py` remains explicitly a single-query threshold diagnostic on calibration only, not end-to-end release evaluation.
 
-`backend/scripts/check_built_offline.py` is the automated clean-profile Edge/CDP check. It refuses occupied ports 3000/8000/9222. It blocks non-loopback page traffic, uses a refusing proxy for other browser traffic, checks assets before starting any API, then checks both surfaces with real local embeddings, duplicate submits, language/direction/sources, API transport failure and recovery, real embedding-dependency failure and recovery. It only stops processes it creates. It defaults to `revision_browser_verified.json` and refuses an existing report; use `--output` with a fresh path when repeating.
+`backend/scripts/check_built_offline.py` is the automated clean-profile Edge/CDP check. It refuses occupied ports 3000/8000/9222. Its built-asset server proxies `/api/chat` to the local API. It blocks non-loopback page traffic, uses a refusing proxy for other browser traffic, checks assets before starting any API, then checks both surfaces with real local embeddings, duplicate submits, language/direction/sources, API transport failure and recovery, real embedding-dependency failure and recovery. It only stops processes it creates. It defaults to `revision_browser_verified.json` and refuses an existing report; use `--output` with a fresh path when repeating.
 
 ## Evaluation labels and history
 

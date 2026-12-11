@@ -1,5 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Source references record the SHA-256 of these exact CRLF bytes. Preserve them
+# on every platform; the index still stores normalized text.
+backend/data/demo_company.json text eol=crlf
+backend/data/releases/**/demo_company.json text eol=crlf
 # Keep portable training inputs and notebooks identical across fresh checkouts.
 data/sft/** text eol=lf
 kaggle/** text eol=lf

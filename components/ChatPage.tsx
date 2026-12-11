@@ -11,7 +11,7 @@ interface ChatPageProps {
 
 export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
   const {
-    messages, inputValue, setInputValue, isLoading, notice, noticeLanguage,
+    messages, inputValue, setInputValue, isLoading,
     replyLanguage, setReplyLanguage, handleSendMessage, resetConversation,
   } = useTextChat();
   const messagesEndRef = useRef<HTMLDivElement>(null);
@@ -27,11 +27,7 @@ export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
       <div className="absolute bottom-[-10%] right-[-5%] w-96 h-96 bg-orange-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000" />
 
       <div className="w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col h-[85vh] border border-gray-100 relative z-10">
-        <ChatHeader onReset={resetConversation} onClose={() => onNavigate('home')} closeLabel="العودة للرئيسية" icon="arrow-left" subtitle="مساعد سياسات تجريبي محلي" />
-
-        <p role="note" lang={noticeLanguage} dir={noticeLanguage === 'en' ? 'ltr' : 'rtl'} className="shrink-0 text-start px-6 py-3 text-sm leading-relaxed text-orange-900 bg-orange-50 border-b border-orange-100">
-          {notice}
-        </p>
+        <ChatHeader onReset={resetConversation} onClose={() => onNavigate('home')} closeLabel="العودة للرئيسية" icon="arrow-left" subtitle="مساعد السياسات" />
 
         <div role="log" aria-label="رسائل الشات" aria-live="polite" aria-busy={isLoading}
              className="flex-1 min-h-0 overflow-y-auto p-6 space-y-6 bg-[#f8f9fa] scroll-smooth">
@@ -49,7 +45,7 @@ export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
           setReplyLanguage={setReplyLanguage}
         />
         <p className="pb-3 text-center text-[10px] text-gray-400">
-          ديمو محلي · إجابات من الحقائق والسياسات المعتمدة فقط
+          إجابات من الحقائق والسياسات المعتمدة
         </p>
       </div>
     </section>

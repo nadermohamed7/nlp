@@ -110,11 +110,11 @@ def main():
         body = cases["supported"]["body"]
         cases["supported"]["passed"] = (cases["supported"]["http_status"] == 200 and body["abstained"] is False
             and {"demo-kb-004"} <= set(body["retrieved_ids"]) and "20 جنيه" in body["answer"] and "60 دقيقة" in body["answer"]
-            and body["mock"] is True and body["notice"] in body["answer"])
+            and body["mock"] is True and bool(body["notice"]) and body["notice"] not in body["answer"])
         cases["unsupported"] = call(server.base, "/api/chat", payload={"question": "الأوردر رقم 654 المندوب بتاعه فين دلوقتي بالظبط؟"})
         body = cases["unsupported"]["body"]
         cases["unsupported"]["passed"] = (cases["unsupported"]["http_status"] == 200 and body["abstained"] is True
-            and not body["retrieved_ids"] and body["notice"] in body["answer"]
+            and not body["retrieved_ids"] and bool(body["notice"]) and body["notice"] not in body["answer"]
             and not body["reason"].startswith("pipeline_unavailable:"))
         cases["malformed_json"] = call(server.base, "/api/chat", raw=b'{"question":')
         cases["empty_question"] = call(server.base, "/api/chat", payload={"question": " \n\t"})
@@ -156,7 +156,7 @@ def main():
         body = cases["ollama_unavailable_chat"]["body"]
         cases["ollama_unavailable_chat"]["passed"] = (cases["ollama_unavailable_chat"]["http_status"] == 200
             and body["abstained"] and body["reason"].startswith("pipeline_unavailable:")
-            and body["mock"] and body["notice"] in body["answer"])
+            and body["mock"] and bool(body["notice"]) and body["notice"] not in body["answer"])
     report["passed"] = sum(bool(case["passed"]) for case in cases.values())
     report["total"] = len(cases)
     report["note"] = "Actual loopback HTTP with installed local models; synthetic policies only. Fault injection changed only the test server's loopback URL. Test ASGI children were stopped; Ollama was left running."

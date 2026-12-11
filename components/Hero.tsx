@@ -1,6 +1,6 @@
 import React from 'react';
 import { Page } from '../types';
-import { DEMO_COMPANY_NAME } from '../constants/demo';
+import { COMPANY_NAME } from '../constants/demo';
 import { Icon } from './Icon';
 
 interface HeroProps {
@@ -15,17 +15,17 @@ export const Hero: React.FC<HeroProps> = ({ onStartChat, onNavigate }) => {
         <div className="flex flex-col lg:flex-row items-center gap-12">
           <div className="flex-1 text-center lg:text-right z-10">
             <div className="inline-block bg-[#FF5A00]/10 text-[#FF5A00] px-4 py-1 rounded-full text-sm font-bold mb-6">
-              مشروع أكاديمي · <span dir="ltr">{DEMO_COMPANY_NAME}</span>
+              مساعد السياسات · <span dir="ltr">{COMPANY_NAME}</span>
             </div>
             <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-6">
-              اسأل عن سياسات الديمو.. <br />
+              اسأل عن سياسات الخدمة.. <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF5A00] to-orange-400">
                 بين إيديك
               </span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              «كريم» مساعد <span dir="ltr">{DEMO_COMPANY_NAME}</span> لشرح السياسات الوهمية بالمصري والفصحى والإنجليزي.
-              تجربة محلية للتعلّم؛ مفيش متابعة أوردرات فعلية أو استرداد فلوس أو تواصل مع دعم حقيقي.
+              «كريم» مساعد <span dir="ltr">{COMPANY_NAME}</span> لشرح السياسات بالمصري والفصحى والإنجليزي.
+              يقدر يشرح السياسات، لكن ما يقدرش يتابع أوردرات أو ينفّذ استرداد أو يوصّلك بالدعم من هنا.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -55,7 +55,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartChat, onNavigate }) => {
                 src="/hero-support.svg"
                 width={800}
                 height={600}
-                alt="رسم توضيحي لشات دعم خيالي وسياسات تجريبية"
+                alt="رسم توضيحي لمحادثة عن سياسات الخدمة"
                 className="rounded-3xl shadow-2xl border-4 border-white object-cover h-[400px] w-full bg-orange-50"
               />
               <div className="absolute -bottom-6 -right-6 bg-white p-4 rounded-2xl shadow-xl flex items-center gap-4">
@@ -63,8 +63,8 @@ export const Hero: React.FC<HeroProps> = ({ onStartChat, onNavigate }) => {
                   <Icon name="check" className="w-6 h-6" />
                 </div>
                 <div>
-                  <p className="text-xs text-gray-500 font-bold">نوع التجربة</p>
-                  <p className="text-xl font-bold text-gray-800">ديمو محلي</p>
+                  <p className="text-xs text-gray-500 font-bold">لغات الرد</p>
+                  <p className="text-xl font-bold text-gray-800">عربي · English</p>
                 </div>
               </div>
             </div>

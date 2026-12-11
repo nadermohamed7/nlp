@@ -46,7 +46,7 @@ export const ChatComposer: React.FC<{
           value={inputValue}
           onChange={event => setInputValue(event.target.value)}
           placeholder={replyLanguage === 'en' ? 'Type your question…' : 'اكتب رسالتك هنا...'}
-          aria-label="سؤالك عن سياسات الديمو"
+          aria-label="سؤالك عن سياسات الخدمة"
           maxLength={2000}
           dir={textDir}
           className="flex-1 bg-transparent border-none focus:ring-0 text-gray-700 placeholder-gray-400 h-10 px-2 text-start"

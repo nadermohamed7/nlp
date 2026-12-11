@@ -1,5 +1,5 @@
 {
-  "name": "devX support hub",
-  "description": "مشروع أكاديمي محلي لشرح سياسات شركة devX support hub الخيالية، من غير خدمات مالية أو دعم فعلي.",
+  "name": "مساعد السياسات",
+  "description": "مساعد لشرح سياسات الخدمة والطلبات والتوصيل والدفع.",
   "requestFramePermissions": []
 }

@@ -1,5 +1,6 @@
-export const DEMO_COMPANY_NAME = 'devX support hub';
-export const DEMO_NOTICE =
-  'ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.';
+import { company_name } from '../data/sft/policies_frozen.json';
+
+// The frozen policy source is the single source of truth for the company name.
+export const COMPANY_NAME = company_name;
 export const CHAT_GREETING =
-  'أهلاً! أنا كريم، مساعد devX support hub التجريبي. أقدر أشرح السياسات الوهمية المكتوبة؛ معنديش بيانات أوردرات فعلية أو دعم حقيقي.';
+  `أهلاً! أنا كريم، مساعد ${COMPANY_NAME}. أقدر أشرح السياسات، لكن مقدرش أتابع أو أغيّر طلب، أنفذ استرداد، أو أوصّلك بالدعم من هنا.`;

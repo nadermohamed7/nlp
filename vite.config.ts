@@ -8,6 +8,10 @@ export default defineConfig(() => {
         port: 3000,
         host: 'localhost',
         strictPort: true,
+        allowedHosts: ['.e2b.app'],
+        // Only the Vite server talks to the local backend. The browser uses
+        // same-origin /api URLs, including in a remote live preview.
+        proxy: { '/api': 'http://127.0.0.1:8000' },
       },
       plugins: [react()],
       resolve: {

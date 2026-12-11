@@ -1,6 +1,6 @@
 import React from 'react';
 import { Icon } from './Icon';
-import { DEMO_COMPANY_NAME } from '../constants/demo';
+import { COMPANY_NAME } from '../constants/demo';
 
 export const ChatHeader: React.FC<{
   onClose: () => void;
@@ -16,10 +16,10 @@ export const ChatHeader: React.FC<{
         <Icon name="robot" className="w-5 h-5" />
       </div>
       <div>
-        <h1 className="font-bold text-lg leading-tight">كريم · <span dir="ltr">{DEMO_COMPANY_NAME}</span></h1>
+        <h1 className="font-bold text-lg leading-tight">كريم · <span dir="ltr">{COMPANY_NAME}</span></h1>
         <p className="text-orange-100 text-xs flex items-center gap-1.5">
           <span className="w-2 h-2 bg-orange-100 rounded-full" />
-          {subtitle ?? 'مساعد سياسات تجريبي محلي'}
+          {subtitle ?? 'مساعد السياسات'}
         </p>
         {onReset && <button onClick={onReset} aria-label="محادثة جديدة" className="text-xs underline text-orange-100 hover:text-white">محادثة جديدة</button>}
       </div>

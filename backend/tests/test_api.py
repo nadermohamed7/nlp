@@ -100,7 +100,7 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(body["sources"][0]["source"]["evidence_type"], "mock_demo_policy")
             self.assertTrue(body["mock"])
             self.assertEqual(body["data_kind"], "fictional_demo")
-            self.assertTrue(body["answer"].startswith(runtime.corpus.disclaimer))
+            self.assertNotIn(runtime.corpus.disclaimer, body["answer"])
             self.assertEqual(body["notice"], runtime.corpus.disclaimer)
 
     def test_unsupported_question_abstains(self):
@@ -110,7 +110,8 @@ class ApiTests(unittest.TestCase):
             self.assertTrue(body["abstained"])
             self.assertEqual(body["retrieved_ids"], [])
             self.assertEqual(body["language"], "en")
-            self.assertIn(body["notice"], body["answer"])
+            self.assertTrue(body["notice"])
+            self.assertNotIn(body["notice"], body["answer"])
 
     def test_invalid_requests_have_clear_422_and_fictional_notice(self):
         app, _, _ = self.setup_api()
@@ -255,7 +256,7 @@ class ApiTests(unittest.TestCase):
             msa = client.post("/api/chat", json={
                 "question": "Where is my order 654?", "reply_language": "ar-MSA"}).json()
             self.assertEqual(msa["language"], "ar-MSA")
-            self.assertIn("لا أملك", msa["answer"])
+            self.assertIn("لا يملك", msa["answer"])
             invalid = client.post("/api/chat", json={
                 "question": "التوصيل بكام؟", "reply_language": "fr"})
             self.assertEqual(invalid.status_code, 422)

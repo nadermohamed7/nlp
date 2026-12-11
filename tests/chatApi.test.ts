@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { ChatApiError, CHAT_API_URL, chatErrorMessage, guessLanguage, isChatReply, sendChatQuestion } from '../services/chatApi.ts';
+import { sourceLabel } from '../services/sourceLabels.ts';
 
 const notice = 'ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية.';
 const fixture = (overrides = {}) => ({
-  answer: `${notice}\nالتوصيل 20 جنيه.`, abstained: false, reason: 'approved_facts_only',
+  answer: 'التوصيل 20 جنيه.', abstained: false, reason: 'approved_facts_only',
   sources: [{ id: 'demo-kb-004', source: { evidence_type: 'mock_demo_policy', section: 'demo-kb-004' } }],
   retrieved_ids: ['demo-kb-004'], fact_ids: ['fact-delivery-fee'],
   status: 'answered', partial: false, missing: [],
@@ -13,8 +14,15 @@ const fixture = (overrides = {}) => ({
   company_name: 'devX support hub', notice, ...overrides,
 });
 const abstention = (overrides = {}) => fixture({
-  answer: `${notice}\nمفيش معلومة كافية.`, abstained: true, reason: 'unsupported_by_demo_policies',
+  answer: 'مفيش معلومة كافية.', abstained: true, reason: 'unsupported_by_demo_policies',
   sources: [], retrieved_ids: [], fact_ids: [], status: 'unsupported', ...overrides,
+});
+
+test('the browser uses a same-origin API and friendly source labels', () => {
+  assert.equal(CHAT_API_URL, '/api/chat');
+  assert.equal(sourceLabel('demo-kb-004', 'en', 0), 'Policy 4');
+  assert.equal(sourceLabel('demo-kb-007', 'ar-EG', 1), 'السياسة 7');
+  assert.equal(sourceLabel('unexpected-id', 'en', 2), 'Reference 3');
 });
 
 test('smalltalk is a successful source-free reply with a strict contract', () => {
@@ -57,7 +65,7 @@ test('explicit reply language is forwarded to the API', async t => {
   t.mock.method(globalThis, 'fetch', async (_url, options) => {
     assert.deepEqual(JSON.parse(options.body), { question: 'How much?', reply_language: 'ar-MSA' });
     return new Response(JSON.stringify(fixture({
-      answer: `${notice}\nرسوم التوصيل 20 جنيهاً.`, language: 'ar-MSA', dir: 'rtl',
+      answer: 'رسوم التوصيل 20 جنيهاً.', language: 'ar-MSA', dir: 'rtl',
     })));
   });
   const reply = await sendChatQuestion('How much?', { replyLanguage: 'ar-MSA' });
@@ -65,9 +73,9 @@ test('explicit reply language is forwarded to the API', async t => {
   assert.equal(reply.dir, 'rtl');
 });
 
-test('English answers must be LTR and carry the English notice', async t => {
+test('English answers are LTR and retain separate provenance metadata', async t => {
   const english = fixture({
-    answer: 'Fictional demo for devX support hub; not a real company.\nDelivery is 20 EGP.',
+    answer: 'Delivery is 20 EGP.',
     notice: 'Fictional demo for devX support hub; not a real company.',
     language: 'en', detected_language: 'en', dir: 'ltr',
   });
@@ -109,7 +117,7 @@ test('422 and 500 are explicit typed failures with understandable messages', asy
 
 test('malformed JSON and unsafe or incomplete response shapes are rejected', async t => {
   const bodies = ['not JSON', JSON.stringify({}), JSON.stringify(fixture({ mock: false })),
-    JSON.stringify(fixture({ answer: '' })), JSON.stringify(fixture({ notice: 'missing notice in answer' })),
+    JSON.stringify(fixture({ answer: '' })), JSON.stringify(fixture({ notice: '' })),
     JSON.stringify(fixture({ sources: [] })), JSON.stringify(fixture({ retrieved_ids: [] })),
     JSON.stringify(fixture({ language: 'fr' })), JSON.stringify(fixture({ language: 'en', dir: 'rtl' })),
     JSON.stringify(fixture({ status: 'answered', partial: true })), JSON.stringify(fixture({ status: 'bogus' })),
@@ -126,9 +134,9 @@ test('malformed JSON and unsafe or incomplete response shapes are rejected', asy
 test('network failures terminate with a recoverable message in the requested language', async t => {
   t.mock.method(globalThis, 'fetch', async () => { throw new TypeError('connection refused'); });
   await assert.rejects(sendChatQuestion('سؤال'), error => error instanceof ChatApiError
-    && error.kind === 'network' && chatErrorMessage(error).includes('FastAPI'));
-  assert.match(chatErrorMessage(new ChatApiError('network'), 'en'), /FastAPI/);
-  assert.match(chatErrorMessage(new ChatApiError('network'), 'en'), /local service/);
+    && error.kind === 'network' && chatErrorMessage(error).includes('خدمة'));
+  assert.match(chatErrorMessage(new ChatApiError('network'), 'en'), /cannot reach the service/i);
+  assert.doesNotMatch(chatErrorMessage(new ChatApiError('network'), 'en'), /127\.0\.0\.1|localhost/);
 });
 
 test('timeout aborts the request rather than waiting forever', async t => {
@@ -149,6 +157,7 @@ test('invalid local input never makes a fetch request', async t => {
 test('client language guess mirrors the documented fallback for errors', () => {
   assert.equal(guessLanguage('How much is delivery?'), 'en');
   assert.equal(guessLanguage('ما هي رسوم التوصيل وكم تستغرق؟'), 'ar-MSA');
+  assert.equal(guessLanguage('ما تكلفة الإرجاع؟'), 'ar-MSA');
   assert.equal(guessLanguage('التوصيل بكام؟'), 'ar-EG');
   assert.equal(guessLanguage('delivery بكام؟'), 'ar-EG');
 });
