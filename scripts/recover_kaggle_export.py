@@ -144,6 +144,13 @@ def main():
             raise ValueError('Choose submission or download, not both.')
         fetch_export(user, args.export_version)
         return
+    if args.submit:
+        # Check before fetching 240 MB of weights: never duplicate active or
+        # already successful exports during a handoff or a workflow restart.
+        code, status = kaggle('kernels', 'status', user + '/policy-sft-export-recovery', check=False)
+        if code == 0 and any(word in status.upper() for word in ('RUNNING', 'QUEUED', 'COMPLETE')):
+            print('Export is active or complete; monitor/download it instead of submitting again.')
+            return
     folder = OUT / 'recovery_adapter'
     source = OUT / 'kareem_out/lora_adapter'
     fetch_adapter(source)
@@ -173,11 +180,6 @@ def main():
         'kernel_sources': [], 'competition_sources': []})
     print('Prepared export only. Adapter SHA-256:', adapter_hash, flush=True)
     if args.submit:
-        # Avoid overwriting/restarting an already active recovery job.
-        code, status = kaggle('kernels', 'status', user + '/policy-sft-export-recovery', check=False)
-        if code == 0 and any(word in status.upper() for word in ('RUNNING', 'QUEUED')):
-            print('Export job is already active; monitor it instead of submitting again.')
-            return
         publish_dataset(user, 'kareem-trained-adapter', folder)
         _, output = kaggle('kernels', 'push', '-p', str(package))
         print(output, flush=True)

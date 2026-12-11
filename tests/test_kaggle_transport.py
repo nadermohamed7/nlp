@@ -175,6 +175,20 @@ class TransportTests(unittest.TestCase):
         self.assertIn('EXPECTED_ADAPTER_SHA256', code)
         self.assertIn('shutil.copyfile(exports[0], destination)', code)
 
+    def test_handoff_does_not_resubmit_active_or_completed_export(self):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        spec = importlib.util.spec_from_file_location('recover', ROOT / 'scripts/recover_kaggle_export.py')
+        recovery = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(recovery)
+        for status in ('RUNNING', 'QUEUED', 'COMPLETE'):
+            with self.subTest(status=status), mock.patch.object(recovery, 'authenticated'), \
+                 mock.patch.dict(os.environ, {'KAGGLE_USERNAME': 'nadermohamed11'}), \
+                 mock.patch.object(recovery, 'kaggle', return_value=(0, 'KernelWorkerStatus.' + status)), \
+                 mock.patch.object(recovery, 'fetch_adapter') as fetch, \
+                 mock.patch.object(sys, 'argv', ['recover', '--submit']), contextlib.redirect_stdout(io.StringIO()):
+                recovery.main()
+                fetch.assert_not_called()
+
 
 if __name__ == '__main__':
     unittest.main()
