@@ -4,10 +4,11 @@ import { ChatHeader } from './ChatHeader';
 import { ChatMessage, TypingIndicator } from './ChatMessage';
 import { ChatComposer } from './ChatComposer';
 import { Icon } from './Icon';
+import { COMPANY_NAME } from '../constants/demo';
 
 export const ChatWidget: React.FC<{ isOpen: boolean; setIsOpen: (value: boolean) => void }> = ({ isOpen, setIsOpen }) => {
   const {
-    messages, inputValue, setInputValue, isLoading, notice, noticeLanguage,
+    messages, inputValue, setInputValue, isLoading,
     replyLanguage, setReplyLanguage, handleSendMessage, resetConversation,
   } = useTextChat();
   const messagesEndRef = useRef<HTMLDivElement>(null);
@@ -21,7 +22,7 @@ export const ChatWidget: React.FC<{ isOpen: boolean; setIsOpen: (value: boolean)
     <>
       {!isOpen && (
         <button
-          aria-label="افتح شات devX support hub"
+          aria-label={`افتح شات ${COMPANY_NAME}`}
           onClick={() => setIsOpen(true)}
           className="fixed bottom-6 right-6 w-16 h-16 bg-[#FF5A00] text-white rounded-full shadow-2xl shadow-orange-500/50 flex items-center justify-center cursor-pointer hover:scale-110 transition-transform duration-300 z-50 group"
         >
@@ -37,7 +38,7 @@ export const ChatWidget: React.FC<{ isOpen: boolean; setIsOpen: (value: boolean)
         />
 
         <div
-          role="dialog" aria-label="شات devX support hub" aria-hidden={!isOpen} inert={!isOpen}
+          role="dialog" aria-label={`شات ${COMPANY_NAME}`} aria-hidden={!isOpen} inert={!isOpen}
           className={`bg-white w-full sm:w-[420px] h-[80vh] sm:h-[640px] rounded-t-3xl sm:rounded-3xl shadow-2xl flex flex-col pointer-events-auto transform transition-transform duration-300 border border-gray-100 ${isOpen ? 'translate-y-0' : 'translate-y-[110%]'}`}
         >
           <ChatHeader
@@ -45,13 +46,9 @@ export const ChatWidget: React.FC<{ isOpen: boolean; setIsOpen: (value: boolean)
             onClose={() => setIsOpen(false)}
             closeLabel="إغلاق الشات"
             icon="xmark"
-            subtitle="شات تجريبي محلي"
+            subtitle="مساعد السياسات"
             rounded="top-3xl"
           />
-
-          <p role="note" lang={noticeLanguage} dir={noticeLanguage === 'en' ? 'ltr' : 'rtl'} className="shrink-0 text-start px-4 py-2 text-xs leading-relaxed text-orange-900 bg-orange-50 border-b border-orange-100">
-            {notice}
-          </p>
 
           <div role="log" aria-label="رسائل الشات" aria-live="polite" aria-busy={isLoading}
                className="flex-1 min-h-0 overflow-y-auto p-4 space-y-4 bg-gray-50 scroll-smooth">

@@ -1,27 +1,28 @@
 import React from 'react';
 import { Icon } from './Icon';
 import type { Language, Message, MessageStatus } from '../types';
+import { sourceLabel } from '../services/sourceLabels';
 
 const STATUS_LABELS: Record<Language, Partial<Record<MessageStatus, string>>> = {
   'ar-EG': {
     partial: 'إجابة جزئية — جاوبت الجزء المتاح فقط',
     clarification: 'محتاج توضيح',
-    unsupported: 'مفيش معلومة موثقة كافية في سياسات الديمو',
-    unavailable: 'الخدمة المحلية غير متاحة — شغّل FastAPI وOllama وجرّب تاني',
+    unsupported: 'مفيش معلومة موثقة كفاية',
+    unavailable: 'الخدمة غير متاحة دلوقتي — جرّب تاني',
     error: 'تعذر إرسال السؤال — تقدر تجرب تاني',
   },
   'ar-MSA': {
     partial: 'إجابة جزئية — تمت الإجابة عن الجزء المتاح فقط',
     clarification: 'أحتاج توضيحاً',
-    unsupported: 'لا توجد معلومات موثقة كافية في سياسات العرض التجريبي',
-    unavailable: 'الخدمة المحلية غير متاحة — شغّل FastAPI وOllama ثم أعد المحاولة',
+    unsupported: 'لا توجد معلومات موثقة كافية',
+    unavailable: 'الخدمة غير متاحة الآن — أعد المحاولة',
     error: 'تعذر إرسال السؤال — يمكنك المحاولة مرة أخرى',
   },
   en: {
     partial: 'Partial answer — only the covered part was answered',
     clarification: 'Clarification needed',
-    unsupported: 'Not enough approved demo information',
-    unavailable: 'Local service unavailable — start FastAPI and Ollama, then retry',
+    unsupported: 'Not enough verified information',
+    unavailable: 'Service unavailable — please try again',
     error: 'Could not send the question — please try again',
   },
 };
@@ -54,17 +55,11 @@ export const SourceList: React.FC<{ sources?: Message['sources']; language?: Lan
         {title} ({sources.length})
       </summary>
       <ul className="space-y-1 px-3 pb-3">
-        {sources.map(source => {
-          const section = typeof source.source.section === 'string' ? source.source.section : null;
-          const kind = typeof source.source.evidence_type === 'string' ? source.source.evidence_type : null;
-          return (
-            <li key={source.id} className="break-words text-gray-600">
-              <span className="font-mono" dir="ltr">{source.id}</span>
-              {section && <span> · {section}</span>}
-              {kind && <span className="text-gray-400"> · {kind}</span>}
-            </li>
-          );
-        })}
+        {sources.map((source, index) => (
+          <li key={source.id} className="break-words text-gray-600">
+            {sourceLabel(source.id, language, index)}
+          </li>
+        ))}
       </ul>
     </details>
   );

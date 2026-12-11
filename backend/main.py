@@ -20,7 +20,7 @@ MAX_QUESTION_LENGTH = 2000
 Language = Literal["ar-EG", "ar-MSA", "en"]
 ReplyLanguage = Literal["auto", "ar-EG", "ar-MSA", "en"]
 Status = Literal["smalltalk", "answered", "partial", "clarification", "unsupported", "unavailable"]
-DEMO_NOTICE = "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+DEMO_NOTICE = "عرض خيالي غير مرتبط بشركة حقيقية؛ لا توجد مدفوعات أو خدمة دعم فعلية."
 
 
 class ContextTurn(BaseModel):

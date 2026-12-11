@@ -3,7 +3,7 @@ import { StatItem } from '../types';
 import { Icon, IconName } from './Icon';
 
 const stats: StatItem[] = [
-  { count: '10', label: 'سياسات ديمو معتمدة', icon: 'check-double' },
+  { count: '10', label: 'سياسات معتمدة', icon: 'check-double' },
   { count: '32', label: 'حقيقة ذرية قابلة للاستشهاد', icon: 'shield' },
   { count: '3', label: 'لغات رد: مصري وفصحى وإنجليزي', icon: 'globe' },
 ];

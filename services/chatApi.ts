@@ -1,6 +1,7 @@
 import type { Direction, Language, ReplyLanguage } from '../types';
 
-export const CHAT_API_URL = 'http://127.0.0.1:8000/api/chat';
+// Same-origin in the browser; the development server proxies /api to FastAPI.
+export const CHAT_API_URL = '/api/chat';
 
 export interface ChatSource {
   id: string;
@@ -55,7 +56,7 @@ const text = (value: unknown): value is string => typeof value === 'string' && v
 export function isChatReply(value: unknown): value is ChatReply {
   if (!record(value) || !text(value.answer) || typeof value.abstained !== 'boolean' || !text(value.reason)
       || !text(value.company_name) || !text(value.notice) || value.mock !== true
-      || value.data_kind !== 'fictional_demo' || !value.answer.includes(value.notice)
+      || value.data_kind !== 'fictional_demo'
       || !Array.isArray(value.sources) || !Array.isArray(value.retrieved_ids)
       || !Array.isArray(value.fact_ids) || !Array.isArray(value.missing)
       || typeof value.partial !== 'boolean' || typeof value.detected_language !== 'string'
@@ -85,7 +86,7 @@ export function guessLanguage(question: string): Language {
   const arabic = /[\u0600-\u06FF]/.test(question);
   if (!arabic && /[A-Za-z]/.test(question)) return 'en';
   if (!arabic) return 'ar-EG';
-  const msa = question.match(/هل\s|كيف\s|متى\s|أين\s|ما هي|ما هو|يرجى|أرغب|أود|يمكنني|هذه|هذا|التي|الذي|بشأن|وفقاً|بالإضافة|ينبغي/g);
+  const msa = question.match(/هل\s|كيف\s|متى\s|أين\s|ما هي|ما هو|ما تكلفة|كم تكلفة|يرجى|أرغب|أود|يمكنني|هذه|هذا|التي|الذي|بشأن|وفقاً|بالإضافة|ينبغي/g);
   return (msa?.length ?? 0) >= 1 ? 'ar-MSA' : 'ar-EG';
 }
 
@@ -122,24 +123,24 @@ export async function sendChatQuestion(
 const ERRORS: Record<Language, Record<ErrorKind, string>> = {
   'ar-EG': {
     validation: 'اكتب سؤال من 1 لـ2000 حرف، مش مسافات بس، وجرب تاني.',
-    timeout: 'الرد اتأخر. اتأكد إن FastAPI وOllama شغالين محلياً وجرب تاني.',
-    invalid_response: 'الخدمة المحلية رجعت رد غير متوقع. جرّب تاني أو راجع تشغيل الـAPI.',
-    server: 'حصل خطأ في الخدمة المحلية. جرّب تاني بعد شوية.',
-    network: 'مش قادر أوصل للخدمة المحلية. اتأكد إن FastAPI شغال على 127.0.0.1:8000 وإن Ollama شغال، وجرب تاني.',
+    timeout: 'الرد اتأخر. جرّب تاني بعد شوية.',
+    invalid_response: 'الخدمة رجعت رد غير متوقع. جرّب تاني.',
+    server: 'حصل خطأ في الخدمة. جرّب تاني بعد شوية.',
+    network: 'مش قادر أوصل للخدمة دلوقتي. جرّب تاني بعد شوية.',
   },
   'ar-MSA': {
     validation: 'اكتب سؤالاً من 1 إلى 2000 حرف، وليس مسافات فقط، ثم أعد المحاولة.',
-    timeout: 'تأخر الرد. تأكد من تشغيل FastAPI وOllama محلياً ثم أعد المحاولة.',
-    invalid_response: 'أعادت الخدمة المحلية رداً غير متوقع. أعد المحاولة أو راجع تشغيل الـAPI.',
-    server: 'حدث خطأ في الخدمة المحلية. أعد المحاولة بعد قليل.',
-    network: 'لا أستطيع الوصول إلى الخدمة المحلية. تأكد من تشغيل FastAPI على 127.0.0.1:8000 وOllama ثم أعد المحاولة.',
+    timeout: 'تأخر الرد. أعد المحاولة بعد قليل.',
+    invalid_response: 'أعادت الخدمة رداً غير متوقع. أعد المحاولة.',
+    server: 'حدث خطأ في الخدمة. أعد المحاولة بعد قليل.',
+    network: 'لا أستطيع الوصول إلى الخدمة الآن. أعد المحاولة بعد قليل.',
   },
   en: {
     validation: 'Write a question of 1–2000 characters that is not only whitespace, then try again.',
-    timeout: 'The reply took too long. Make sure FastAPI and Ollama are running locally, then try again.',
-    invalid_response: 'The local service returned an unexpected response. Try again or check the API.',
-    server: 'The local service returned an error. Try again in a moment.',
-    network: 'I cannot reach the local service. Make sure FastAPI is running on 127.0.0.1:8000 and Ollama is running, then try again.',
+    timeout: 'The reply took too long. Please try again.',
+    invalid_response: 'The service returned an unexpected response. Please try again.',
+    server: 'The service returned an error. Please try again in a moment.',
+    network: 'I cannot reach the service right now. Please try again in a moment.',
   },
 };
 

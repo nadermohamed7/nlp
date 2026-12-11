@@ -2,6 +2,7 @@
 import argparse
 import base64
 import functools
+import http.client
 import http.server
 import json
 import os
@@ -14,13 +15,45 @@ import threading
 import time
 from urllib.parse import urlsplit
 from urllib.request import urlopen
-import websocket
 
 ROOT=Path(__file__).resolve().parents[2]
 REPORT=ROOT/'backend/reports/revision_browser_verified.json'
 
+
+class PreviewHandler(http.server.SimpleHTTPRequestHandler):
+    """Serve built assets and proxy only the chat endpoint to local FastAPI."""
+    backend_port = 8000
+
+    def do_POST(self):
+        if self.path != '/api/chat':
+            self.send_error(404)
+            return
+        try:
+            length = int(self.headers.get('Content-Length', '0'))
+            if not 0 <= length <= 1_000_000:
+                self.send_error(413)
+                return
+            body = self.rfile.read(length)
+            connection = http.client.HTTPConnection('127.0.0.1', self.backend_port, timeout=185)
+            try:
+                connection.request('POST', '/api/chat', body,
+                                   {'Content-Type': self.headers.get('Content-Type', 'application/json')})
+                upstream = connection.getresponse()
+                data = upstream.read()
+                self.send_response(upstream.status)
+                self.send_header('Content-Type', upstream.getheader('Content-Type', 'application/json'))
+                self.send_header('Content-Length', str(len(data)))
+                self.end_headers()
+                self.wfile.write(data)
+            finally:
+                connection.close()
+        except (OSError, ValueError, http.client.HTTPException):
+            self.send_error(502, 'Local API unavailable')
+
+
 class CDP:
     def __init__(self,url):
+        import websocket
         self.ws=websocket.create_connection(url,timeout=40,origin='http://localhost:9222')
         self.number=0;self.blocked=[];self.requests=[];self.errors=[];self.api_mode='fail';self.held=[]
     def call(self,method,params=None):
@@ -73,7 +106,7 @@ def main():
     if REPORT.exists():raise RuntimeError('Report exists')
     if not all(free(p) for p in (3000,8000,9222)):raise RuntimeError('Test ports already owned; refusing to stop existing services')
     profile=tempfile.mkdtemp(prefix='edge-offline-',dir=ROOT)
-    httpd=http.server.ThreadingHTTPServer(('127.0.0.1',3000),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(ROOT/'dist')))
+    httpd=http.server.ThreadingHTTPServer(('127.0.0.1',3000),functools.partial(PreviewHandler,directory=str(ROOT/'dist')))
     threading.Thread(target=httpd.serve_forever,daemon=True).start()
     log=(REPORT.parent/(REPORT.stem+'_services.log')).open('w',encoding='utf-8')
     edge=subprocess.Popen([r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe','--headless=new','--edge-skip-compat-layer-relaunch','--no-sandbox','--disable-gpu','--no-first-run','--disable-background-networking','--disable-component-update','--disable-sync','--no-default-browser-check','--remote-debugging-port=9222','--remote-allow-origins=*','--window-size=1440,1000','--proxy-server=http://127.0.0.1:9','--proxy-bypass-list=localhost;127.0.0.1;[::1]',f'--user-data-dir={profile}','about:blank'],stdout=log,stderr=log,creationflags=subprocess.CREATE_NO_WINDOW)
@@ -93,10 +126,10 @@ def main():
         c.js("fetch('https://example.com/offline-canary').catch(()=>null)")
         report['assets']['external_canary_blocked']=any('offline-canary' in u for u in c.blocked)
         report['assets']['no_api_running']=free(8000)
-        report['compact_footer_only']=c.js("!document.querySelector('footer .grid') && document.querySelector('footer').innerText.includes('أكاديمية')")
+        report['compact_footer_only']=c.js("!document.querySelector('footer .grid') && document.querySelector('footer').innerText.includes('المساعد يشرح السياسات')")
         # Verify both surfaces load and show connection errors with no API process.
         for surface in ('widget','page'):
-            c.js("document.querySelector('[aria-label=\"افتح شات devX support hub\"]').click()" if surface=='widget' else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
+            c.js("document.querySelector('button[aria-label^=\"افتح شات \"]').click()" if surface=='widget' else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
             selector='[role=dialog]' if surface=='widget' else 'section'
             c.until(f"!!document.querySelector('{selector} input')")
             c.js(f"window.surface=document.querySelector('{selector}');true")
@@ -116,7 +149,7 @@ def main():
         report['api_health']=health
         for row in report['surfaces']:
             surface=row['surface']
-            c.js("document.querySelector('[aria-label=\"افتح شات devX support hub\"]').click()" if surface=='widget' else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
+            c.js("document.querySelector('button[aria-label^=\"افتح شات \"]').click()" if surface=='widget' else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
             selector='[role=dialog]' if surface=='widget' else 'section'
             c.js(f"window.surface=document.querySelector('{selector}');true")
             c.api_mode='normal'
@@ -137,8 +170,10 @@ def main():
             row['duplicate_submit_posts']=sum('/api/chat' in r['url'] and r['method']=='POST' for r in c.requests)-count
             row['english_answer']=c.js("surface.innerText.includes('20 EGP') && !!surface.querySelector('[role=log] [dir=ltr] details')")
             c.js("[...surface.querySelectorAll('details')].at(-1).open=true")
-            row['notice_english_direction']=c.js("surface.querySelector('[role=note]').dir==='ltr'")
+            row['no_repeated_notice']=c.js("!surface.querySelector('[role=note]') && !surface.innerText.includes('Fictional demo')")
             row['sources']=c.js("[...surface.querySelectorAll('details')].at(-1).innerText")
+            submit(c,'what is the return cost?','en');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
+            row['return_cost_clarified']=c.js("(()=>{let t=surface.querySelector('[role=log]').lastElementChild.previousElementSibling.querySelector('.whitespace-pre-wrap').innerText;return t.includes('return fee') && t.includes('refunded') && !/\\d/.test(t)})()")
             c.screenshot(f'revision_{surface}_english.png')
             for language,question,fragment in [('ar-MSA','ما هي رسوم التوصيل؟','20'),('auto','delivery بكام؟','20 جنيه')]:
                 submit(c,question,language);c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
@@ -148,7 +183,7 @@ def main():
             submit(c,'طب وبياخد وقت قد إيه؟','auto');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
             row['context_survives_thanks']=c.js("surface.querySelector('[role=log]').lastElementChild.previousElementSibling.innerText.includes('30') && surface.querySelector('[role=log]').lastElementChild.previousElementSibling.innerText.includes('60')")
             submit(c,'Where is my order 998?','en');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
-            row['unsupported_visible']=c.js("surface.innerText.includes('Not enough approved demo information')")
+            row['unsupported_visible']=c.js("surface.innerText.includes('Not enough verified information')")
             c.api_mode='fail';submit(c,'Delivery fee?','en');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
             row['transport_error_visible']=c.js("surface.innerText.includes('Could not send the question')")
             c.api_mode='normal';submit(c,'Delivery fee?','en');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
@@ -178,10 +213,10 @@ def main():
             time.sleep(.1)
         for row in report['surfaces']:
             widget=row['surface']=='widget'
-            c.js("document.querySelector('[aria-label=\"افتح شات devX support hub\"]').click()" if widget else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
+            c.js("document.querySelector('button[aria-label^=\"افتح شات \"]').click()" if widget else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
             c.js("window.surface=document.querySelector('"+('[role=dialog]' if widget else 'section')+"');true")
             submit(c,'What is the delivery fee?','en');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
-            row['embedding_outage_visible']=c.js("surface.querySelector('[role=log]').lastElementChild.previousElementSibling.innerText.includes('Local service unavailable')")
+            row['embedding_outage_visible']=c.js("surface.querySelector('[role=log]').lastElementChild.previousElementSibling.innerText.includes('Service unavailable')")
             row['embedding_outage_input_reenabled']=c.js("!surface.querySelector('input').disabled")
             submit(c,'Hello!','auto');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
             row['smalltalk_during_embedding_outage']=c.js("surface.querySelector('[role=log]').lastElementChild.previousElementSibling.innerText.includes(\"I'm Kareem\")")
@@ -196,13 +231,13 @@ def main():
             time.sleep(.1)
         for row in report['surfaces']:
             widget=row['surface']=='widget'
-            c.js("document.querySelector('[aria-label=\"افتح شات devX support hub\"]').click()" if widget else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
+            c.js("document.querySelector('button[aria-label^=\"افتح شات \"]').click()" if widget else "[...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")
             c.js("window.surface=document.querySelector('"+('[role=dialog]' if widget else 'section')+"');true")
             submit(c,'What is the delivery fee?','en');c.until("surface.querySelector('[role=log]').getAttribute('aria-busy')==='false'")
             row['embedding_outage_recovered']=c.js("surface.querySelector('[role=log]').lastElementChild.previousElementSibling.innerText.includes('20 EGP')")
             c.js("document.querySelector('[aria-label=\"إغلاق الشات\"]').click()" if widget else "document.querySelector('[aria-label=\"العودة للرئيسية\"]').click()")
         c.call('Emulation.setDeviceMetricsOverride' ,{'width':390,'height':844,'deviceScaleFactor':1,'mobile':True})
-        c.js("document.querySelector('[aria-label=\"افتح شات devX support hub\"]').click()")
+        c.js("document.querySelector('button[aria-label^=\"افتح شات \"]').click()")
         c.screenshot('revision_widget_mobile.png')
         report['mobile_widget_no_horizontal_overflow']=c.js("document.documentElement.scrollWidth<=innerWidth")
         c.js("document.querySelector('[aria-label=\"إغلاق الشات\"]').click(); [...document.querySelectorAll('button')].find(b=>b.textContent.includes('افتح صفحة المحادثة')).click()")

@@ -253,15 +253,15 @@ class RagTests(unittest.TestCase):
         del data["data_kind"]
         self.assertEqual(load_corpus(self.write_json("fake_real", data)).passages, [])
 
-    def test_all_mock_answers_include_fictional_notice(self):
+    def test_mock_provenance_is_retained_without_prefixing_customer_answer(self):
         corpus = load_corpus(Config().kb_path)
         config = replace(self.config, provider="disabled")
         result = answer("سؤال", Retriever(corpus, config, FakeOllama()), config, FakeOllama())
         self.assertTrue(result["mock"])
-        self.assertIn(corpus.disclaimer, result["answer"])
-        self.assertIn(corpus.company_name, result["answer"])
-        self.assertIn("خيال", result["answer"])
-        self.assertIn("مش شركة حقيقية", result["answer"])
+        self.assertEqual(result["data_kind"], "fictional_demo")
+        self.assertEqual(result["company_name"], corpus.company_name)
+        self.assertEqual(result["notice"], corpus.disclaimer)
+        self.assertNotIn(corpus.disclaimer, result["answer"])
 
     def test_real_talabat_question_declined_in_demo(self):
         corpus = load_corpus(Config().kb_path)
@@ -297,7 +297,7 @@ class RagTests(unittest.TestCase):
         self.assertEqual(result["sources"], [])
         self.assertNotIn(corpus.passages[2].text, result["answer"])
 
-    def test_mock_supported_answer_uses_approved_facts_and_disclaimer(self):
+    def test_mock_supported_answer_uses_approved_facts_and_provenance(self):
         corpus = load_corpus(Config().kb_path)
         model = FakeOllama('{"answerable": true, "selected_ids": ["demo-kb-001"]}')
         config = replace(self.config, provider="ollama")
@@ -310,7 +310,9 @@ class RagTests(unittest.TestCase):
         result = answer("الدعم منين؟", Retrieved(), config, model)
         self.assertFalse(result["abstained"])
         self.assertEqual(result["reason"], "approved_facts_only")
-        self.assertTrue(result["answer"].startswith(corpus.disclaimer))
+        self.assertEqual(result["notice"], corpus.disclaimer)
+        self.assertNotIn(corpus.disclaimer, result["answer"])
+        self.assertIn("مش شغال", result["answer"])
         self.assertFalse(any(c[0] == "chat" for c in model.calls))
 
     def test_adapter_rejects_nonfinite_vectors_and_incomplete_chat(self):
@@ -452,13 +454,13 @@ class RagTests(unittest.TestCase):
         arabic = answer("Where is my order 654?", self.NoCandidates(corpus), self.config, None,
                         reply_language="ar-MSA", catalog=catalog)
         self.assertEqual(arabic["language"], "ar-MSA")
-        self.assertIn("لا أملك", arabic["answer"])
+        self.assertIn("لا يملك", arabic["answer"])
         english = answer("مكان المندوب دلوقتي؟", self.NoCandidates(corpus), self.config, None,
                          reply_language="en", catalog=catalog)
         self.assertEqual(english["language"], "en")
         self.assertEqual(english["dir"], "ltr")
         self.assertIsNone(__import__("re").search(r"[\u0600-\u06FF]", english["answer"]))
-        self.assertIn("no access to real orders", english["answer"])
+        self.assertIn("cannot access orders", english["answer"])
 
     def test_every_returned_source_is_an_approved_passage(self):
         corpus, catalog = self.demo()
@@ -485,7 +487,8 @@ class RagTests(unittest.TestCase):
         self.assertIn("\u2066devX Plus\u2069", result["answer"])
         english = answer("How much is devX Plus?", self.ApprovedCandidates(corpus), self.config, None,
                          reply_language="en", catalog=catalog)
-        self.assertIn("devX Plus (demo)", english["answer"])
+        self.assertIn("devX Plus", english["answer"])
+        self.assertNotIn("demo", english["answer"].lower())
 
     def test_catalog_has_all_policy_values_and_atomic_facts(self):
         from backend.rag.facts import ensure_complete
