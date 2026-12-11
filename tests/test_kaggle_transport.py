@@ -103,6 +103,9 @@ class TransportTests(unittest.TestCase):
         with mock.patch.dict(os.environ, {'HF_TOKEN': 'sensitive-value', 'KAGGLE_USERNAME': '',
                                           'KAGGLE_KEY': '', 'KAGGLE_API_TOKEN': ''}):
             self.assertEqual(driver.redact('oops sensitive-value'), 'oops [REDACTED]')
+            signed = driver.redact('download failed https://storage.example/model?signature=temporary-secret')
+            self.assertNotIn('temporary-secret', signed)
+            self.assertIn('storage.example/model', signed)
             with mock.patch.object(driver, 'kaggle') as cli, mock.patch.object(Path, 'is_file', return_value=False):
                 with self.assertRaisesRegex(ValueError, 'KAGGLE_API_TOKEN'):
                     driver.authenticated()

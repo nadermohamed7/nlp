@@ -32,6 +32,8 @@ def redact(text):
         if value:
             text = text.replace(value, '[REDACTED]')
     text = re.sub(r'hf_[A-Za-z0-9]+|KGAT_[A-Za-z0-9_-]+', '[REDACTED]', text)
+    # Artifact download failures can include temporary signed storage URLs.
+    text = re.sub(r"(https?://[^\s?'\"<>]+)\?[^\s'\"<>]+", r'\1?[REDACTED]', text)
     return text
 
 
