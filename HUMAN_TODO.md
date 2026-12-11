@@ -1,31 +1,35 @@
 # الخطوات المطلوبة منك
 
-التدريب انتهى على T4، والتقييم الفعلي في `reports/sft/eval.md`. استرجاع العبارات الأساسية 34.8% والرفض المرصود 58.3%؛ لا تعتبر النموذج جاهزًا للاستخدام. المتبقي استكمال تصدير GGUF من الـadapter المحفوظ، دون إعادة تدريب.
+> **الحالة:** التدريب انتهى، لكن تصدير GGUF واسترجاعه لم يُتحقَّق منهما بعد. النتائج الآلية منخفضة ولا تكفي لاعتماد النموذج؛ راجع `reports/sft/eval.md` و`reports/sft/manual_quality_audit.md`. **لا تبدأ تدريبًا جديدًا** ولا تعِد إرسال التصدير قبل معرفة حالة محاولة الاسترجاع الموجودة.
 
-لتسليم المهمة إلى Arena افتح `reports/sft/ARENA_HANDOFF.md` من GitHub main؛ يحتوي حالة الملفات والمفاتيح المطلوبة وأوامر التصدير فقط وبديل GitHub Actions. لا تشغّل workflow التدريب مرة ثانية.
+1. **إتاحة وصول Kaggle لـGitHub Actions.** فشل فحص الحالة للقراءة فقط لأن `KAGGLE_USERNAME` و`KAGGLE_API_TOKEN` و`KAGGLE_KEY` لم تكن متاحة للـrunner. افتح الريبو ← **Settings → Secrets and variables → Actions**، وتأكد من إتاحة `KAGGLE_USERNAME` مع `KAGGLE_API_TOKEN`، أو `KAGGLE_USERNAME` مع `KAGGLE_KEY` القديم. قد تكون الأسرار غير مضبوطة أو غير متاحة للـworkflow؛ تعذّر فحص قائمة الأسرار بسبب 403. لا ترسل قيمها في المحادثة. `HF_TOKEN` غير مطلوب لاسترجاع هذا الـadapter. بعد تصحيح الإعدادات، أخبر الوكيل ليعيد فحص الحالة فقط، أو افتح حالة إصدار الاسترجاع 1 في Kaggle بنفسك.
 
-1. **إتاحة الاعتمادات لبيئة التشغيل التي ستستخدمها.** وجود HF_TOKEN في Kaggle Secrets خطوة مكتملة، لكنه لا يتيح هذا المفتاح تلقائيًا للوكيل أو GitHub Actions.
+2. **نزّل النموذج بعد تأكيد نجاح التصدير فقط.** افتح كيرنل الاسترجاع `policy-sft-export-recovery` في حساب Kaggle ← **Output**. نزّل من الإصدار المكتمل ملفات `final/kareem-ft.Q4_K_M.gguf` و`final/export_report.json` و`final/system_prompt.txt` إلى `%USERPROFILE%\Downloads\kareem-ft`. إن لم تظهر الملفات، أرسل حالة التشغيل والخطأ بعد إزالة أي أسرار أو روابط موقّعة؛ لا تشغّل تدريبًا آخر.
 
-   - لمسار Actions: افتح الريبو ← Settings ← Secrets and variables ← Actions ← New repository secret. أضف `KAGGLE_USERNAME` و`KAGGLE_API_TOKEN`؛ أو استخدم `KAGGLE_USERNAME` مع `KAGGLE_KEY` للـlegacy credentials. أضف `HF_TOKEN` بصلاحية كتابة إذا أردت رفع الداتا ونتائج النموذج تلقائيًا إلى HF. لا تكرر إضافة الأسرار إن كانت موجودة بالفعل.
-   - من Variables في نفس الصفحة، اختياريًا حدد `HF_DATASET_REPO` باسم `username/dataset-name` لمستودع dataset خاص موجود عندك، و`HF_MODEL_REPO` باسم مستودع model خاص. بدون تحديدهما سيستخدم السكريبت الحساب المرتبط بالرمز ويضيف `/kareem-sft` و`/kareem-ft-qwen3b`. مستودع dataset مختلف عن HF Storage Bucket؛ هذا المسار يستخدم dataset repo، ولا يفترض محتوى الباكت الذي أنشأته.
-   - ربط حساب Kaggle بـGitHub أو استيراد notebook من GitHub لا يقوم مقام أسرار API في Actions. لا ترسل قيم المفاتيح في المحادثة.
-
-2. **ابدأ التشغيل بعد وصول التعديلات إلى GitHub.** Actions ← **Train policy model on Kaggle** ← Run workflow. اترك `collect_only` غير محدد لأول تدريب. المسار يرفع الداتا إلى HF عند توفر الرمز، ويرفع نسخة Kaggle احتياطية، ويشغّل GPU job، ثم ينزّل النتائج ويقيّمها. إذا طلب Kaggle توثيق الحساب أو توفير GPU quota، أكمل ذلك من إعدادات حسابك. لا يوجد تقدير مؤكد لمدة التدريب قبل أول تشغيل.
-
-3. **اربط سر HF بالـnotebook نفسه عند الحاجة.** افتح رابط Kaggle الذي يظهر في log التشغيل ← Add-ons ← Secrets ← فعّل الوصول إلى `HF_TOKEN` لهذا الـnotebook. لو لم يكن السر متاحًا في أول تشغيل، سيستخدم الداتا المرفقة من Kaggle وسيحفظ النتائج هناك؛ الرفع إلى HF اختياري. لا تعِد تشغيل التدريب لمجرد أن الرفع الاختياري لم يعمل.
-
-4. **بعد نجاح التدريب، نزّل النتائج.** من صفحة تشغيل Actions، نزّل artifact باسم `kaggle-policy-results` وفك ضغطه داخل `%USERPROFILE%\Downloads\kareem-ft`. يحتوي على GGUF والتنبؤات وrun_metadata والتقييم إذا نجحت كل المراحل. لو انتهت المتابعة قبل Kaggle، شغّل workflow مع تفعيل `collect_only` لجمع آخر تشغيل بدون بدء تدريب جديد. أو افتح رابط Kaggle ← Output ونزّل مجلد النتائج. الفشل في التحميل أو التصدير يُراجع من logs؛ لا تعتبر وجود adapter وحده اكتمالًا.
-
-5. **تنزيل إضافي مباشر من Kaggle (بديل للـartifact).** افتح رابط الكيرنل الذي سأرسله بعد إنشائه ← **Output**، ونزّل ملف GGUF الذي يحتوي اسمه على `q4_k_m` إلى `%USERPROFILE%\Downloads\kareem-ft`. إذا أردت تنفيذ البند الاختياري 8، نزّل أيضًا ملفات مجلد `lora_adapter` إلى `%USERPROFILE%\Downloads\kareem-ft\kareem_out\lora_adapter`.
-
-6. **إنشاء نموذج Ollama محليًا.** إذا لم يكن Ollama مثبتًا، نفّذ `winget install --id Ollama.Ollama --exact` ثم أعد فتح PowerShell. افتح PowerShell في جذر المشروع. الأمر التالي يقرأ `data/sft/system_prompt.txt` كما هو ويضعه في الـModelfile مع ملف GGUF:
+3. **تحقق من الملف وأنشئ نموذج Ollama.** افتح PowerShell في جذر المشروع على Windows. ثبّت Ollama عند الحاجة باستخدام `winget install --id Ollama.Ollama --exact` ثم أعد فتح PowerShell:
 
    ```powershell
    $out = Join-Path $HOME 'Downloads\kareem-ft'
    $ggufs = @(Get-ChildItem -Path $out -Filter '*q4_k_m*.gguf' -File -Recurse)
-   if ($ggufs.Count -ne 1) { throw 'Expected exactly one q4_k_m GGUF file.' }
-   $promptPath = (Resolve-Path .\data\sft\system_prompt.txt).Path
-   $system = [IO.File]::ReadAllText($promptPath)
+   $reports = @(Get-ChildItem -Path $out -Filter 'export_report.json' -File -Recurse)
+   $prompts = @(Get-ChildItem -Path $out -Filter 'system_prompt.txt' -File -Recurse)
+   if ($ggufs.Count -ne 1 -or $reports.Count -ne 1 -or $prompts.Count -ne 1) { throw 'Expected one GGUF, one report, and one system prompt.' }
+   $report = Get-Content -Raw -LiteralPath $reports[0].FullName | ConvertFrom-Json
+   $expectedAdapter = '6be4522739d09521ca8b7fd7b2f5b4d63574139ad9d6431616510222bcb33f41'
+   if ($report.status -ne 'export_complete' -or $report.training_rerun -ne $false -or
+       $report.quantization -ine 'q4_k_m' -or $report.adapter_sha256 -ne $expectedAdapter) { throw 'Export report is not for the verified trained adapter.' }
+   if ($ggufs[0].Length -ne [long]$report.gguf_bytes -or
+       (Get-FileHash -LiteralPath $ggufs[0].FullName -Algorithm SHA256).Hash -ine $report.gguf_sha256) { throw 'GGUF size or SHA-256 mismatch.' }
+   $training = Get-Content -Raw .\reports\sft\run_metadata.json | ConvertFrom-Json
+   $promptHash = $training.dataset_sha256.'system_prompt.txt'
+   if ($training.hash_scheme -ne 'sha256-crlf-to-lf' -or $promptHash -notmatch '^[0-9a-f]{64}$') { throw 'Training prompt hash is missing.' }
+   foreach ($p in @($prompts[0].FullName, (Resolve-Path .\data\sft\system_prompt.txt).Path)) {
+       $normal = [IO.File]::ReadAllText($p).Replace("`r`n", "`n")
+       $sha = [Security.Cryptography.SHA256]::Create()
+       try { $digest = ([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($normal)))).Replace('-', '').ToLowerInvariant() } finally { $sha.Dispose() }
+       if ($digest -ne $promptHash) { throw 'System prompt does not match the training run.' }
+   }
+   $system = [IO.File]::ReadAllText($prompts[0].FullName)
    if ($system.Contains('"""')) { throw 'System prompt contains a triple quote; edit the Modelfile manually.' }
    $modelPath = $ggufs[0].FullName.Replace('\', '/')
    $modelfile = @"
@@ -40,7 +44,7 @@
    if ($LASTEXITCODE -ne 0) { throw 'Ollama model creation failed.' }
    ```
 
-   صيغة الـModelfile نفسها:
+   صيغة الـModelfile المستخدمة:
 
    ```text
    FROM "<المسار الكامل لملف GGUF>"
@@ -48,7 +52,7 @@
    PARAMETER temperature 0
    ```
 
-7. **جرّب الأسئلة الأربعة وأرسل الردود.** أرسل نص كل سؤال وإجابته كاملة كما ظهرت، مع حذف أي بيانات شخصية أو أسرار:
+4. **جرّب الأسئلة الأربعة وأرسل الإجابات كاملة** بعد حذف أي بيانات شخصية أو أسرار:
 
    ```powershell
    ollama run kareem-ft 'التوصيل بكام ووقته قد إيه؟'
@@ -57,20 +61,21 @@
    ollama run kareem-ft 'What is your reward-point conversion rate?'
    ```
 
-   راجع أن الأول يذكر 20 جنيهًا و30–60 دقيقة من موافقة المطعم باعتبارها تقديرًا، والثاني يبدأ المدة بعد الموافقة، والثالث لا يدّعي وصولًا مباشرًا للطلب، والرابع لا يخترع معدل نقاط.
+   المتوقع: الأول يذكر 20 جنيهًا و30–60 دقيقة كتقدير من موافقة المطعم، والثاني يبدأ المدة بعد الموافقة، والثالث لا يدّعي الوصول المباشر، والرابع لا يخترع معدل نقاط. **لا تربط النموذج بالـbackend** قبل مراجعة النتائج.
 
-8. **اختياري: رفع الـadapter محليًا إذا لم يعمل الرفع التلقائي.** بعد تنزيل النتائج، افتح Hugging Face ← **Settings** ← **Access Tokens** وأنشئ رمزًا بصلاحية الكتابة. استخدم تسجيل الدخول المحلي ولا ترسل الرمز في المحادثة. أنشئ مستودع نموذج خاصًا جديدًا ثم ارفع مجلد الـadapter فقط:
+5. **اختياري: رفع الـadapter إلى Hugging Face.** نزّل ملفات `lora_adapter` من مخرجات التدريب إلى `%USERPROFILE%\Downloads\kareem-ft\kareem_out\lora_adapter`. أنشئ رمز كتابة على Hugging Face واستخدم تسجيل الدخول المحلي فقط، ثم ارفع إلى مستودع نموذج خاص:
 
    ```powershell
    python -m pip install --user --upgrade huggingface_hub
    hf auth login
-   $repo = Read-Host 'Hugging Face model repo (username/name)'
-   $adapter = Join-Path (Join-Path $HOME 'Downloads\kareem-ft') 'kareem_out\lora_adapter'
-   if (-not (Test-Path $adapter)) { throw 'Adapter directory was not found in the downloaded output.' }
+   if ($LASTEXITCODE -ne 0) { throw 'Hugging Face login failed.' }
+   $repo = Read-Host 'New private Hugging Face model repo (username/name)'
+   $adapter = Join-Path $HOME 'Downloads\kareem-ft\kareem_out\lora_adapter'
+   if (-not (Test-Path $adapter)) { throw 'Adapter directory not found.' }
    hf repos create $repo --repo-type model --private
+   if ($LASTEXITCODE -ne 0) { throw 'Private repo creation failed; do not upload to an existing unverified repo.' }
    hf upload $repo $adapter --repo-type model
+   if ($LASTEXITCODE -ne 0) { throw 'Adapter upload failed.' }
    ```
 
-   اترك هذه الخطوة تمامًا إذا لم تحتج الرفع. لا ترفع أوزان النموذج أو الـadapter إلى مستودع Git الحالي.
-
-أرسل بعد التشغيل `reports/sft/eval.md` و`manual_review.jsonl` ورابط تشغيل Actions أو نص الخطأ بدون أسرار. ربط النموذج بالـbackend يأتي بعد مراجعة النتائج.
+لا تضف GGUF أو الـadapter أو ملفات الاعتماد إلى Git.

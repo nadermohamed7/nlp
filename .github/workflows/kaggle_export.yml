@@ -2,6 +2,16 @@ name: Recover trained model export only
 
 on:
   workflow_dispatch:
+    inputs:
+      operation:
+        description: 'Status is read-only; retry only after reviewing failure logs'
+        type: choice
+        required: true
+        default: status
+        options:
+          - status
+          - submit
+          - retry_failed
 
 permissions:
   contents: read
@@ -25,20 +35,42 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install -r kaggle/requirements-api.txt
+      - name: Check existing export version 1 (read-only)
+        if: inputs.operation == 'status'
+        run: python scripts/kaggle_status_probe.py
       - name: Recover adapter and submit export only (never train)
-        run: python scripts/recover_kaggle_export.py --submit
+        if: inputs.operation == 'submit' || inputs.operation == 'retry_failed'
+        env:
+          RECOVERY_OPERATION: ${{ inputs.operation }}
+        run: |
+          case "$RECOVERY_OPERATION" in
+            submit) python scripts/recover_kaggle_export.py --submit ;;
+            retry_failed) python scripts/recover_kaggle_export.py --submit --retry-failed ;;
+            *) exit 1 ;;
+          esac
       - name: Wait for export and download its small verification report
+        if: inputs.operation == 'submit' || inputs.operation == 'retry_failed'
         run: |
           python - <<'PY'
-          import os, sys
+          import json, os, sys
+          from pathlib import Path
           sys.path.insert(0, 'scripts')
           from run_kaggle import kaggle, wait_kernel
+          from recover_kaggle_export import sanitize_report, validate_export_report
           ref = os.environ['KAGGLE_USERNAME'] + '/policy-sft-export-recovery'
           wait_kernel(ref, 60)
-          _, output = kaggle('kernels', 'output', ref, '-p', 'kaggle/out/export_summary',
+          summary = Path(os.environ['RUNNER_TEMP']) / 'policy-export-summary'
+          _, output = kaggle('kernels', 'output', ref, '-p', str(summary),
                              '--file-pattern', r'export_report\.json$')
+          reports = list(summary.rglob('export_report.json'))
+          if len(reports) != 1:
+              raise ValueError('Expected exactly one export report.')
+          for path in reports:
+              report = sanitize_report(json.loads(path.read_text(encoding='utf-8')))
+              path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+              validate_export_report(path)
           print(output)
-          print('Download the GGUF from https://www.kaggle.com/code/' + ref)
+          print('Report matches the trained adapter; download and verify the GGUF separately.')
           PY
       - name: Save reports and diagnostics without uploading model weights
         if: always()
@@ -46,8 +78,7 @@ jobs:
         with:
           name: export-recovery-reports
           path: |
-            kaggle/out/export_summary/
+            ${{ runner.temp }}/policy-export-summary/
             kaggle/out/orchestration.log
-            reports/sft/
           retention-days: 7
           if-no-files-found: warn
