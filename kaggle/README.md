@@ -1,50 +1,35 @@
-# Kaggle package
+# Kaggle SFT: completed training and export-only recovery
 
-The private dataset folder contains the validated train, validation, test and out-of-scope JSONL files and the exact system prompt. `kernel/train_kareem_kaggle.ipynb` is a copy of the adapted base notebook. Run `python kaggle/prepare_kaggle.py` after setting `KAGGLE_USERNAME` in the process environment to refresh the copies and create account-specific metadata. That metadata is intentionally gitignored; the tracked templates contain placeholders, not account details. `python kaggle/prepare_kaggle.py --template-only` creates **non-runnable placeholder metadata** for inspection without credentials.
+**Current state:** the Qwen2.5-3B QLoRA training run completed. Do **not** run `train_kareem_kaggle.ipynb`, dispatch the training workflow, retrain, or modify held-out tests. The trained adapter was recovered and a separate export-only Kaggle kernel was submitted, but its present status and the final GGUF are **not verified** in this workspace. See `reports/sft/ARENA_HANDOFF.md` for the historical handoff and `reports/sft/manual_quality_audit.md` for the current quality warning.
 
-The kernel metadata requests `NvidiaTeslaT4`, enables GPU and internet, and sets the notebook private. Kaggle's [kernel metadata documentation](https://github.com/Kaggle/kaggle-api/blob/main/docs/kernels_metadata.md) supports `machine_shape`; [kernel push documentation](https://github.com/Kaggle/kaggle-api/blob/main/docs/kernels.md) also lists `--accelerator NvidiaTeslaT4`. The T4 shape supplies two T4s; the notebook exposes only GPU 0, checks compute capability >= 7.0, and fails clearly otherwise. A newly created dataset is private unless `--public` is supplied ([dataset documentation](https://github.com/Kaggle/kaggle-api/blob/main/docs/datasets.md)); never use `--public` for this package.
+## Check existing export before doing anything else
 
-For the requested `KAGGLE_USERNAME`/`KAGGLE_KEY` environment-variable authentication, obtain the **legacy API credentials** in Kaggle settings and supply them as secrets, never through chat or committed files. Kaggle's newer single API token uses `KAGGLE_API_TOKEN` instead and cannot be put in `KAGGLE_KEY`; see its [authentication documentation](https://github.com/Kaggle/kaggle-api/blob/main/docs/README.md#authentication). The new runner supports either environment credential format; KAGGLE_USERNAME resolves ownership; when omitted locally, the modern authenticated CLI can derive it. A modern Kaggle CLI can also use an existing ~/.kaggle/access_token outside Git.
+1. In Kaggle, inspect the existing `policy-sft-export-recovery` kernel, starting with version 1. A missing GitHub Actions run does **not** mean the Kaggle kernel was never submitted. Check its status and logs without publishing a new version.
+2. If it is running or queued, wait. If it completed, inspect its `final/` output and download it. If it failed, capture the error without secrets, diagnose it, and only then decide whether a retry is warranted. Do not repeat a failing step indefinitely.
+3. The private dataset `kareem-trained-adapter` was already published. The original training-output adapter is 239,536,272 bytes, SHA-256 `6be4522739d09521ca8b7fd7b2f5b4d63574139ad9d6431616510222bcb33f41`. Never put it, a GGUF, Kaggle credentials, or access tokens in Git.
 
-After a successful remote run, the output folder contains the adapter, both prediction JSONL files, `run_metadata.json`, and a q4_k_m GGUF. Copy only the two small prediction files to `reports/sft/`; keep weights and `kaggle/out/` out of Git. Run the CPU scorer with:
+With authorized Kaggle access, install the API dependencies in an isolated Python environment using `pip install -r kaggle/requirements-api.txt`. Configure `KAGGLE_USERNAME` with `KAGGLE_API_TOKEN`, or with the legacy `KAGGLE_KEY`. The local sandbox has no direct Kaggle access; GitHub Actions needs its **own** secrets and cannot reuse Kaggle Secrets automatically. Never send credential values in chat or logs.
 
-```bash
-python scripts/evaluate_sft.py --pred-dir reports/sft --run-metadata kaggle/out/kareem_out/run_metadata.json --kernel-url '<actual Kaggle kernel URL>'
-```
-
-Replace the URL placeholder with the actual kernel URL after creation. The scorer verifies row alignment and, when present, the run's dataset SHA-256 hashes; it computes key-fact recall and phrase-based refusal rates and writes manual-review cases. The notebook has been checked structurally but has **not** been executed on a GPU in this environment; dependency compatibility, export, runtime, and metrics remain unverified.
-
-The two additional datasets supplied in the request were reviewed as potential sources but not merged: [Arabic support dataset](https://huggingface.co/datasets/oddadmix/arabic-rag-support-25K) is Apache-2.0, and [Bitext support dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) is CDLA-Sharing-1.0. Their business-specific answers are not evidence for the frozen policy set; adding them unfiltered would introduce unrelated claims. Direct Hugging Face access from the sandbox is unavailable, so the full datasets were not downloaded.
-
-## Hugging Face and GitHub Actions
-
-`.github/workflows/kaggle_train.yml` is manually dispatched. It installs API clients on a CPU runner; **training stays on Kaggle**. Required Actions secrets: `KAGGLE_USERNAME` and either `KAGGLE_API_TOKEN` or `KAGGLE_KEY`. Optional `HF_TOKEN` must allow writing the chosen private dataset repository. Optional repository variables `HF_DATASET_REPO` and `HF_MODEL_REPO` select existing private Hub repos. These are dataset/model repositories, not HF Storage Buckets. No pre-existing bucket contents or user identities are assumed.
-
-`python scripts/run_kaggle.py` packages validated inputs, uploads them to HF when available, pins the returned commit in the generated notebook, creates/versions the private Kaggle fallback dataset, waits for dataset readiness, submits the notebook, polls up to 90 minutes and downloads/scores outputs. It refuses existing public upload destinations. It does not automatically resubmit failed training. `--collect-only` downloads the latest run without submitting a new job; avoid running it while the latest job is still in progress. On polling timeout the remote job may still run. Partial logs/output are saved when available. Workflow artifacts expire after seven days.
-
-The notebook reads `HF_TOKEN` only through Kaggle Secrets, never from committed code. Actions secrets do not automatically propagate to Kaggle. Enable the secret on that notebook through its Secrets UI; otherwise the verified attached dataset remains usable. The adapter is optionally uploaded before evaluation, and all completed artifacts after GGUF export. HF upload failure does not invalidate saved Kaggle outputs.
-
-All five data inputs use SHA-256 with CRLF converted to LF before hashing. The expected hashes come from the local validation report and are embedded in the packaged notebook, independently of the downloaded manifest. Only newline bytes are normalized; text, policy values and split contents are unchanged. The immutable frozen policy file is read, never rewritten. `.gitattributes` ensures LF on future checkouts; **do not use git reset --hard or clear the index** to fix existing working files. The notebook verifies the manifest when present and rejects inputs that differ from the trusted hashes. Run metadata records `hash_scheme: sha256-crlf-to-lf`.
-
-Offline checks:
+Status is read-only and checks the explicit version. The Actions workflow defaults to the same status check; it can be dispatched on this branch with operation `status` without publishing data or launching a kernel:
 
 ```bash
-python scripts/validate_sft.py
-python -m unittest discover -s tests -p 'test_sft*.py'
-python -m unittest discover -s tests -p 'test_kaggle_transport.py'
-python kaggle/prepare_kaggle.py --template-only
+python scripts/recover_kaggle_export.py --status-only --export-version 1
 ```
 
-The Unsloth install still follows its current package release; GPU compatibility has not been verified. Each real run records dependency versions and losses. Do not describe any version combination as tested until the first GPU run succeeds.
+The following only downloads an already completed export; the version must be the actual completed version (1 is shown):
 
-For direct CPU-side orchestration on a supported Python (3.11+), install `python -m pip install -r kaggle/requirements-api.txt`. The notebook training dependencies are separate. The runner uses the current interpreter for CLI calls and absolute native paths to avoid old PATH entries and Windows upload-state path bugs. Sanitized API output is retained under the gitignored `kaggle/out/orchestration.log`.
+```bash
+python scripts/recover_kaggle_export.py --download-export --export-version 1
+```
 
-The live Kaggle create endpoint rejected `copyright-authors` with “Please select a valid license”, despite its presence in the documented license list. The template uses `other`, with original-author copyright/all rights reserved explicitly retained in the description. This resolved dataset creation; the fallback data remains private.
+It downloads to ignored `kaggle/out/final/`, checks the report's training adapter hash and export status, verifies that the prompt matches the recorded training prompt, and checks GGUF size, magic bytes and SHA-256 against the report. This establishes consistency with the report, **not** independent model quality or authenticity. A successful export must contain `kareem-ft.Q4_K_M.gguf`, `export_report.json`, and `system_prompt.txt`.
 
-A live API-pushed run demonstrated that `enable_gpu=true`, `machine_shape=NvidiaTeslaT4` and `enable_internet=true` do not prove effective runtime access for an unverified account. The editor showed disabled Internet and a Get phone verified link, and the run had neither DNS nor CUDA. Startup now checks CUDA and network connectivity before attempting any package installation. Version 2 was saved without running pending verification on the exact account.
+Only after checking status and logs should an operator consider resubmission with `python scripts/recover_kaggle_export.py --submit --retry-failed`. The guard checks version 1 and the latest version, stops on active/completed jobs, unknown status or auth/network failure, and requires an explicit retry for a known failure **after reviewing the logs and confirming no other version is active or already usable**. Even a 404 is not treated as proof of absence: the kernel is private and version 1 was already submitted. Account-specific package metadata is created in a temporary directory outside the repository. `kaggle_export.yml` offers `status`, `submit`, and the explicitly reviewed `retry_failed` operation; its default is read-only `status`. It uploads small sanitized reports/logs, not weights.
 
-## Resume export without retraining
+## Local Ollama and model limitations
 
-Read `reports/sft/ARENA_HANDOFF.md`. The trained adapter and predictions belong to kernel version 3, not the earlier quick-save versions. `python scripts/recover_kaggle_export.py --submit` restores and verifies the original adapter, packages a private adapter dataset, and submits **export only** to `policy-sft-export-recovery`. It refuses to restart an active recovery run. After completion use `--download-export --export-version <version>` to stream the exact GGUF and verify its SHA-256. The workflow **Recover trained model export only** offers the same cloud fallback when an agent sandbox has no Kaggle egress; it uploads only small reports as Actions artifacts.
+After a verified download, Windows steps and four smoke-test questions are in `HUMAN_TODO.md`. Load the recorded system prompt and create `kareem-ft`; inference is local, without retrieval. Local smoke testing does not imply that a 4 GB GPU can fully offload this model. Do **not** wire it into the backend until the known policy errors and refusal problems are addressed and re-evaluated.
 
-Weights and intermediate FP16 files remain gitignored. The normal collector downloads prediction/metadata files first and selects Q4 plus adapters rather than downloading merged FP16 weights. The direct recovery downloader works around binary artifacts omitted by a CLI download, and checks safetensors offsets plus byte counts. A generated GGUF is copied to a regular final output file before a successful recovery job exits.
+## Historical training/package context
+
+`train_kareem_kaggle.ipynb`, `kernel/`, `dataset/`, `prepare_kaggle.py`, and the transport helpers document the completed training inputs and reproducibility setup. They are retained as historical artifacts, not instructions to launch another run. The earlier training notebook completed training/evaluation but had an export path mismatch (`gguf` versus `gguf_gguf`); the separate notebook `export_adapter_kaggle.ipynb` only reloads the verified adapter and exports Q4_K_M.

@@ -6,9 +6,9 @@ The held-out wording shares policy knowledge with training; this measures paraph
 
 Training completed: 201 steps / 3 epochs, 1214.97 seconds on one Tesla T4. Both prediction sets were saved and their input hashes verified. The notebook's final status is ERROR solely because its post-export check searched `gguf` while Unsloth wrote `gguf_gguf`. Logs report successful Q4_K_M conversion, but that GGUF was absent from the accessible version-3 output listing. Do not claim that a downloadable local model is ready yet.
 
-The trained adapter was directly recovered and verified (239536272 bytes, SHA-256 `6be4522739d09521ca8b7fd7b2f5b4d63574139ad9d6431616510222bcb33f41`). A private export-only recovery pipeline is prepared/submitting; inspect `nadermohamed11/policy-sft-export-recovery` before any further action. No new training is needed. See `ARENA_HANDOFF.md` for exact continuation steps and credential locations.
+The trained adapter was directly recovered and verified (239536272 bytes, SHA-256 `6be4522739d09521ca8b7fd7b2f5b4d63574139ad9d6431616510222bcb33f41`). Export-only recovery version 1 was submitted; its current status and downloadable GGUF are not yet verified in this workspace. No new training is needed. See `ARENA_HANDOFF.md` for continuation steps.
 
-The low phrase scores require semantic review, and sampled lowest-scoring predictions also show genuine cross-policy confusion. This model is not approved for backend integration. Baseline reports use different tests and are not controlled comparisons.
+The low phrase scores require semantic review, and sampled predictions also show genuine cross-policy confusion and unsupported values. `manual_quality_audit.md` documents both real errors and phrase-detector misses; it is a purposive agent review, not a corrected aggregate score. This model is not approved for backend integration. Baseline reports use different tests and are not controlled comparisons.
 
 ## Test key-fact recall
 

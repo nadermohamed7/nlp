@@ -26,6 +26,11 @@ def redact(text):
         value = os.environ.get(key)
         if value:
             text = text.replace(value, '[REDACTED]')
+    username = os.environ.get('KAGGLE_USERNAME')
+    if username:
+        # Avoid corrupting status words when a short username occurs inside one.
+        pattern = r'(?<![A-Za-z0-9_-])' + re.escape(username) + r'(?![A-Za-z0-9_-])'
+        text = re.sub(pattern, '[REDACTED]', text, flags=re.I)
     token_path = Path.home() / '.kaggle/access_token'
     if token_path.is_file():
         value = token_path.read_text(encoding='utf-8').strip()
@@ -51,16 +56,20 @@ def command(args, *, check=True, timeout=600):
 def kaggle(*args, **kwargs):
     # Kaggle has no __main__. Use the CLI entry point from this interpreter,
     # avoiding an older executable elsewhere on PATH.
-    result = command([sys.executable, '-c', 'from kaggle.cli import main; main()', *args], **kwargs)
+    code, output = command([sys.executable, '-c', 'from kaggle.cli import main; main()', *args], **kwargs)
+    # Sanitize both subprocess output and command arguments: refs can contain
+    # the Kaggle username even when the CLI itself prints nothing sensitive.
+    output = redact(output)
+    safe_command = redact('kaggle ' + ' '.join(args))
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / 'orchestration.log').open('a', encoding='utf-8') as handle:
-        handle.write('kaggle ' + ' '.join(args) + '\n' + result[1] + '\n')
+        handle.write(safe_command + '\n' + output + '\n')
     # Some CLI mutations report API failures while returning exit status zero.
     if kwargs.get('check', True) and re.search(
             r'(?im)^.*(?:dataset (?:creation|version creation) error|kernel push error|'
-            r'kernel push failed|invalid dataset sources|error:)', result[1]):
-        raise RuntimeError('Kaggle rejected the operation: ' + result[1][-4000:])
-    return result
+            r'kernel push failed|invalid dataset sources|error:)', output):
+        raise RuntimeError('Kaggle rejected the operation: ' + output[-4000:])
+    return code, output
 
 
 def authenticated():
@@ -121,7 +130,8 @@ def publish_dataset(username, slug='kareem-data', folder=None):
             # absence through the authenticated owner's listing before create.
             _, owned = kaggle('datasets', 'list', '--mine', '--search', slug, '--csv')
             rows = [] if owned.strip() == 'No datasets found' else list(csv.DictReader(io.StringIO(owned)))
-            if any(row.get('ref') == ref for row in rows):
+            # CLI output is redacted before it is returned or logged.
+            if any(row.get('ref') == redact(ref) for row in rows):
                 raise RuntimeError('Existing dataset metadata is inaccessible; refusing an unverified update.')
             if owned.strip() != 'No datasets found' and (not rows or 'ref' not in rows[0]):
                 raise RuntimeError('Could not establish dataset absence from the owner listing: ' + owned[-1000:])
@@ -176,7 +186,7 @@ def collect(ref):
         raise FileNotFoundError('Missing test_oos_predictions.jsonl; the run is incomplete.')
     command([sys.executable, 'scripts/evaluate_sft.py', '--pred-dir', str(pred),
              '--run-metadata', str(pred / 'run_metadata.json'),
-             '--kernel-url', 'https://www.kaggle.com/code/' + '/'.join(ref.split('/')[:2])])
+             '--kernel-url', redact('https://www.kaggle.com/code/' + '/'.join(ref.split('/')[:2]))])
     import shutil
     for name in ('test_predictions.jsonl', 'test_oos_predictions.jsonl'):
         shutil.copyfile(pred / name, ROOT / 'reports/sft' / name)
@@ -201,7 +211,7 @@ def main():
     ref = args.kernel_ref or os.environ['KAGGLE_USERNAME'] + '/policy-sft-qlora'
     if args.kernel_ref and (not args.collect_only or not re.fullmatch(r'[A-Za-z0-9_-]+/[A-Za-z0-9_-]+/\d+', ref)):
         raise ValueError('--kernel-ref requires --collect-only and an owner/slug/version reference.')
-    print('Kernel URL: https://www.kaggle.com/code/' + ref)
+    print(redact('Kernel URL: https://www.kaggle.com/code/' + ref))
     if args.collect_only:
         collect(ref)
         return
