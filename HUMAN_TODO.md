@@ -2,7 +2,7 @@
 
 > **الحالة:** التدريب انتهى، لكن تصدير GGUF واسترجاعه لم يُتحقَّق منهما بعد. النتائج الآلية منخفضة ولا تكفي لاعتماد النموذج؛ راجع `reports/sft/eval.md` و`reports/sft/manual_quality_audit.md`. **لا تبدأ تدريبًا جديدًا** ولا تعِد إرسال التصدير قبل معرفة حالة محاولة الاسترجاع الموجودة.
 
-1. **إتاحة وصول Kaggle عند الحاجة.** إذا استخدمنا GitHub Actions، افتح الريبو ← **Settings → Secrets and variables → Actions**، وأضف `KAGGLE_USERNAME` مع `KAGGLE_API_TOKEN`، أو `KAGGLE_USERNAME` مع `KAGGLE_KEY` القديم. لا تكرر إضافة الأسرار إن كانت موجودة، ولا ترسل قيمها في المحادثة. سر `HF_TOKEN` داخل Kaggle لا ينتقل تلقائيًا إلى الوكيل أو Actions، وهو غير مطلوب لاسترجاع هذا الـadapter. لم يتمكن الوكيل من فحص أسرار Actions؛ إذا ظهرت مشكلة صلاحيات، راجع إعدادات الريبو أو صلاحيات ربط GitHub.
+1. **إتاحة وصول Kaggle لـGitHub Actions.** فشل فحص الحالة للقراءة فقط لأن `KAGGLE_USERNAME` و`KAGGLE_API_TOKEN` و`KAGGLE_KEY` لم تكن متاحة للـrunner. افتح الريبو ← **Settings → Secrets and variables → Actions**، وتأكد من إتاحة `KAGGLE_USERNAME` مع `KAGGLE_API_TOKEN`، أو `KAGGLE_USERNAME` مع `KAGGLE_KEY` القديم. قد تكون الأسرار غير مضبوطة أو غير متاحة للـworkflow؛ تعذّر فحص قائمة الأسرار بسبب 403. لا ترسل قيمها في المحادثة. `HF_TOKEN` غير مطلوب لاسترجاع هذا الـadapter. بعد تصحيح الإعدادات، أخبر الوكيل ليعيد فحص الحالة فقط، أو افتح حالة إصدار الاسترجاع 1 في Kaggle بنفسك.
 
 2. **نزّل النموذج بعد تأكيد نجاح التصدير فقط.** افتح كيرنل الاسترجاع `policy-sft-export-recovery` في حساب Kaggle ← **Output**. نزّل من الإصدار المكتمل ملفات `final/kareem-ft.Q4_K_M.gguf` و`final/export_report.json` و`final/system_prompt.txt` إلى `%USERPROFILE%\Downloads\kareem-ft`. إن لم تظهر الملفات، أرسل حالة التشغيل والخطأ بعد إزالة أي أسرار أو روابط موقّعة؛ لا تشغّل تدريبًا آخر.
 
