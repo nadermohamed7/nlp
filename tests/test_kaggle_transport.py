@@ -14,10 +14,33 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'kaggle'))
-from notebook_support import INPUT_FILES, input_hash, resolve_inputs, upload_results, verify_inputs
+from notebook_support import INPUT_FILES, input_hash, resolve_inputs, upload_results, verify_inputs, find_q4_ggufs
 
 
 class TransportTests(unittest.TestCase):
+    def test_q4_export_is_found_in_unsloth_suffixed_folder(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            folder = root / 'gguf_gguf'
+            folder.mkdir()
+            quantized = folder / 'model.Q4_K_M.gguf'
+            quantized.write_bytes(b'GGUF')
+            (folder / 'model.F16.gguf').write_bytes(b'GGUF')
+            self.assertEqual(find_q4_ggufs(root), [quantized])
+
+    def test_output_filters_skip_intermediate_fp16_weights(self):
+        spec = importlib.util.spec_from_file_location('run_kaggle', ROOT / 'scripts/run_kaggle.py')
+        driver = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(driver)
+        import re
+        model = re.compile(driver.MODEL_OUTPUT_PATTERN)
+        small = re.compile(driver.SMALL_OUTPUT_PATTERN)
+        for path in ('kareem_out/gguf_gguf/model.Q4_K_M.gguf', 'kareem_out/lora_adapter/adapter_model.safetensors'):
+            self.assertIsNotNone(model.search(path))
+        for path in ('kareem_out/gguf/model-00001.safetensors', 'kareem_out/gguf_gguf/model.F16.gguf'):
+            self.assertIsNone(model.search(path))
+        self.assertIsNotNone(small.search('kareem_out/test_oos_predictions.jsonl'))
+
     def fixture(self, directory):
         folder = Path(directory) / 'kareem-data'
         folder.mkdir()

@@ -1,0 +1,53 @@
+name: Recover trained model export only
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kaggle-policy-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r kaggle/requirements-api.txt
+      - name: Recover adapter and submit export only (never train)
+        run: python scripts/recover_kaggle_export.py --submit
+      - name: Wait for export and download its small verification report
+        run: |
+          python - <<'PY'
+          import os, sys
+          sys.path.insert(0, 'scripts')
+          from run_kaggle import kaggle, wait_kernel
+          ref = os.environ['KAGGLE_USERNAME'] + '/policy-sft-export'
+          wait_kernel(ref, 60)
+          _, output = kaggle('kernels', 'output', ref, '-p', 'kaggle/out/export_summary',
+                             '--file-pattern', r'export_report\.json$')
+          print(output)
+          print('Download the GGUF from https://www.kaggle.com/code/' + ref)
+          PY
+      - name: Save reports and diagnostics without uploading model weights
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: export-recovery-reports
+          path: |
+            kaggle/out/export_summary/
+            kaggle/out/orchestration.log
+            reports/sft/
+          retention-days: 7
+          if-no-files-found: warn

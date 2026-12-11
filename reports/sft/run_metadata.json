@@ -1,0 +1,115 @@
+{
+  "base_model": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+  "dataset_sha256": {
+    "train.jsonl": "298ec2bd9e9b24bbd242efcc15c4b171ffc50c834f03b2aa7d37a8d54c50af6b",
+    "val.jsonl": "f7debd1ffa3abd3e6cf01ecf458f40e9d6c9fbc25ad29ee481c727f2f5042dc7",
+    "test.jsonl": "110a696f8e7adf2e0e905818cac7a2b54479d4ff6e294fdbc697474864ff0c44",
+    "test_oos.jsonl": "9251a5950bff6da0ae9eea3b67471e2191aece9711a7ffa81ded133c8c460cd2",
+    "system_prompt.txt": "127233084062caecfc71324af8f63242a251a1cf624c00a41cace908963b7971"
+  },
+  "hash_scheme": "sha256-crlf-to-lf",
+  "data_source": "kaggle",
+  "hf_dataset_repo": null,
+  "hf_dataset_revision": null,
+  "gpu": "Tesla T4",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "visible_gpu_count": 1,
+  "training_seconds": 1214.9729353379998,
+  "hyperparameters": {
+    "max_seq_length": 1536,
+    "epochs": 3,
+    "learning_rate": 0.0002,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "lora_rank": 32,
+    "lora_alpha": 32,
+    "lora_dropout": 0,
+    "optimizer": "adamw_8bit",
+    "scheduler": "cosine",
+    "seed": 42,
+    "quantization": "4-bit QLoRA",
+    "assistant_only_loss": true
+  },
+  "versions": {
+    "unsloth": "2026.12.6",
+    "trl": "1.19.0",
+    "transformers": "5.18.0",
+    "torch": "2.11.0+cu130",
+    "datasets": "4.8.5",
+    "peft": "0.21.2"
+  },
+  "trainer_log_history": [
+    {
+      "loss": 1.8824514132827075,
+      "grad_norm": 1.896767258644104,
+      "learning_rate": 0.0001614212712689668,
+      "epoch": 1.0,
+      "step": 67
+    },
+    {
+      "eval_loss": 0.8028578758239746,
+      "eval_runtime": 13.9124,
+      "eval_samples_per_second": 12.363,
+      "eval_steps_per_second": 3.091,
+      "epoch": 1.0,
+      "step": 67
+    },
+    {
+      "loss": 0.5083256621858967,
+      "grad_norm": 1.9213711023330688,
+      "learning_rate": 5.6824564766150726e-05,
+      "epoch": 2.0,
+      "step": 134
+    },
+    {
+      "eval_loss": 0.30968475341796875,
+      "eval_runtime": 13.7891,
+      "eval_samples_per_second": 12.474,
+      "eval_steps_per_second": 3.118,
+      "epoch": 2.0,
+      "step": 134
+    },
+    {
+      "loss": 0.18198844568053288,
+      "grad_norm": 1.2712005376815796,
+      "learning_rate": 5.467426590739511e-08,
+      "epoch": 3.0,
+      "step": 201
+    },
+    {
+      "eval_loss": 0.2770298421382904,
+      "eval_runtime": 13.8106,
+      "eval_samples_per_second": 12.454,
+      "eval_steps_per_second": 3.114,
+      "epoch": 3.0,
+      "step": 201
+    },
+    {
+      "train_runtime": 1212.4422,
+      "train_samples_per_second": 2.648,
+      "train_steps_per_second": 0.166,
+      "total_flos": 8077740098568192.0,
+      "train_loss": 0.8575885070497123,
+      "epoch": 3.0,
+      "step": 201
+    }
+  ],
+  "training_metrics": {
+    "train_runtime": 1212.4422,
+    "train_samples_per_second": 2.648,
+    "train_steps_per_second": 0.166,
+    "total_flos": 8077740098568192.0,
+    "train_loss": 0.8575885070497123,
+    "epoch": 3.0
+  },
+  "status": "predictions_saved",
+  "runtime_seconds": 1722.3227715980001,
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 384,
+    "multi_turn_uses_model_history": true
+  }
+}

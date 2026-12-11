@@ -6,6 +6,11 @@ from pathlib import Path
 INPUT_FILES = ('train.jsonl', 'val.jsonl', 'test.jsonl', 'test_oos.jsonl', 'system_prompt.txt')
 
 
+def find_q4_ggufs(output_dir):
+    """Find quantized exports even when Unsloth changes its output subfolder."""
+    return sorted(p for p in Path(output_dir).rglob('*.gguf') if 'q4_k_m' in p.name.casefold())
+
+
 def input_hash(path):
     # Only normalize checkout line endings. All other byte changes are detected.
     return hashlib.sha256(Path(path).read_bytes().replace(b'\r\n', b'\n')).hexdigest()
@@ -72,7 +77,7 @@ def upload_results(config, token, output_dir):
         if not api.repo_info(repo, repo_type='model').private:
             raise ValueError('Existing model repo is public; refusing upload.')
         api.upload_folder(repo_id=repo, repo_type='model', folder_path=str(output_dir),
-                          allow_patterns=['lora_adapter/*', 'gguf/*.gguf', '*_predictions.jsonl',
+                          allow_patterns=['lora_adapter/*', 'gguf*/*[qQ]4_[kK]_[mM]*.gguf', '*_predictions.jsonl',
                                           'run_metadata.json', 'system_prompt.txt'],
                           commit_message='Policy QLoRA run artifacts')
         print('Results uploaded to the configured private HF model repository.')

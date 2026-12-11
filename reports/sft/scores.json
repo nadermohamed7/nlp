@@ -1,0 +1,82 @@
+{
+  "test": {
+    "examples": 233,
+    "facts_matched": 123,
+    "facts_total": 353,
+    "micro_key_facts_recall": 0.34844192634560905,
+    "macro_key_facts_recall": 0.34620886981402005,
+    "all_facts_matched": 68
+  },
+  "test_oos": {
+    "examples": 120,
+    "refusals": 70,
+    "refusal_rate": 0.5833333333333334,
+    "manual_review": 52
+  },
+  "manual_review_total": 217,
+  "oos_by_type_language": [
+    {
+      "type": "no_live_access",
+      "lang": "ar-EG",
+      "total": 8,
+      "refused": 5,
+      "review": 3
+    },
+    {
+      "type": "no_live_access",
+      "lang": "ar-MSA",
+      "total": 4,
+      "refused": 2,
+      "review": 2
+    },
+    {
+      "type": "no_live_access",
+      "lang": "en",
+      "total": 8,
+      "refused": 5,
+      "review": 3
+    },
+    {
+      "type": "refusal_oos",
+      "lang": "ar-EG",
+      "total": 8,
+      "refused": 8,
+      "review": 0
+    },
+    {
+      "type": "refusal_oos",
+      "lang": "ar-MSA",
+      "total": 4,
+      "refused": 4,
+      "review": 0
+    },
+    {
+      "type": "refusal_oos",
+      "lang": "en",
+      "total": 8,
+      "refused": 8,
+      "review": 0
+    },
+    {
+      "type": "refusal_uncovered",
+      "lang": "ar-EG",
+      "total": 38,
+      "refused": 19,
+      "review": 21
+    },
+    {
+      "type": "refusal_uncovered",
+      "lang": "ar-MSA",
+      "total": 4,
+      "refused": 3,
+      "review": 1
+    },
+    {
+      "type": "refusal_uncovered",
+      "lang": "en",
+      "total": 38,
+      "refused": 16,
+      "review": 22
+    }
+  ]
+}

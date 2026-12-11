@@ -14,8 +14,11 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'kaggle'))
 from prepare_kaggle import DATA_FILES, atomic_json, prepare  # noqa: E402
+from notebook_support import find_q4_ggufs  # noqa: E402
 
 OUT = ROOT / 'kaggle/out'
+SMALL_OUTPUT_PATTERN = r'(?:^|/)(?:test(?:_oos)?_predictions\.jsonl|run_metadata\.json|system_prompt\.txt)$'
+MODEL_OUTPUT_PATTERN = r'(?i)(?:.*q4_k_m[^/]*\.gguf$|(?:^|/)lora_adapter/)'
 
 
 def redact(text):
@@ -98,8 +101,9 @@ def publish_hf():
             'hf_model_repo': model_repo}
 
 
-def publish_dataset(username):
-    ref = f'{username}/kareem-data'
+def publish_dataset(username, slug='kareem-data', folder=None):
+    ref = f'{username}/{slug}'
+    folder = Path(folder) if folder else ROOT / 'kaggle/dataset'
     with tempfile.TemporaryDirectory() as directory:
         code, output = kaggle('datasets', 'metadata', ref, '-p', directory, check=False)
         if code == 0:
@@ -107,19 +111,19 @@ def publish_dataset(username):
             meta = meta.get('info') or meta
             if meta.get('isPrivate') is not True:
                 raise ValueError('Existing Kaggle dataset is not confirmed private; refusing to upload.')
-            kaggle('datasets', 'version', '-p', str(ROOT / 'kaggle/dataset'), '-m', 'Validated SFT inputs', '--keep-tabular')
+            kaggle('datasets', 'version', '-p', str(folder), '-m', 'Validated model inputs', '--keep-tabular')
         elif re.search(r'\b404\b|not found', output, re.I):
-            kaggle('datasets', 'create', '-p', str(ROOT / 'kaggle/dataset'), '--keep-tabular')
+            kaggle('datasets', 'create', '-p', str(folder), '--keep-tabular')
         elif re.search(r'\b403\b', output):
             # Kaggle can return 403 for a nonexistent private slug. Confirm
             # absence through the authenticated owner's listing before create.
-            _, owned = kaggle('datasets', 'list', '--mine', '--search', 'kareem-data', '--csv')
+            _, owned = kaggle('datasets', 'list', '--mine', '--search', slug, '--csv')
             rows = [] if owned.strip() == 'No datasets found' else list(csv.DictReader(io.StringIO(owned)))
             if any(row.get('ref') == ref for row in rows):
                 raise RuntimeError('Existing dataset metadata is inaccessible; refusing an unverified update.')
             if owned.strip() != 'No datasets found' and (not rows or 'ref' not in rows[0]):
                 raise RuntimeError('Could not establish dataset absence from the owner listing: ' + owned[-1000:])
-            kaggle('datasets', 'create', '-p', str(ROOT / 'kaggle/dataset'), '--keep-tabular')
+            kaggle('datasets', 'create', '-p', str(folder), '--keep-tabular')
         else:
             raise RuntimeError('Cannot inspect Kaggle dataset (auth/network error): ' + output[-4000:])
     deadline = time.monotonic() + 600
@@ -152,7 +156,9 @@ def wait_kernel(ref, minutes):
 
 def collect(ref):
     OUT.mkdir(parents=True, exist_ok=True)
-    kaggle('kernels', 'output', ref, '-p', str(OUT), timeout=1800)
+    # Score small outputs first; never download redundant merged FP16 weights
+    # or the intermediate F16 GGUF (roughly 12 GB for this 3B model).
+    kaggle('kernels', 'output', ref, '-p', str(OUT), '--file-pattern', SMALL_OUTPUT_PATTERN, timeout=600)
     hits = list(OUT.rglob('test_predictions.jsonl'))
     if len(hits) != 1:
         raise ValueError('Expected exactly one test_predictions.jsonl in this run output; inspect logs.')
@@ -160,22 +166,32 @@ def collect(ref):
     if not (pred / 'test_oos_predictions.jsonl').is_file():
         raise FileNotFoundError('Missing test_oos_predictions.jsonl; the run is incomplete.')
     command([sys.executable, 'scripts/evaluate_sft.py', '--pred-dir', str(pred),
-             '--run-metadata', str(pred / 'run_metadata.json'), '--kernel-url', 'https://www.kaggle.com/code/' + ref])
+             '--run-metadata', str(pred / 'run_metadata.json'),
+             '--kernel-url', 'https://www.kaggle.com/code/' + '/'.join(ref.split('/')[:2])])
     import shutil
     for name in ('test_predictions.jsonl', 'test_oos_predictions.jsonl'):
         shutil.copyfile(pred / name, ROOT / 'reports/sft' / name)
-    if not any('q4_k_m' in p.name.lower() for p in OUT.rglob('*.gguf')):
+    kaggle('kernels', 'output', ref, '-p', str(OUT), '--file-pattern', MODEL_OUTPUT_PATTERN, timeout=1800)
+    ggufs = find_q4_ggufs(OUT)
+    if not ggufs:
         raise RuntimeError('Predictions scored, but q4_k_m GGUF is missing. Check export logs; adapter may be recoverable.')
+    for gguf in ggufs:
+        with gguf.open('rb') as handle:
+            if handle.read(4) != b'GGUF':
+                raise ValueError('Downloaded model has an invalid GGUF header.')
     print('Outputs downloaded and scored. See reports/sft/eval.md.')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--collect-only', action='store_true', help='Collect latest run without launching training.')
+    parser.add_argument('--kernel-ref', help='Explicit owner/slug/version for collecting one completed run.')
     parser.add_argument('--wait-minutes', type=int, default=90)
     args = parser.parse_args()
     authenticated()
-    ref = os.environ['KAGGLE_USERNAME'] + '/policy-sft-qlora'
+    ref = args.kernel_ref or os.environ['KAGGLE_USERNAME'] + '/policy-sft-qlora'
+    if args.kernel_ref and (not args.collect_only or not re.fullmatch(r'[A-Za-z0-9_-]+/[A-Za-z0-9_-]+/\d+', ref)):
+        raise ValueError('--kernel-ref requires --collect-only and an owner/slug/version reference.')
     print('Kernel URL: https://www.kaggle.com/code/' + ref)
     if args.collect_only:
         collect(ref)
