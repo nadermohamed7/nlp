@@ -37,7 +37,7 @@ jobs:
       - run: python -m pip install -r kaggle/requirements-api.txt
       - name: Check existing export version 1 (read-only)
         if: inputs.operation == 'status'
-        run: python scripts/recover_kaggle_export.py --status-only --export-version 1
+        run: python scripts/kaggle_status_probe.py
       - name: Recover adapter and submit export only (never train)
         if: inputs.operation == 'submit' || inputs.operation == 'retry_failed'
         env:

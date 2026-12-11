@@ -301,9 +301,32 @@ class TransportTests(unittest.TestCase):
         status = workflow.split('- name: Check existing export version 1 (read-only)', 1)[1].split('- name:', 1)[0]
         submit = workflow.split('- name: Recover adapter and submit export only (never train)', 1)[1].split('- name:', 1)[0]
         self.assertIn("if: inputs.operation == 'status'", status)
-        self.assertIn('--status-only --export-version 1', status)
+        self.assertIn('python scripts/kaggle_status_probe.py', status)
         self.assertNotIn('--submit', status)
         self.assertIn("if: inputs.operation == 'submit' || inputs.operation == 'retry_failed'", submit)
+
+    def test_status_annotations_report_only_safe_values(self):
+        spec = importlib.util.spec_from_file_location('probe', ROOT / 'scripts/kaggle_status_probe.py')
+        probe = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(probe)
+        with mock.patch.dict(os.environ, {'KAGGLE_USERNAME': 'fixture-owner'}, clear=True), \
+             mock.patch.object(probe.subprocess, 'run') as cli, contextlib.redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(probe.main(), 1)
+            cli.assert_not_called()
+            self.assertIn('KAGGLE_API_TOKEN: not set', output.getvalue())
+            self.assertIn('Set KAGGLE_API_TOKEN or legacy KAGGLE_KEY', output.getvalue())
+            self.assertNotIn('fixture-owner', output.getvalue())
+        result = SimpleNamespace(returncode=0, stdout='Export version 1 status: COMPLETE\nfixture-secret', stderr='')
+        with mock.patch.dict(os.environ, {'KAGGLE_USERNAME': 'fixture-owner', 'KAGGLE_KEY': 'fixture-secret'}, clear=True), \
+             mock.patch.object(probe.subprocess, 'run', return_value=result) as cli, \
+             contextlib.redirect_stdout(io.StringIO()) as output:
+            self.assertEqual(probe.main(), 0)
+            self.assertIn('Status: COMPLETE', output.getvalue())
+            self.assertNotIn('fixture-owner', output.getvalue())
+            self.assertNotIn('fixture-secret', output.getvalue())
+            self.assertIn('--status-only', cli.call_args.args[0])
+        self.assertIn('HTTP 403', probe.diagnostic('Cannot verify the existing export status', 'HTTP 403 fixture-secret'))
+        self.assertNotIn('fixture-secret', probe.diagnostic('Cannot verify the existing export status', 'HTTP 403 fixture-secret'))
 
     def test_recovery_pins_adapter_content_not_just_file_shape(self):
         sys.path.insert(0, str(ROOT / 'scripts'))
