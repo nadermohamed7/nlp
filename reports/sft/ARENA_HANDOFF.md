@@ -10,6 +10,13 @@
 - `HF_TOKEN` اختياري لهذه الخطوة. السر داخل Kaggle لا ينتقل إلى Arena أو Actions. التدريب الحالي استخدم نسخة Kaggle الخاصة بنجاح.
 - يلزم اتصال sandbox بـKaggle وHF لتنزيل الموديل العام. إن كان الاتصال محجوبًا، استخدم workflow التصدير فقط المرفق، مع الأسرار في GitHub Actions؛ لا تكرر المحاولات من بيئة محجوبة.
 
+## آخر حالة عند التسليم
+
+- Dataset الخاص `nadermohamed11/kareem-trained-adapter` أصبح **ready**.
+- تم إرسال export-only notebook بنجاح، الإصدار **1**، والرابط الفعلي الذي أعاده Kaggle: https://www.kaggle.com/code/nadermohamed11/policy-sft-export-recovery . افحص status أولًا؛ لا تعِد submit إذا كان شغالًا.
+- الاسم الأول `policy-sft-export` تم استبداله في المصدر بالرابط الفعلي أعلاه لأن Kaggle اشتق slug من عنوان notebook. استخدم الاسم الجديد.
+- ظهور 403 مباشرة بعد إنشاء private dataset قد يكون مؤقتًا قبل جاهزية endpoint؛ أضفنا انتظارًا محدودًا، وليس إعادة إنشاء dataset أو إعادة تدريب.
+
 ## الحالة المثبتة
 
 - السياسات: 60، المصدر المجمد `data/sft/policies_frozen.json`؛ لا تعدله ولا تلمس backend/frontend.
@@ -32,17 +39,17 @@
 - SHA-256: `6be4522739d09521ca8b7fd7b2f5b4d63574139ad9d6431616510222bcb33f41`
 - النسخة المحلية على كمبيوتر المستخدم فقط: `kaggle/out/kareem_out/lora_adapter/`؛ هذا المجلد gitignored ولا يوجد على GitHub.
 
-تم تجهيز `scripts/recover_kaggle_export.py` و`kaggle/export_adapter_kaggle.ipynb`. السكريبت يسترجع الـadapter من version 3، يتحقق من safetensors ومن SHA-256، ويرفع private dataset باسم `kareem-trained-adapter` ويبدأ **تصديرًا فقط** باسم `policy-sft-export`. افحص حالة هذا الكيرنل أولًا؛ قد تكون عملية التصدير بدأت بالفعل أثناء التسليم. لا تشغّل نسخة ثانية إذا كانت RUNNING/QUEUED.
+تم تجهيز `scripts/recover_kaggle_export.py` و`kaggle/export_adapter_kaggle.ipynb`. السكريبت يسترجع الـadapter من version 3، يتحقق من safetensors ومن SHA-256، ويرفع private dataset باسم `kareem-trained-adapter` ويبدأ **تصديرًا فقط** باسم `policy-sft-export-recovery`. افحص حالة هذا الكيرنل أولًا؛ قد تكون عملية التصدير بدأت بالفعل أثناء التسليم. لا تشغّل نسخة ثانية إذا كانت RUNNING/QUEUED.
 
 ```bash
 python -m pip install -r kaggle/requirements-api.txt
 kaggle datasets list --mine
-kaggle kernels status nadermohamed11/policy-sft-export
+kaggle kernels status nadermohamed11/policy-sft-export-recovery
 # إذا لم يوجد تصدير شغال أو مكتمل صالح، نفّذ:
 python scripts/recover_kaggle_export.py --submit
 # تابع logs وstatus حتى COMPLETE؛ أصلح التصدير فقط إن فشل:
-kaggle kernels logs nadermohamed11/policy-sft-export --follow
-kaggle kernels status nadermohamed11/policy-sft-export
+kaggle kernels logs nadermohamed11/policy-sft-export-recovery --follow
+kaggle kernels status nadermohamed11/policy-sft-export-recovery
 # بعد نجاح التصدير (حدد رقم الإصدار الصحيح إذا أعيدت المحاولة):
 python scripts/recover_kaggle_export.py --download-export --export-version 1
 ```

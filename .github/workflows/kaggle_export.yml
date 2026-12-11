@@ -33,7 +33,7 @@ jobs:
           import os, sys
           sys.path.insert(0, 'scripts')
           from run_kaggle import kaggle, wait_kernel
-          ref = os.environ['KAGGLE_USERNAME'] + '/policy-sft-export'
+          ref = os.environ['KAGGLE_USERNAME'] + '/policy-sft-export-recovery'
           wait_kernel(ref, 60)
           _, output = kaggle('kernels', 'output', ref, '-p', 'kaggle/out/export_summary',
                              '--file-pattern', r'export_report\.json$')

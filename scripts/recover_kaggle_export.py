@@ -92,7 +92,7 @@ def fetch_export(user, version):
     items, token = [], None
     while True:
         request = ApiListKernelSessionOutputRequest()
-        request.user_name, request.kernel_slug = user, 'policy-sft-export'
+        request.user_name, request.kernel_slug = user, 'policy-sft-export-recovery'
         request.version_label = client.api._kernel_version_label(str(version))
         request.page_size = 200
         if token:
@@ -166,7 +166,7 @@ def main():
                               + f'EXPECTED_ADAPTER_SHA256 = {adapter_hash!r}\n').splitlines(keepends=True)
     atomic_json(package / 'export_adapter_kaggle.ipynb', notebook)
     atomic_json(package / 'kernel-metadata.json', {
-        'id': user + '/policy-sft-export', 'title': 'Policy SFT export recovery',
+        'id': user + '/policy-sft-export-recovery', 'title': 'Policy SFT export recovery',
         'code_file': 'export_adapter_kaggle.ipynb', 'language': 'python', 'kernel_type': 'notebook',
         'is_private': True, 'enable_gpu': True, 'enable_internet': True,
         'machine_shape': 'NvidiaTeslaT4', 'dataset_sources': [user + '/kareem-trained-adapter'],
@@ -174,7 +174,7 @@ def main():
     print('Prepared export only. Adapter SHA-256:', adapter_hash, flush=True)
     if args.submit:
         # Avoid overwriting/restarting an already active recovery job.
-        code, status = kaggle('kernels', 'status', user + '/policy-sft-export', check=False)
+        code, status = kaggle('kernels', 'status', user + '/policy-sft-export-recovery', check=False)
         if code == 0 and any(word in status.upper() for word in ('RUNNING', 'QUEUED')):
             print('Export job is already active; monitor it instead of submitting again.')
             return

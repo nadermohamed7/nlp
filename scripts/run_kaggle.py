@@ -128,7 +128,14 @@ def publish_dataset(username, slug='kareem-data', folder=None):
             raise RuntimeError('Cannot inspect Kaggle dataset (auth/network error): ' + output[-4000:])
     deadline = time.monotonic() + 600
     while time.monotonic() < deadline:
-        _, output = kaggle('datasets', 'status', ref)
+        code, output = kaggle('datasets', 'status', ref, check=False)
+        if code and re.search(r'\b(?:403|404)\b', output):
+            # A just-created private dataset can become visible before its
+            # processing-status endpoint is ready. Never create it a second time.
+            time.sleep(15)
+            continue
+        if code:
+            raise RuntimeError('Cannot inspect dataset processing status: ' + output[-2000:])
         status = output.casefold()
         if re.search(r'\bready\b', status):
             return

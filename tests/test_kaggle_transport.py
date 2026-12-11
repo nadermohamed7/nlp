@@ -152,6 +152,29 @@ class TransportTests(unittest.TestCase):
                         driver.publish_dataset('fixture-user')
                     self.assertNotIn(('datasets', 'version'), calls)
 
+    def test_recovery_rejects_truncated_adapter(self):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        spec = importlib.util.spec_from_file_location('recover', ROOT / 'scripts/recover_kaggle_export.py')
+        recovery = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(recovery)
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'adapter_model.safetensors'
+            header = json.dumps({'tensor': {'dtype': 'F32', 'shape': [1], 'data_offsets': [0, 4]}}).encode()
+            prefix = len(header).to_bytes(8, 'little') + header
+            path.write_bytes(prefix + b'\0\0\0\0')
+            self.assertTrue(recovery.valid_adapter(path))
+            path.write_bytes(prefix + b'\0')
+            self.assertFalse(recovery.valid_adapter(path))
+
+    def test_recovery_notebook_parses_and_does_not_train(self):
+        import ast
+        notebook = json.loads((ROOT / 'kaggle/export_adapter_kaggle.ipynb').read_text(encoding='utf-8'))
+        code = '\n'.join(''.join(c['source']) for c in notebook['cells'] if c['cell_type'] == 'code')
+        ast.parse(code)
+        self.assertNotIn('.train(', code)
+        self.assertIn('EXPECTED_ADAPTER_SHA256', code)
+        self.assertIn('shutil.copyfile(exports[0], destination)', code)
+
 
 if __name__ == '__main__':
     unittest.main()
