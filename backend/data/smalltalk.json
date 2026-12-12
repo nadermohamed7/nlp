@@ -1,26 +1,26 @@
 {
   "ar-EG": {
-    "greeting": "أهلاً بيك! أنا كريم، أقدر أساعدك في إيه؟",
+    "greeting": "أهلاً بيك! أنا أسامة، أقدر أساعدك في إيه؟",
     "thanks": "العفو، تحت أمرك!",
     "goodbye": "مع السلامة، يومك جميل!",
     "wellbeing": "أنا تمام، تسلم! إنت عامل إيه؟",
-    "identity": "أنا كريم، مساعد {company} للسياسات.",
+    "identity": "أنا أسامة، مساعد {company} للسياسات.",
     "capabilities": "أقدر أشرحلك سياسات الطلب والتوصيل والدفع والدعم والاشتراك، لكن مقدرش أنفّذ العمليات من هنا."
   },
   "ar-MSA": {
-    "greeting": "مرحباً بك! أنا كريم، كيف أستطيع مساعدتك؟",
+    "greeting": "مرحباً بك! أنا أسامة، كيف أستطيع مساعدتك؟",
     "thanks": "على الرحب والسعة!",
     "goodbye": "إلى اللقاء، أتمنى لك يوماً طيباً!",
     "wellbeing": "أنا بخير، شكراً لك! كيف حالك؟",
-    "identity": "أنا كريم، مساعد {company} للسياسات.",
+    "identity": "أنا أسامة، مساعد {company} للسياسات.",
     "capabilities": "أستطيع شرح سياسات الطلب والتوصيل والدفع والدعم والاشتراك، ولا أستطيع تنفيذ العمليات من هنا."
   },
   "en": {
-    "greeting": "Hello! I'm Kareem. How can I help?",
+    "greeting": "Hello! I'm Osama. How can I help?",
     "thanks": "You're welcome!",
     "goodbye": "Goodbye, have a lovely day!",
     "wellbeing": "I'm well, thanks! How are you?",
-    "identity": "I'm Kareem, the policy assistant for {company}.",
+    "identity": "I'm Osama, the policy assistant for {company}.",
     "capabilities": "I can explain ordering, delivery, payment, support and subscription policies, but I cannot perform operations here."
   }
 }

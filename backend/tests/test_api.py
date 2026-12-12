@@ -129,6 +129,13 @@ class ApiTests(unittest.TestCase):
             self.assertEqual(malformed.status_code, 422)
             self.assertIn("notice", malformed.json())
 
+    def test_same_origin_health_reports_current_policy_and_fact_counts(self):
+        app, runtime, _ = self.setup_api()
+        with TestClient(app) as client:
+            health = client.get('/api/health').json()
+            self.assertEqual(health['policy_count'], len(runtime.corpus.passages))
+            self.assertEqual(health['fact_count'], len(runtime.catalog.facts))
+
     def test_health_is_checked_and_index_is_reused(self):
         app, runtime, _ = self.setup_api()
         with TestClient(app) as client:

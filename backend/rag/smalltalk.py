@@ -19,7 +19,7 @@ PHRASES = {
 def clean(text):
     text = re.sub(r'[^\w\s]', ' ', normalize(text))
     text = re.sub(r'(.)\1{2,}', r'\1', text)
-    text = re.sub(r'\b(?:يا\s+)?(?:كريم|باشا|kareem|karim)\b', ' ', text)
+    text = re.sub(r'\b(?:يا\s+)?(?:اسامه|باشا|osama|usama|كريم|kareem|karim)\b', ' ', text)
     return ' '.join(text.split())
 
 

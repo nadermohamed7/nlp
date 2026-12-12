@@ -11,7 +11,7 @@ interface ChatPageProps {
 
 export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
   const {
-    messages, inputValue, setInputValue, isLoading,
+    messages, inputValue, setInputValue, isLoading, notice, noticeLanguage,
     replyLanguage, setReplyLanguage, handleSendMessage, resetConversation,
   } = useTextChat();
   const messagesEndRef = useRef<HTMLDivElement>(null);
@@ -28,6 +28,11 @@ export const ChatPage: React.FC<ChatPageProps> = ({ onNavigate }) => {
 
       <div className="w-full max-w-4xl bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col h-[85vh] border border-gray-100 relative z-10">
         <ChatHeader onReset={resetConversation} onClose={() => onNavigate('home')} closeLabel="العودة للرئيسية" icon="arrow-left" subtitle="مساعد السياسات" />
+
+        <p role="note" lang={noticeLanguage} dir={noticeLanguage === 'en' ? 'ltr' : 'rtl'}
+           className="shrink-0 text-start px-4 py-2 text-sm leading-relaxed text-orange-900 bg-orange-50 border-b border-orange-100">
+          {notice}
+        </p>
 
         <div role="log" aria-label="رسائل الشات" aria-live="polite" aria-busy={isLoading}
              className="flex-1 min-h-0 overflow-y-auto p-6 space-y-6 bg-[#f8f9fa] scroll-smooth">

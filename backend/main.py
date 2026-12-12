@@ -118,6 +118,7 @@ def create_app(config=None, *, runtime_factory=RagRuntime):
         logger.error("Unexpected API failure (%s)", type(exc).__name__)
         return JSONResponse(status_code=500, content=error_body(request, "Unexpected local API error; inspect the server log."))
 
+    @app.get("/api/health")
     @app.get("/health")
     def health(request: Request):
         return request.app.state.pipeline.health()

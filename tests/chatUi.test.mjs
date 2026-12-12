@@ -6,7 +6,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { createServer } from 'vite';
 
 // Render the real React views without a browser or a running backend.
-test('chat and landing pages omit demo banners while preserving capability limits', async () => {
+test('Osama appears across the app and each chat shows its notice only in the banner', async () => {
   const vite = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'silent' });
   try {
     const { ChatPage } = await vite.ssrLoadModule('/components/ChatPage.tsx');
@@ -33,8 +33,15 @@ test('chat and landing pages omit demo banners while preserving capability limit
         language: 'en', dir: 'ltr', timestamp: new Date('2026-01-01T00:00:00Z'),
       } }),
     ];
-    const markup = views.map(view => renderToStaticMarkup(view)).join('\n');
-    assert.doesNotMatch(markup, /\b(?:demo|fictional|mock)\b|ديمو|خيال|وهمي|تجريبي/i);
+    const rendered = views.map(view => renderToStaticMarkup(view));
+    const markup = rendered.join('\n');
+    for (const chat of rendered.slice(0, 2)) {
+      assert.equal((chat.match(/role="note"/g) || []).length, 1);
+      assert.ok(chat.includes(frozen.disclaimer));
+      assert.match(chat, /أسامة/);
+    }
+    assert.doesNotMatch(markup, /كريم|Kareem|Karim/);
+    assert.doesNotMatch(rendered[4], /Fictional demo|ديمو خيالي/);
     assert.match(markup, /مقدرش أتابع أو أغيّر طلب/);
     assert.match(markup, /Policy 4/);
     assert.match(markup, /Not enough verified information/);

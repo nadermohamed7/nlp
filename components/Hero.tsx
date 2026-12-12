@@ -24,7 +24,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartChat, onNavigate }) => {
               </span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-              «كريم» مساعد <span dir="ltr">{COMPANY_NAME}</span> لشرح السياسات بالمصري والفصحى والإنجليزي.
+              «أسامة» مساعد <span dir="ltr">{COMPANY_NAME}</span> لشرح السياسات بالمصري والفصحى والإنجليزي.
               يقدر يشرح السياسات، لكن ما يقدرش يتابع أوردرات أو ينفّذ استرداد أو يوصّلك بالدعم من هنا.
             </p>
 
@@ -34,7 +34,7 @@ export const Hero: React.FC<HeroProps> = ({ onStartChat, onNavigate }) => {
                 className="bg-[#FF5A00] text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-orange-500/30 hover:bg-orange-600 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-3"
               >
                 <Icon name="comments" className="w-5 h-5" />
-                جرب كريم الآن
+                جرب أسامة الآن
               </button>
               <button
                 onClick={() => onNavigate('chat')}

@@ -1,3 +1,5 @@
+> Historical deterministic-runtime guide. For the current HF provisional application, use [README.md](../README.md) and `scripts/start.ps1`. Do not use the disabled-generation startup below for the current app.
+
 # Current release: deterministic approved-fact answering
 
 This guide supersedes model-selector instructions in PHASE23/4/5 and DEMO_RUNBOOK. The approved policy sources and structured fictional-data provenance are unchanged; the customer-facing chat does not repeat the notice. Capability limitations remain visible. No model or dataset download is required or performed by these steps. Use the existing backend virtual environment and installed **bge-m3**. No chat model is needed.

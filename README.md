@@ -1,15 +1,48 @@
+# أسامة — HF provisional policy assistant
 
+This checkout is the application. Start all commands from this repository root; there is no second application under `nlp/`.
 
-# Policy assistant — local academic project
+The assistant is named **أسامة / Osama** throughout the UI and conversation templates. The existing Ollama model keeps its artifact name **`kareem-hf-provisional:latest`**. It uses the exported Qwen2.5-3B-Instruct adapter from Kaggle kernel `nadermohamed11/hf-bucket-grounded-sft/1`, as recorded in [model_runtime.json](backend/data/model_runtime.json). Model weights are installed locally in Ollama and are not committed to GitHub.
 
-The React text chat calls the local FastAPI → existing Chroma/Ollama pipeline and renders deterministic answers built from approved facts. All company policies are fictional. The demo cannot access live orders, issue refunds, contact real support, or use real promo codes.
+The active policy release is **expanded_v1: 60 policies and 132 atomic facts**. [active_release.json](backend/data/active_release.json) selects the corpus and index. The homepage reads current counts from `/api/health`, rather than hardcoding them.
 
-Answers support Egyptian Arabic, Modern Standard Arabic and English. The reply language is chosen by `reply_language` (`auto | ar-EG | ar-MSA | en`); `auto` follows the question, with explicit user choice taking priority. The API retains the fictional-data notice and source IDs as structured provenance; the chat no longer repeats them as a banner or in answer text. Customer-facing capability limits remain explicit. Ambiguous return-cost questions ask whether the user means a return fee or a refund amount, without inventing a fee.
+Supported reply languages are Egyptian Arabic, Modern Standard Arabic and English. Approved facts supply the answer; the HF model phrases supported answers, with the existing validation and factual fallback retained. Small talk, clarification and capability limits keep their deterministic routes. The model remains provisional; these changes do not approve its quality or retrain it.
 
-The frontend is built fully offline: local Tailwind build, vendored Cairo font, inline SVG icons and local image assets. The byte hashes in the original and expanded policy metadata require CRLF line endings for their `demo_company.json` source files; `.gitattributes` ensures this on new checkouts. In an existing checkout that reports `stale_demo_source_hash`, first back up any local edits, then restore those two source files with `git restore --worktree -- backend/data/demo_company.json backend/data/releases/expanded_v1/demo_company.json`.
+The fictional-demo notice appears once above each chat and remains in the API's separate `notice` field. It is not prepended to reply text. Standalone requests such as «ماذا تقصد؟» return `clarification` without retrieval.
 
-See [the current approved-facts startup guide](backend/APPROVED_FACTS_RUNBOOK.md) for exact Windows PowerShell commands. Start Ollama and FastAPI, then run `npm run dev` in another terminal and open **http://localhost:3000**. Keep those processes running. The browser uses same-origin `/api/chat`; Vite proxies `/api` to the local backend. A different production server must provide the equivalent reverse proxy. The current app still uses the original 10-policy RAG corpus, not the frozen 60-policy SFT model. See [implementation notes](backend/RETURN_PRESENTATION_NOTES.md).
+## Run locally on Windows
 
-Validation: [current measured results](backend/reports/approved_facts_validation_20261203.md). Phase 5 results remain historical. Policy definitions and earlier backend commands: [demo runbook](backend/DEMO_RUNBOOK.md).
+Prerequisites: Node.js, Python 3.10+, local Ollama with **`kareem-hf-provisional:latest`** and **`bge-m3:latest`** already installed. The launcher does not download or retrain models.
 
+First-time dependency setup:
 
+```powershell
+python -m venv backend/.venv
+backend/.venv/Scripts/python.exe -m pip install -r backend/requirements.txt
+npm ci
+```
+
+Start the application:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/start.ps1
+```
+
+Open **http://localhost:3000**. The launcher selects the checked-in HF runtime and expanded corpus, starts FastAPI on 8000, builds the frontend and starts its preview on 3000. It checks existing services before reusing ports and refuses a different runtime. Logs are in ignored `logs/`. Both Vite development and preview proxy `/api` to FastAPI; `/health` also remains available directly on 8000.
+
+Verify `http://localhost:3000/api/health`: `chat_model` must be `kareem-hf-provisional:latest`, `chat_generation` must be `provisional`, `policy_count` must be 60 and `fact_count` must be 132. The index initializes lazily on the first policy question. `generation_stats` and `inference_checked` distinguish actual model attempts from template replies and factual fallback.
+
+For frontend development after starting the backend, stop the preview process on 3000 and run `npm run dev` from this root.
+
+## Checks
+
+```powershell
+$env:TEMP = (Get-Location).Path
+$env:TMP = $env:TEMP
+backend/.venv/Scripts/python.exe -m unittest discover -s backend/tests -q
+node --test tests/chatApi.test.ts tests/chatUi.test.mjs
+npx tsc --noEmit
+npm run build
+```
+
+Training, baseline files and previous reports are historical artifacts, not alternate application launch paths. Older phase runbooks describe earlier runtimes; this README and the two active configuration files define the current app. Source-file hashes require CRLF for both `demo_company.json` files, enforced by `.gitattributes`.

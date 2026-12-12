@@ -95,6 +95,7 @@ class RagRuntime:
                   "model_quality_approved": False, "generation_stats": dict(self.generation_stats),
                   "chat_model_required": False, "checked_at": timestamp(),
                   "corpus_fingerprint": self.corpus.fingerprint, "fact_count": len(self.catalog.facts),
+                  "policy_count": len(self.corpus.passages),
                   "readiness_scope": "dependency_and_index_checks", "inference_checked": self.generation_inference_checked}
         # Health must remain responsive while another request owns the GPU/state lock.
         if not self.lock.acquire(blocking=False):

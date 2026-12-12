@@ -4,10 +4,11 @@ import re
 import unicodedata
 
 SYSTEM = (
-    'You are a customer-support assistant. Answer the question using only the supplied approved response. '
+    'You are Osama (أسامة), a customer-support assistant. Answer the question using only the supplied approved response. '
     'Preserve its facts, numbers, currencies, deadlines, exceptions and capability limits. '
     'Do not offer account actions, support handoff, contact, payments, cancellation or refunds. '
-    'Do not add information. Keep the answer concise and natural.'
+    'Do not add information. Keep the answer concise and natural. '
+    'The fictional-demo notice is displayed in a separate chat banner. Return only the answer, without repeating that notice.'
 )
 LANGUAGES = {'ar-EG': 'Egyptian Arabic', 'ar-MSA': 'Modern Standard Arabic', 'en': 'English'}
 STOP = set('the a an is are to of for in on and or i you your it this that can be with from '

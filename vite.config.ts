@@ -13,6 +13,12 @@ export default defineConfig(() => {
         // same-origin /api URLs, including in a remote live preview.
         proxy: { '/api': 'http://127.0.0.1:8000' },
       },
+      preview: {
+        host: 'localhost',
+        port: 3000,
+        strictPort: true,
+        proxy: { '/api': 'http://127.0.0.1:8000' },
+      },
       plugins: [react()],
       resolve: {
         alias: {

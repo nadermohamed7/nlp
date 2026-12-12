@@ -8,7 +8,7 @@ import { COMPANY_NAME } from '../constants/demo';
 
 export const ChatWidget: React.FC<{ isOpen: boolean; setIsOpen: (value: boolean) => void }> = ({ isOpen, setIsOpen }) => {
   const {
-    messages, inputValue, setInputValue, isLoading,
+    messages, inputValue, setInputValue, isLoading, notice, noticeLanguage,
     replyLanguage, setReplyLanguage, handleSendMessage, resetConversation,
   } = useTextChat();
   const messagesEndRef = useRef<HTMLDivElement>(null);
@@ -49,6 +49,11 @@ export const ChatWidget: React.FC<{ isOpen: boolean; setIsOpen: (value: boolean)
             subtitle="مساعد السياسات"
             rounded="top-3xl"
           />
+
+          <p role="note" lang={noticeLanguage} dir={noticeLanguage === 'en' ? 'ltr' : 'rtl'}
+             className="shrink-0 text-start px-4 py-2 text-sm leading-relaxed text-orange-900 bg-orange-50 border-b border-orange-100">
+            {notice}
+          </p>
 
           <div role="log" aria-label="رسائل الشات" aria-live="polite" aria-busy={isLoading}
                className="flex-1 min-h-0 overflow-y-auto p-4 space-y-4 bg-gray-50 scroll-smooth">

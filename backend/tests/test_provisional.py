@@ -20,6 +20,9 @@ class ProvisionalTests(unittest.TestCase):
         client.chat.return_value = original['answer']
         result, outcome = rewrite('Delivery fee?', original, client, 'kareem-hf-provisional')
         self.assertEqual(outcome, 'accepted')
+        prompt = client.chat.call_args.args[0][0]['content']
+        self.assertIn('Osama', prompt)
+        self.assertIn('separate chat banner', prompt)
         self.assertEqual(result['reason'], 'provisional_model_answer')
         self.assertEqual(result['fact_ids'], original['fact_ids'])
         self.assertEqual(original['reason'], 'approved_facts_only')
@@ -54,6 +57,18 @@ class ProvisionalTests(unittest.TestCase):
         result, outcome = rewrite('Delivery fee?', self.result(), client, 'model')
         self.assertEqual(result['answer'], self.result()['answer'])
         self.assertEqual(outcome, 'model_unavailable_RuntimeError')
+
+    def test_checked_in_runtime_uses_the_requested_model_and_expanded_corpus(self):
+        from unittest.mock import patch
+        from backend.rag.ingestion import load_corpus
+        from backend.rag.facts import load_catalog
+        with patch.dict('os.environ', {}, clear=True):
+            config = Config.from_env()
+        self.assertEqual(config.chat_model, 'kareem-hf-provisional:latest')
+        self.assertEqual(config.chat_generation, 'provisional')
+        corpus = load_corpus(config.kb_path)
+        self.assertEqual(len(corpus.passages), 60)
+        self.assertEqual(len(load_catalog(config.kb_path, corpus).facts), 132)
 
     def test_config_requires_a_named_model_for_the_provisional_mode(self):
         with self.assertRaises(ValueError):

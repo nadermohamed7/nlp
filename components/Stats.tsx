@@ -1,14 +1,28 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { StatItem } from '../types';
 import { Icon, IconName } from './Icon';
 
-const stats: StatItem[] = [
-  { count: '60', label: 'سياسات معتمدة', icon: 'check-double' },
-  { count: '132', label: 'حقيقة ذرية قابلة للاستشهاد', icon: 'shield' },
-  { count: '3', label: 'لغات رد: مصري وفصحى وإنجليزي', icon: 'globe' },
-];
-
 export const Stats: React.FC = () => {
+  const [counts, setCounts] = useState<{ policies: number; facts: number } | null>(null);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch('/api/health', { signal: controller.signal })
+      .then(async response => {
+        if (!response.ok) return;
+        const info = await response.json();
+        if (Number.isInteger(info.policy_count) && info.policy_count > 0
+            && Number.isInteger(info.fact_count) && info.fact_count > 0) {
+          setCounts({ policies: info.policy_count, facts: info.fact_count });
+        }
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, []);
+  const stats: StatItem[] = [
+    { count: counts ? String(counts.policies) : '—', label: 'سياسات معتمدة', icon: 'check-double' },
+    { count: counts ? String(counts.facts) : '—', label: 'حقيقة ذرية قابلة للاستشهاد', icon: 'shield' },
+    { count: '3', label: 'لغات رد: مصري وفصحى وإنجليزي', icon: 'globe' },
+  ];
   return (
     <section id="stats" className="py-20 bg-gray-900 text-white relative overflow-hidden">
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10">

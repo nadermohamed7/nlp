@@ -149,7 +149,10 @@ def dispatch(question, corpus, language, detected, catalog=None, context=None):
     question, ambiguous = _contextualize(question, context, catalog)
     text = normalize(strip_brands(question, corpus)).strip(' ؟?!.,،')
     topic_only = catalog and any(text == normalize(a) for aliases in catalog.topic_aliases.values() for a in aliases.get('ar', []) + aliases.get('en', []))
-    if ambiguous or topic_only:
+    clarification_request = text in {
+        'ماذا تقصد', 'ما قصدك', 'تقصد ايه', 'قصدك ايه', 'what do you mean',
+    }
+    if ambiguous or topic_only or clarification_request:
         return question, abstain('clarification', corpus, language, detected, status='clarification'), []
 
     parts = [q.strip() for q in re.split(r'[,،;؛]|\s+and\s+|\s+و\s+', question, flags=re.I) if q.strip()]

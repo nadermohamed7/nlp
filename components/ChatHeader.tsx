@@ -16,7 +16,7 @@ export const ChatHeader: React.FC<{
         <Icon name="robot" className="w-5 h-5" />
       </div>
       <div>
-        <h1 className="font-bold text-lg leading-tight">كريم · <span dir="ltr">{COMPANY_NAME}</span></h1>
+        <h1 className="font-bold text-lg leading-tight">أسامة · <span dir="ltr">{COMPANY_NAME}</span></h1>
         <p className="text-orange-100 text-xs flex items-center gap-1.5">
           <span className="w-2 h-2 bg-orange-100 rounded-full" />
           {subtitle ?? 'مساعد السياسات'}
