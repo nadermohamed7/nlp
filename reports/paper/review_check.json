@@ -1,0 +1,18 @@
+{
+  "snapshot_date": "2026-12-11",
+  "paper_pages": 8,
+  "guide_pages": 12,
+  "all_pages_visually_reviewed": true,
+  "numeric_claims_checked_against_saved_metadata": true,
+  "no_new_quality_benchmark_run": true,
+  "formats": [
+    "PDF",
+    "HTML"
+  ],
+  "pending_review": [
+    "Student names and affiliation",
+    "Dataset attribution and EG license",
+    "Independent semantic evaluation",
+    "Future correction results"
+  ]
+}

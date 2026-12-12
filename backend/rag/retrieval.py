@@ -3,6 +3,12 @@ from copy import deepcopy
 import hashlib
 import json
 import math
+import os
+import re
+from collections import Counter
+from pathlib import Path
+from contextlib import contextmanager
+from threading import Lock
 
 from .language import contains, split_facets, strip_brands
 from .normalization import VERSION, normalize
@@ -12,6 +18,40 @@ from .normalization import VERSION, normalize
 # deterministic fact selector decides whether approved evidence covers a question.
 CANDIDATE_MARGIN = 0.20
 MAX_QUERIES = 4
+_TEMP_DIRECTORY_LOCK = Lock()
+RANKING_VERSION = 'semantic-idf-overlap-v1'
+_QUERY_STOPWORDS = set('the a an of to in on for and or is are does do how what when can you your i me my please about policy policies ما هي هو هل في من علي عن او و ال ايه ازاي كام كم امتي ممكن عايز عاوز اشرحلي توضحلي سياسه سياسات'.split())
+
+
+def _lexical_tokens(text):
+    words = re.findall(r'\w+', normalize(text))
+    return {word[2:] if word.startswith('ال') and len(word) > 4 else word
+            for word in words if len(word) > 1 and word not in _QUERY_STOPWORDS}
+
+
+@contextmanager
+def _index_creation_temp(index_path):
+    """Give native SQLite a writable temp directory while opening Windows indexes.
+
+    Python SQLite can accept the host temp directory while the Rust SQLite
+    connection fails there. Keep this scoped to client creation and restore the
+    caller's environment; never change the user's persistent Windows settings.
+    """
+    if os.name != 'nt':
+        yield
+        return
+    folder = Path(index_path).resolve() / '.sqlite-tmp'
+    folder.mkdir(parents=True, exist_ok=True)
+    with _TEMP_DIRECTORY_LOCK:
+        previous = os.environ.get('TMP')
+        os.environ['TMP'] = str(folder)
+        try:
+            yield
+        finally:
+            if previous is None:
+                os.environ.pop('TMP', None)
+            else:
+                os.environ['TMP'] = previous
 
 
 class Retriever:
@@ -19,6 +59,22 @@ class Retriever:
         self.corpus, self.config, self.ollama = corpus, config, ollama
         self.collection = None
         self.query_cache = {}
+        localized = {}
+        for fact in corpus.facts:
+            localized.setdefault(fact['policy_id'], []).extend(fact.get('renderings', {}).values())
+        self.lexical_documents = {p.id: _lexical_tokens('\n'.join([p.title, p.text, *localized.get(p.id, [])]))
+                                  for p in corpus.passages}
+        frequency = Counter(token for tokens in self.lexical_documents.values() for token in tokens)
+        self.lexical_weights = {token: math.log(1 + (len(corpus.passages) - count + .5) / (count + .5))
+                                for token, count in frequency.items()}
+
+    def rank_score(self, question, identifier, semantic_score):
+        # Corpus-only lexical evidence resolves close semantic neighbors. It
+        # never admits a passage rejected by the semantic candidate floor.
+        tokens = _lexical_tokens(question) & self.lexical_weights.keys()
+        total = sum(self.lexical_weights[token] for token in tokens)
+        matched = sum(self.lexical_weights[token] for token in tokens & self.lexical_documents[identifier])
+        return min(1.0, semantic_score + .08 * matched / total) if total else semantic_score
 
     def build(self):
         try:
@@ -40,8 +96,9 @@ class Retriever:
             "digest": identity, "normalization": VERSION, "metric": "cosine",
         }, sort_keys=True).encode()).hexdigest()
         # A changed source approval/content/model uses a fresh collection. Never reuse stale passages.
-        client = chromadb.PersistentClient(path=str(self.config.index_path),
-                                           settings=Settings(anonymized_telemetry=False))
+        with _index_creation_temp(self.config.index_path):
+            client = chromadb.PersistentClient(path=str(self.config.index_path),
+                                               settings=Settings(anonymized_telemetry=False))
         collection_name = 'kb-' + fingerprint[:40]
         existed = collection_name in {c.name for c in client.list_collections()}
         collection = client.get_or_create_collection(
@@ -81,7 +138,7 @@ class Retriever:
                 "index_path": str(self.config.index_path), "index_fingerprint": fingerprint,
                 "validated_ids": sorted(expected), "all_sources_match": True,
                 "data_kind": "fictional_demo" if self.corpus.is_mock else "reviewed_sources",
-                "corpus_fingerprint": self.corpus.fingerprint}
+                "corpus_fingerprint": self.corpus.fingerprint, "ranking_version": RANKING_VERSION}
 
     def _topic_aliases(self, question):
         """Small alias expansion so short or elliptical questions still reach evidence."""
@@ -153,7 +210,8 @@ class Retriever:
         for identifier, score in merged.items():
             if score >= floor:
                 # Always return the approved source snapshot, never untrusted stored text.
-                hits.append({**asdict(allowed[identifier]), "score": round(score, 6)})
+                hits.append({**asdict(allowed[identifier]), "score": round(self.rank_score(question, identifier, score), 6),
+                             "semantic_score": round(score, 6), "ranking_version": RANKING_VERSION})
         hits.sort(key=lambda hit: hit["score"], reverse=True)
         self.query_cache[key] = deepcopy(hits)
         return hits

@@ -110,6 +110,9 @@ class ReturnCostTests(unittest.TestCase):
 
     def test_other_topics_and_specific_scenarios_do_not_become_return_fees(self):
         for question in ('How much is delivery?', 'How long does a refund take?',
+                         'قرار الاسترداد بياخد وقت قد إيه؟',
+                         'الاسترداد على الكارت بياخد كام يوم؟',
+                         'الاسترداد خلال كم ساعة؟',
                          'How much is a refund for a damaged item?',
                          'How much does the subscription cost?',
                          'لغيت الاشتراك الفلوس هترجع امتى؟'):

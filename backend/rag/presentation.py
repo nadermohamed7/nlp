@@ -8,6 +8,11 @@ The original fact, source, hashes and provenance metadata are never modified.
 import hashlib
 import json
 import re
+from pathlib import Path
+
+# Explicitly reviewed projections of expanded-policy facts. Hash each original
+# rendering so a future policy edit cannot silently reuse an outdated projection.
+_EXPANDED_PRESENTATION = json.loads(Path(__file__).with_name('expanded_presentation.json').read_text(encoding='utf-8'))
 
 
 class PresentationError(ValueError):
@@ -184,6 +189,11 @@ def render_fact(fact, language):
     text = fact.render(language)
     if not isinstance(text, str) or not text.strip():
         raise PresentationError('Missing approved fact rendering')
+    projection = _EXPANDED_PRESENTATION.get(fact.id, {}).get(language)
+    if projection:
+        if hashlib.sha256(text.encode('utf-8')).hexdigest() != projection['source_sha256']:
+            raise PresentationError('Expanded rendering changed and needs presentation review')
+        text = projection['text']
     if fact.id == 'fact-pro-cancel':
         raw = json.dumps(fact.renderings, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode('utf-8')
         if hashlib.sha256(raw).hexdigest() != _PRO_CANCEL_SHA256:

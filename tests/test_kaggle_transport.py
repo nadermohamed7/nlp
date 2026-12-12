@@ -63,19 +63,33 @@ class TransportTests(unittest.TestCase):
     def test_no_secret_uses_verified_kaggle_data(self):
         with tempfile.TemporaryDirectory() as directory:
             folder, expected = self.fixture(directory)
-            found, hashes, source = resolve_inputs({'expected_sha256': expected}, None, directory)
+            found, hashes, source = resolve_inputs({'expected_sha256': expected, 'allow_legacy_kaggle_fallback': True}, None, directory)
             self.assertEqual((found, hashes, source), (folder, expected, 'kaggle'))
 
-    def test_failed_hf_download_falls_back_without_logging_credentials(self):
+    def test_failed_hf_download_stops_without_fallback_or_logging_credentials(self):
         fake = SimpleNamespace(snapshot_download=mock.Mock(side_effect=RuntimeError('sensitive-value')))
         with tempfile.TemporaryDirectory() as directory:
             folder, expected = self.fixture(directory)
-            config = dict(expected_sha256=expected, hf_dataset_repo='user/data', hf_dataset_revision='abc')
+            config = dict(expected_sha256=expected, hf_dataset_repo='user/data', hf_dataset_revision='a' * 40)
             with mock.patch.dict(sys.modules, {'huggingface_hub': fake}), contextlib.redirect_stdout(io.StringIO()) as logs:
-                found, _, source = resolve_inputs(config, 'sensitive-value', directory)
-            self.assertEqual((found, source), (folder, 'kaggle'))
+                with self.assertRaisesRegex(RuntimeError, 'without fallback') as error:
+                    resolve_inputs(config, 'sensitive-value', directory)
+            self.assertNotIn('sensitive-value', str(error.exception))
             self.assertNotIn('sensitive-value', logs.getvalue())
-            self.assertEqual(fake.snapshot_download.call_args.kwargs['revision'], 'abc')
+            self.assertEqual(fake.snapshot_download.call_args.kwargs['revision'], 'a' * 40)
+
+    def test_default_never_uses_legacy_inputs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            _, expected = self.fixture(directory)
+            with self.assertRaisesRegex(ValueError, 'fallback is disabled'):
+                resolve_inputs({'expected_sha256': expected}, None, directory)
+
+    def test_configured_hf_without_token_never_uses_kaggle(self):
+        with tempfile.TemporaryDirectory() as directory:
+            _, expected = self.fixture(directory)
+            config = dict(expected_sha256=expected, hf_dataset_repo='user/data', hf_dataset_revision='a' * 40)
+            with self.assertRaisesRegex(RuntimeError, 'HF_TOKEN'):
+                resolve_inputs(config, None, directory)
 
     def test_missing_trusted_hashes_rejected(self):
         with tempfile.TemporaryDirectory() as directory:

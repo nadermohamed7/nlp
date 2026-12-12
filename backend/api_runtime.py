@@ -40,6 +40,8 @@ class RagRuntime:
         self.index_report = None
         self.index_validated_at = None
         self.initialization_error = None
+        self.generation_stats = {'accepted': 0, 'fallback': 0, 'not_attempted': 0}
+        self.generation_inference_checked = False
 
     def _ensure_index(self):
         # Caller holds the same lock for initialization, retrieval, model calls and caches.
@@ -60,6 +62,13 @@ class RagRuntime:
                 result = answer(question, self.retriever, self.config, self.client,
                                 reply_language=reply_language, catalog=self.catalog,
                                 context=context, ensure_index=self._ensure_index)
+                if self.config.chat_generation == 'provisional':
+                    from .rag.provisional import rewrite
+                    result, outcome = rewrite(question, result, self.client, self.config.chat_model)
+                    key = outcome if outcome in {'accepted', 'not_attempted'} else 'fallback'
+                    self.generation_stats[key] += 1
+                    if outcome != 'not_attempted' and not outcome.startswith('model_unavailable_'):
+                        self.generation_inference_checked = True
                 result.setdefault("language", "ar-EG")
                 result["notice"] = self.corpus.notice(result["language"])
                 return result
@@ -81,10 +90,12 @@ class RagRuntime:
                   "company_name": self.corpus.company_name, "notice": self.corpus.notice("ar-EG"),
                   "notices": self.corpus.notices, "languages": ["ar-EG", "ar-MSA", "en"],
                   "provider": self.config.provider, "service_enabled": self.config.enabled,
-                  "answering_mode": "approved_facts", "chat_generation": "disabled",
+                  "answering_mode": ('provisional_grounded_generation' if self.config.chat_generation == 'provisional' else 'approved_facts'),
+                  "chat_generation": self.config.chat_generation, "chat_model": self.config.chat_model,
+                  "model_quality_approved": False, "generation_stats": dict(self.generation_stats),
                   "chat_model_required": False, "checked_at": timestamp(),
                   "corpus_fingerprint": self.corpus.fingerprint, "fact_count": len(self.catalog.facts),
-                  "readiness_scope": "dependency_and_index_checks", "inference_checked": False}
+                  "readiness_scope": "dependency_and_index_checks", "inference_checked": self.generation_inference_checked}
         # Health must remain responsive while another request owns the GPU/state lock.
         if not self.lock.acquire(blocking=False):
             return {**result, "busy": True, "reason": "pipeline_busy",
@@ -105,6 +116,13 @@ class RagRuntime:
                     except Exception as exc:
                         available[name] = {"available": False, "error": type(exc).__name__}
                 result["models"] = {"checked": True, "items": available}
+                if self.config.chat_generation == 'provisional':
+                    try:
+                        result['generation_model'] = {'name': self.config.chat_model, 'available': True,
+                                                      'digest': probe.model_identity(self.config.chat_model)}
+                    except Exception as exc:
+                        result['generation_model'] = {'name': self.config.chat_model, 'available': False,
+                                                      'error': type(exc).__name__}
             else:
                 result["models"] = {"checked": False, "reason": "ollama_unreachable"}
             index = {"checked": True, "ready": False, "fully_validated_at": self.index_validated_at}

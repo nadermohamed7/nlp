@@ -1,0 +1,73 @@
+{
+  "frontend": "http://localhost:3000",
+  "health": {
+    "api_running": true,
+    "rag_ready": true,
+    "mock": true,
+    "data_kind": "fictional_demo",
+    "company_name": "devX support hub",
+    "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+    "notices": {
+      "ar-EG": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+      "ar-MSA": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.",
+      "en": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    "languages": [
+      "ar-EG",
+      "ar-MSA",
+      "en"
+    ],
+    "provider": "extractive",
+    "service_enabled": true,
+    "answering_mode": "approved_facts",
+    "chat_generation": "disabled",
+    "chat_model_required": false,
+    "checked_at": "2026-12-11T10:18:22.223626+00:00",
+    "corpus_fingerprint": "55258cb6cdc88ea851248874dad63695b1b6c43866dd4f0935422d7ebeb572b9",
+    "fact_count": 132,
+    "readiness_scope": "dependency_and_index_checks",
+    "inference_checked": false,
+    "busy": false,
+    "ollama": {
+      "checked": true,
+      "reachable": true
+    },
+    "models": {
+      "checked": true,
+      "items": {
+        "bge-m3": {
+          "available": true,
+          "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        }
+      }
+    },
+    "index": {
+      "checked": true,
+      "ready": true,
+      "fully_validated_at": "2026-12-11T10:18:14.398618+00:00",
+      "count": 60,
+      "collection": "kb-1eed05afe6b015b9992d83f10b9caf89a362d015",
+      "check": "current_ids_and_startup_full_validation"
+    },
+    "reason": "ready"
+  },
+  "responses": [
+    {
+      "question": "What are the voucher rules?",
+      "status": "answered",
+      "answer": "A described voucher applies only to food items marked eligible in its offer description.\nA voucher example does not imply that a real redeemable code exists.",
+      "fact_ids": [
+        "fact-voucher-eligibility-1",
+        "fact-voucher-eligibility-2"
+      ]
+    },
+    {
+      "question": "الاسترداد على الكارت بياخد كام يوم؟",
+      "status": "answered",
+      "answer": "بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، من الأحد للخميس بدون الإجازات الرسمية؛ والكاش المدفوع يرجع لرصيد المحفظة خلال 24 ساعة تقويمية. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ. المساعد ما يقدرش يعالج استرداد أو يشوف حالته.",
+      "fact_ids": [
+        "fact-refund-timing"
+      ]
+    }
+  ]
+}

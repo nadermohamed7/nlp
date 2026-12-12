@@ -41,7 +41,16 @@ def notebook_hf_token():
 
 def resolve_inputs(config, token, input_root='/kaggle/input', cache_root='/kaggle/working/hf_data'):
     expected = config.get('expected_sha256', {})
-    if config.get('hf_dataset_repo') and token:
+    hf_repo = config.get('hf_dataset_repo')
+    legacy = config.get('allow_legacy_kaggle_fallback', False)
+    if not hf_repo and not legacy:
+        raise ValueError('Configure the Hugging Face source before training; legacy Kaggle fallback is disabled.')
+    if hf_repo:
+        revision = config.get('hf_dataset_revision', '')
+        if not isinstance(revision, str) or len(revision) != 40 or any(c not in '0123456789abcdef' for c in revision):
+            raise ValueError('Pin hf_dataset_revision to an immutable 40-character commit SHA.')
+        if not token:
+            raise RuntimeError('HF_TOKEN unavailable; refusing to substitute Kaggle inputs.')
         try:
             from huggingface_hub import snapshot_download
             folder = Path(snapshot_download(
@@ -53,8 +62,8 @@ def resolve_inputs(config, token, input_root='/kaggle/input', cache_root='/kaggl
             print('Loaded verified Hugging Face inputs at the pinned revision.')
             return folder, hashes, 'huggingface'
         except Exception as exc:
-            # Never include exception text: HTTP errors may contain credentials.
-            print('HF data unavailable or invalid (' + type(exc).__name__ + '); checking Kaggle fallback.')
+            # Suppress chained HTTP errors: they may contain credentials.
+            raise RuntimeError('Hugging Face inputs unavailable or invalid (' + type(exc).__name__ + '); training stopped without fallback.') from None
     candidates = [p.parent for p in Path(input_root).rglob('train.jsonl')
                   if 'kareem-data' in p.parts]
     if len(candidates) != 1:

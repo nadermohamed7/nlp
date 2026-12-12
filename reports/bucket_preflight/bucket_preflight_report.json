@@ -1,0 +1,752 @@
+{
+  "source": "hf://buckets/nadermohamed7/Bitext-customer-support-llm-chatbot-training-dataset-bucket",
+  "download_location": "Kaggle only",
+  "files": [
+    {
+      "path": "Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv",
+      "bytes": 19202474,
+      "xet_hash": "7c51ebbeb4c96943eccc2e20ae58d53c23958b3e2e096222ac23b46a7cd5297c",
+      "sha256": "6f81102b0100b97b8468eb04368033a23206bf1fde9d53500d5806ec1001a434",
+      "columns": [
+        "flags",
+        "instruction",
+        "category",
+        "intent",
+        "response"
+      ],
+      "rows": 26872
+    },
+    {
+      "path": "EG/dev-00000-of-00001.parquet",
+      "bytes": 182785,
+      "xet_hash": "4eaf7670ccec3a25fb6a119369ec5e32bef82a888c480ad69e680bb2960e240e",
+      "sha256": "cbfc587e3e97c92e0703fe60ffdb756d85844a843851a2f99ac5824a7994ed7e",
+      "rows": 352,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "EG/test-00000-of-00001.parquet",
+      "bytes": 195923,
+      "xet_hash": "6ebb6104097404a4a941de93c0dae6fb5ca0490f7b7616b4705dce6d6648cc8d",
+      "sha256": "cca6ebe7bcc1d58f51a4e9544fcd9ed11c62c50bf9ae7b9a2c4322d13253b8fa",
+      "rows": 366,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "EG/train-00000-of-00001.parquet",
+      "bytes": 495628,
+      "xet_hash": "862d55b5f74d93c6d91074c9568e379f14331c377d54cbacb8fd9a47fbb392a6",
+      "sha256": "68dd0a1b8b1a6ef633cdbf9779d09fd3af2e37a61647730ec3d4aaf20a83d5bc",
+      "rows": 982,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "JO/dev-00000-of-00001.parquet",
+      "bytes": 179001,
+      "xet_hash": "b930afcbf483925b06fd160fd37aaf2833208ae1d3951f9635f9c392635f01b8",
+      "sha256": "ffe24fa2d7c670d84f5694b02bbb2b819227ed62f4b74fa6e77bc44d34cdc6d8",
+      "rows": 352,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "JO/test-00000-of-00001.parquet",
+      "bytes": 180468,
+      "xet_hash": "9aaa168ffce0dc8ee5c230046775291f5f60a611561d15e41a7956dacf541e03",
+      "sha256": "a5a32e8967349cef27bbb15e8603c6ed9d9278cc0f051ca8bdf89382200bfc98",
+      "rows": 347,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "JO/train-00000-of-00001.parquet",
+      "bytes": 820672,
+      "xet_hash": "0c6f6cd11c97a1a6d804ab99e9e87423cdf8019bb7594cd97f7aace4572bac57",
+      "sha256": "ec2c588c6b7d7b2766cb749d0efab7ff88e6a95d16e143d4d23677d434db7b46",
+      "rows": 1730,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "LB/dev-00000-of-00001.parquet",
+      "bytes": 183780,
+      "xet_hash": "843701128d34b67243ca78bdb52986e74860155de58ca8a5e6eed595f6a4defe",
+      "sha256": "e40e1d62249a1894d8c4dd045943c5e1534dbdd1b3c549dc1452d0d4b52b278d",
+      "rows": 371,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "LB/test-00000-of-00001.parquet",
+      "bytes": 177177,
+      "xet_hash": "2c8aa8a5f9fdfdaad50a3c7f207e49568b7224f216e87447d78a06424169c557",
+      "sha256": "54f6bfaf62f50760d6da6d818f92f0e22cb088f8edd0410b9dd0ef549774241f",
+      "rows": 369,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "LB/train-00000-of-00001.parquet",
+      "bytes": 1348760,
+      "xet_hash": "35bbdfffa136752f83b7d878b0b0aae2f55e856abe2718484993703c4d7036da",
+      "sha256": "580bbc3f3315fe69d666915b3ce5ce61272410ab362ef4603aa635e79dd24fe8",
+      "rows": 2915,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "LY/test-00000-of-00001.parquet",
+      "bytes": 179527,
+      "xet_hash": "f99d94d82cf25425b3df5d770dfa06d39fa63e344e1e258b948218bbc73ea502",
+      "sha256": "c5afb25c064b1b4172303dff6acd75c33090b68aebdd92968ffc6d32099360fc",
+      "rows": 374,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "MA/dev-00000-of-00001.parquet",
+      "bytes": 197300,
+      "xet_hash": "e1443703debbfb1eef729261ab228225426ce97bfb7aeed9ad6e7ea2e9ea3a48",
+      "sha256": "e0b426328867138986ed8bbf6308f0cd20f32dad630a8523c3ccf51dbe16fb45",
+      "rows": 354,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "MA/test-00000-of-00001.parquet",
+      "bytes": 187618,
+      "xet_hash": "7e87425701007bc29732d7d6ccad0109d973ef5fe129d79b1e25437c72493019",
+      "sha256": "c5c67dafe7b347dbffa3a7f05e24618fb1cb0d7cd3cef78bffe7152ed416ec18",
+      "rows": 353,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "MA/train-00000-of-00001.parquet",
+      "bytes": 419228,
+      "xet_hash": "d28baa9658fd65671e3f8b9e71b88d9e8faea937159315de3da8e09806eb16c4",
+      "sha256": "bc431728f5db6c553040ab8daecf4ca5907688433b4036509182ae2d2a4e0745",
+      "rows": 815,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "MR/dev-00000-of-00001.parquet",
+      "bytes": 184846,
+      "xet_hash": "7dfe0ab0a77f1a903d482a6466157b7ef2e8e411fccbc2d3339041366a365f2b",
+      "sha256": "1aa0aac7b9c12822d31b4d62a32ebcedf049b64036908f4c1f856021ed58cbb0",
+      "rows": 352,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "MR/test-00000-of-00001.parquet",
+      "bytes": 186861,
+      "xet_hash": "101f5af3bb96f38e105f0c3604db914009173e85884cd38afb16dc84cbbfb0eb",
+      "sha256": "c62917b2ea91bbdc60a22f4939b175aa2976ac0819d9e18dbd091210909e517c",
+      "rows": 357,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "MR/train-00000-of-00001.parquet",
+      "bytes": 846049,
+      "xet_hash": "7d9b57d660737f51d898b27104c6bdb0d070c362732ce563739892c132492181",
+      "sha256": "a8600275ce0a982e80622c28009523aaf1677be523c723771e8ea7fd41ae0fd6",
+      "rows": 1748,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "OM/dev-00000-of-00001.parquet",
+      "bytes": 185164,
+      "xet_hash": "5e661cdb3cf93095e289d08f95b9c3c3f6d0a1862d4db921121891bf7489b18a",
+      "sha256": "5b1a8b831293a10335cf75f8c8b94745893dcf674e9b8b6b079820aabf18121f",
+      "rows": 381,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "OM/test-00000-of-00001.parquet",
+      "bytes": 184706,
+      "xet_hash": "e02b22b6c3824421a8a948d28f9243aebf3424843dfc7ae1cff505d531c0bd9d",
+      "sha256": "2f4254adb7735ff7a28270b2d7c188f9813e4f15675fef27750e62390b8ba5f3",
+      "rows": 387,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "OM/train-00000-of-00001.parquet",
+      "bytes": 965795,
+      "xet_hash": "f947ed4d9d1b28e487ab3044953dd2ee824273606d7ebc5b3c158d603b5748c5",
+      "sha256": "2ddde3e9b54e9c0f94ee115bcb408254e3d8ab70bf12a6a54a1e02677f9a7a98",
+      "rows": 2066,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "PS/dev-00000-of-00001.parquet",
+      "bytes": 188491,
+      "xet_hash": "6e9881b71334e1831376fe2eec610bd06d5c85faba9e2c17215a51ccacef76e5",
+      "sha256": "54099a2da6fa44b4b84e08076589ae75db0a15b6aeb20b9a79f1f3a83688dc50",
+      "rows": 352,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "PS/test-00000-of-00001.parquet",
+      "bytes": 191758,
+      "xet_hash": "ab28b9f03944b8447666b02a4a8a1a5e72af02d6d300a8388ecf8f07115fc78f",
+      "sha256": "9ec63900179b9def6bff534219a3992f511f9994548b6d5a37e69d02445eaf94",
+      "rows": 370,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "PS/train-00000-of-00001.parquet",
+      "bytes": 2311269,
+      "xet_hash": "21547fccc30d886e4a94ef2886cc616ea6db29ba609094cd1fee490cfce8d0b3",
+      "sha256": "c1277f809021893fa8d3a880ae023c4cf3d2a05217e49d331b0fd411867c1ce2",
+      "rows": 4669,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "SA/dev-00000-of-00001.parquet",
+      "bytes": 193165,
+      "xet_hash": "37fe2598d8c0c6f0ab05b44333c825ff1641fe7617ac16e8c6c3056cac9baf43",
+      "sha256": "d96575f1d5bdcc8fab71df9121e67000f74efa0e519c62859818312885af934c",
+      "rows": 363,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "SA/test-00000-of-00001.parquet",
+      "bytes": 185765,
+      "xet_hash": "abe0234e6cc0b371feb0d0e241faef1984a767b3d8c68b6b2e5b0e36dffae28d",
+      "sha256": "f20cccf210a9a2d79e230c6e51dd62859126f4f5496c00febdc8f9ff0ec44e64",
+      "rows": 351,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "SA/train-00000-of-00001.parquet",
+      "bytes": 1339966,
+      "xet_hash": "b846235557dd06fbd6347dea479d15550593efbd932be711dd6f2f37c8ce65d7",
+      "sha256": "3aaf63caac8bc25ba56eb6c879b570bfc5f688163dfefed32eabc81093548512",
+      "rows": 2699,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "SD/test-00000-of-00001.parquet",
+      "bytes": 187219,
+      "xet_hash": "4fd9433a6195e74f80f010dc24434486942bf973d970b21beae65ca8fc844cbf",
+      "sha256": "f51a52daba485abff90daa57b4c609b6d88db8cf539403884546113804a23b22",
+      "rows": 345,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "SY/dev-00000-of-00001.parquet",
+      "bytes": 185817,
+      "xet_hash": "dc95aca7fcbd5c7829b8f46ed79f97429be1b7fedfb2eaa482fd9750ee889961",
+      "sha256": "a199320b9e6c98f1380072ccddc8c6a5e6f52037bc72616bc482f5d1b7076e33",
+      "rows": 347,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "SY/test-00000-of-00001.parquet",
+      "bytes": 181209,
+      "xet_hash": "ed57b58634f2dc22e7eeced1af4ee57971e2d331573375dfe6bfafa6e21d0d42",
+      "sha256": "162596f181072b4a477fc1844b0a985a3548ee9eaa2528833731274daa63fdb6",
+      "rows": 353,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "SY/train-00000-of-00001.parquet",
+      "bytes": 942006,
+      "xet_hash": "3d0bfcdd6acd8d9e56c88f03ab706e619c7d3d33d02d45cf24865c6f76433107",
+      "sha256": "3bcb6caac5de4f611a79a9e9025be3448af895d6c56f9e4f6dcc02f053b3c0d7",
+      "rows": 1869,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "TN/dev-00000-of-00001.parquet",
+      "bytes": 183782,
+      "xet_hash": "0bb9fb5b24eedaeaa60196dd1918ac4f2611ecd9f5f6b118e5a6aeb3506b17ef",
+      "sha256": "e816f24f67bf4b122a730fd03a120485597805bd2e7291880fefd70951d42e74",
+      "rows": 378,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "TN/test-00000-of-00001.parquet",
+      "bytes": 186815,
+      "xet_hash": "c2f4f33979b075d5f54060507529f7494589b2b173ec0f050e2655516ff7b558",
+      "sha256": "188a50553df0b4d93b5b924a632a8001d84f68095975a732f31da9b4e6f8100b",
+      "rows": 379,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "TN/train-00000-of-00001.parquet",
+      "bytes": 326630,
+      "xet_hash": "c9daaa9f3fe6e740e0370f0f5d844584e64fb1060101669ec8657f36655778d7",
+      "sha256": "2b908905e6b2f430dbf925f3bf1b774cf7869793c53b3811ceb736adaa76870e",
+      "rows": 665,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "YE/dev-00000-of-00001.parquet",
+      "bytes": 188675,
+      "xet_hash": "a79d4caff0422a0efade644f6a6835367bf08972e5a569f998ec14802d4e29cd",
+      "sha256": "63a91e3a30cd8b03d50f12dec22ccc99ae595b3d90dd1d2edb7f3feab94e903f",
+      "rows": 361,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "YE/test-00000-of-00001.parquet",
+      "bytes": 177593,
+      "xet_hash": "af5b3b40255adb020290918eaec40132ddd2856d1404570faab6681fbac00475",
+      "sha256": "b79534bf3ffd5020d15febefb68400703f9a0b77c5ab918e4997fc37c890c69c",
+      "rows": 355,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "YE/train-00000-of-00001.parquet",
+      "bytes": 487842,
+      "xet_hash": "dc9880d069d343d28a4d34a96f81cb19df89faff9f0009a55670a3f801a68774",
+      "sha256": "d52f4cb6aed9529c5ddb0bb4593f39e72796eb657750d9ab3b9d21b3dbe517d2",
+      "rows": 988,
+      "columns": [
+        "conv_id",
+        "country",
+        "domain",
+        "dialect",
+        "participants",
+        "english_conversation",
+        "dialectal_conversation",
+        "translator_id",
+        "reviewer_id"
+      ],
+      "schema": "conv_id: string\ncountry: string\ndomain: string\ndialect: string\nparticipants: string\nenglish_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ndialectal_conversation: list<element: struct<direction: string, speaker: string, text: string, turn_order: int64>>\n  child 0, element: struct<direction: string, speaker: string, text: string, turn_order: int64>\n      child 0, direction: string\n      child 1, speaker: string\n      child 2, text: string\n      child 3, turn_order: int64\ntranslator_id: string\nreviewer_id: string\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"conv_id\": {\"dtype\": \"string\", \"_typ' + 845"
+    },
+    {
+      "path": "data/test.jsonl",
+      "bytes": 1481378,
+      "xet_hash": "8df087aca27723706bc4b4de55aaff8152edd326336b5707025d9ca66564dd18",
+      "sha256": "0000b1b8b71622a749ee6c332318425217940e228fff1ecb84cc4e5cae77a8d5",
+      "rows": 500,
+      "field_counts": {
+        "id": 500,
+        "company_id": 500,
+        "company": 500,
+        "domain": 500,
+        "country": 500,
+        "chunks": 500,
+        "question": 500,
+        "answer": 500,
+        "answerable": 500,
+        "gold_chunk_ids": 500,
+        "question_type": 500,
+        "tone": 500,
+        "n_tokens": 500
+      },
+      "message_role_counts": {}
+    },
+    {
+      "path": "data/train.jsonl",
+      "bytes": 80741519,
+      "xet_hash": "2e1f694c2432a99e5e134c7d71b3ad4768ecf286b02e32b4e8c84acc0ae3cdfa",
+      "sha256": "937a58cd94544dc8626698fefbab897be50a3faea0867a17ab802b5d79e83a72",
+      "rows": 27427,
+      "field_counts": {
+        "id": 27427,
+        "company_id": 27427,
+        "company": 27427,
+        "domain": 27427,
+        "country": 27427,
+        "chunks": 27427,
+        "question": 27427,
+        "answer": 27427,
+        "answerable": 27427,
+        "gold_chunk_ids": 27427,
+        "question_type": 27427,
+        "tone": 27427,
+        "n_tokens": 27427
+      },
+      "message_role_counts": {}
+    }
+  ],
+  "excluded": [
+    {
+      "path": ".gitattributes",
+      "reason": "not_a_training_record_file"
+    },
+    {
+      "path": "README.md",
+      "reason": "not_a_training_record_file"
+    },
+    {
+      "path": "repo_assets/alexandria-creation-workflow.webp",
+      "reason": "not_a_training_record_file"
+    },
+    {
+      "path": "repo_assets/alexandria_overview.png",
+      "reason": "not_a_training_record_file"
+    }
+  ],
+  "training_started": false,
+  "training_ready": false,
+  "next_step": "Review schema/objective, duplicates, official splits and domain mismatch before preparing examples."
+}

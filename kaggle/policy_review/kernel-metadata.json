@@ -1,0 +1,16 @@
+{
+  "id": "nadermohamed11/hf-bucket-policy-review",
+  "title": "HF bucket policy review",
+  "code_file": "review.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "nadermohamed11/hf-bucket-grounded-sft/1"
+  ],
+  "model_sources": []
+}

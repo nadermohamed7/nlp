@@ -20,6 +20,7 @@ export const ChatHeader: React.FC<{
         <p className="text-orange-100 text-xs flex items-center gap-1.5">
           <span className="w-2 h-2 bg-orange-100 rounded-full" />
           {subtitle ?? 'مساعد السياسات'}
+          <span className="mr-1 rounded-full border border-white/40 px-2 py-0.5 text-[10px] text-white">نسخة مبدئية</span>
         </p>
         {onReset && <button onClick={onReset} aria-label="محادثة جديدة" className="text-xs underline text-orange-100 hover:text-white">محادثة جديدة</button>}
       </div>

@@ -1,0 +1,63 @@
+{
+  "api_running": true,
+  "rag_ready": true,
+  "mock": true,
+  "data_kind": "fictional_demo",
+  "company_name": "devX support hub",
+  "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+  "notices": {
+    "ar-EG": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+    "ar-MSA": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.",
+    "en": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+  },
+  "languages": [
+    "ar-EG",
+    "ar-MSA",
+    "en"
+  ],
+  "provider": "ollama",
+  "service_enabled": true,
+  "answering_mode": "provisional_grounded_generation",
+  "chat_generation": "provisional",
+  "chat_model": "kareem-hf-provisional:latest",
+  "model_quality_approved": false,
+  "generation_stats": {
+    "accepted": 4,
+    "fallback": 2,
+    "not_attempted": 1
+  },
+  "chat_model_required": false,
+  "checked_at": "2026-12-11T13:20:41.348561+02:00",
+  "corpus_fingerprint": "55258cb6cdc88ea851248874dad63695b1b6c43866dd4f0935422d7ebeb572b9",
+  "fact_count": 132,
+  "readiness_scope": "dependency_and_index_checks",
+  "inference_checked": true,
+  "busy": false,
+  "ollama": {
+    "checked": true,
+    "reachable": true
+  },
+  "models": {
+    "checked": true,
+    "items": {
+      "bge-m3": {
+        "available": true,
+        "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+      }
+    }
+  },
+  "generation_model": {
+    "name": "kareem-hf-provisional:latest",
+    "available": true,
+    "digest": "f32cf8dcd5f5100f3d6ddbaabb784888770d558ec27439d07bec8632af2eb565"
+  },
+  "index": {
+    "checked": true,
+    "ready": true,
+    "fully_validated_at": "2026-12-11T13:18:36.331709+02:00",
+    "count": 60,
+    "collection": "kb-1eed05afe6b015b9992d83f10b9caf89a362d015",
+    "check": "current_ids_and_startup_full_validation"
+  },
+  "reason": "ready"
+}

@@ -8,6 +8,7 @@ import ctypes
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import statistics
 import subprocess
@@ -22,6 +23,7 @@ from backend.main import create_app
 from backend.rag.config import Config
 from backend.rag.evaluation import evaluate
 from backend.rag.routing import dispatch
+from backend.rag.retrieval import RANKING_VERSION
 from backend.scripts.author_expanded_release import write_new
 from fastapi.testclient import TestClient
 
@@ -40,7 +42,8 @@ def distribution(samples):
 def main():
     if OUT.exists(): raise FileExistsError(OUT)
     OUT.mkdir(parents=True)
-    config=Config(kb_path=D/'talabat_kb.json', index_path=ROOT/'backend/.chroma-expanded-v1')
+    config=Config(kb_path=D/'talabat_kb.json',
+                  index_path=Path(os.getenv('RAG_INDEX_PATH', str(ROOT/'backend/.chroma-expanded-v1'))))
     runtime=RagRuntime(config)
     counts=Counter({key:0 for key in ('index_build','retrieval','embedding','generative_chat')})
     for obj,name,key in ((runtime.retriever,'build','index_build'),(runtime.retriever,'candidates','retrieval'),
@@ -88,7 +91,7 @@ def main():
                     'query':query,'candidate_ids':ids,'scores':[h['score'] for h in hits],
                     'hit_at_3':bool(required&set(ids[:3])),'top_1':bool(required&set(ids[:1])),
                     'complete_at_3':required<=set(ids[:3]),'skipped_early_route':False})
-    write_new(OUT/'raw_retrieval.json',{'measurement':'Policy retrieval against actual Chroma; caches may be warm. Context-resolved queries labeled. OOS bypasses excluded, no retrieval rejection claim.','rows':raw})
+    write_new(OUT/'raw_retrieval.json',{'measurement':'Actual Chroma semantic candidates reranked using approved multilingual corpus IDF overlap; caches may be warm. Context-resolved queries labeled. OOS bypasses excluded, no retrieval rejection claim.', 'ranking_version': RANKING_VERSION, 'rows':raw})
     supported=[r for r in all_rows if labels[r['id']]['answerable']]
     oos=[r for r in all_rows if not labels[r['id']]['answerable']]
     category_metrics={}

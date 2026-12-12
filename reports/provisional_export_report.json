@@ -1,0 +1,26 @@
+{
+  "status": "export_complete",
+  "release_tier": "provisional",
+  "quality_approved": false,
+  "user_authorized_provisional": true,
+  "source_kernel": "nadermohamed11/hf-bucket-grounded-sft/1",
+  "adapter_sha256": "7f50c9f3f7d4cacc4e198a024d717d91a29e61efedf0bf4b7909cb7f0269d370",
+  "training_examples": 45376,
+  "training_base": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+  "merge_base": "Qwen/Qwen2.5-3B-Instruct",
+  "merge_note": "CPU export merges the trained LoRA into canonical FP16 base weights; the training base was NF4. This is an evaluation/provisional artifact, not a bit-identical training runtime.",
+  "training_rerun": false,
+  "gpu_required": false,
+  "quantization": "Q4_K_M",
+  "elapsed_seconds": 756.7338928249999,
+  "base_revision": null,
+  "llama_cpp_commit": "7bc939427c7bb76d770e90d944790db5bc3eabfd",
+  "gguf_sha256": "bbbcac5e080a58fd271004bd88b63bfb7ca062d33850ddf3a3fc4895b82ce1f9",
+  "gguf_bytes": 1929902624,
+  "versions": {
+    "torch": "2.11.0+cpu",
+    "transformers": "5.27.0",
+    "peft": "0.22.0",
+    "gguf": "0.19.0"
+  }
+}

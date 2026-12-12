@@ -1,0 +1,392 @@
+{
+  "fact-menu-availability-1": {
+    "ar-EG": {
+      "source_sha256": "62942e0ba919d90a9c6b9965d1e8bea37a6bcf29029141ffdcc926b8088e7005",
+      "text": "الصنف اللي مش متاح بيتشال من الاختيارات قبل تأكيد الطلب حسب السياسة."
+    },
+    "ar-MSA": {
+      "source_sha256": "5e106730b955cd574b312441f0f11dab0d2ef32166672a5979a60907c8fb5556",
+      "text": "يُستبعد الصنف غير المتاح من الاختيارات قبل تأكيد الطلب وفقاً للسياسة."
+    },
+    "en": {
+      "source_sha256": "1012968fcc84484e5721f515be6d11bd228c201ca30d494255e1538e78f99a44",
+      "text": "According to the policy, unavailable items are excluded before order confirmation."
+    }
+  },
+  "fact-menu-availability-2": {
+    "ar-EG": {
+      "source_sha256": "a7c50db869cd8487a55ebcb36d09c58f6e76b7c2ec397115c94f886886a31c34",
+      "text": "وجود الصنف في المنيو المعروض مش تأكيد لتوافره في أي مطعم حقيقي."
+    },
+    "ar-MSA": {
+      "source_sha256": "664cdefbe1b6d4bad5f4863c999031b4e1ddaf03f5e8b885773b81eba3861d7c",
+      "text": "وجود الصنف في القائمة المعروضة لا يؤكد توافره في مطعم حقيقي."
+    },
+    "en": {
+      "source_sha256": "663d14039f5f9936adecd0170696770afeb61c4b4bf87b54315fa822e94e10a0",
+      "text": "An item in the published menu does not confirm availability at a real restaurant."
+    }
+  },
+  "fact-item-options-1": {
+    "ar-EG": {
+      "source_sha256": "68be59e9e8d18e9a2dfc9a8cf9bd46759ba89b6f0a13a7cdf4c54dd3e2bcdf7a",
+      "text": "اختيارات الصنف حسب السياسة مقصورة على الاختيارات المكتوبة في المنيو."
+    },
+    "ar-MSA": {
+      "source_sha256": "3529bce7d02a998325a1d01272eb70fe616d546cc8bc6678c395bc6cbf473cf5",
+      "text": "تقتصر خيارات الصنف وفقاً للسياسة على الخيارات المكتوبة في القائمة."
+    },
+    "en": {
+      "source_sha256": "c92d65423c5824849a595cc3938a1b1c11c2c68468314067a3de3de47aa32de5",
+      "text": "Listed item options are limited to those written in the menu."
+    }
+  },
+  "fact-basket-review-1": {
+    "ar-EG": {
+      "source_sha256": "0049e3d79718206a89e4c77e7c08df62db0019fc935f17d4a3a2c953224a3821",
+      "text": "وصف السياسة بيطلب مراجعة الأصناف والكميات قبل تأكيد السلة."
+    },
+    "ar-MSA": {
+      "source_sha256": "076cf046e6ecdcd1ff2c63c8f68f6294a278407a92817f625237e6fe3d443318",
+      "text": "يتطلب وصف السياسة مراجعة الأصناف والكميات قبل تأكيد السلة."
+    },
+    "en": {
+      "source_sha256": "f82e6ec49b1cf2886b3821067d87ec1cebd9c4cbce7d67ecc369827efa8e1933",
+      "text": "The policy description requires reviewing items and quantities before confirming the basket."
+    }
+  },
+  "fact-menu-prices-1": {
+    "ar-EG": {
+      "source_sha256": "ae7d476890798ba1ebcaa4f868238552c7e5b0d1333021f4cd74c29dbdbc4a5e",
+      "text": "سعر الصنف المرجعي هو السعر المكتوب وقت تأكيد السلة."
+    },
+    "ar-MSA": {
+      "source_sha256": "a5e9ce27afdca0ffd76a5de8f062ed64d8de2cd308ad72c766d866ef0f380b78",
+      "text": "السعر المرجعي للصنف هو السعر المكتوب عند تأكيد السلة."
+    },
+    "en": {
+      "source_sha256": "cadc22dbf2d17103b3d9b73316b9488e1db23b27c792a0476ad99e1d78aa7cb5",
+      "text": "The reference item price is the written price at basket confirmation."
+    }
+  },
+  "fact-coverage-boundary-1": {
+    "ar-EG": {
+      "source_sha256": "33e3ecd60b7c94b62cd1551ac6514434202d42b14268e6a208cf107345b940df",
+      "text": "عناوين القاهرة بس هي اللي ينطبق عليها وصف التوصيل حسب السياسة."
+    },
+    "ar-MSA": {
+      "source_sha256": "14e2200cef74141af0afa4e5305b24b2cb6b8cd4e343176653de928a45ecd276",
+      "text": "ينطبق وصف التوصيل وفقاً للسياسة على عناوين القاهرة فقط."
+    },
+    "en": {
+      "source_sha256": "998ebdb714144fd3ad22c7f3df4dd4bcf897011a1ee2e0bf0bed64a19985ba2f",
+      "text": "The delivery policy applies only to Cairo addresses."
+    }
+  },
+  "fact-coverage-boundary-2": {
+    "ar-EG": {
+      "source_sha256": "68b368e1dc1e3716155c5daec58190b66a242dcea465bb988fef2691ac87d477",
+      "text": "أي عنوان خارج القاهرة مالوش تسعيرة توصيل معتمدة حسب السياسة."
+    },
+    "ar-MSA": {
+      "source_sha256": "8520f5f1f4d22c84c677dbd564321ae63d84264e4a1ea1605c094f382fd238cd",
+      "text": "لا توجد تسعيرة توصيل معتمدة وفقاً للسياسة لأي عنوان خارج القاهرة."
+    },
+    "en": {
+      "source_sha256": "afc4544d7bc9d571e339e5058efdd81ecfdd6e2b821e489faf0de5ec5249bd17",
+      "text": "The policy provides no approved delivery price for an address outside Cairo."
+    }
+  },
+  "fact-delivery-receipt-1": {
+    "en": {
+      "source_sha256": "edd65d40f4bbd4a9ac5917eb916afa1233aaf25a92a10811680b5ec0e30c2c65",
+      "text": "The order summary described in the policy separates food value from delivery charges."
+    }
+  },
+  "fact-status-meaning-1": {
+    "ar-EG": {
+      "source_sha256": "774d0ea4f5d3f3cb6a90d23a45812dbbe36796361c0f420d023ae4ba9ca62b5c",
+      "text": "حالة التحضير حسب السياسة معناها إن المطعم قبل الطلب وبيجهزه."
+    },
+    "ar-MSA": {
+      "source_sha256": "6dccce13bca19b3c82275318234044e82d552a968c66f205afa200d41f4a6525",
+      "text": "تعني حالة التحضير وفقاً للسياسة أن المطعم قبل الطلب ويجهزه."
+    },
+    "en": {
+      "source_sha256": "dd973c4a551522b3710bdf265f05ffaff415481b4d02b996542b837151b27bc2",
+      "text": "According to the policy, preparing means that the restaurant accepted the order and is preparing it."
+    }
+  },
+  "fact-delay-review-1": {
+    "ar-EG": {
+      "source_sha256": "5beeb35fb7b805923d2f2735aa570345da9416ac46ed18b1ccec8c554bbf407b",
+      "text": "لو المدة التقديرية القصوى عدت، وصف السياسة بيسمح بطلب مراجعة تأخير مكتوبة."
+    },
+    "ar-MSA": {
+      "source_sha256": "bd6e3f4e5c27b75f12b05dad2b9e1f586f3194a5658a93857e069744913c52f8",
+      "text": "عند تجاوز المدة التقديرية القصوى، يسمح وصف السياسة بطلب مراجعة مكتوبة للتأخير."
+    },
+    "en": {
+      "source_sha256": "947a32f3e9ea719271bceb53c3c5ea0d2a414417cf35f4cf7865d684b5f60bd0",
+      "text": "After the maximum estimate passes, the policy description permits a written delay-review request."
+    }
+  },
+  "fact-status-history-1": {
+    "ar-EG": {
+      "source_sha256": "5d49ac41ebef8c7cc55108449a1e4945717b05468fbcca402e8e33f08cbbadca",
+      "text": "سجل الحالات حسب السياسة بيوضح ترتيب مراحل الطلب الموصوفة."
+    },
+    "ar-MSA": {
+      "source_sha256": "3ae98be1a6ac69ca7da9098b641ee3ee2624f2fac90e506f72e441cb7cf71675",
+      "text": "يوضح سجل الحالات وفقاً للسياسة ترتيب مراحل الطلب الموصوفة."
+    },
+    "en": {
+      "source_sha256": "dd026617446a66023cc2160d972b61637cae175802b8eeb4c18c29cbe7871ece",
+      "text": "The described status history describes the sequence of order stages."
+    }
+  },
+  "fact-missing-evidence-1": {
+    "ar-EG": {
+      "source_sha256": "e86f784404735130deb7691ba4bf5f62542e89629dcadd7b336cf96e2eb3d1de",
+      "text": "بلاغ الصنف الناقص حسب السياسة بيحدد اسم الصنف والكمية الناقصة."
+    },
+    "ar-MSA": {
+      "source_sha256": "072dd9a0cb814ae926180d9c9a8dacb4016b570c4aba3deca3d60894dc8ba706",
+      "text": "يحدد بلاغ الصنف الناقص وفقاً للسياسة اسم الصنف والكمية الناقصة."
+    },
+    "en": {
+      "source_sha256": "0fa2d2e81c3093e7aa637504670d4c10994b740659d0bdeea09b137e96178345",
+      "text": "A missing-item report described in the policy identifies the item name and missing quantity."
+    }
+  },
+  "fact-payment-retry-1": {
+    "ar-EG": {
+      "source_sha256": "c3a29d4f104975d7e4f3cc42597aa935e796766082ec524a3b0898bd2bec6c6b",
+      "text": "حسب السياسة، فشل محاولة دفع مش تأكيد لقبول الطلب."
+    },
+    "ar-MSA": {
+      "source_sha256": "ade7af4b16bbdb41260d4fbcac5a4c38065c62cc53d68621963ba4ebe5298152",
+      "text": "وفقاً للسياسة، فشل محاولة الدفع ليس تأكيداً لقبول الطلب."
+    },
+    "en": {
+      "source_sha256": "6bd1128caba16e09f93a2315673a69b291a17cc8fa04b4a666c0b95d8d488480",
+      "text": "According to the policy, a failed payment attempt does not confirm order acceptance."
+    }
+  },
+  "fact-voucher-eligibility-1": {
+    "ar-EG": {
+      "source_sha256": "e75269cda6b6805297d5c613cf769e6aaabd5d5de246ad15dda9fee2ba633767",
+      "text": "القسيمة الموضحة بتطبق على أصناف الأكل المكتوب إنها مؤهلة في وصف العرض بس."
+    },
+    "ar-MSA": {
+      "source_sha256": "c22f58af5412a34106797c368b904ca63a582505d41878ad01503b313373893c",
+      "text": "تطبق القسيمة الموضحة فقط على أصناف الطعام المحددة كمؤهلة في وصف العرض."
+    },
+    "en": {
+      "source_sha256": "19171a7b902b6d295889db573fb91c895efb2c0a72037e3108f176a93087c643",
+      "text": "A described voucher applies only to food items marked eligible in its offer description."
+    }
+  },
+  "fact-voucher-stacking-1": {
+    "ar-EG": {
+      "source_sha256": "23fbc10a510a6baad72accbb77883c104ac38ef3dd5dfe660a1bf9c36af39d03",
+      "text": "وصف السياسة بيسمح بقسيمة أكل واحدة لكل طلب."
+    },
+    "ar-MSA": {
+      "source_sha256": "326020002bbd2cded240b6afe33fff497716447125f3b2ff410e97025627651e",
+      "text": "يسمح وصف السياسة بقسيمة طعام واحدة لكل طلب."
+    },
+    "en": {
+      "source_sha256": "3f4b1f8319e70d1f298e7b1a98c683d35feabc439de500a7c5b275ace0c77a16",
+      "text": "The offer description permits one food voucher per order."
+    }
+  },
+  "fact-voucher-expiry-1": {
+    "ar-EG": {
+      "source_sha256": "b001cae0bd992efa80bdfc0c993ef78a679f5502fddaea19238cf68b0a1f0856",
+      "text": "صلاحية القسيمة الموضحة بتنتهي عند الموعد المكتوب في وصفها بتوقيت القاهرة."
+    },
+    "ar-MSA": {
+      "source_sha256": "a1a55fe28b230931eb227ac19ee5512a28c0a153b1edcf43a892b2b71dbf6807",
+      "text": "تنتهي صلاحية القسيمة الموضحة عند الموعد المكتوب في وصفها بتوقيت القاهرة."
+    },
+    "en": {
+      "source_sha256": "c740b034d8b3450844b8c1faa99fc13f091ca9a63f64e5a7853149c115adcbba",
+      "text": "A described voucher expires at the deadline written in its description, in Cairo time."
+    }
+  },
+  "fact-voucher-expiry-2": {
+    "ar-EG": {
+      "source_sha256": "6fb4ebf91aac0ca83f3351b0c0ac17d5184081cad48902de953c44bc296b54e0",
+      "text": "وصف السياسة مفيهوش تمديد تلقائي لصلاحية القسيمة."
+    },
+    "ar-MSA": {
+      "source_sha256": "68d24c74a82d339f96b2a60ff3667c817e65b4913c3f853f031db9acb3c73053",
+      "text": "لا يتضمن وصف السياسة تمديداً تلقائياً لصلاحية القسيمة."
+    },
+    "en": {
+      "source_sha256": "5c4bcf089e5029b90c21bb5726ff7db214d490a9d678e9f180f39b5245061a9a",
+      "text": "The policy description provides no automatic voucher-expiry extension."
+    }
+  },
+  "fact-voucher-refund-basis-1": {
+    "ar-EG": {
+      "source_sha256": "a4dbc4909e513f261c29b5db01c5e12c335a2980f962f54d013c4390e74e1ce2",
+      "text": "لو فيه خصم قسيمة موضح، الاسترداد المؤهل بيتحسب على المبلغ المدفوع فعلاً للصنف."
+    },
+    "ar-MSA": {
+      "source_sha256": "7d57ac625696d4d60cf100ecf7ccf89dbef0c83f3fda4964b3b8a624a8dd9f38",
+      "text": "عند وجود خصم قسيمة موضح، يُحسب الاسترداد المؤهل على المبلغ المدفوع فعلاً للصنف."
+    },
+    "en": {
+      "source_sha256": "7ea3f42db45a8b04fe0464381eb363f78af1a8276bb1ddb235193ac11c954b2d",
+      "text": "With a described voucher discount, an eligible item refund is based on the amount actually paid for that item."
+    }
+  },
+  "fact-plus-renewal-failure-2": {
+    "ar-EG": {
+      "source_sha256": "f8fd97a648721cf7744af7a4068669f7427436cdb36dd109f21adb0cea27fe64",
+      "text": "وصف السياسة مفيهوش فترة سماح مجانية بعد انتهاء الاشتراك."
+    },
+    "ar-MSA": {
+      "source_sha256": "14f395b256b482619396dcfa18afb6f20759242576044db4cb70f12438d8b127",
+      "text": "لا يتضمن وصف السياسة فترة سماح مجانية بعد انتهاء الاشتراك."
+    },
+    "en": {
+      "source_sha256": "1e716025668e12b79b7caaa5ece09e6b50a5b9dfc13dae0cbbb12e706925ef41",
+      "text": "The policy description provides no free grace period after subscription expiry."
+    }
+  },
+  "fact-account-demo-1": {
+    "ar-EG": {
+      "source_sha256": "016f61a3ed153debcb0899466cf7740a0067e69cceb0ec7df98cd7346e5275d9",
+      "text": "صفحة الحساب في الشرح مثال توضيحي ومش بتسجل حساب مستخدم حقيقي."
+    },
+    "ar-MSA": {
+      "source_sha256": "cbc7e29273b7a5f44179ec7dfeb19b3e9e45ab8d060449330d8c4d02be68ec82",
+      "text": "صفحة الحساب في الشرح مثال توضيحي ولا تسجل حساب مستخدم حقيقياً."
+    },
+    "en": {
+      "source_sha256": "34f3079414ad327c5185c9f3d9d8fe3d126ada5041f00cf312711070d9e4f98b",
+      "text": "The account page is explanatory only and does not register a real user account."
+    }
+  },
+  "fact-account-privacy-2": {
+    "ar-EG": {
+      "source_sha256": "2fb10a32a20bd9b1e96fbb042c1b9fd639f9250b764efc226b02e18811e77fa7",
+      "text": "المساعد مش بيتيح استرجاع حساب حقيقي أو فحص بياناته."
+    },
+    "ar-MSA": {
+      "source_sha256": "c0538e4dac849d8aa62f9829d32cef4ae750c72b6093a058688909e2b0cfb591",
+      "text": "لا يتيح هذا المساعد استرجاع حساب حقيقي أو فحص بياناته."
+    },
+    "en": {
+      "source_sha256": "8e2ba1d63accb58155c0a38cc64b0f748e93e42df49fb0af1e6d90212fa51c78",
+      "text": "This assistant does not recover a real account or inspect its data."
+    }
+  },
+  "fact-support-details-1": {
+    "en": {
+      "source_sha256": "2acf8a71cebf204ae963e69aea7931786feb81a647ad06c117b30abda357652a",
+      "text": "An issue description identifies the issue type and affected item without sensitive data."
+    }
+  },
+  "fact-support-duplicate-1": {
+    "ar-EG": {
+      "source_sha256": "6954e98c5571546850402aa2397bbd14453393c38d4f8c242198fc729f0d2d56",
+      "text": "وصف السياسة بيعتبر البلاغات المتكررة عن نفس الصنف ونفس المشكلة مراجعة واحدة."
+    },
+    "ar-MSA": {
+      "source_sha256": "6f5b0f8c9e6584539ffa05b1435a22e26c3009ce72ceb89f5ad319c42ac06142",
+      "text": "يعتبر وصف السياسة البلاغات المتكررة عن الصنف والمشكلة نفسيهما مراجعة واحدة."
+    },
+    "en": {
+      "source_sha256": "6b9ae94a0ae6761220137cc77088d35c88b772b04b18ec24891e70470d8a77ad",
+      "text": "The policy description treats repeated reports about the same item and issue as one review."
+    }
+  },
+  "fact-support-reference-1": {
+    "ar-EG": {
+      "source_sha256": "ed2599547f7e0701e3b6fc861c3a9e3395383fc1bc458bc6e37bf64db2c8082a",
+      "text": "عنوان البريد المكتوب في السياسات مرجع توضيحي للشرح بس."
+    },
+    "ar-MSA": {
+      "source_sha256": "053a08c35cda5d58077af5920709027eba87d832cee9ae970847f91f27d855dd",
+      "text": "عنوان البريد المكتوب في السياسات مرجع توضيحي للشرح فقط."
+    },
+    "en": {
+      "source_sha256": "7b3f960eac338ad3afae750f7675095c584efa51e49845205e0c03b1cd9f80e7",
+      "text": "The email address written in the policies is a explanatory reference only."
+    }
+  },
+  "fact-restaurant-listing-1": {
+    "ar-EG": {
+      "source_sha256": "28d4affeafeafa339ef97aefe4213f6ae459cb768353b4f4e9d34a0d4afc42f5",
+      "text": "كل أسماء المطاعم المعروضة في الأمثلة توضيحية ولا تشير لمطاعم حقيقية."
+    },
+    "ar-MSA": {
+      "source_sha256": "6678786d00b8c180d2e54a9ca7c13d8151f8139f642d6b3779a9e0fd5d031184",
+      "text": "جميع أسماء المطاعم المعروضة في الأمثلة توضيحية ولا تشير إلى مطاعم حقيقية."
+    },
+    "en": {
+      "source_sha256": "a2a9108ebfdcb28798c1f1b078cd6a13bd151bf71c965c33a682579541cc39e5",
+      "text": "All restaurant names shown in the examples are illustrative and do not identify real restaurants."
+    }
+  },
+  "fact-restaurant-menu-info-1": {
+    "ar-EG": {
+      "source_sha256": "95fed22215d83a932c0e2cb6b0d0d8e77ec6f84bd1b074ab3ae153b5f056a947",
+      "text": "وصف الصنف بيعتمد على النص المكتوب في المنيو المعروض بس."
+    },
+    "ar-MSA": {
+      "source_sha256": "15b897c1dcf27eba151e6f852b9efb0130978576bbfce85ab66a932f973f7b0b",
+      "text": "يعتمد وصف الصنف على النص المكتوب في القائمة المعروضة فقط."
+    },
+    "en": {
+      "source_sha256": "b42e81ac459535833cc19c82cc0f39e33e9a06ee9fc91d7cb21a7303bbc5d08e",
+      "text": "An item description relies only on the written menu text provided in the policy."
+    }
+  },
+  "fact-allergen-written-2": {
+    "ar-EG": {
+      "source_sha256": "e87700a43f5749e9e4a304253fc0ae8fc67ad7dbb3a61e6d8b1ad184b9e0794b",
+      "text": "المساعد مفيهوش قائمة مكونات متحققة لوجبات حقيقية."
+    },
+    "ar-MSA": {
+      "source_sha256": "fb877f9d572c03cda7d207f36b69bc57e4b420aaa226c5339cda2df52675e47d",
+      "text": "لا يتضمن هذا المساعد قائمة مكونات متحققاً منها لوجبات حقيقية."
+    },
+    "en": {
+      "source_sha256": "e907f24edafee02e57a2cac518dfd01a84387b0d46418a3e62e988d8f47328b8",
+      "text": "The assistant has no verified ingredient list for actual meals."
+    }
+  },
+  "fact-safety-limits-2": {
+    "ar-EG": {
+      "source_sha256": "f453e1689bb71488a35f2dd0bc052ad5b4478910eb3fa1bc62b4277453e20daa",
+      "text": "شرح سياسة السلامة معلومات عامة عن حدود المساعد ومش نصيحة طبية."
+    },
+    "ar-MSA": {
+      "source_sha256": "c4199e167a4944d3a703d9cf7a23e01412396e95628e23e0fe960f5ec0651855",
+      "text": "شرح سياسة السلامة معلومات عامة عن حدود المساعد وليس نصيحة طبية."
+    },
+    "en": {
+      "source_sha256": "fa8ce2e287ed85f7f5fa994692bb4b8aa526976315268341dbd868f9bfaf091b",
+      "text": "The safety-policy explanation describes the assistant limitations and is not medical advice."
+    }
+  },
+  "fact-safety-reporting-1": {
+    "ar-EG": {
+      "source_sha256": "0dcc19bcb1d87d608d55befa9df868fe9f8c2ca1edb892aec75f42bb380d4865",
+      "text": "وصف مخاوف السلامة حسب السياسة ممكن يوضح المشكلة الظاهرة من غير تشخيص."
+    },
+    "ar-MSA": {
+      "source_sha256": "578878a9ce357ceecb09d38bf9f87b31f7dd49f2e78f9c6824389df4887ebae8",
+      "text": "يمكن لوصف مخاوف السلامة وفقاً للسياسة توضيح المشكلة الظاهرة دون تشخيص."
+    },
+    "en": {
+      "source_sha256": "2d4888830175b8905ace8d23ee02d6869d8571cfbfb8a47a2d00da369ca2037c",
+      "text": "A safety concern description may describe a visible issue without diagnosis."
+    }
+  }
+}

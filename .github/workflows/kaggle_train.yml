@@ -6,7 +6,7 @@ on:
       collect_only:
         description: Download and score the latest run without starting training
         type: boolean
-        default: false
+        default: true
 
 permissions:
   contents: read
@@ -31,7 +31,7 @@ jobs:
           python scripts/validate_sft.py
           python -m unittest discover -s tests -p 'test_sft*.py'
           python -m unittest discover -s tests -p 'test_kaggle_transport.py'
-      - name: Publish inputs, submit GPU job, collect and evaluate
+      - name: Collect existing run (bulk source must be configured before new training)
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}

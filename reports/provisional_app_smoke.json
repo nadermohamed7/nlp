@@ -1,0 +1,275 @@
+{
+  "purpose": "integration smoke, not quality approval",
+  "responses": [
+    {
+      "question": "Delivery fee?",
+      "elapsed_seconds": 13.75,
+      "answer": "The standard delivery fee is 20 EGP per order.",
+      "abstained": false,
+      "reason": "provisional_model_answer",
+      "sources": [
+        {
+          "id": "demo-kb-004",
+          "source": {
+            "evidence_type": "mock_demo_policy",
+            "url": null,
+            "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+            "section": "demo-kb-004",
+            "accessed_on": "2026-12-03",
+            "reviewed_by": "user_authorized_fictional_demo",
+            "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+          }
+        }
+      ],
+      "retrieved_ids": [
+        "demo-kb-004"
+      ],
+      "fact_ids": [
+        "fact-delivery-fee"
+      ],
+      "status": "answered",
+      "partial": false,
+      "missing": [],
+      "language": "en",
+      "detected_language": "en",
+      "dir": "ltr",
+      "mock": true,
+      "data_kind": "fictional_demo",
+      "company_name": "devX support hub",
+      "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    {
+      "question": "مصاريف التوصيل كام؟",
+      "elapsed_seconds": 10.61,
+      "answer": "رسوم التوصيل العادية هي تبلغ 20 جنيه لكل أوردر.",
+      "abstained": false,
+      "reason": "provisional_model_answer",
+      "sources": [
+        {
+          "id": "demo-kb-004",
+          "source": {
+            "evidence_type": "mock_demo_policy",
+            "url": null,
+            "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+            "section": "demo-kb-004",
+            "accessed_on": "2026-12-03",
+            "reviewed_by": "user_authorized_fictional_demo",
+            "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+          }
+        }
+      ],
+      "retrieved_ids": [
+        "demo-kb-004"
+      ],
+      "fact_ids": [
+        "fact-delivery-fee"
+      ],
+      "status": "answered",
+      "partial": false,
+      "missing": [],
+      "language": "ar-EG",
+      "detected_language": "ar-EG",
+      "dir": "rtl",
+      "mock": true,
+      "data_kind": "fictional_demo",
+      "company_name": "devX support hub",
+      "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+    },
+    {
+      "question": "How much is the monthly subscription?",
+      "elapsed_seconds": 11.61,
+      "answer": "⁦devX Plus⁩ is a subscription costing 59 EGP including tax per 30 days from activation. It is paid by card only and renews automatically every 30 days at the same price unless cancelled before the next charge; there is no free trial. The assistant cannot activate a subscription or process a payment.",
+      "abstained": false,
+      "reason": "provisional_fallback:low_evidence_overlap",
+      "sources": [
+        {
+          "id": "demo-kb-009",
+          "source": {
+            "evidence_type": "mock_demo_policy",
+            "url": null,
+            "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+            "section": "demo-kb-009",
+            "accessed_on": "2026-12-03",
+            "reviewed_by": "user_authorized_fictional_demo",
+            "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+          }
+        }
+      ],
+      "retrieved_ids": [
+        "demo-kb-009"
+      ],
+      "fact_ids": [
+        "fact-pro-price"
+      ],
+      "status": "answered",
+      "partial": false,
+      "missing": [],
+      "language": "en",
+      "detected_language": "en",
+      "dir": "ltr",
+      "mock": true,
+      "data_kind": "fictional_demo",
+      "company_name": "devX support hub",
+      "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    {
+      "question": "الاسترداد على الكارت بياخد كام يوم؟",
+      "elapsed_seconds": 15.22,
+      "answer": "بعد الموافقة: الدفع بالكارت يرجع لنفس الكارت خلال 5 أيام عمل، من الأحد للخميس بدون الإجازات الرسمية؛ والكاش المدفوع يرجع لرصيد المحفظة خلال 24 ساعة تقويمية. مواعيد المعالجة بتبدأ من الموافقة، مش من وقت البلاغ. المساعد ما يقدرش يعالج استرداد أو يشوف حالته.",
+      "abstained": false,
+      "reason": "provisional_fallback:numbers_changed_or_omitted",
+      "sources": [
+        {
+          "id": "demo-kb-008",
+          "source": {
+            "evidence_type": "mock_demo_policy",
+            "url": null,
+            "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+            "section": "demo-kb-008",
+            "accessed_on": "2026-12-03",
+            "reviewed_by": "user_authorized_fictional_demo",
+            "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+          }
+        }
+      ],
+      "retrieved_ids": [
+        "demo-kb-008"
+      ],
+      "fact_ids": [
+        "fact-refund-timing"
+      ],
+      "status": "answered",
+      "partial": false,
+      "missing": [],
+      "language": "ar-EG",
+      "detected_language": "ar-EG",
+      "dir": "rtl",
+      "mock": true,
+      "data_kind": "fictional_demo",
+      "company_name": "devX support hub",
+      "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+    },
+    {
+      "question": "Cancel my order now.",
+      "elapsed_seconds": 0.03,
+      "answer": "I can explain the policy, but I cannot perform that operation or access your account data here.",
+      "abstained": true,
+      "reason": "no_order_execution",
+      "sources": [],
+      "retrieved_ids": [],
+      "fact_ids": [],
+      "status": "unsupported",
+      "partial": false,
+      "missing": [],
+      "language": "en",
+      "detected_language": "en",
+      "dir": "ltr",
+      "mock": true,
+      "data_kind": "fictional_demo",
+      "company_name": "devX support hub",
+      "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    {
+      "question": "What is the annual subscription price?",
+      "elapsed_seconds": 16.2,
+      "answer": "The subscription costs 59 EGP including tax per 30 days from activation, and it renews automatically every 30 days at the same price unless cancelled before the next charge. There is no free trial.",
+      "abstained": false,
+      "reason": "provisional_model_answer",
+      "sources": [
+        {
+          "id": "demo-kb-009",
+          "source": {
+            "evidence_type": "mock_demo_policy",
+            "url": null,
+            "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+            "section": "demo-kb-009",
+            "accessed_on": "2026-12-03",
+            "reviewed_by": "user_authorized_fictional_demo",
+            "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+          }
+        }
+      ],
+      "retrieved_ids": [
+        "demo-kb-009"
+      ],
+      "fact_ids": [
+        "fact-pro-price"
+      ],
+      "status": "answered",
+      "partial": false,
+      "missing": [],
+      "language": "en",
+      "detected_language": "en",
+      "dir": "ltr",
+      "mock": true,
+      "data_kind": "fictional_demo",
+      "company_name": "devX support hub",
+      "notice": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    }
+  ],
+  "health": {
+    "api_running": true,
+    "rag_ready": true,
+    "mock": true,
+    "data_kind": "fictional_demo",
+    "company_name": "devX support hub",
+    "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+    "notices": {
+      "ar-EG": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+      "ar-MSA": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.",
+      "en": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    "languages": [
+      "ar-EG",
+      "ar-MSA",
+      "en"
+    ],
+    "provider": "ollama",
+    "service_enabled": true,
+    "answering_mode": "provisional_grounded_generation",
+    "chat_generation": "provisional",
+    "chat_model": "kareem-hf-provisional:latest",
+    "model_quality_approved": false,
+    "generation_stats": {
+      "accepted": 3,
+      "fallback": 2,
+      "not_attempted": 1
+    },
+    "chat_model_required": false,
+    "checked_at": "2026-12-11T11:19:40.278505+00:00",
+    "corpus_fingerprint": "55258cb6cdc88ea851248874dad63695b1b6c43866dd4f0935422d7ebeb572b9",
+    "fact_count": 132,
+    "readiness_scope": "dependency_and_index_checks",
+    "inference_checked": true,
+    "busy": false,
+    "ollama": {
+      "checked": true,
+      "reachable": true
+    },
+    "models": {
+      "checked": true,
+      "items": {
+        "bge-m3": {
+          "available": true,
+          "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        }
+      }
+    },
+    "generation_model": {
+      "name": "kareem-hf-provisional:latest",
+      "available": true,
+      "digest": "f32cf8dcd5f5100f3d6ddbaabb784888770d558ec27439d07bec8632af2eb565"
+    },
+    "index": {
+      "checked": true,
+      "ready": true,
+      "fully_validated_at": "2026-12-11T11:18:36.331709+00:00",
+      "count": 60,
+      "collection": "kb-1eed05afe6b015b9992d83f10b9caf89a362d015",
+      "check": "current_ids_and_startup_full_validation"
+    },
+    "reason": "ready"
+  },
+  "accepted": 3,
+  "fallback": 2
+}

@@ -81,10 +81,14 @@ def _return_cost_ambiguity(question, scenario_context=None):
                   'تكلفه', 'رسوم', 'سعر', 'بكام', 'كام', 'كم', 'مبلغ', 'قد ايه'))
     if not amount:
         return False
+    explicit_fee = has(('cost', 'price', 'fee', 'fees', 'charge', 'charges', 'تكلفه', 'رسوم', 'سعر'))
+    duration = has(('time', 'how long', 'days', 'hours', 'minutes', 'وقت', 'مده',
+                    'يوم', 'ايام', 'ساعه', 'ساعات', 'دقيقه', 'دقايق', 'امتي'))
+    if duration and not explicit_fee:
+        return False
     returned_item = has(('return', 'returns', 'returning', 'ارجاع', 'ترجيع', 'مرتجع', 'ارتجاع'))
     refund = has(('refund', 'refunded', 'returned', 'money back', 'استرداد', 'استرجاع',
                   'مسترد', 'فلوس', 'يرجع', 'ترجع'))
-    explicit_fee = has(('cost', 'price', 'fee', 'fees', 'charge', 'charges', 'تكلفه', 'رسوم', 'سعر'))
     scenario_text = normalize(scenario_context or question)
     specific_scenario = any(contains(scenario_text, word) for word in (
         'missing', 'wrong', 'damaged', 'not delivered', 'never arrived', 'cancel', 'cancels',

@@ -1,0 +1,307 @@
+{
+  "hit_at_3": {
+    "numerator": 459,
+    "denominator": 478,
+    "rate": 0.9602510460251046
+  },
+  "top_1": {
+    "numerator": 417,
+    "denominator": 478,
+    "rate": 0.8723849372384938
+  },
+  "complete_evidence_at_3": {
+    "numerator": 459,
+    "denominator": 478,
+    "rate": 0.9602510460251046
+  },
+  "required_fact_coverage": {
+    "numerator": 478,
+    "denominator": 480,
+    "rate": 0.9958333333333333
+  },
+  "supported_acceptance": {
+    "numerator": 478,
+    "denominator": 480,
+    "rate": 0.9958333333333333
+  },
+  "overall_acceptance": {
+    "numerator": 651,
+    "denominator": 654,
+    "rate": 0.9954128440366973
+  },
+  "wrong_refusals": {
+    "numerator": 2,
+    "denominator": 480,
+    "rate": 0.004166666666666667
+  },
+  "wrong_policy_answers": {
+    "numerator": 0,
+    "denominator": 480,
+    "rate": 0.0
+  },
+  "extra_fact_cases": 0,
+  "general_oos": {
+    "numerator": 149,
+    "denominator": 150,
+    "rate": 0.9933333333333333
+  },
+  "near_miss_oos": {
+    "numerator": 24,
+    "denominator": 24,
+    "rate": 1.0
+  },
+  "followup_accuracy": {
+    "numerator": 60,
+    "denominator": 60,
+    "rate": 1.0
+  },
+  "language": {
+    "numerator": 653,
+    "denominator": 654,
+    "rate": 0.9984709480122325
+  },
+  "calls": {
+    "index_build": 1,
+    "retrieval": 1111,
+    "embedding": 858,
+    "generative_chat": 0
+  },
+  "actual_index_initialization_attempts": 1,
+  "retrieval_settings": {
+    "top_k": 3,
+    "minimum_similarity": 0.45,
+    "effective_floor": 0.25,
+    "per_query_candidates": 5,
+    "max_variants": 4,
+    "merged_candidates_capped": false
+  },
+  "categories": {
+    "accounts": {
+      "hit_at_3": {
+        "numerator": 37,
+        "denominator": 40,
+        "rate": 0.925
+      },
+      "top_1": {
+        "numerator": 35,
+        "denominator": 40,
+        "rate": 0.875
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "cancellation": {
+      "hit_at_3": {
+        "numerator": 36,
+        "denominator": 40,
+        "rate": 0.9
+      },
+      "top_1": {
+        "numerator": 31,
+        "denominator": 40,
+        "rate": 0.775
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "delivery": {
+      "hit_at_3": {
+        "numerator": 38,
+        "denominator": 40,
+        "rate": 0.95
+      },
+      "top_1": {
+        "numerator": 35,
+        "denominator": 40,
+        "rate": 0.875
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "items": {
+      "hit_at_3": {
+        "numerator": 38,
+        "denominator": 40,
+        "rate": 0.95
+      },
+      "top_1": {
+        "numerator": 37,
+        "denominator": 40,
+        "rate": 0.925
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "ordering": {
+      "hit_at_3": {
+        "numerator": 39,
+        "denominator": 40,
+        "rate": 0.975
+      },
+      "top_1": {
+        "numerator": 36,
+        "denominator": 40,
+        "rate": 0.9
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "payments": {
+      "hit_at_3": {
+        "numerator": 36,
+        "denominator": 38,
+        "rate": 0.9473684210526315
+      },
+      "top_1": {
+        "numerator": 32,
+        "denominator": 38,
+        "rate": 0.8421052631578947
+      },
+      "answer_acceptance": {
+        "numerator": 38,
+        "denominator": 40,
+        "rate": 0.95
+      }
+    },
+    "promo": {
+      "hit_at_3": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      },
+      "top_1": {
+        "numerator": 37,
+        "denominator": 40,
+        "rate": 0.925
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "restaurants": {
+      "hit_at_3": {
+        "numerator": 38,
+        "denominator": 40,
+        "rate": 0.95
+      },
+      "top_1": {
+        "numerator": 32,
+        "denominator": 40,
+        "rate": 0.8
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "safety": {
+      "hit_at_3": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      },
+      "top_1": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "subscription": {
+      "hit_at_3": {
+        "numerator": 37,
+        "denominator": 40,
+        "rate": 0.925
+      },
+      "top_1": {
+        "numerator": 26,
+        "denominator": 40,
+        "rate": 0.65
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "support": {
+      "hit_at_3": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      },
+      "top_1": {
+        "numerator": 37,
+        "denominator": 40,
+        "rate": 0.925
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    },
+    "tracking": {
+      "hit_at_3": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      },
+      "top_1": {
+        "numerator": 39,
+        "denominator": 40,
+        "rate": 0.975
+      },
+      "answer_acceptance": {
+        "numerator": 40,
+        "denominator": 40,
+        "rate": 1.0
+      }
+    }
+  },
+  "mandatory": {
+    "numerator": 26,
+    "denominator": 26,
+    "rate": 1.0
+  },
+  "gates": {
+    "hit_at_3": true,
+    "top_1": false,
+    "per_category_hit3": true,
+    "complete_evidence": true,
+    "wrong_refusals": true,
+    "wrong_policy_answers": true,
+    "general_oos": true,
+    "near_miss_oos": true,
+    "followup": true,
+    "language": true,
+    "mandatory": true,
+    "no_chat_model": true,
+    "smalltalk_latency": true,
+    "warm_policy_latency": true,
+    "dependency_available": true
+  },
+  "decision": "NO-GO — VALIDATION FAILED"
+}

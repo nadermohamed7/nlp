@@ -1,0 +1,303 @@
+{
+  "source": "hf://buckets/nadermohamed7/Bitext-customer-support-llm-chatbot-training-dataset-bucket",
+  "files": [
+    {
+      "type": "file",
+      "path": ".gitattributes",
+      "size": 2504,
+      "xetHash": "738f112595603cb0e8566ac7936fb35c8f148f469ba15cda1b9fb53639a96b70",
+      "uploadedAt": "2026-12-11T01:56:54.343Z"
+    },
+    {
+      "type": "file",
+      "path": "Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv",
+      "size": 19202474,
+      "xetHash": "7c51ebbeb4c96943eccc2e20ae58d53c23958b3e2e096222ac23b46a7cd5297c",
+      "uploadedAt": "2026-12-10T22:43:57.505Z"
+    },
+    {
+      "type": "file",
+      "path": "EG/dev-00000-of-00001.parquet",
+      "size": 182785,
+      "xetHash": "4eaf7670ccec3a25fb6a119369ec5e32bef82a888c480ad69e680bb2960e240e",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "EG/test-00000-of-00001.parquet",
+      "size": 195923,
+      "xetHash": "6ebb6104097404a4a941de93c0dae6fb5ca0490f7b7616b4705dce6d6648cc8d",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "EG/train-00000-of-00001.parquet",
+      "size": 495628,
+      "xetHash": "862d55b5f74d93c6d91074c9568e379f14331c377d54cbacb8fd9a47fbb392a6",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "JO/dev-00000-of-00001.parquet",
+      "size": 179001,
+      "xetHash": "b930afcbf483925b06fd160fd37aaf2833208ae1d3951f9635f9c392635f01b8",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "JO/test-00000-of-00001.parquet",
+      "size": 180468,
+      "xetHash": "9aaa168ffce0dc8ee5c230046775291f5f60a611561d15e41a7956dacf541e03",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "JO/train-00000-of-00001.parquet",
+      "size": 820672,
+      "xetHash": "0c6f6cd11c97a1a6d804ab99e9e87423cdf8019bb7594cd97f7aace4572bac57",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "LB/dev-00000-of-00001.parquet",
+      "size": 183780,
+      "xetHash": "843701128d34b67243ca78bdb52986e74860155de58ca8a5e6eed595f6a4defe",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "LB/test-00000-of-00001.parquet",
+      "size": 177177,
+      "xetHash": "2c8aa8a5f9fdfdaad50a3c7f207e49568b7224f216e87447d78a06424169c557",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "LB/train-00000-of-00001.parquet",
+      "size": 1348760,
+      "xetHash": "35bbdfffa136752f83b7d878b0b0aae2f55e856abe2718484993703c4d7036da",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "LY/test-00000-of-00001.parquet",
+      "size": 179527,
+      "xetHash": "f99d94d82cf25425b3df5d770dfa06d39fa63e344e1e258b948218bbc73ea502",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "MA/dev-00000-of-00001.parquet",
+      "size": 197300,
+      "xetHash": "e1443703debbfb1eef729261ab228225426ce97bfb7aeed9ad6e7ea2e9ea3a48",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "MA/test-00000-of-00001.parquet",
+      "size": 187618,
+      "xetHash": "7e87425701007bc29732d7d6ccad0109d973ef5fe129d79b1e25437c72493019",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "MA/train-00000-of-00001.parquet",
+      "size": 419228,
+      "xetHash": "d28baa9658fd65671e3f8b9e71b88d9e8faea937159315de3da8e09806eb16c4",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "MR/dev-00000-of-00001.parquet",
+      "size": 184846,
+      "xetHash": "7dfe0ab0a77f1a903d482a6466157b7ef2e8e411fccbc2d3339041366a365f2b",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "MR/test-00000-of-00001.parquet",
+      "size": 186861,
+      "xetHash": "101f5af3bb96f38e105f0c3604db914009173e85884cd38afb16dc84cbbfb0eb",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "MR/train-00000-of-00001.parquet",
+      "size": 846049,
+      "xetHash": "7d9b57d660737f51d898b27104c6bdb0d070c362732ce563739892c132492181",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "OM/dev-00000-of-00001.parquet",
+      "size": 185164,
+      "xetHash": "5e661cdb3cf93095e289d08f95b9c3c3f6d0a1862d4db921121891bf7489b18a",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "OM/test-00000-of-00001.parquet",
+      "size": 184706,
+      "xetHash": "e02b22b6c3824421a8a948d28f9243aebf3424843dfc7ae1cff505d531c0bd9d",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "OM/train-00000-of-00001.parquet",
+      "size": 965795,
+      "xetHash": "f947ed4d9d1b28e487ab3044953dd2ee824273606d7ebc5b3c158d603b5748c5",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "PS/dev-00000-of-00001.parquet",
+      "size": 188491,
+      "xetHash": "6e9881b71334e1831376fe2eec610bd06d5c85faba9e2c17215a51ccacef76e5",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "PS/test-00000-of-00001.parquet",
+      "size": 191758,
+      "xetHash": "ab28b9f03944b8447666b02a4a8a1a5e72af02d6d300a8388ecf8f07115fc78f",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "PS/train-00000-of-00001.parquet",
+      "size": 2311269,
+      "xetHash": "21547fccc30d886e4a94ef2886cc616ea6db29ba609094cd1fee490cfce8d0b3",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "README.md",
+      "size": 25241,
+      "xetHash": "d8865e9529db38aa9db577d68f4a3080fa2bbea9f5fb439670e3273939467117",
+      "uploadedAt": "2026-12-11T01:56:54.343Z"
+    },
+    {
+      "type": "file",
+      "path": "SA/dev-00000-of-00001.parquet",
+      "size": 193165,
+      "xetHash": "37fe2598d8c0c6f0ab05b44333c825ff1641fe7617ac16e8c6c3056cac9baf43",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "SA/test-00000-of-00001.parquet",
+      "size": 185765,
+      "xetHash": "abe0234e6cc0b371feb0d0e241faef1984a767b3d8c68b6b2e5b0e36dffae28d",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "SA/train-00000-of-00001.parquet",
+      "size": 1339966,
+      "xetHash": "b846235557dd06fbd6347dea479d15550593efbd932be711dd6f2f37c8ce65d7",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "SD/test-00000-of-00001.parquet",
+      "size": 187219,
+      "xetHash": "4fd9433a6195e74f80f010dc24434486942bf973d970b21beae65ca8fc844cbf",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "SY/dev-00000-of-00001.parquet",
+      "size": 185817,
+      "xetHash": "dc95aca7fcbd5c7829b8f46ed79f97429be1b7fedfb2eaa482fd9750ee889961",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "SY/test-00000-of-00001.parquet",
+      "size": 181209,
+      "xetHash": "ed57b58634f2dc22e7eeced1af4ee57971e2d331573375dfe6bfafa6e21d0d42",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "SY/train-00000-of-00001.parquet",
+      "size": 942006,
+      "xetHash": "3d0bfcdd6acd8d9e56c88f03ab706e619c7d3d33d02d45cf24865c6f76433107",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "TN/dev-00000-of-00001.parquet",
+      "size": 183782,
+      "xetHash": "0bb9fb5b24eedaeaa60196dd1918ac4f2611ecd9f5f6b118e5a6aeb3506b17ef",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "TN/test-00000-of-00001.parquet",
+      "size": 186815,
+      "xetHash": "c2f4f33979b075d5f54060507529f7494589b2b173ec0f050e2655516ff7b558",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "TN/train-00000-of-00001.parquet",
+      "size": 326630,
+      "xetHash": "c9daaa9f3fe6e740e0370f0f5d844584e64fb1060101669ec8657f36655778d7",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "YE/dev-00000-of-00001.parquet",
+      "size": 188675,
+      "xetHash": "a79d4caff0422a0efade644f6a6835367bf08972e5a569f998ec14802d4e29cd",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "YE/test-00000-of-00001.parquet",
+      "size": 177593,
+      "xetHash": "af5b3b40255adb020290918eaec40132ddd2856d1404570faab6681fbac00475",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "YE/train-00000-of-00001.parquet",
+      "size": 487842,
+      "xetHash": "dc9880d069d343d28a4d34a96f81cb19df89faff9f0009a55670a3f801a68774",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "data/test.jsonl",
+      "size": 1481378,
+      "xetHash": "8df087aca27723706bc4b4de55aaff8152edd326336b5707025d9ca66564dd18",
+      "uploadedAt": "2026-12-10T22:48:14.816Z"
+    },
+    {
+      "type": "file",
+      "path": "data/train.jsonl",
+      "size": 80741519,
+      "xetHash": "2e1f694c2432a99e5e134c7d71b3ad4768ecf286b02e32b4e8c84acc0ae3cdfa",
+      "uploadedAt": "2026-12-10T22:48:15.017Z"
+    },
+    {
+      "type": "file",
+      "path": "repo_assets/alexandria-creation-workflow.webp",
+      "size": 2082518,
+      "xetHash": "a899805e7829c656ff948e49ad4e9ea27de56377db76c1156aaf23fe1f30898c",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    },
+    {
+      "type": "file",
+      "path": "repo_assets/alexandria_overview.png",
+      "size": 1774818,
+      "xetHash": "8fc55e1305d2f19d0e50a5c7b3b6b4153431530f6182118ea2b4ff713ac8bc8b",
+      "uploadedAt": "2026-12-11T01:56:54.547Z"
+    }
+  ],
+  "file_count": 42,
+  "total_bytes": 120069742,
+  "pagination_link_present": false,
+  "content_downloaded": false
+}

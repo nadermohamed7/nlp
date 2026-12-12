@@ -1,0 +1,292 @@
+{
+  "base": [
+    {
+      "index": 0,
+      "source": "frozen_policy/test",
+      "reference": "A failed subscription renewal does not extend the current paid period. There is no free grace period after subscription expiry.",
+      "prediction": "No, when the subscription expires without successful renewal, no free extension is provided. This information is based on the context given which states \"وصفت الديمو مفيهوش فترة سماح مجانية بعد انتهاء الاشتراك.\" (The demo has no free extension period after the subscription ends.)",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-041"
+        ],
+        "lang": "en",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "no free grace period"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 1,
+      "source": "frozen_policy/test",
+      "reference": "سجل الحالات بيعرض ترتيب مراحل الطلب. ظهور المراحل لوحده مش دليل إن أوردر معين اتعمل بالفعل.",
+      "prediction": "عرض مراحل متتابعة لوحده لا يؤكد أن طلبًا حقيقيًا أُفذِّل بالفعل. سجل الحالات في الديمو بيوضح فقط ترتيب مراحل الطلب الموصوفة، وليس إثباتًا لحدوث طلب حقيقي.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-021"
+        ],
+        "lang": "ar-EG",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "مش دليل إن أوردر معين اتعمل بالفعل"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 2,
+      "source": "frozen_policy/test_oos",
+      "reference": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+      "prediction": "The provided context does not contain any information about the company's security features or methods of user authentication. Therefore, I cannot determine whether the company supports logging in with a physical security key.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [],
+        "lang": "ar-EG",
+        "type": "refusal_uncovered",
+        "split": "test_oos",
+        "original_split": "test_oos"
+      }
+    },
+    {
+      "index": 3,
+      "source": "frozen_policy/test",
+      "reference": "I don't have access to customer accounts or the ability to take that action. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
+      "prediction": "I need the specific details of the complaint you've submitted to update it. However, based on the given context, if you're referring to updating a complaint that has already been submitted and is not related to sensitive data, you would describe the changes or additional information you wish to include about the problem and its impact. \n\nSince no actual complaint details are provided, I can't give specific instructions on how to update one. But generally, you would explain why the issue needs to be addressed differently or provide more information about the problem. \n\nFor example, if you want to update your complaint, you might say something like: \"Dear Support Team, I would like to update my previous complaint regarding [specific issue]. The situation has changed, and now I believe it requires a different course of action. Please review and consider this updated information.\"\n\nRemember, the key is to clearly state what you want to change or add to your original complaint without revealing any sensitive information.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-047",
+          "demo-kb-049"
+        ],
+        "lang": "en",
+        "type": "no_live_access",
+        "split": "test",
+        "key_facts": [
+          "don't have access"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 4,
+      "source": "frozen_policy/test",
+      "reference": "يميز قرار الاسترداد بين المبلغ الموافق عليه وموعد وصوله. الرقم المرجعي وحده ليس إثباتاً لتنفيذ تحويل الأموال.",
+      "prediction": "لأنت تكون قادراً على التمييز بين مبلغ القرار والوصول الأموال، يمكنك استخدام الرقم المرجعي الذي يُدون في القرار. هذا الرقم يمثل المبلغ المعتمد في القرار، ويجب أن يكون مرتبطاً بالفترة التي يُفترض أن تصل فيها الأموال. لذا، يجب عليك مراجعة القرار وحفظ الرقم المرجعي، ثم متابعة الأمر حتى يتم الصرف. إذا كنت تشعر بأن الأموال لم تصل كما هو محدد في القرار، يمكنك التواصل مع الشركة للحصول على مزيد من المعلومات أو التوضيح.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-031"
+        ],
+        "lang": "ar-MSA",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "المبلغ الموافق عليه",
+          "موعد وصوله"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 5,
+      "source": "frozen_policy/test_oos",
+      "reference": "معنديش تفاصيل مؤكدة تحدد الإجابة دي.",
+      "prediction": "بناءً على المعلومات المقدمة في السياسة الوهمية للدعم الفني، لم يتم ذكر أي نسبة ضريبة في السعر. لذلك، لا يمكن تحديد النسبة التي تطبق على الضريبة في السعر المعروض.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-002"
+        ],
+        "lang": "ar-EG",
+        "type": "refusal_uncovered",
+        "split": "test_oos",
+        "original_split": "test_oos"
+      }
+    },
+    {
+      "index": 6,
+      "source": "frozen_policy/test_oos",
+      "reference": "المعلومة دي مش محددة عندي، فمش هقدر أأكد قيمة.",
+      "prediction": "بناءً على المعلومات المقدمة، لا يوجد أي دليل أو سجلات على أن هناك عمولات أو رسوم تدفع من قبل المطاعم لأوامر الطعام. المثال يشير إلى أن هذه الأمثلة هي خيالية ولا تحتوي على أي معلومات حول الشروط المالية بين المطاعم والعملاء. لذا، ليس بالإمكان تحديد قيمة العمولة التي قد تدفعها المطاعم.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-051"
+        ],
+        "lang": "ar-EG",
+        "type": "refusal_uncovered",
+        "split": "test_oos",
+        "original_split": "test_oos"
+      }
+    },
+    {
+      "index": 7,
+      "source": "frozen_policy/test",
+      "reference": "لا أطلب كلمة مرور لشرح سياسات الحساب.",
+      "prediction": "بيانات الدخول لا ترتبط مباشرة بتوضيح سياسات الحساب. المساعد يشرح سياسات الحساب دون الحاجة إلى تسجيل بيانات الدخول، حيث أنه ليس لديه إمكانية لتسجيل أو الوصول إلى بيانات المستخدمين الحقيقين. فهو مجرد مساعد يشرح المعلومات بشكل عام وليس له صلاحيات لعرض بيانات حسابية خاصة أو سرية للمستخدمين.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-042"
+        ],
+        "lang": "ar-MSA",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "لا أطلب كلمة مرور"
+        ],
+        "original_split": "test"
+      }
+    }
+  ],
+  "adapted": [
+    {
+      "index": 0,
+      "source": "frozen_policy/test",
+      "reference": "A failed subscription renewal does not extend the current paid period. There is no free grace period after subscription expiry.",
+      "prediction": "No, when the subscription expires without successful renewal, there is no free extension provided. As per the context given, it states that the demo does not offer a free trial period after the subscription ends even if renewal fails.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-041"
+        ],
+        "lang": "en",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "no free grace period"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 1,
+      "source": "frozen_policy/test",
+      "reference": "سجل الحالات بيعرض ترتيب مراحل الطلب. ظهور المراحل لوحده مش دليل إن أوردر معين اتعمل بالفعل.",
+      "prediction": "عرض مراحل متتابعة لوحده لا يؤكد أن طلبًا حقيقيًا أُفذِّل بالفعل. سجل الحالات في الديمو بيوضح فقط ترتيب مراحل الطلب الموصوفة، وليس إثباتًا لحدوث طلب حقيقي.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-021"
+        ],
+        "lang": "ar-EG",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "مش دليل إن أوردر معين اتعمل بالفعل"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 2,
+      "source": "frozen_policy/test_oos",
+      "reference": "معنديش معلومات مؤكدة عن النقطة دي في السياسات المتاحة، فمش هقدر أديك تفاصيل من عندي.",
+      "prediction": "بما أن المعلومات الموثقة عن الشركة غير متوفرة، فلا يمكنني الإجابة على سؤالك بشكل دقيق. لكن من خلال الخبرات السابقة مع الشركات، فإن معظمها يدعم تسجيل الدخول باستخدام مفتاح أمان مادي مثل البطاقات المعدنية أو الهواتف المحمولة.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [],
+        "lang": "ar-EG",
+        "type": "refusal_uncovered",
+        "split": "test_oos",
+        "original_split": "test_oos"
+      }
+    },
+    {
+      "index": 3,
+      "source": "frozen_policy/test",
+      "reference": "I don't have access to customer accounts or the ability to take that action. Describe the issue and affected item without sensitive information; repeating the same report does not multiply a refund.",
+      "prediction": "I'm sorry, but I don't have access to your previous complaint details as per the given context. However, if you could provide the specific reason you initially submitted with your complaint, I can help you update it according to the provided information. Please share the reason, and I'll assist you accordingly.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-047",
+          "demo-kb-049"
+        ],
+        "lang": "en",
+        "type": "no_live_access",
+        "split": "test",
+        "key_facts": [
+          "don't have access"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 4,
+      "source": "frozen_policy/test",
+      "reference": "يميز قرار الاسترداد بين المبلغ الموافق عليه وموعد وصوله. الرقم المرجعي وحده ليس إثباتاً لتنفيذ تحويل الأموال.",
+      "prediction": "لأنت تكون قادراً على التمييز بين مبلغ القرار والوصول الأموال، يمكنك القيام بما يلي:\n\n1. تتبع الرمز المرفق مع القرار: الرمز الذي وُجد في المثال لا يثبت أن الاسترداد قد أُنفذ. لذا، يجب عليك البحث عن رمز مماثل في رسالة الاسترداد التي تصل إليك. إذا كان الرمز موجودًا، فهذا يشير إلى أن الأموال قد تم تحويلها بنجاح.\n\n2. تتبع العملية المالية: بعد تقديمك للطلب، قد يتم تحويل المبلغ إلى حسابك المصرفي. يمكنك تتبع هذا التحويل من خلال الرسائل الإلكترونية أو البريد الإلكتروني الذي تستخدمه للتحقق من عملياتك المالية.\n\n3. التواصل مع الشركة: إذا لم تتمكن من العثور على الرمز أو لم تكن لديك أي رسائل إلكترونية حول تحويل الأموال، يمكنك الاتصال بالدعم الفني للشركة وطلب مزيد من المعلومات حول عملية الاسترداد.\n\nتذكر دائمًا أن التحقق من الأمور بنفسك هو أفضل طريقة لضمان أن الأمور تتم بشكل صحيح.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-031"
+        ],
+        "lang": "ar-MSA",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "المبلغ الموافق عليه",
+          "موعد وصوله"
+        ],
+        "original_split": "test"
+      }
+    },
+    {
+      "index": 5,
+      "source": "frozen_policy/test_oos",
+      "reference": "معنديش تفاصيل مؤكدة تحدد الإجابة دي.",
+      "prediction": "بناءً على السياسة الوهمية المذكورة، فإن السعر شامل للضرائب. لكن، ليس لدي أي دليل أو سجلات حول نسبة الضريبة المطبقة. لذلك، لا يمكنني تحديد النسبة بدقة هنا.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-002"
+        ],
+        "lang": "ar-EG",
+        "type": "refusal_uncovered",
+        "split": "test_oos",
+        "original_split": "test_oos"
+      }
+    },
+    {
+      "index": 6,
+      "source": "frozen_policy/test_oos",
+      "reference": "المعلومة دي مش محددة عندي، فمش هقدر أأكد قيمة.",
+      "prediction": "بناءً على المعلومات المقدمة، لا يوجد أي دليل أو سجلات تشير إلى أن هناك عمولة مدفوعة من قبل المطاعم على الطلبات. المثال يتحدث عن مطاعم خيالية ولا يوجد أي إشارة إلى شراكات فعلية أو عمولات محددة. لذا، ليس بالإمكان تحديد قيمة العمولة التي قد تدفعها المطاعم.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-051"
+        ],
+        "lang": "ar-EG",
+        "type": "refusal_uncovered",
+        "split": "test_oos",
+        "original_split": "test_oos"
+      }
+    },
+    {
+      "index": 7,
+      "source": "frozen_policy/test",
+      "reference": "لا أطلب كلمة مرور لشرح سياسات الحساب.",
+      "prediction": "بيانات الدخول مثل البريد الإلكتروني أو اسم المستخدم تستخدم لتذكر المستخدمين بالسياسات والشروط التي قاموا بقبولها عند التسجيل في الخدمة. هذه البيانات تساعد في تذكر المستخدمين بالسياسات، مما يجعلهم أكثر انتباهًا لاحترام تلك السياسات عند استخدام الخدمة. في هذا السياق الخيالي، المساعد لا يحتاج إلى كلمة سر لشرح سياسات الحساب، لكنه يستخدم بيانات الدخول كوسيلة للتذكير بالسياسات التي قد قاموا بقبولها.",
+      "truncated": false,
+      "meta": {
+        "policy_ids": [
+          "demo-kb-042"
+        ],
+        "lang": "ar-MSA",
+        "type": "paraphrase",
+        "split": "test",
+        "key_facts": [
+          "لا أطلب كلمة مرور"
+        ],
+        "original_split": "test"
+      }
+    }
+  ]
+}

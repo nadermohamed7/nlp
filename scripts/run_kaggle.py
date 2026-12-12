@@ -206,7 +206,11 @@ def main():
     parser.add_argument('--collect-only', action='store_true', help='Collect latest run without launching training.')
     parser.add_argument('--kernel-ref', help='Explicit owner/slug/version for collecting one completed run.')
     parser.add_argument('--wait-minutes', type=int, default=90)
+    parser.add_argument('--legacy-policy-training', action='store_true',
+                        help='Explicitly run the historical 1070-example policy experiment; NOT the bulk HF corpus.')
     args = parser.parse_args()
+    if not args.collect_only and not args.legacy_policy_training:
+        raise ValueError('Bulk Hugging Face training is not configured. Inventory the actual source with scripts/inspect_hf_source.py, then prepare and validate its schema before submitting. No training was submitted.')
     authenticated()
     ref = args.kernel_ref or os.environ['KAGGLE_USERNAME'] + '/policy-sft-qlora'
     if args.kernel_ref and (not args.collect_only or not re.fullmatch(r'[A-Za-z0-9_-]+/[A-Za-z0-9_-]+/\d+', ref)):
@@ -218,11 +222,8 @@ def main():
     # Discard stale account configuration; never reuse another user's HF repo.
     atomic_json(ROOT / 'kaggle/run_config.json', {})
     prepare()
-    try:
-        hf_config = publish_hf()
-    except Exception as exc:
-        print('HF publish unavailable; using Kaggle fallback: ' + redact(str(exc))[:1500])
-        hf_config = {}
+    hf_config = publish_hf()
+    hf_config['allow_legacy_kaggle_fallback'] = not bool(hf_config.get('hf_dataset_repo'))
     atomic_json(ROOT / 'kaggle/run_config.json', hf_config)
     prepare()
     publish_dataset(os.environ['KAGGLE_USERNAME'])

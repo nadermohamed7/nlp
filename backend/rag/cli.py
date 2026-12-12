@@ -51,7 +51,7 @@ def main(argv=None):
             result = RagRuntime(config).chat(args.question)
         elif args.command == "evaluate":
             runtime = RagRuntime(config)
-            result = evaluate(args.eval, runtime.retriever, config, runtime.client, runtime=runtime)
+            result = evaluate(args.eval, runtime.retriever, runtime.config, runtime.client, runtime=runtime)
         elif args.command == "doctor":
             try:
                 chroma = importlib.metadata.version("chromadb")

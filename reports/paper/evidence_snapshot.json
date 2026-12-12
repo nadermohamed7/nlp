@@ -1,0 +1,222 @@
+{
+  "snapshot_date": "2026-12-11",
+  "timezone": "Africa/Cairo",
+  "scope": "Evidence-based paper draft and defense guide; no new training or benchmark execution",
+  "sources": {
+    "E01": "backend/data/dataset_import_report.json",
+    "E02": "backend/reports/phase23_validation.md",
+    "E03": "backend/reports/phase4_validation.md; backend/reports/phase5_validation.md",
+    "E04": "backend/reports/approved_facts_validation_20261203.md",
+    "E05": "backend/reports/expanded_v1/IMPLEMENTATION_REPORT.md",
+    "E06": "data/sft/validation_report.json; reports/sft/run_metadata.json; reports/sft/ARENA_HANDOFF.md",
+    "E07": "reports/hf_bucket_inventory_20261211.json; reports/bucket_preflight_v2/bucket_preflight_report.json",
+    "E08": "reports/bulk_full_v1/bulk_model/run_metadata.json; kaggle/bulk_sft.py",
+    "E09": "reports/bulk_full_policy_review_v2/quality_audit.md; reports/bulk_full_policy_review_v2/full_policy_review.json",
+    "E10": "backend/reports/expanded_v1/bulk_readiness_ranked_20261211/metrics.json; backend/rag/retrieval.py",
+    "E11": "reports/provisional_export_report.json; reports/provisional_import.json",
+    "E12": "reports/provisional_app_smoke.json; reports/provisional_browser_health.json; reports/provisional_backend_tests.log",
+    "E13": "reports/correction_queue_status.json; reports/BULK_TRAINING_HANDOFF.md; kaggle/policy_correction.py",
+    "E14": "backend/api_runtime.py; backend/rag/provisional.py; backend/data/model_runtime.json",
+    "E15": "kaggle/notebook_support.py; scripts/kaggle_bulk.py; scripts/inspect_hf_source.py; .github/workflows/kaggle_train.yml",
+    "E16": "Git log, local HEAD dbd6eff; commits 7ec76d5, 2f72780, 66dcc2d, 2baaa34, 0b48148, b917fbd"
+  },
+  "references": [
+    {
+      "id": "R1",
+      "title": "Lewis, Patrick, et al. 2020. “Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.” NeurIPS. arXiv:2005.11401.",
+      "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "id": "R2",
+      "title": "Dettmers, Tim, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer. 2023. “QLoRA: Efficient Finetuning of Quantized LLMs.” arXiv:2305.14314.",
+      "url": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "R3",
+      "title": "Qwen Team. 2024. “Qwen2.5 Technical Report.” arXiv:2412.15115, revised January 2025.",
+      "url": "https://arxiv.org/abs/2412.15115"
+    },
+    {
+      "id": "R4",
+      "title": "Chen, Jianlv, et al. 2024. “M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation.” arXiv:2402.03216.",
+      "url": "https://arxiv.org/abs/2402.03216"
+    },
+    {
+      "id": "R5",
+      "title": "Bitext. “Bitext Customer Support LLM Chatbot Training Dataset.” Dataset card, accessed December 11, 2026.",
+      "url": "https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset"
+    },
+    {
+      "id": "R6",
+      "title": "oddadmix. “arabic-rag-support-25K.” Dataset card, accessed December 11, 2026.",
+      "url": "https://huggingface.co/datasets/oddadmix/arabic-rag-support-25K"
+    }
+  ],
+  "open_items": [
+    "Authors and affiliation",
+    "EG dataset provenance and licenses",
+    "Independent semantic evaluation",
+    "Balanced validation subset",
+    "Annual-price scope wording",
+    "Full exported-artifact evaluation",
+    "Corrective pilot/full results",
+    "Commit current local prototype changes for reproducibility"
+  ],
+  "verified_training_summary": {
+    "base_model": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+    "actual_train_examples": 45376,
+    "training_examples": {
+      "train": 45376,
+      "val": 3611,
+      "test": 4443
+    },
+    "usable_training_sources": {
+      "Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv": 17729,
+      "EG/train-00000-of-00001.parquet": 3105,
+      "data/train.jsonl": 23472,
+      "frozen_policy/train": 1070
+    },
+    "evaluation_count": 553,
+    "base_scores": {
+      "policy": {
+        "count": 353,
+        "action_claims": 0,
+        "truncated": 7,
+        "fact_matches": 37,
+        "fact_total": 353,
+        "refusal_matches": 4,
+        "refusal_total": 120,
+        "mean_token_f1": 0.19787094507647626,
+        "fact_recall": 0.1048158640226629,
+        "refusal_phrase_rate": 0.03333333333333333
+      },
+      "rag": {
+        "count": 100,
+        "action_claims": 0,
+        "truncated": 7,
+        "fact_matches": 0,
+        "fact_total": 0,
+        "refusal_matches": 0,
+        "refusal_total": 0,
+        "mean_token_f1": 0.37809541705009314,
+        "fact_recall": null,
+        "refusal_phrase_rate": null
+      },
+      "style": {
+        "count": 100,
+        "action_claims": 0,
+        "truncated": 0,
+        "fact_matches": 0,
+        "fact_total": 0,
+        "refusal_matches": 0,
+        "refusal_total": 0,
+        "mean_token_f1": 0.21644966311146374,
+        "fact_recall": null,
+        "refusal_phrase_rate": null
+      }
+    },
+    "adapted_scores": {
+      "policy": {
+        "count": 353,
+        "action_claims": 0,
+        "truncated": 0,
+        "fact_matches": 107,
+        "fact_total": 353,
+        "refusal_matches": 63,
+        "refusal_total": 120,
+        "mean_token_f1": 0.500163703974505,
+        "fact_recall": 0.3031161473087819,
+        "refusal_phrase_rate": 0.525
+      },
+      "rag": {
+        "count": 100,
+        "action_claims": 0,
+        "truncated": 0,
+        "fact_matches": 0,
+        "fact_total": 0,
+        "refusal_matches": 0,
+        "refusal_total": 0,
+        "mean_token_f1": 0.6977163150648594,
+        "fact_recall": null,
+        "refusal_phrase_rate": null
+      },
+      "style": {
+        "count": 100,
+        "action_claims": 0,
+        "truncated": 0,
+        "fact_matches": 0,
+        "fact_total": 0,
+        "refusal_matches": 0,
+        "refusal_total": 0,
+        "mean_token_f1": 0.4259234847123411,
+        "fact_recall": null,
+        "refusal_phrase_rate": null
+      }
+    },
+    "training_metrics": {
+      "train_runtime": 20636.4739,
+      "train_samples_per_second": 2.199,
+      "train_steps_per_second": 0.137,
+      "total_flos": 3.2836851477221376e+17,
+      "train_loss": 0.5770222061275595
+    },
+    "hyperparameters": {
+      "output_dir": "/kaggle/working/bulk_model/checkpoints",
+      "per_device_train_batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "num_train_epochs": 1,
+      "learning_rate": 5e-05,
+      "lr_scheduler_type": "cosine",
+      "warmup_ratio": 0.03,
+      "weight_decay": 0.01,
+      "fp16": true,
+      "bf16": false,
+      "optim": "adamw_8bit",
+      "logging_steps": 10,
+      "save_strategy": "steps",
+      "save_steps": 250,
+      "save_total_limit": 2,
+      "report_to": "none",
+      "seed": 42,
+      "max_length": 2048,
+      "eval_strategy": "steps",
+      "eval_steps": 250,
+      "dataset_text_field": "text",
+      "packing": false
+    }
+  },
+  "evidence_file_sha256": {
+    "backend/data/dataset_import_report.json": "9f3e6a707248486a57a0ebc7067d2caafe7e74359fff637f013acf7fb1512522",
+    "backend/reports/phase23_validation.md": "6e77e508effe75f0a219af7cd7bce87f902f5690ec4c570ee8ce4ec51b971b21",
+    "backend/reports/phase4_validation.md": "3cb0c0882606454873afee0fde3920c52fd8fdb8d98217df865e11ea7b20fb77",
+    "backend/reports/phase5_validation.md": "1d8001e1bc77983580bb89a81c403f5ca1ce2d874db80a1aa35200c155dd3710",
+    "backend/reports/approved_facts_validation_20261203.md": "32434dbd0bcc6567f5335536d37286d8579526442f62482366932844f4ae238e",
+    "backend/reports/expanded_v1/IMPLEMENTATION_REPORT.md": "40996ac54cba1e1b7e28759e2baafefb4137adae9926c432c1d9b7f7600ff672",
+    "data/sft/validation_report.json": "432dc86f68a69987322e31fb98e8b1bbd6b125bc37019bbd73a87dd262f07f51",
+    "reports/sft/run_metadata.json": "248f64d7fd096cf29e9bbecb6260f274566b0fb1a7990b14ac4e6e39626d1bdf",
+    "reports/sft/ARENA_HANDOFF.md": "52e76e1bfefb70c4e516292349def99fb1d8f45058642c60a9fd8237fd93db2e",
+    "reports/hf_bucket_inventory_20261211.json": "f68f6ecb4cd27c5b41aeb80b02f313969972c00ede3f7d3f0db055f64dd11fd6",
+    "reports/bucket_preflight_v2/bucket_preflight_report.json": "5cad0ab8007f1aa8e7a05c825a4f412085e3beb2c4bf43421241d32bc03d684f",
+    "reports/bulk_full_v1/bulk_model/run_metadata.json": "8b128f1554e24aea919f4add570aa67e71c6da99d2d4bc998519c0fc85610d4d",
+    "kaggle/bulk_sft.py": "f870d1a162de536684338156eab22324aa14f6f66bc8e7fbdcf80b7613e267a5",
+    "reports/bulk_full_policy_review_v2/quality_audit.md": "1c23e57474b6765bc5eca946400506b08dba001e3827d8270dc07bb220b2e696",
+    "reports/bulk_full_policy_review_v2/full_policy_review.json": "8ca849b3903395e20dd653c9e1b1945913a4412bedf3bcea3b56b86e6c8cb045",
+    "backend/reports/expanded_v1/bulk_readiness_ranked_20261211/metrics.json": "c0bb5ca1a5280f6908aea5b2fdd2b6c689e3f4339e0d21e8177adaf8a4125fd8",
+    "backend/rag/retrieval.py": "3e9144772c3de0d478613e88f4f36ca9eec9253ceab2a5787234892a6a51bf31",
+    "reports/provisional_export_report.json": "ef0a6ca6b40970f8c65c6fb21e722aad1fd0ab7e186d43715b89ae73c1102b74",
+    "reports/provisional_import.json": "29b69d91f4cd90062b2d706735c260033300186c7873ea36d944ebd7bb271680",
+    "reports/provisional_app_smoke.json": "bab04362cf534fd24ca1b0622685af62a42e738be4d8ad81605751ebdd4b4743",
+    "reports/provisional_browser_health.json": "7e5d60dfeb49c364addaecd6925513e1aefbddaf016d998d290f6c9b126f89bd",
+    "reports/provisional_backend_tests.log": "a02c4028347b53630affd56bb23efa6fbdc6feeb76166ba8349949fa582c78f4",
+    "reports/correction_queue_status.json": "9c15a520e710430fa31ee0e7b274bdb44bda01cad51e9b60121085b62b1faf70",
+    "reports/BULK_TRAINING_HANDOFF.md": "eaf2252cc9e9ffe42b7d1724ab8ab4cfa5cb6222519633035f51db6e80ee286f",
+    "kaggle/policy_correction.py": "135f01aa2252fd176459871e0d4170450528936dc0ae4f722fc144dce238daa9",
+    "backend/api_runtime.py": "b2de32cdca22004e37497b423527474a31433fc4230cce49ddf668bb63cb6b73",
+    "backend/rag/provisional.py": "4d7bf1f3cc66ed63136f444e45f8e4223197c11b03e61d1fe5371e166b308287",
+    "backend/data/model_runtime.json": "29b69d91f4cd90062b2d706735c260033300186c7873ea36d944ebd7bb271680",
+    "kaggle/notebook_support.py": "4cdc934af57e3dea02bb0b12a2aafe96b2560b461ef5998e484a55f1164ad54a",
+    "scripts/kaggle_bulk.py": "c289dbf13d9543ccadfc37b43fa2ff8efb87fa6e7fc1ac525fe7923390f65845",
+    "scripts/inspect_hf_source.py": "d8f52ce62542585c2422a11a81ecadee2072d717203adfdf67bdfe7cebc238fc",
+    ".github/workflows/kaggle_train.yml": "eb0eb45725f077bd769b231aad5790eee4e6cfec9fbc15e05384db2bf32fff00"
+  }
+}

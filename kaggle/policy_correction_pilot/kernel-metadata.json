@@ -1,0 +1,17 @@
+{
+  "id": "nadermohamed11/hf-bucket-policy-correction-pilot",
+  "title": "HF bucket policy correction pilot",
+  "code_file": "policy_correction.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "nadermohamed11/hf-bucket-grounded-sft/1"
+  ],
+  "model_sources": []
+}

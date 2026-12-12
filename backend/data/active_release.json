@@ -1,7 +1,8 @@
 {
   "schema_version": "1.0",
-  "active_release": "original",
-  "kb_path": "backend/data/talabat_kb.json",
-  "index_path": "backend/.chroma",
-  "reason": "Expanded candidate has not passed all release gates. Original corpus remains selected."
+  "active_release": "expanded_v1",
+  "kb_path": "backend/data/releases/expanded_v1/talabat_kb.json",
+  "index_path": "backend/.chroma-expanded-release",
+  "reason": "Policy release passed its deterministic release gates. Separately, model_runtime.json controls the user-authorized provisional model integration; final model quality is not approved.",
+  "validation_report": "backend/reports/expanded_v1/bulk_readiness_ranked_20261211/metrics.json"
 }

@@ -48,8 +48,10 @@ def arabic_register(text):
         return 'ar-MSA'
     if normalized.startswith('كيف حالك'):
         return 'ar-MSA'
-    egyptian = sum(normalized.count(marker) for marker in EGYPTIAN_MARKERS)
-    msa = sum(normalized.count(marker) for marker in MSA_MARKERS)
+    # Shared substrings inside unrelated words are not register evidence:
+    # for example هل inside تجاهل must not count as a formal question marker.
+    egyptian = sum(bool(contains(normalized, marker)) for marker in EGYPTIAN_MARKERS)
+    msa = sum(bool(contains(normalized, marker)) for marker in MSA_MARKERS)
     if msa >= 2 and msa > egyptian:
         return "ar-MSA"
     return "ar-EG"

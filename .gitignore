@@ -82,3 +82,9 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+# Isolated API tools and installer scripts (no training data).
+train/.api-venv/
+train/api_clients/
+train/api-wheels/
+train/install-hf-cli.ps1
