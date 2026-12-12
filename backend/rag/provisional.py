@@ -10,6 +10,14 @@ SYSTEM = (
     'Do not add information. Keep the answer concise and natural. '
     'The fictional-demo notice is displayed in a separate chat banner. Return only the answer, without repeating that notice.'
 )
+SYSTEM_AR = (
+    'أنت أسامة، مساعد دعم يشرح السياسات فقط. معك إجابة مرجعية معتمدة. '
+    'أجب {register} بجمل قصيرة وواضحة. '
+    'التزم بكل المعلومات والأرقام والشروط والاستثناءات الموجودة في الإجابة المرجعية، ولا تضف معلومات. '
+    'لو الإجابة المرجعية واضحة، انقلها كما هي من غير إعادة صياغة أو كلمات حشو. '
+    'لا تدّع تنفيذ عمليات أو الوصول لحسابات أو تحويل للدعم. '
+    'تنبيه الديمو ظاهر في بانر منفصل، فلا تكرره في إجابتك. اكتب الإجابة فقط.'
+)
 LANGUAGES = {'ar-EG': 'Egyptian Arabic', 'ar-MSA': 'Modern Standard Arabic', 'en': 'English'}
 STOP = set('the a an is are to of for in on and or i you your it this that can be with from '
            'دي ده دا هو هي في من على عن او و ال انا انت ايوه نعم تمام اكيد'.split())
@@ -61,8 +69,13 @@ def rewrite(question, result, client, model):
         return result, 'not_attempted'
     language = result['language']
     approved = result['answer']
-    messages = [{'role': 'system', 'content': SYSTEM + '\nReply language: ' + LANGUAGES[language] + '.'},
-                {'role': 'user', 'content': 'APPROVED RESPONSE:\n' + approved + '\n\nQUESTION:\n' + question}]
+    if language in {'ar-EG', 'ar-MSA'}:
+        register = 'بالمصري الطبيعي' if language == 'ar-EG' else 'بالعربية الفصحى'
+        messages = [{'role': 'system', 'content': SYSTEM_AR.format(register=register)},
+                    {'role': 'user', 'content': 'السؤال: ' + question + '\n\nالإجابة المرجعية المعتمدة:\n' + approved}]
+    else:
+        messages = [{'role': 'system', 'content': SYSTEM + '\nReply language: ' + LANGUAGES[language] + '.'},
+                    {'role': 'user', 'content': 'APPROVED RESPONSE:\n' + approved + '\n\nQUESTION:\n' + question}]
     try:
         candidate = client.chat(messages, model)
         reason = rejection(candidate, approved, language)

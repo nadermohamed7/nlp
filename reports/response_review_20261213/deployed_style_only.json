@@ -1,0 +1,347 @@
+{
+  "scope": "Only Arabic prompt wording was deployed. Routing, selectors, model weights and validation rules remain at ba9ac48. The broader experiment was cancelled.",
+  "results": [
+    {
+      "question": "مصاريف التوصيل كام؟",
+      "seconds": 7.83,
+      "reply": {
+        "answer": "رسوم التوصيل العادية هي 20 جنيه لكل أوردر.",
+        "abstained": false,
+        "reason": "provisional_model_answer",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-fee"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "question": "التوصيل بكام؟",
+      "seconds": 5.83,
+      "reply": {
+        "answer": "رسوم التوصيل العادية هي 20 جنيه لكل أوردر.",
+        "abstained": false,
+        "reason": "provisional_model_answer",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-fee"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "question": "ما رسوم التوصيل؟",
+      "seconds": 5.76,
+      "reply": {
+        "answer": "رسوم التوصيل العادية هي 20 جنيهاً لكل طلب.",
+        "abstained": false,
+        "reason": "provisional_model_answer",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-fee"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-MSA",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "question": "التوصيل بياخد وقت قد إيه؟",
+      "seconds": 7.12,
+      "reply": {
+        "answer": "التوصيل المتوقع يكون من 30 لحد 60 دقيقة من وقت موافقة المطعم، ده تقدير مش ضمان.",
+        "abstained": false,
+        "reason": "provisional_model_answer",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-time"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "question": "اشتراك بلس بكام؟",
+      "seconds": 8.94,
+      "reply": {
+        "answer": "⁦devX Plus⁩ اشتراك بـ59 جنيه شامل الضرائب لكل 30 يوم من لحظة التفعيل. الدفع بكارت فقط، والتجديد تلقائي كل 30 يوم بنفس السعر إلا لو اتلغى قبل الخصم القادم، ومفيش فترة تجريبية مجانية. المساعد ما يقدرش يفعّل اشتراك أو يعالج دفعة.",
+        "abstained": false,
+        "reason": "provisional_fallback:low_evidence_overlap",
+        "sources": [
+          {
+            "id": "demo-kb-009",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-009",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-009"
+        ],
+        "fact_ids": [
+          "fact-pro-price"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "question": "هتدفعوني كام عشان الأوردر يوصلي؟",
+      "seconds": 7.08,
+      "reply": {
+        "answer": "التوصيل المتوقع من 30 لحد 60 دقيقة من وقت موافقة المطعم، ده تقدير مش ضمان.",
+        "abstained": false,
+        "reason": "provisional_model_answer",
+        "sources": [
+          {
+            "id": "demo-kb-004",
+            "source": {
+              "evidence_type": "mock_demo_policy",
+              "url": null,
+              "document_ref": "backend/data/releases/expanded_v1/demo_company.json",
+              "section": "demo-kb-004",
+              "accessed_on": "2026-12-03",
+              "reviewed_by": "user_authorized_fictional_demo",
+              "sha256": "c316ac93e976b07a6ac1254ef9f46c7e84e7dc239872b30d921f6a523bffdfc9"
+            }
+          }
+        ],
+        "retrieved_ids": [
+          "demo-kb-004"
+        ],
+        "fact_ids": [
+          "fact-delivery-time"
+        ],
+        "status": "answered",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "question": "إزيك يا أسامة؟",
+      "seconds": 0.05,
+      "reply": {
+        "answer": "أنا تمام، تسلم! إنت عامل إيه؟",
+        "abstained": false,
+        "reason": "smalltalk:wellbeing",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "smalltalk",
+        "partial": false,
+        "missing": [],
+        "language": "ar-EG",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية."
+      }
+    },
+    {
+      "question": "ماذا تقصد؟",
+      "seconds": 0.03,
+      "reply": {
+        "answer": "سعر أي خدمة أو مدتها تقصد؟ يرجى تحديد التفصيل المطلوب.",
+        "abstained": true,
+        "reason": "clarification",
+        "sources": [],
+        "retrieved_ids": [],
+        "fact_ids": [],
+        "status": "clarification",
+        "partial": false,
+        "missing": [],
+        "language": "ar-MSA",
+        "detected_language": "ar-EG",
+        "dir": "rtl",
+        "mock": true,
+        "data_kind": "fictional_demo",
+        "company_name": "devX support hub",
+        "notice": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية."
+      }
+    }
+  ],
+  "health": {
+    "api_running": true,
+    "rag_ready": true,
+    "mock": true,
+    "data_kind": "fictional_demo",
+    "company_name": "devX support hub",
+    "notice": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+    "notices": {
+      "ar-EG": "ديمو خيالي لشركة devX support hub؛ مش شركة حقيقية ومفيش تنفيذ مالي أو خدمة دعم فعلية.",
+      "ar-MSA": "عرض توضيحي خيالي لشركة devX support hub؛ ليست شركة حقيقية ولا توجد مدفوعات أو طلبات أو استردادات أو خدمة دعم فعلية.",
+      "en": "Fictional demo for devX support hub; not a real company, with no real payments, orders, refunds or support service."
+    },
+    "languages": [
+      "ar-EG",
+      "ar-MSA",
+      "en"
+    ],
+    "provider": "ollama",
+    "service_enabled": true,
+    "answering_mode": "provisional_grounded_generation",
+    "chat_generation": "provisional",
+    "chat_model": "kareem-hf-provisional:latest",
+    "model_quality_approved": false,
+    "generation_stats": {
+      "accepted": 5,
+      "fallback": 1,
+      "not_attempted": 2
+    },
+    "chat_model_required": false,
+    "checked_at": "2026-12-12T22:22:34.502819+00:00",
+    "corpus_fingerprint": "55258cb6cdc88ea851248874dad63695b1b6c43866dd4f0935422d7ebeb572b9",
+    "fact_count": 132,
+    "policy_count": 60,
+    "readiness_scope": "dependency_and_index_checks",
+    "inference_checked": true,
+    "busy": false,
+    "ollama": {
+      "checked": true,
+      "reachable": true
+    },
+    "models": {
+      "checked": true,
+      "items": {
+        "bge-m3": {
+          "available": true,
+          "digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+        }
+      }
+    },
+    "generation_model": {
+      "name": "kareem-hf-provisional:latest",
+      "available": true,
+      "digest": "f32cf8dcd5f5100f3d6ddbaabb784888770d558ec27439d07bec8632af2eb565"
+    },
+    "index": {
+      "checked": true,
+      "ready": true,
+      "fully_validated_at": "2026-12-12T22:21:53.127249+00:00",
+      "count": 60,
+      "collection": "kb-1eed05afe6b015b9992d83f10b9caf89a362d015",
+      "check": "current_ids_and_startup_full_validation"
+    },
+    "reason": "ready"
+  }
+}

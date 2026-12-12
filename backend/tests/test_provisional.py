@@ -37,6 +37,21 @@ class ProvisionalTests(unittest.TestCase):
             self.assertNotEqual(outcome, 'accepted')
             self.assertTrue(result['reason'].startswith('provisional_fallback:'))
 
+    def test_localized_arabic_generation_preserves_evidence_and_validates_amounts(self):
+        for language in ('ar-EG', 'ar-MSA'):
+            original = {**self.result(), 'language': language, 'answer': 'رسوم التوصيل 20 جنيه.'}
+            client = Mock()
+            client.chat.return_value = original['answer']
+            result, outcome = rewrite('ما رسوم التوصيل؟', original, client, 'model')
+            self.assertEqual(outcome, 'accepted')
+            self.assertEqual(result['answer'], original['answer'])
+            self.assertEqual(result['fact_ids'], original['fact_ids'])
+            self.assertEqual(result['sources'], original['sources'])
+            client.chat.return_value = 'رسوم التوصيل 59 جنيه.'
+            result, outcome = rewrite('ما رسوم التوصيل؟', original, client, 'model')
+            self.assertEqual(outcome, 'numbers_changed_or_omitted')
+            self.assertEqual(result['answer'], original['answer'])
+
     def test_no_handoff_and_correctly_negated_capability_limit(self):
         source = 'I cannot transfer you to a support agent.'
         self.assertEqual(rejection(source, source, 'en'), None)
